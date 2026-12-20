@@ -1,0 +1,15 @@
+English Wiktionary Wiktextract JSONL
+English Wiktionary contributors; extraction by Tatu Ylonen's Wiktextract
+https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Each record links to its English Wiktionary article. See the history of that page for the contributing authors.
+https://en.wiktionary.org/wiki/Wiktionary:Copyrights
+https://kaikki.org/dictionary/Latin/
+https://github.com/tatuylonen/wiktextract
+
+Stephen Lavelle, 20 December 2026. Latin Wiktextract records selected and indexed for Verba95 with headwords and page links. Shared under CC BY-SA 4.0.
+
+891,992 records
+https://github.com/increpare/verba95-books/releases/download/v1.0/enwiktionary-wiktextract-jsonl.zip

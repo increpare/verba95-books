@@ -1,0 +1,11 @@
+Riddle–Arnold English–Latin Lexicon
+J. E. Riddle, T. K. Arnold, C. Anthon, Fergus J. P. Walsh and the riddle-arnold contributors
+https://github.com/FergusJPWalsh/riddle-arnold
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+https://github.com/FergusJPWalsh/riddle-arnold/tree/26da0948fb88d19faf64c0868249990e80a9aa16
+
+Stephen Lavelle, 20 December 2026. Verba95 selected, grouped and indexed dictionary readings, normalised the text and converted the result to editable JSON Lines. Original punctuation, markup and grouping can differ. This adaptation is shared under the same CC-BY-SA-4.0 licence.
+
+32,559 records
+https://github.com/increpare/verba95-books/releases/download/v1.0/riddle-arnold.zip

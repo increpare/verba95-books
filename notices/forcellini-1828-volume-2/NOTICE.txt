@@ -1,0 +1,9 @@
+Forcellini / Facciolati / Bailey, Totius Latinitatis lexicon (1828) · volume 2
+Forcellini; project source-image transcription
+https://archive.org/download/totiuslatinitati02forc/totiuslatinitati02forc.pdf
+Public-domain printed work; existing OCR attribution retained
+
+Stephen Lavelle, 20 December 2026. Verba95 selected, grouped and indexed dictionary readings, normalised the text and converted the result to editable JSON Lines. Original punctuation, markup and grouping can differ. This is a partial transcription of selected entries.
+
+44 records
+https://github.com/increpare/verba95-books/releases/download/v1.0/forcellini-1828-volume-2.zip

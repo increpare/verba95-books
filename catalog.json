@@ -1,0 +1,236 @@
+[
+  {
+    "id": "smith-hall-1871-dp",
+    "count": 37273,
+    "title": "Smith–Hall English–Latin Dictionary — sequential DP transcription (2023)",
+    "attribution": "William Smith, Theophilus D. Hall, the Distributed Proofreaders contributors, and Nitin Prasad (Morcus)",
+    "license": "AGPL-3.0-only",
+    "url": "https://github.com/nkprasad12/smithandhall",
+    "download": "https://github.com/increpare/verba95-books/archive/refs/tags/v1.0.zip"
+  },
+  {
+    "id": "riddle-arnold",
+    "count": 32559,
+    "title": "Riddle–Arnold English–Latin Lexicon",
+    "attribution": "J. E. Riddle, T. K. Arnold, C. Anthon, Fergus J. P. Walsh and the riddle-arnold contributors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/FergusJPWalsh/riddle-arnold",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/riddle-arnold.zip"
+  },
+  {
+    "id": "ainger-wintle-1891",
+    "count": 15301,
+    "title": "Ainger–Wintle English–Latin Gradus or Verse Dictionary (1891)",
+    "attribution": "Arthur Campbell Ainger and Henry Gilbert Wintle; scan contributed by University of California Libraries, digitised by Internet Archive",
+    "license": "Public domain (1891 edition)",
+    "url": "https://archive.org/details/englishlatingrad00aingiala",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/ainger-wintle-1891.zip"
+  },
+  {
+    "id": "ogilvie-horae-latinae-1901",
+    "count": 486,
+    "title": "Ogilvie, Horae Latinae: Studies in Synonyms and Syntax (1901)",
+    "attribution": "Robert Ogilvie; Alexander Souter, editor; Joseph Ogilvie, memoir; Longmans, Green, 1901; University of California Libraries and Cornell University Library copies digitised by Internet Archive",
+    "license": "Public domain (1901 edition); project OCR and corrections CC0-1.0",
+    "url": "https://archive.org/details/horaelatinaestud00ogilrich",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/ogilvie-horae-latinae-1901.zip"
+  },
+  {
+    "id": "meissner-auden-1894",
+    "count": 185,
+    "title": "Meissner–Auden Latin Phrase-Book (1894)",
+    "attribution": "Carl Meissner; H. W. Auden, translator and supplementary references; transcription produced by Carolus Raeticus for Project Gutenberg",
+    "license": "Public domain (1894 text); Project Gutenberg License for supplied files",
+    "url": "https://www.gutenberg.org/ebooks/50280",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/meissner-auden-1894.zip"
+  },
+  {
+    "id": "doderlein-latin-synonyms-1875",
+    "count": 1965,
+    "title": "Döderlein, Hand-book of Latin Synonymes (1875 English edition)",
+    "attribution": "Ludwig von Döderlein; H. H. Arnold, translator; S. H. Taylor, introduction; Louise Hope, Irma Spehar and the Online Distributed Proofreading Team, transcription for Project Gutenberg",
+    "license": "Public domain (1875 text); Project Gutenberg License for supplied files",
+    "url": "https://www.gutenberg.org/ebooks/33197",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/doderlein-latin-synonyms-1875.zip"
+  },
+  {
+    "id": "yonge-english-latin-1855",
+    "count": 18251,
+    "title": "Yonge, A Phraseological English–Latin Dictionary (1855)",
+    "attribution": "Charles Duke Yonge; Richard Bentley, 1855; original Google Books scans hosted by Internet Archive",
+    "license": "Public domain (1855 edition); project OCR and corrections CC0-1.0",
+    "url": "https://archive.org/details/younge-c.-a-phraseological-latin-english-dictionary-1855/YOUNGE%2C%20C.%20-%20A%20Phraseological%20English%20-%20Latin%20Dictionary%20%5B1855%5D",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/yonge-english-latin-1855.zip"
+  },
+  {
+    "id": "popma-de-differentiis-1865",
+    "count": 1895,
+    "title": "Popma, De differentiis verborum (1865)",
+    "attribution": "Ausonius Popma and successive editors, including Tommaso Vallauri; digital edition by Nikita Murzintcev (2022), doi:10.5788/32-1-1747",
+    "license": "Public domain",
+    "url": "https://latin-dict.github.io/dictionaries/Popma1865.html",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/popma-de-differentiis-1865.zip"
+  },
+  {
+    "id": "georges-german-latin-1910",
+    "count": 35618,
+    "title": "Georges, Kleines deutsch-lateinisches Handwörterbuch (1910)",
+    "attribution": "Karl Ernst Georges; Heinrich Georges, 7th edition; Zeno.org transcription; digital dictionary edition by Nikita Murzintcev",
+    "license": "Public domain",
+    "url": "https://latin-dict.github.io/dictionaries/Georges1910.html",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/georges-german-latin-1910.zip"
+  },
+  {
+    "id": "cappelli-abbreviations-1928",
+    "count": 14329,
+    "title": "Cappelli, Lexicon Abbreviaturarum (1928) — Ad fontes",
+    "attribution": "Adriano Cappelli; University of Zürich, Ad fontes crowdsourcing contributors and expert reviewers",
+    "license": "Public domain",
+    "url": "https://www.adfontes.uzh.ch/en/ressourcen/abkuerzungen/cappelli-daten-zum-download",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/cappelli-abbreviations-1928.zip"
+  },
+  {
+    "id": "lila-igvll",
+    "count": 1763,
+    "title": "Index Graecorum Vocabulorum in Linguam Latinam (IGVLL)",
+    "attribution": "Greta Franzini, Federica Zampedri, and Marco Passarotti; contributors Francesco Mambrini and Giovanni Moretti; source index by G. A. Saalfeld (1874)",
+    "license": "CC-BY-NC-SA-4.0",
+    "url": "https://github.com/CIRCSE/index-graecorum-vocabulorum",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/lila-igvll.zip"
+  },
+  {
+    "id": "appleton-latin-latin-1914",
+    "count": 2460,
+    "title": "Appleton, Index verbōrum (1914)",
+    "attribution": "Reginald Bainbridge Appleton; W. H. S. Jones (Pons tironum); Project Gutenberg contributors; digital dictionary by Nikita Murzintcev",
+    "license": "CC0-1.0",
+    "url": "https://latin-dict.github.io/dictionaries/Appleton1914.html",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/appleton-latin-latin-1914.zip"
+  },
+  {
+    "id": "reyher-latin-german-1712",
+    "count": 56406,
+    "title": "Reyher, Theatrum Latino-Germanico-Graecum (1712)",
+    "attribution": "Andreas Reyher; Herzog August Bibliothek Wolfenbüttel, digital transcription; Nikita Murzintcev, digital dictionary and corrections",
+    "license": "CC-BY-SA-3.0-DE",
+    "url": "https://latin-dict.github.io/dictionaries/Reyher1712.html",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/reyher-latin-german-1712.zip"
+  },
+  {
+    "id": "diefenbach-glossary-1846",
+    "count": 1119,
+    "title": "Diefenbach, Mittellateinisch-hochdeutsch-böhmisches Wörterbuch (1846)",
+    "attribution": "Lorenz Diefenbach; OCR transcription and targeted corrections by Fyndling",
+    "license": "Public domain",
+    "url": "https://fyndling.de/woerterbuecher.html",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/diefenbach-glossary-1846.zip"
+  },
+  {
+    "id": "diefenbach-glossary-1857",
+    "count": 91,
+    "title": "Diefenbach, Glossarium Latino-Germanicum (1857)",
+    "attribution": "Lorenz Diefenbach; OCR transcription and targeted corrections by Fyndling",
+    "license": "Public domain",
+    "url": "https://fyndling.de/woerterbuecher.html",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/diefenbach-glossary-1857.zip"
+  },
+  {
+    "id": "diefenbach-glossary-1867",
+    "count": 47,
+    "title": "Diefenbach, Novum Glossarium Latino-Germanicum (1867)",
+    "attribution": "Lorenz Diefenbach; OCR transcription and targeted corrections by Fyndling",
+    "license": "Public domain",
+    "url": "https://fyndling.de/woerterbuecher.html",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/diefenbach-glossary-1867.zip"
+  },
+  {
+    "id": "wagner-borgnet-1878",
+    "count": 22078,
+    "title": "Wagner / Borgnet, Lexicon Latinum (1878)",
+    "attribution": "Franciscus Wagner, Auguste Borgnet, MWS, rmedinap and the Online Distributed Proofreading Team at https://www.pgdp.net",
+    "license": "Public-domain printed work; Project Gutenberg notice retained",
+    "url": "https://www.gutenberg.org/ebooks/71280",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/wagner-borgnet-1878.zip"
+  },
+  {
+    "id": "gardin-dumesnil-gosset-1825",
+    "count": 2541,
+    "title": "Gardin-Dumesnil / Gosset, Latin Synonyms (1825)",
+    "attribution": "Gardin-Dumesnil; English translation by J. M. Gosset; scan images: Biblioteca Nacional de España (CC BY 4.0 or equivalent); project AI-assisted transcription and targeted source-image checks",
+    "license": "Public-domain printed works",
+    "url": "https://bnedigital.bne.es/bd/es/viewer?id=9cce6c6e-f2d7-4b34-aaf4-e3a111e3aa7c",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/gardin-dumesnil-gosset-1825.zip"
+  },
+  {
+    "id": "quicherat-thesaurus-1906",
+    "count": 105,
+    "title": "Quicherat, Thesaurus poeticus linguae Latinae (1906)",
+    "attribution": "Quicherat; project source-image transcription",
+    "license": "Public-domain printed work",
+    "url": "https://archive.org/download/thesauruspoeticu00quic/thesauruspoeticu00quic.pdf",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/quicherat-thesaurus-1906.zip"
+  },
+  {
+    "id": "forcellini-1828-volume-1",
+    "count": 22,
+    "title": "Forcellini / Facciolati / Bailey, Totius Latinitatis lexicon (1828) · volume 1",
+    "attribution": "Forcellini; project source-image transcription",
+    "license": "Public-domain printed work; existing OCR attribution retained",
+    "url": "https://archive.org/download/totiuslatinitati01forc/totiuslatinitati01forc.pdf",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/forcellini-1828-volume-1.zip"
+  },
+  {
+    "id": "forcellini-1828-volume-2",
+    "count": 44,
+    "title": "Forcellini / Facciolati / Bailey, Totius Latinitatis lexicon (1828) · volume 2",
+    "attribution": "Forcellini; project source-image transcription",
+    "license": "Public-domain printed work; existing OCR attribution retained",
+    "url": "https://archive.org/download/totiuslatinitati02forc/totiuslatinitati02forc.pdf",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/forcellini-1828-volume-2.zip"
+  },
+  {
+    "id": "gesner-1749-volume-1",
+    "count": 27,
+    "title": "Gesner, Novus linguae et eruditionis Romanae thesaurus (1749), four volumes · volume 1",
+    "attribution": "Gesner; project source-image transcription",
+    "license": "Public-domain printed work",
+    "url": "https://archive.org/download/novuslinguaeeter01gesn/novuslinguaeeter01gesn.pdf",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/gesner-1749-volume-1.zip"
+  },
+  {
+    "id": "gesner-1749-volume-2",
+    "count": 35,
+    "title": "Gesner, Novus linguae et eruditionis Romanae thesaurus (1749), four volumes · volume 2",
+    "attribution": "Gesner; project source-image transcription",
+    "license": "Public-domain printed work",
+    "url": "https://archive.org/download/novuslinguaeeter02gesn/novuslinguaeeter02gesn.pdf",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/gesner-1749-volume-2.zip"
+  },
+  {
+    "id": "perseus-lewis-short-tei",
+    "count": 51643,
+    "title": "Perseus Lewis and Short TEI lexicon",
+    "attribution": "Perseus Digital Library and Lewis and Short source editors",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/PerseusDL/lexica/blob/master/CTS_XML_TEI/perseus/pdllex/lat/ls/lat.ls.perseus-eng2.xml",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/perseus-lewis-short-tei.zip"
+  },
+  {
+    "id": "whitaker-words",
+    "count": 37784,
+    "title": "Whitaker’s WORDS",
+    "attribution": "William A. Whitaker and the WORDS contributors",
+    "license": "Whitaker WORDS reuse permission (LICENCE.txt)",
+    "url": "https://github.com/mk270/whitakers-words/tree/691e8c61a17f94598326c82308b0b997feae8420",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/whitaker-words.zip"
+  },
+  {
+    "id": "enwiktionary-wiktextract-jsonl",
+    "count": 891992,
+    "title": "English Wiktionary Wiktextract JSONL",
+    "attribution": "English Wiktionary contributors; extraction by Tatu Ylonen's Wiktextract",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz",
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/enwiktionary-wiktextract-jsonl.zip"
+  }
+]

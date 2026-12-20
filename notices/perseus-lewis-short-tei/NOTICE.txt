@@ -1,0 +1,14 @@
+Perseus Lewis and Short TEI lexicon
+Perseus Digital Library and Lewis and Short source editors
+https://github.com/PerseusDL/lexica/blob/master/CTS_XML_TEI/perseus/pdllex/lat/ls/lat.ls.perseus-eng2.xml
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Text provided under a CC BY-SA license by Perseus Digital Library, http://www.perseus.tufts.edu, with funding from The National Endowment for the Humanities.
+Data accessed from https://github.com/PerseusDL/lexica/ 2026-08-16.
+We offer all of our Lewis and Short changes to Perseus for reuse at https://github.com/increpare/verba95-books/releases/download/v1.0/perseus-lewis-short-tei.zip
+
+Stephen Lavelle, 20 December 2026. Verba95 selected, grouped and indexed dictionary readings, normalised the text and converted the result to editable JSON Lines. Original punctuation, markup and grouping can differ. This adaptation is shared under the same CC-BY-SA-4.0 licence. The Unicode TEI text is presented as dictionary articles.
+
+51,643 records
+https://github.com/increpare/verba95-books/releases/download/v1.0/perseus-lewis-short-tei.zip

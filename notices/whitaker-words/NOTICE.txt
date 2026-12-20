@@ -1,0 +1,9 @@
+Whitaker’s WORDS
+William A. Whitaker and the WORDS contributors
+https://github.com/mk270/whitakers-words/tree/691e8c61a17f94598326c82308b0b997feae8420
+Whitaker WORDS reuse permission (LICENCE.txt)
+
+Stephen Lavelle, 20 December 2026. Verba95 selected, grouped and indexed dictionary readings, normalised the text and converted the result to editable JSON Lines. Original punctuation, markup and grouping can differ.
+
+37,784 records
+https://github.com/increpare/verba95-books/releases/download/v1.0/whitaker-words.zip

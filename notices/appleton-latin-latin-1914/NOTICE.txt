@@ -1,0 +1,17 @@
+Appleton, Index verbōrum (1914)
+Reginald Bainbridge Appleton; W. H. S. Jones (Pons tironum); Project Gutenberg contributors; digital dictionary by Nikita Murzintcev
+https://latin-dict.github.io/dictionaries/Appleton1914.html
+CC0-1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Appleton, Index verbōrum (1914)
+Reginald Bainbridge Appleton; W. H. S. Jones (Pons tironum); Project Gutenberg contributors; digital dictionary by Nikita Murzintcev
+Source: https://latin-dict.github.io/dictionaries/Appleton1914.html
+Release: https://github.com/latin-dict/Appleton1914/releases/tag/v1.1
+Licence: CC0-1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Stephen Lavelle, 20 December 2026. Verba95 selected, grouped and indexed dictionary readings, normalised the text and converted the result to editable JSON Lines. Original punctuation, markup and grouping can differ.
+
+2,460 records
+https://github.com/increpare/verba95-books/releases/download/v1.0/appleton-latin-latin-1914.zip

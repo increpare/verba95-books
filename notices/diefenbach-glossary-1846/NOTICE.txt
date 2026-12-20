@@ -1,0 +1,9 @@
+Diefenbach, Mittellateinisch-hochdeutsch-böhmisches Wörterbuch (1846)
+Lorenz Diefenbach; OCR transcription and targeted corrections by Fyndling
+https://fyndling.de/woerterbuecher.html
+Public domain
+
+Stephen Lavelle, 20 December 2026. Verba95 selected, grouped and indexed dictionary readings, normalised the text and converted the result to editable JSON Lines. Original punctuation, markup and grouping can differ. This is a partial transcription of selected entries.
+
+1,119 records
+https://github.com/increpare/verba95-books/releases/download/v1.0/diefenbach-glossary-1846.zip

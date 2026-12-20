@@ -1,0 +1,9 @@
+Cappelli, Lexicon Abbreviaturarum (1928) — Ad fontes
+Adriano Cappelli; University of Zürich, Ad fontes crowdsourcing contributors and expert reviewers
+https://www.adfontes.uzh.ch/en/ressourcen/abkuerzungen/cappelli-daten-zum-download
+Public domain
+
+Stephen Lavelle, 20 December 2026. Verba95 selected, grouped and indexed dictionary readings, normalised the text and converted the result to editable JSON Lines. Original punctuation, markup and grouping can differ.
+
+14,329 records
+https://github.com/increpare/verba95-books/releases/download/v1.0/cappelli-abbreviations-1928.zip

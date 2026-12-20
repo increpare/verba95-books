@@ -1,0 +1,48 @@
+<fileDesc>
+      <titleStmt>
+	<title>A Latin Dictionary</title>
+	<title type="sub">Machine readable text</title>
+	<author>Charlton T. Lewis</author>
+	<author>Charles Short</author>
+        <sponsor>Perseus Project, Tufts University</sponsor>
+        <principal>Gregory Crane</principal>
+        <respStmt>
+          <resp>Prepared under the supervision of</resp>
+          <name>Lisa Cerrato</name>
+          <name>William Merrill</name>
+          <name>David Smith</name>
+        </respStmt>
+        <funder n="org:NEH">The National Endowment for the Humanities</funder>
+   
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date>1997-10-28</date>
+        <!-- release date -->
+        <availability>
+          <p n="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</p> <!-- license tag not available -->
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+	<biblStruct>
+	  <monogr>
+	    <title>A Latin Dictionary</title>
+	    <title>Founded on Andrews' edition of Freund's Latin dictionary</title>
+	    <respStmt>
+	      <resp>revised, enlarged, and in great part rewritten by</resp>
+	      <name>Charlton T. Lewis, Ph.D.</name>
+	      <resp>and</resp>
+	      <name>Charles Short, LL.D.</name>
+	    </respStmt>
+	    <imprint>
+	      <pubPlace>Oxford</pubPlace>
+	      <publisher>Clarendon Press</publisher>
+	      <date>1879</date>
+	    </imprint>
+	  </monogr>
+	  <idno type="ISBN">0198642016</idno>
+	</biblStruct>
+      </sourceDesc>
+    </fileDesc>

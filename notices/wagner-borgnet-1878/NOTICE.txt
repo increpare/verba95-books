@@ -1,0 +1,12 @@
+Wagner / Borgnet, Lexicon Latinum (1878)
+Franciscus Wagner, Auguste Borgnet, MWS, rmedinap and the Online Distributed Proofreading Team at https://www.pgdp.net
+https://www.gutenberg.org/ebooks/71280
+Public-domain printed work; Project Gutenberg notice retained
+
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.
+Full licence included in project-gutenberg-license.txt. Original edition available free from https://www.gutenberg.org/ebooks/71280
+
+Stephen Lavelle, 20 December 2026. Verba95 selected, grouped and indexed dictionary readings, normalised the text and converted the result to editable JSON Lines. Original punctuation, markup and grouping can differ.
+
+22,078 records
+https://github.com/increpare/verba95-books/releases/download/v1.0/wagner-borgnet-1878.zip

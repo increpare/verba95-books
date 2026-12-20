@@ -1,0 +1,17 @@
+Reyher, Theatrum Latino-Germanico-Graecum (1712)
+Andreas Reyher; Herzog August Bibliothek Wolfenbüttel, digital transcription; Nikita Murzintcev, digital dictionary and corrections
+https://latin-dict.github.io/dictionaries/Reyher1712.html
+CC-BY-SA-3.0-DE
+https://creativecommons.org/licenses/by-sa/3.0/de/
+
+Reyher, Theatrum Latino-Germanico-Graecum (1712)
+Andreas Reyher; Herzog August Bibliothek Wolfenbüttel, digital transcription; Nikita Murzintcev, digital dictionary and corrections
+Source: https://latin-dict.github.io/dictionaries/Reyher1712.html
+Release: https://github.com/latin-dict/Reyher1712/releases/tag/v0.4
+Licence: CC-BY-SA-3.0-DE
+https://creativecommons.org/licenses/by-sa/3.0/de/
+
+Stephen Lavelle, 20 December 2026. Verba95 selected, grouped and indexed dictionary readings, normalised the text and converted the result to editable JSON Lines. Original punctuation, markup and grouping can differ. This adaptation is shared under the same CC-BY-SA-3.0-DE licence. The readings include corrections and are grouped by heading. Greek transcription is incomplete.
+
+56,406 records
+https://github.com/increpare/verba95-books/releases/download/v1.0/reyher-latin-german-1712.zip

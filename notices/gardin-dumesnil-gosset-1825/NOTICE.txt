@@ -1,0 +1,9 @@
+Gardin-Dumesnil / Gosset, Latin Synonyms (1825)
+Gardin-Dumesnil; English translation by J. M. Gosset; scan images: Biblioteca Nacional de España (CC BY 4.0 or equivalent); project AI-assisted transcription and targeted source-image checks
+https://bnedigital.bne.es/bd/es/viewer?id=9cce6c6e-f2d7-4b34-aaf4-e3a111e3aa7c
+Public-domain printed works
+
+Stephen Lavelle, 20 December 2026. Verba95 selected, grouped and indexed dictionary readings, normalised the text and converted the result to editable JSON Lines. Original punctuation, markup and grouping can differ.
+
+2,541 records
+https://github.com/increpare/verba95-books/releases/download/v1.0/gardin-dumesnil-gosset-1825.zip

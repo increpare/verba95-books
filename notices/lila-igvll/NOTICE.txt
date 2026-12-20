@@ -1,0 +1,19 @@
+Index Graecorum Vocabulorum in Linguam Latinam (IGVLL)
+Greta Franzini, Federica Zampedri, and Marco Passarotti; contributors Francesco Mambrini and Giovanni Moretti; source index by G. A. Saalfeld (1874)
+https://github.com/CIRCSE/index-graecorum-vocabulorum
+CC-BY-NC-SA-4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+LiLa — Index Graecorum Vocabulorum in Linguam Latinam
+
+Greta Franzini, Federica Zampedri, and Marco Passarotti; contributors Francesco Mambrini and Giovanni Moretti; source index by G. A. Saalfeld (1874)
+Source: https://github.com/CIRCSE/index-graecorum-vocabulorum/tree/fa89a838a28ad9520f4b82000ff4978e726c964f
+License: CC-BY-NC-SA-4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Local noncommercial dictionary data. The original CSV, RDF and README are retained by the source pipeline.
+
+Stephen Lavelle, 20 December 2026. Verba95 selected, grouped and indexed dictionary readings, normalised the text and converted the result to editable JSON Lines. Original punctuation, markup and grouping can differ. This adaptation is shared under the same CC-BY-NC-SA-4.0 licence. Greek variants and Latin equivalents are presented as labelled readings from the original CSV.
+
+1,763 records
+https://github.com/increpare/verba95-books/releases/download/v1.0/lila-igvll.zip

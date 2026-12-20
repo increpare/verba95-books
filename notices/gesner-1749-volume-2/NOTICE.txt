@@ -1,0 +1,9 @@
+Gesner, Novus linguae et eruditionis Romanae thesaurus (1749), four volumes · volume 2
+Gesner; project source-image transcription
+https://archive.org/download/novuslinguaeeter02gesn/novuslinguaeeter02gesn.pdf
+Public-domain printed work
+
+Stephen Lavelle, 20 December 2026. Verba95 selected, grouped and indexed dictionary readings, normalised the text and converted the result to editable JSON Lines. Original punctuation, markup and grouping can differ. This is a partial transcription of selected entries.
+
+35 records
+https://github.com/increpare/verba95-books/releases/download/v1.0/gesner-1749-volume-2.zip

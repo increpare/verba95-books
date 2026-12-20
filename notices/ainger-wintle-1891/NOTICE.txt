@@ -1,0 +1,9 @@
+Ainger–Wintle English–Latin Gradus or Verse Dictionary (1891)
+Arthur Campbell Ainger and Henry Gilbert Wintle; scan contributed by University of California Libraries, digitised by Internet Archive
+https://archive.org/details/englishlatingrad00aingiala
+Public domain (1891 edition)
+
+Stephen Lavelle, 20 December 2026. Verba95 selected, grouped and indexed dictionary readings, normalised the text and converted the result to editable JSON Lines. Original punctuation, markup and grouping can differ.
+
+15,301 records
+https://github.com/increpare/verba95-books/releases/download/v1.0/ainger-wintle-1891.zip
