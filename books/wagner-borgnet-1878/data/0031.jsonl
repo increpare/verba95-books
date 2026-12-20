@@ -1,0 +1,450 @@
+{"id":"gallico:755","headword":"Avec","text":"Avec, Cum."}
+{"id":"gallico:756","headword":"AVENIR","text":"AVENIR, Futūrum."}
+{"id":"gallico:757","headword":"Prévoir l’avenir","text":"Prévoir l’avenir, Prōvideō quod futūrum sit."}
+{"id":"gallico:758","headword":"AVENT","text":"AVENT, Adventus Dominī."}
+{"id":"gallico:759","headword":"AVENTURIERS","text":"AVENTURIERS, Convenæ."}
+{"id":"gallico:760","headword":"AVERTISSEMENT","text":"AVERTISSEMENT, Monitiō, monitum, monitus, præceptum, dēnūntiātiō, indicium, significātiō."}
+{"id":"gallico:761","headword":"Avertir","text":"Avertir, Moneō, admoneō, præmoneō, commonefaciō, dēnūntiō, indicō."}
+{"id":"gallico:762","headword":"Qui āvertit","text":"Qui avertit, Monitor, admonitor."}
+{"id":"gallico:763","headword":"AVEU","text":"AVEU, Cōnfessiō."}
+{"id":"gallico:764","headword":"Se perdre pār ses aveux","text":"Se perdre par ses aveux, Mea me confessiōne jugulō."}
+{"id":"gallico:765","headword":"Avouer","text":"Avouer, Cōnfiteor, fateor, præ me ferō, agnōscō."}
+{"id":"gallico:766","headword":"AVEUGLE","text":"AVEUGLE, Cæcus, captus oculīs."}
+{"id":"gallico:767","headword":"Aveugler","text":"Aveugler, Cæcō, cæcum faciō, oculīs prīvō, excæcō, occæcō."}
+{"id":"gallico:768","headword":"Aveuglé (être)","text":"Aveuglé (être), Cālīgō, cæcūtiō."}
+{"id":"gallico:769","headword":"AVIDITÉ","text":"AVIDITÉ, Aviditās, cupiditās, dēsīderium."}
+{"id":"gallico:770","headword":"Avidē","text":"Avide, Avidus, valdē appetens, cupidus."}
+{"id":"gallico:771","headword":"Avidement","text":"Avidement, Avare, parce, avide, restricte, cupide, sitienter."}
+{"id":"gallico:772","headword":"AVIS","text":"AVIS, Sententia, cōnsilium, mēns, voluntās, jūdicium, opīniō."}
+{"id":"gallico:773","headword":"A mon avis","text":"A mon avis, Jūdiciō meō."}
+{"id":"gallico:774","headword":"Être du mê̄mē avis","text":"Être du même avis, Cōnsilium meum cum tuō, rēs meās cum tuīs commiscuī."}
+{"id":"gallico:775","headword":"Être d’un avis contraīre","text":"Être d’un avis contraire, In aliam opīniōnem discēdō."}
+{"id":"gallico:776","headword":"S’en tenir à l’avis de qqn","text":"S’en tenir à l’avis de qqn, Cōnsentiō, stō."}
+{"id":"gallico:777","headword":"ĀVOCAT","text":"AVOCAT, Patrōnus, dēfēnsor, tūtor, advocātus, causidicus."}
+{"id":"gallico:778","headword":"Āvocat-général","text":"Avocat-général, Prætor."}
+{"id":"gallico:779","headword":"AVOIR","text":"AVOIR, Pecūnia, opes, dīvitiæ, fortūna, rēs, cōpiæ."}
+{"id":"gallico:780","headword":"Avoir","text":"Avoir, Habeō, possideō, ūtor."}
+{"id":"gallico:781","headword":"AVOUÉ","text":"AVOUÉ, Cognitor."}
+{"id":"gallico:782","headword":"AXE","text":"AXE, Axis."}
+{"id":"gallico:783","headword":"AXIOME","text":"AXIOME, Axiōma."}
+{"id":"gallico:784","headword":"BABILLER","text":"BABILLER, Garriō, blatero, argūtor."}
+{"id":"gallico:785","headword":"Babillard","text":"Babillard, Garrulus, loquāx."}
+{"id":"gallico:786","headword":"BACCHĀNĀLĒS","text":"BACCHANALES, Bacchānālia."}
+{"id":"gallico:787","headword":"Célébration dēs bacchānālēs","text":"Célébration des bacchanales, Bacchātiō, bacchantium furor."}
+{"id":"gallico:788","headword":"Célébrer lēs bacchānālēs","text":"Célébrer les bacchanales, Bacchor."}
+{"id":"gallico:789","headword":"BADINER","text":"BADINER, Allūdō, jocor."}
+{"id":"gallico:790","headword":"BAGAGES","text":"BAGAGES, Impedīmenta, sarcina."}
+{"id":"gallico:791","headword":"BAGATELLES","text":"BAGATELLES, Nūgæ, ineptiæ."}
+{"id":"gallico:792","headword":"BAGUETTE","text":"BAGUETTE, Rudis, virga, flagellum."}
+{"id":"gallico:793","headword":"BAIL (donner à)","text":"BAIL (donner à), Affermo, locō."}
+{"id":"gallico:794","headword":"BAILLER","text":"BAILLER, Ōscitor, dormītō."}
+{"id":"gallico:795","headword":"BAINS (publics)","text":"BAINS (publics), Balneæ."}
+{"id":"gallico:796","headword":"Salle de bains","text":"Salle de bains, Balneāria, balneum, balineum."}
+{"id":"gallico:797","headword":"Baignoire","text":"Baignoire, Alveus."}
+{"id":"gallico:798","headword":"Baigneur","text":"Baigneur, Balneātor."}
+{"id":"gallico:799","headword":"Baigner","text":"Baigner, Lavō, abluō, circumluō, respergo."}
+{"id":"gallico:800","headword":"BAISER","text":"BAISER, Suāvium, ōsculum, basium."}
+{"id":"gallico:801","headword":"Baiser","text":"Baiser, Suāvior, ōsculor, suāvium do."}
+{"id":"gallico:802","headword":"BALAI","text":"BALAI, Scopæ."}
+{"id":"gallico:803","headword":"Balayer","text":"Balayer, Verrō, scopis auferō."}
+{"id":"gallico:804","headword":"BALANCE","text":"BALANCE, Statēra, trutina, lībra."}
+{"id":"gallico:805","headword":"Balancer","text":"Balancer, Librō, ponderō, statēra exāminō."}
+{"id":"gallico:806","headword":"BALBUTIER","text":"BALBUTIER, Lingua titubō."}
+{"id":"gallico:807","headword":"BALLE (à jouer)","text":"BALLE (à jouer), Pila."}
+{"id":"gallico:808","headword":"BALLOTTER","text":"BALLOTTER, Vexo, exagitō, agitō."}
+{"id":"gallico:809","headword":"Ballotté (être)","text":"Ballotté (être), Hūc illuc impellor, jactor."}
+{"id":"gallico:810","headword":"BANAL","text":"BANAL, Pervulgātus, vulgāris."}
+{"id":"gallico:811","headword":"BANC","text":"BANC, Scamnum."}
+{"id":"gallico:812","headword":"BANDES (en)","text":"BANDES (en), Catervātim, turmātim, per catervās."}
+{"id":"gallico:813","headword":"Bandit","text":"Bandit, Latrō, prædō, sīcārius."}
+{"id":"gallico:814","headword":"BANDER","text":"BANDER, Intendō."}
+{"id":"gallico:815","headword":"BANLIEUE","text":"BANLIEUE, Suburbānitās."}
+{"id":"gallico:816","headword":"BANNISSEMENT","text":"BANNISSEMENT, Ejectio."}
+{"id":"gallico:817","headword":"Bannir","text":"Bannir, Exturbō, expellō, dejicio, ēvertor."}
+{"id":"gallico:818","headword":"Bannī","text":"Banni, Extorris, exul."}
+{"id":"gallico:819","headword":"BANQUE","text":"BANQUE, Argentāria."}
+{"id":"gallico:820","headword":"Faire la banque","text":"Faire la banque, Argentāriam facere."}
+{"id":"gallico:821","headword":"Banquier","text":"Banquier, Argentārius, trapezīta, collybista, qui argentāriam facit."}
+{"id":"gallico:822","headword":"BANQUEROUTE (faire)","text":"BANQUEROUTE (faire), Dēcoquō, male rem gero, conturbō."}
+{"id":"gallico:823","headword":"Banqueroutier","text":"Banqueroutier, Dēcoctor, inficiator, fraudātor."}
+{"id":"gallico:824","headword":"BANQUET","text":"BANQUET, Epulæ, epulātiō, epulum, dapēs."}
+{"id":"gallico:825","headword":"De banquet","text":"De banquet, Epulāris."}
+{"id":"gallico:826","headword":"Assister à un banquet","text":"Assister à un banquet, Epulor, convīvor."}
+{"id":"gallico:827","headword":"Banquette","text":"Banquette, Subsellium, sedēs jūdicum."}
+{"id":"gallico:828","headword":"BAPTÊME","text":"BAPTÊME, Baptismus."}
+{"id":"gallico:829","headword":"Baptiser","text":"Baptiser, Baptismum cōnferō."}
+{"id":"gallico:830","headword":"BARBARIĒ","text":"BARBARIE, Feritās, immānitās."}
+{"id":"gallico:831","headword":"Barbarē","text":"Barbare, Immānis, barbarus, ferus, crūdēlis, agrestus, atrōx."}
+{"id":"gallico:832","headword":"En barbare","text":"En barbare, More barbarōrum."}
+{"id":"gallico:833","headword":"Barbarisme","text":"Barbarisme, Barbarismus."}
+{"id":"gallico:834","headword":"BARBE","text":"BARBE, Barba."}
+{"id":"gallico:835","headword":"Qui porte ūne barbe naissante","text":"Qui porte une barbe naissante, Barbātulus, fere imberbis, cum rāra barba."}
+{"id":"gallico:836","headword":"Barbu","text":"Barbu, Barbātus."}
+{"id":"gallico:837","headword":"Barbier","text":"Barbier, Tōnsor."}
+{"id":"gallico:838","headword":"Échoppe de barbier","text":"Échoppe de barbier, Tonstrīna."}
+{"id":"gallico:839","headword":"BARQUE","text":"BARQUE, Linter, nāvicula, cymba, scapha, phaseolus."}
+{"id":"gallico:840","headword":"BASILĪQUE","text":"BASILIQUE, Basilica."}
+{"id":"gallico:841","headword":"BASSESSE","text":"BASSESSE, Dēmissiō, animī īnfrāctiō, dēbilitātiō."}
+{"id":"gallico:842","headword":"Bas","text":"Bas, Dēpressus, dēmissus, abjectus, humilis, vīlis."}
+{"id":"gallico:843","headword":"En bas","text":"En bas, Deorsum."}
+{"id":"gallico:844","headword":"Bas (lē plūs)","text":"Bas (le plus), Imus, īnfimus."}
+{"id":"gallico:845","headword":"Bassement","text":"Bassement, Humiliter, submisse, dēmisse."}
+{"id":"gallico:846","headword":"BAT","text":"BAT, Clītellæ."}
+{"id":"gallico:847","headword":"BATAILLE","text":"BATAILLE, Certāmen, dīmicātiō, discrīmen."}
+{"id":"gallico:848","headword":"Prōlonger la bataille","text":"Prolonger la bataille, Certāmen extrahō."}
+{"id":"gallico:849","headword":"Terminer la bataille","text":"Terminer la bataille, Certāmen sedō."}
+{"id":"gallico:850","headword":"Refuser la bataille","text":"Refuser la bataille, Certāmen abnuō, dēfugiō."}
+{"id":"gallico:851","headword":"Livrer ūne bataille dé̄cīsīve","text":"Livrer une bataille décisive, Ad ūniversæ reī dīmicātiōnēs veniō."}
+{"id":"gallico:852","headword":"En bataille rangée","text":"En bataille rangée, Aciē constitūta."}
+{"id":"gallico:853","headword":"Bataillon","text":"Bataillon, Caterva, turbæ, turma, aciēs."}
+{"id":"gallico:854","headword":"BÂTON","text":"BÂTON, Scīpio, fūstis, bacillum, baculus, virga."}
+{"id":"gallico:855","headword":"Bastonnade","text":"Bastonnade, Fustuārium."}
+{"id":"gallico:856","headword":"BÂTIR","text":"BÂTIR, Ædificō, exstruō, exædificō, cōnstruō, condō, cōnstituō, pōno, architector, mūrōs tollō, parietēs dūcō, faciō, ædificium struō, mōlior."}
+{"id":"gallico:857","headword":"BATTRE","text":"BATTRE, Cædō, verberō."}
+{"id":"gallico:858","headword":"Lēs veines battent","text":"Les veines battent, Vēnæ micant."}
+{"id":"gallico:859","headword":"Battu (être)","text":"Battu (être), Vāpulō, cædor, verberor."}
+{"id":"gallico:860","headword":"Être battu pār lēs orages de l’envie","text":"Être battu par les orages de l’envie, A ventīs invidiæ circumflor."}
+{"id":"gallico:861","headword":"BAUDRIER","text":"BAUDRIER, Balteus."}
+{"id":"gallico:862","headword":"BAUMIER","text":"BAUMIER, Balsamum."}
+{"id":"gallico:863","headword":"BAVARDAGE","text":"BAVARDAGE, Loquācitās."}
+{"id":"gallico:864","headword":"Bavarder","text":"Bavarder, Dēblaterō, stulte loquor, garriō; garrulus, loquāx sum."}
+{"id":"gallico:865","headword":"Bavard","text":"Bavard, Loquāx, garrulus."}
+{"id":"gallico:866","headword":"BÉATIFIER","text":"BÉATIFIER, Beātificō, beātōrum in cœlō numerō addō."}
+{"id":"gallico:867","headword":"BEAUCOUP","text":"BEAUCOUP, Multō, haud paulō, multum, valdē, sane, nōn parum, valdē, mīrum in modum, ēgregie, nōn mediocriter, mīrifice."}
+{"id":"gallico:868","headword":"Beaucoup plūs","text":"Beaucoup plus, Impendiō magis, multō magis."}
+{"id":"gallico:869","headword":"BEAUTÉ","text":"BEAUTÉ, Fōrmōsitās, pulchritūdō, forma, venustās."}
+{"id":"gallico:870","headword":"Beau","text":"Beau, Formōsus, pulcher, decōrus."}
+{"id":"gallico:871","headword":"BEC","text":"BEC, Rōstrum."}
+{"id":"gallico:872","headword":"BÊCHER","text":"BÊCHER, Humum mōlior."}
+{"id":"gallico:873","headword":"BÈGUE","text":"BÈGUE, Balbus, lingua hæsitāns."}
+{"id":"gallico:874","headword":"Bégayer","text":"Bégayer, Balbūtiō, lingua hæsitō."}
+{"id":"gallico:875","headword":"BÊLER","text":"BÊLER, Bālō."}
+{"id":"gallico:876","headword":"BELETTE","text":"BELETTE, Mūstēla."}
+{"id":"gallico:877","headword":"BÉLIER","text":"BÉLIER, Ariēs."}
+{"id":"gallico:878","headword":"Choquer avec lē bélier","text":"Choquer avec le bélier, Arietō."}
+{"id":"gallico:879","headword":"De bélier","text":"De bélier, Arietīnus."}
+{"id":"gallico:880","headword":"BELLIQUEUX","text":"BELLIQUEUX, Bellicōsus, pugnāx, pugnātor, armīs et bellī virtūte valens."}
+{"id":"gallico:881","headword":"BÉNÉFICĒ","text":"BÉNÉFICE, Lucrum, feneratio."}
+{"id":"gallico:882","headword":"Bénéficiaire","text":"Bénéficiaire, Beneficiārius, cliēns."}
+{"id":"gallico:883","headword":"BERCEAU","text":"BERCEAU, Cūnābula, cūnæ, incūnābula."}
+{"id":"gallico:884","headword":"BERGERIE","text":"BERGERIE, Caulæ, stabulum."}
+{"id":"gallico:885","headword":"BESACE","text":"BESACE, Mantica."}
+{"id":"gallico:886","headword":"BESOINS","text":"BESOINS, Egestās, indigentia, inopia."}
+{"id":"gallico:887","headword":"Il est besoin","text":"Il est besoin, Opus est, necesse est, convenit."}
+{"id":"gallico:888","headword":"Besoin de (avoir)","text":"Besoin de (avoir), Egeō, opus est, indigeō."}
+{"id":"gallico:889","headword":"Qui a besoin","text":"Qui a besoin, Indigus."}
+{"id":"gallico:890","headword":"BÊ̄TE","text":"BÊTE, Bellua, bēstia."}
+{"id":"gallico:891","headword":"Bê̄te de somme","text":"Bête de somme, Jūmentum."}
+{"id":"gallico:892","headword":"Bê̄te férōce","text":"Bête féroce, Fera, bēstia."}
+{"id":"gallico:893","headword":"De bê̄te férōce","text":"De bête féroce, Ferīnus."}
+{"id":"gallico:894","headword":"Bétail","text":"Bétail, Pecus, armentum."}
+{"id":"gallico:895","headword":"Bestiaux","text":"Bestiaux, Pecuāria."}
+{"id":"gallico:896","headword":"Éleveur de bestiaux","text":"Éleveur de bestiaux, Pecuārius."}
+{"id":"gallico:897","headword":"BIBLE","text":"BIBLE, Biblia, sacræ litteræ."}
+{"id":"gallico:898","headword":"Bibliothèque","text":"Bibliothèque, Bibliothēca, librōrum locus."}
+{"id":"gallico:899","headword":"BIEN (dīre du)","text":"BIEN (dire du), Benedicō, laudō."}
+{"id":"gallico:900","headword":"Faire du bien","text":"Faire du bien, Benefaciō, beneficiō afficiō."}
+{"id":"gallico:901","headword":"Bien-être","text":"Bien-être, Salūs, sānitās, bonum."}
+{"id":"gallico:902","headword":"Biens","text":"Biens, Bona, fortūna, rēs, possessiōnēs, dīvitiæ, fundī, prædia, facultātēs."}
+{"id":"gallico:903","headword":"BIEN","text":"BIEN, Apte, apposite, accommodāte, decore, commode, congruenter, ēleganter, pulchrē, belle, recte, bene, jūre, rīte, præclāre."}
+{"id":"gallico:904","headword":"Bien (beaucoup)","text":"Bien (beaucoup), Multō, longe."}
+{"id":"gallico:905","headword":"Bien que","text":"Bien que, Quantumvīs, licet, quamvīs, tametsī, quanquam."}
+{"id":"gallico:906","headword":"BIENFAIT","text":"BIENFAIT, Meritum, beneficium, grātia, mūnus, officium, studium."}
+{"id":"gallico:907","headword":"Bienfaisance","text":"Bienfaisance, Beneficentia, līberālitās, benignitās."}
+{"id":"gallico:908","headword":"Bienfaisant","text":"Bienfaisant, Beneficus, benigne facilis, benignus."}
+{"id":"gallico:909","headword":"BIENHEUREUX","text":"BIENHEUREUX, Beātus, felix, cui bene est."}
+{"id":"gallico:910","headword":"BIENSÉANCE","text":"BIENSÉANCE, Decentia."}
+{"id":"gallico:911","headword":"BIENTÔT","text":"BIENTÔT, Brevī, propediem, in brevī, paucīs diēbus, āctūtum, mox, statim."}
+{"id":"gallico:912","headword":"BIENVEILLANCE","text":"BIENVEILLANCE, Hūmānitās, urbānitās, suāvitas morum, benevolentia, grātia, studium."}
+{"id":"gallico:913","headword":"Rechercher la bienveillance","text":"Rechercher la bienveillance, Benevolentiam captō."}
+{"id":"gallico:914","headword":"Montrer de la bienveillance","text":"Montrer de la bienveillance, Benevolentiam exhibeō."}
+{"id":"gallico:915","headword":"Bienveillant","text":"Bienveillant, Benevolēns, benevolus, amīcus."}
+{"id":"gallico:916","headword":"BIFFER","text":"BIFFER, Dēleō, indūcō."}
+{"id":"gallico:917","headword":"BIGARRÉ","text":"BIGARRÉ, Versicolor."}
+{"id":"gallico:918","headword":"BĪLE","text":"BILE, Bīlis."}
+{"id":"gallico:919","headword":"Exhāler sa bīle contre qqn","text":"Exhaler sa bile contre qqn, Stomachum in aliquem ērumpō."}
+{"id":"gallico:920","headword":"BLÂME","text":"BLÂME, Castīgātiō, objurgātio, reprehēnsiō, vituperātio, ignominium."}
+{"id":"gallico:921","headword":"Échapper au blâme","text":"Échapper au blâme, Omnem offensiōnem effugio."}
+{"id":"gallico:922","headword":"Blâmer","text":"Blâmer, Castīgō, objurgo, mulctō, reprehendō, increpō, exprobrō, culpæ do."}
+{"id":"gallico:923","headword":"Blâmable","text":"Blâmable, Accūsābilis."}
+{"id":"gallico:924","headword":"BLANCHIR","text":"BLANCHIR, Candēscō, candidus fīō, dealbō."}
+{"id":"gallico:925","headword":"Blanc","text":"Blanc, Albus, candidus, pūrus."}
+{"id":"gallico:926","headword":"Devenir blanc","text":"Devenir blanc, Exalbēscō, expallēscō, extimēscō."}
+{"id":"gallico:927","headword":"Blanc (être)","text":"Blanc (être), Candeō, candōre fulgeō."}
+{"id":"gallico:928","headword":"Vêtu de blanc","text":"Vêtu de blanc, Candidātus, candida veste indūtus."}
+{"id":"gallico:929","headword":"BLASPHÈ̄ME","text":"BLASPHÈME, Blasphēmia."}
+{"id":"gallico:930","headword":"BLÉ","text":"BLÉ, Frūmentum, trīticum."}
+{"id":"gallico:931","headword":"Qui cōnserve lē blé","text":"Qui conserve le blé, Frūmentārius."}
+{"id":"gallico:932","headword":"Marchand de blé","text":"Marchand de blé, Frūmentārius."}
+{"id":"gallico:933","headword":"BLÊME","text":"BLÊME, Lūridus."}
+{"id":"gallico:934","headword":"BLESSURE","text":"BLESSURE, Sauciātiō, vulnerātio, vulnus, plaga."}
+{"id":"gallico:935","headword":"Sans blessure","text":"Sans blessure, Invulnerātus, integer, inviolātus."}
+{"id":"gallico:936","headword":"Blesser","text":"Blesser, Sauciō, vulnerō, vulneribus afficiō, lædō, offendō, offensiōnem do, injūriam faciō."}
+{"id":"gallico:937","headword":"Blessé","text":"Blessé, Saucius, vulnerātus, mortiferō vulnere ictus."}
+{"id":"gallico:938","headword":"BLEU","text":"BLEU, Cæruleus."}
+{"id":"gallico:939","headword":"BLOCUS","text":"BLOCUS, Obsidiō, obsessiō."}
+{"id":"gallico:940","headword":"BŒUF","text":"BŒUF, Bōs."}
+{"id":"gallico:941","headword":"Bouvier","text":"Bouvier, Bubulcus."}
+{"id":"gallico:942","headword":"BOIS","text":"BOIS, Lignum."}
+{"id":"gallico:943","headword":"BOIS (Forêt)","text":"— (Forêt), Silva, nemus."}
+{"id":"gallico:944","headword":"Bois sacré","text":"Bois sacré, Lūcus, nemus sacrum."}
+{"id":"gallico:945","headword":"Aller couper du bois","text":"Aller couper du bois, Māterior, lignor."}
+{"id":"gallico:946","headword":"Boisé","text":"Boisé, Silvestris, nemorōsus."}
+{"id":"gallico:947","headword":"BOISSON","text":"BOISSON, Pōtus, potiō."}
+{"id":"gallico:948","headword":"Lē boire et lē manger","text":"Le boire et le manger, Pōtus pastusque."}
+{"id":"gallico:949","headword":"Boire","text":"Boire, Bibo, pōtō, pōculum exhauriō, pōtiōnem exhauriō, sorbeō."}
+{"id":"gallico:950","headword":"Boire avec excès","text":"Boire avec excès, Perpōtō."}
+{"id":"gallico:951","headword":"Offrir à boire","text":"Offrir à boire, Propīnō."}
+{"id":"gallico:952","headword":"Buveur","text":"Buveur, Pōtor, bibulus."}
+{"id":"gallico:953","headword":"BOISSEAU","text":"BOISSEAU, Modius."}
+{"id":"gallico:954","headword":"BOITE","text":"BOITE, Pyxis, arca, capsa."}
+{"id":"gallico:955","headword":"BOITER","text":"BOITER, Claudicō."}
+{"id":"gallico:956","headword":"Boiteux","text":"Boiteux, Claudus, alterō pede læsus."}
+{"id":"gallico:957","headword":"Marche de boiteux","text":"Marche de boiteux, Claudicātiō."}
+{"id":"gallico:958","headword":"LĒ BON","text":"LE BON, Rectum."}
+{"id":"gallico:959","headword":"Il y a cēlā de bon","text":"Il y a cela de bon, Illud inest commodī."}
+{"id":"gallico:960","headword":"BONACE","text":"BONACE, Malacia, maris tranquillitās."}
+{"id":"gallico:961","headword":"BONTÉ","text":"BONTÉ, Benignitās, clēmentia, comitās, hūmānitās, pietas, līberālitās, bonitās, integritās."}
+{"id":"gallico:962","headword":"Bon","text":"Bon, Bonus, probus, integer, jūstus, præstābilis, salūtor."}
+{"id":"gallico:963","headword":"Bon à tout","text":"Bon à tout, Panchrestus."}
+{"id":"gallico:964","headword":"Bonnement","text":"Bonnement, Simpliciter, candide, sincēre, benigne, comiter, līberāliter."}
+{"id":"gallico:965","headword":"BONHEUR","text":"BONHEUR, Fēlīcitas, prosperitās, rēs secundæ."}
+{"id":"gallico:966","headword":"Jouir d’un bonheur sans mélange","text":"Jouir d’un bonheur sans mélange, Fortūna ūtor perpetuō bona, perpetuam fēlīcitātem habeō."}
+{"id":"gallico:967","headword":"Avoir plūs de bonheur que personne","text":"Avoir plus de bonheur que personne, Fēlīcitāte omnibus sum superior."}
+{"id":"gallico:968","headword":"Avec bonheur","text":"Avec bonheur, Fēlīciter, prospere, fortūnāte, fauste."}
+{"id":"gallico:969","headword":"BONDIR","text":"BONDIR, Exsiliō, prōsilio, ēvādō, me projicio, me prōripiō."}
+{"id":"gallico:970","headword":"BONNET","text":"BONNET, Pīleus."}
+{"id":"gallico:971","headword":"BORD","text":"BORD, Extrēma ora."}
+{"id":"gallico:972","headword":"BORGNE","text":"BORGNE, Luscus, cocles."}
+{"id":"gallico:973","headword":"BORNE","text":"BORNE, Līmes, fīnis, terminus, mēta."}
+{"id":"gallico:974","headword":"Borne milliaire","text":"Borne milliaire, Milliārium."}
+{"id":"gallico:975","headword":"Reculer lēs bornes","text":"Reculer les bornes, Fīnēs prōferō."}
+{"id":"gallico:976","headword":"Dépasser lēs bornes","text":"Dépasser les bornes, Terminōs trānseō, longius prōgredior, excēdō."}
+{"id":"gallico:977","headword":"Borner","text":"Borner, Dīmētō, distinguō, dēscrībō."}
+{"id":"gallico:978","headword":"BOUC","text":"BOUC, Hircus, caper."}
+{"id":"gallico:979","headword":"BOUCHE","text":"BOUCHE, Os, bucca."}
+{"id":"gallico:980","headword":"Vous avez cēlā sans cesse à la bouche","text":"Vous avez cela sans cesse à la bouche, Id tibi frequēns in ōre est."}
+{"id":"gallico:981","headword":"Bouchée","text":"Bouchée, Frustum."}
+{"id":"gallico:982","headword":"BOUCHER","text":"BOUCHER, Obstruō, obserō."}
+{"id":"gallico:983","headword":"BOUCHERIE","text":"BOUCHERIE, Carnārium."}
+{"id":"gallico:984","headword":"BOUCHER","text":"BOUCHER, Lanius."}
+{"id":"gallico:985","headword":"BOUCLE (de cheveux)","text":"BOUCLE (de cheveux), Cincinnus, capillus ad ornātum intortus."}
+{"id":"gallico:986","headword":"Qui a lēs cheveux bouclés","text":"Qui a les cheveux bouclés, Cincinnātus."}
+{"id":"gallico:987","headword":"BOUCLIER","text":"BOUCLIER, Scūtum, clypeus."}
+{"id":"gallico:988","headword":"BOUE","text":"BOUE, Lutum."}
+{"id":"gallico:989","headword":"Couvert de boue","text":"Couvert de boue, Lutulentus."}
+{"id":"gallico:990","headword":"BOUFFON","text":"BOUFFON, Scurra, sanniō."}
+{"id":"gallico:991","headword":"Qui sent lē bouffon","text":"Qui sent le bouffon, Scurrīlis."}
+{"id":"gallico:992","headword":"BOUGIE","text":"BOUGIE, Cēreus."}
+{"id":"gallico:993","headword":"BOUILLIR","text":"BOUILLIR, Ferveō, ēbulliō, caleō, effervēscō, ērumpō."}
+{"id":"gallico:994","headword":"Bouīllī","text":"Bouilli, Ēlixus."}
+{"id":"gallico:995","headword":"Bouillonner","text":"Bouillonner, Ēbulliō."}
+{"id":"gallico:996","headword":"BOULANGER","text":"BOULANGER, Pistor."}
+{"id":"gallico:997","headword":"BOULEVERSER","text":"BOULEVERSER, Perturbō, perturbātiōnem afferō, cōnfundō, permisceō."}
+{"id":"gallico:998","headword":"BOUQUET","text":"BOUQUET, Fasciculus flōrum."}
+{"id":"gallico:999","headword":"BOURBEUX","text":"BOURBEUX, Līmōsus, limō plēnus, cœnosus."}
+{"id":"gallico:1000","headword":"BOURDONNER","text":"BOURDONNER, Strepō."}
+{"id":"gallico:1001","headword":"BOURGADE","text":"BOURGADE, Pāgus."}
+{"id":"gallico:1002","headword":"BOURGEON","text":"BOURGEON, Gemma."}
+{"id":"gallico:1003","headword":"Bourgeonner","text":"Bourgeonner, Gemmō."}
+{"id":"gallico:1004","headword":"BOURRASQUE","text":"BOURRASQUE, Procella, tempestās."}
+{"id":"gallico:1005","headword":"BOURREAU","text":"BOURREAU, Carnifex, tortor, līctor."}
+{"id":"gallico:1006","headword":"Faire lē métier de bourreau","text":"Faire le métier de bourreau, Carnificīnam faciō."}
+{"id":"gallico:1007","headword":"BOURSE","text":"BOURSE, Crumēna."}
+{"id":"gallico:1008","headword":"BOUTEILLE","text":"BOUTEILLE, Lagēna."}
+{"id":"gallico:1009","headword":"BOUTIQUE","text":"BOUTIQUE, Taberna, officīna."}
+{"id":"gallico:1010","headword":"Boutiquier","text":"Boutiquier, Tabernārius, caupō."}
+{"id":"gallico:1011","headword":"BRACELETS","text":"BRACELETS, Armillæ."}
+{"id":"gallico:1012","headword":"BRAIES","text":"BRAIES, Bracæ."}
+{"id":"gallico:1013","headword":"Qui porte dēs braies","text":"Qui porte des braies, Brācātus."}
+{"id":"gallico:1014","headword":"BRAIRE","text":"BRAIRE, Rudo."}
+{"id":"gallico:1015","headword":"BRANCHE","text":"BRANCHE, Ramus."}
+{"id":"gallico:1016","headword":"Qui a dēs branches","text":"Qui a des branches, Rāmōsus."}
+{"id":"gallico:1017","headword":"BRANDIR","text":"BRANDIR, Jaculor, torqueō, conjicio, jaciō."}
+{"id":"gallico:1018","headword":"BRANLER","text":"BRANLER, Vacillo, titubō, hæsitō."}
+{"id":"gallico:1019","headword":"BRAS","text":"BRAS, Brāchium."}
+{"id":"gallico:1020","headword":"BRAVE","text":"BRAVE, Strēnuus."}
+{"id":"gallico:1021","headword":"Bravement","text":"Bravement, Strēnue, fortiter, nāviter."}
+{"id":"gallico:1022","headword":"BRAVO!","text":"BRAVO! Macte."}
+{"id":"gallico:1023","headword":"BREBIS","text":"BREBIS, Ovis."}
+{"id":"gallico:1024","headword":"BRÈCHE (réparer ūne)","text":"BRÈCHE (réparer une), Mœnium ruīnam īnstaurō."}
+{"id":"gallico:1025","headword":"BREUVAGE","text":"BREUVAGE, Potiō, pōtus."}
+{"id":"gallico:1026","headword":"BRIDE","text":"BRIDE, Habēna."}
+{"id":"gallico:1027","headword":"À bride abattue","text":"À bride abattue, Citātō equō."}
+{"id":"gallico:1028","headword":"Brider","text":"Brider, Īnfrēnō."}
+{"id":"gallico:1029","headword":"BRIÈVETÉ","text":"BRIÈVETÉ, Brevitās."}
+{"id":"gallico:1030","headword":"Bref","text":"Bref, Brevis, parvus, pusillus, exiguus."}
+{"id":"gallico:1031","headword":"Bref","text":"Bref, Summātim, ūnō verbō, ne plūra."}
+{"id":"gallico:1032","headword":"Brièvement","text":"Brièvement, Breviter, strictim, brevī, cum brevitāte, paucīs verbīs."}
+{"id":"gallico:1033","headword":"BRIGANDAGE","text":"BRIGANDAGE, Latrōcinium, excursiō."}
+{"id":"gallico:1034","headword":"Brigand","text":"Brigand, Grassātor, latrō."}
+{"id":"gallico:1035","headword":"Vivre en brigand","text":"Vivre en brigand, Latrōnem agere."}
+{"id":"gallico:1036","headword":"BRIGUE","text":"BRIGUE, Petītiō, rogātiō, rogātus, preces, ambitiō, ambitus, prensātiō."}
+{"id":"gallico:1037","headword":"Pār brigue","text":"Par brigue, Ambitiōse, cum ambitiōne."}
+{"id":"gallico:1038","headword":"Briguer","text":"Briguer, Ambiō, circumeō, prensō, prehensō."}
+{"id":"gallico:1039","headword":"BRILLANT","text":"BRILLANT, Splendor, clāritās, nitor."}
+{"id":"gallico:1040","headword":"Briller","text":"Briller, Niteō, splendeō, nitēscō, flōreō, præfulgeō, lūceō, mico, coruscō."}
+{"id":"gallico:1041","headword":"Briller (faire)","text":"Briller (faire), Illūminō, colōrum varietātem distinguō."}
+{"id":"gallico:1042","headword":"Brillant","text":"Brillant, Splendidus, coruscus."}
+{"id":"gallico:1043","headword":"D’ūne façon brillante","text":"D’une façon brillante, Nitide, splendide, ēleganter."}
+{"id":"gallico:1044","headword":"BRISER","text":"BRISER, Īnfringō, frangō, concidō dēbilitō, disrumpo."}
+{"id":"gallico:1045","headword":"BROUILLARD","text":"BROUILLARD, Nebula."}
+{"id":"gallico:1046","headword":"Plein de brouillards","text":"Plein de brouillards, Nebulōsus, cālīginōsus."}
+{"id":"gallico:1047","headword":"BROUILLON","text":"BROUILLON, Adversāria."}
+{"id":"gallico:1048","headword":"BROUTER","text":"BROUTER, Dēpāscō, dēpāscor."}
+{"id":"gallico:1049","headword":"BROYER","text":"BROYER, Conterō, terō."}
+{"id":"gallico:1050","headword":"BRU","text":"BRU, Nurus."}
+{"id":"gallico:1051","headword":"BRUIT","text":"BRUIT, Strepitus, sonitus, strīdor, fragor, sonus."}
+{"id":"gallico:1052","headword":"Faire du bruit","text":"Faire du bruit, Īnstrepō, obstrepō."}
+{"id":"gallico:1053","headword":"Répandre dēs bruits","text":"Répandre des bruits, Rūmōrēs spargo."}
+{"id":"gallico:1054","headword":"Lē bruit s’est répandu","text":"Le bruit s’est répandu, Fāma de re vulgāta est."}
+{"id":"gallico:1055","headword":"Ce bruit ne durera pas longtemps","text":"Ce bruit ne durera pas longtemps, Hæc fāma diuturna nōn erit."}
+{"id":"gallico:1056","headword":"Lē bruit court","text":"Le bruit court, Mānat in vulgus rumor."}
+{"id":"gallico:1057","headword":"Faire grand bruit de","text":"Faire grand bruit de, Magnus ubique erat rumor ea de re."}
+{"id":"gallico:1058","headword":"Sans bruit","text":"Sans bruit, Tacite, silentiō."}
+{"id":"gallico:1059","headword":"BRÛLER","text":"BRÛLER, Incendō, cremō, ūrō, adūrō, combūrō, igne perdō, flagrō, cōnflagrō."}
+{"id":"gallico:1060","headword":"Brûler (Fig.)","text":"Brûler (Fig.), Æstuō, ārdeō, ferveō, angor, īrāscor."}
+{"id":"gallico:1061","headword":"Brûlant","text":"Brûlant, Æstuōsus."}
+{"id":"gallico:1062","headword":"Brûlé (être)","text":"Brûlé (être), Dēflagrō, combūror, ārdeō."}
+{"id":"gallico:1063","headword":"BRUN","text":"BRUN, Aquilus, fuscus, subniger, aureus."}
+{"id":"gallico:1064","headword":"Brun (rendre)","text":"Brun (rendre), Infuscō."}
+{"id":"gallico:1065","headword":"BRUT","text":"BRUT, Rudis."}
+{"id":"gallico:1066","headword":"BÛCHER","text":"BÛCHER, Bustum."}
+{"id":"gallico:1067","headword":"Bûcher fūnèbre","text":"Bûcher funèbre, Rogum."}
+{"id":"gallico:1068","headword":"BUFFET","text":"BUFFET, Abacus, i."}
+{"id":"gallico:1069","headword":"BUISSON","text":"BUISSON, Dūmus, spīna, veprēs."}
+{"id":"gallico:1070","headword":"Couvert de buissons","text":"Couvert de buissons, Dūmōsus, spīnōsus, vepribus plēnus."}
+{"id":"gallico:1071","headword":"BULLE","text":"BULLE, Bulla."}
+{"id":"gallico:1072","headword":"BUT","text":"BUT, Fīnis, causa, cujus grātia, scopus."}
+{"id":"gallico:1073","headword":"BUTIN","text":"BUTIN, Manubiæ, præda, spolia ex hostibus capta, exuviæ."}
+{"id":"gallico:1074","headword":"BUTTE (en) à","text":"BUTTE (en) à, Expositus, obnoxius, objectus."}
+{"id":"gallico:1075","headword":"CABANE","text":"CABANE, Tugurium."}
+{"id":"gallico:1076","headword":"CACHET","text":"CACHET, Sigillum."}
+{"id":"gallico:1077","headword":"Rompre lē cachet","text":"Rompre le cachet, Resignō, aperiō, solvō."}
+{"id":"gallico:1078","headword":"CACHETTE","text":"CACHETTE, Latebra, recessus."}
+{"id":"gallico:1079","headword":"En cachette","text":"En cachette, Occulte, lecte, ex occultō, per ambāgēs, fūrtim, clanculum."}
+{"id":"gallico:1080","headword":"Cacher","text":"Cacher, Abdō, occulō, occultō, condō, abstrūdō, tegō, vēlō, operiō, cēlo, abscondō, recondō."}
+{"id":"gallico:1081","headword":"Cacher sa pensée sous ses discours","text":"Cacher sa pensée sous ses discours, Dictīs circumvestiō cōnsilia mea."}
+{"id":"gallico:1082","headword":"Cacher (se)","text":"Cacher (se), Dēlitēscō, lateō, abscondor."}
+{"id":"gallico:1083","headword":"Qui cache","text":"Qui cache, Occultātor, receptor."}
+{"id":"gallico:1084","headword":"Caché","text":"Caché, Latebrōsus, latens, obscūrus, involūtus, reconditus, occultus, abditus, abstrūsus."}
+{"id":"gallico:1085","headword":"Caché (être)","text":"Caché (être), Latitō."}
+{"id":"gallico:1086","headword":"CADAVRE","text":"CADAVRE, Cadāver, corpus exanime."}
+{"id":"gallico:1087","headword":"Cadavéreux","text":"Cadavéreux, Cadāverōsus."}
+{"id":"gallico:1088","headword":"CADENCE","text":"CADENCE, Rhythmus."}
+{"id":"gallico:1089","headword":"D’ūne façon cadancée","text":"D’une façon cadancée, Modulāte, numerōse, composite."}
+{"id":"gallico:1090","headword":"CADRAN (solaire)","text":"CADRAN (solaire), Solārium."}
+{"id":"gallico:1091","headword":"CADRES (compléter lēs)","text":"CADRES (compléter les), Exercitum reficere."}
+{"id":"gallico:1092","headword":"CADUC","text":"CADUC, Cadūcus, mortālis, incertus."}
+{"id":"gallico:1093","headword":"CĀDŪCÉE","text":"CADUCÉE, Cādūceum."}
+{"id":"gallico:1094","headword":"ÇÀ ET LÀ","text":"ÇÀ ET LÀ, Disperse, diffūse, passim, ultro citrōque, hūc et illuc, hōrsum."}
+{"id":"gallico:1095","headword":"Aller çà et là","text":"Aller çà et là, Pervagor."}
+{"id":"gallico:1096","headword":"CAGE","text":"CAGE, Cavea."}
+{"id":"gallico:1097","headword":"CAGNEUX","text":"CAGNEUX, Lōripēs."}
+{"id":"gallico:1098","headword":"CAHIER","text":"CAHIER, Dictāta."}
+{"id":"gallico:1099","headword":"CAILLOU","text":"CAILLOU, Calculus, lapillus, ratiō, silex."}
+{"id":"gallico:1100","headword":"CAL","text":"CAL, Callum, cutis ūsū dēnsior."}
+{"id":"gallico:1101","headword":"CALAMĪTÉ̄","text":"CALAMITÉ, Calamitās, miseria, ærumna, adversa."}
+{"id":"gallico:1102","headword":"CALCULER","text":"CALCULER, Dīnumerō, numerō, computō, calculōs revocō, ratiōnēs cōnferō."}
+{"id":"gallico:1103","headword":"Calculé","text":"Calculé, Ratus, fixus."}
+{"id":"gallico:1104","headword":"CALENDES","text":"CALENDES, Calendæ."}
+{"id":"gallico:1105","headword":"Calendrier","text":"Calendrier, Calendārium."}
+{"id":"gallico:1106","headword":"CALME","text":"CALME, Sēdātiō, tranquillitās, pācātiō, sēcūritās."}
+{"id":"gallico:1107","headword":"Jouir du calme","text":"Jouir du calme, Tranquillō sum animō."}
+{"id":"gallico:1108","headword":"Calmer","text":"Calmer, Sedō, plācō, mītigō, lēniō, molliō."}
+{"id":"gallico:1109","headword":"Calmer (se)","text":"Calmer (se), Īrācundiam sēdāre."}
+{"id":"gallico:1110","headword":"Calmé","text":"Calmé, Pācātus, quiētus, remissus."}
+{"id":"gallico:1111","headword":"Avec calme","text":"Avec calme, Sēdāte, tranquille, leviter, plācāte, placide, remisse."}
+{"id":"gallico:1112","headword":"CALOMNIE","text":"CALOMNIE, Calumnia, obtrectātiō, maledictum, vexātio, crīminātiō."}
+{"id":"gallico:1113","headword":"Calomnier","text":"Calomnier, Calumnior, calumniam adhibeō, vexo."}
+{"id":"gallico:1114","headword":"Calomniateur","text":"Calomniateur, Calumniātor, qui falsum crīmen objicit."}
+{"id":"gallico:1115","headword":"CALVITIĒ","text":"CALVITIE, Calvitium."}
+{"id":"gallico:1116","headword":"Chauve","text":"Chauve, Calvus, rārō capillō, calvitiō dēformis."}
+{"id":"gallico:1117","headword":"CAMARADE","text":"CAMARADE, Contubernālis, domesticus, familiāris, socius."}
+{"id":"gallico:1118","headword":"CAMP","text":"CAMP, Castra, tentōrium."}
+{"id":"gallico:1119","headword":"Camp fortifié","text":"Camp fortifié, Castra prōpugnāculīs mūnīta."}
+{"id":"gallico:1120","headword":"Camper","text":"Camper, Castra metor, pōno, locō, cōnstituō, faciō; tentōria ērigō."}
+{"id":"gallico:1121","headword":"Étendre lē camp","text":"Étendre le camp, Castra extendō, prōferō."}
+{"id":"gallico:1122","headword":"Resserrer lē camp","text":"Resserrer le camp, Castra arctius collocō."}
+{"id":"gallico:1123","headword":"Choisir un lieu pour lē camp","text":"Choisir un lieu pour le camp, Castra dēsignō."}
+{"id":"gallico:1124","headword":"Rapprocher lē camp","text":"Rapprocher le camp, Castra proprius admoveō."}
+{"id":"gallico:1125","headword":"Changer lē camp","text":"Changer le camp, Castra muto."}
+{"id":"gallico:1126","headword":"Assiéger lē camp","text":"Assiéger le camp, Aggredior castra, tentō."}
+{"id":"gallico:1127","headword":"S’emparer d’un camp","text":"S’emparer d’un camp, Castra capiō."}
+{"id":"gallico:1128","headword":"Relatif au camp","text":"Relatif au camp, Castrēnsis, mīlitāris."}
+{"id":"gallico:1129","headword":"Campagne (faire)","text":"Campagne (faire), Stīpendia in bellō mereō."}
+{"id":"gallico:1130","headword":"Entrer en campagne","text":"Entrer en campagne, Bellum suscipiō."}
+{"id":"gallico:1131","headword":"CAMPAGNE","text":"CAMPAGNE, Rūs, villa."}
+{"id":"gallico:1132","headword":"Séjour à la campagne","text":"Séjour à la campagne, Rūsticātiō."}
+{"id":"gallico:1133","headword":"Habiter la campagne","text":"Habiter la campagne, Rūrī habitō, rūsticor."}
+{"id":"gallico:1134","headword":"Campagnard","text":"Campagnard, Rūsticānus, rūsticus."}
+{"id":"gallico:1135","headword":"CANAL","text":"CANAL, Canālis."}
+{"id":"gallico:1136","headword":"CANARD","text":"CANARD, Anas."}
+{"id":"gallico:1137","headword":"CANDÉ̄LĀBRE","text":"CANDÉLABRE, Candēlābrum."}
+{"id":"gallico:1138","headword":"CANDIDATURE","text":"CANDIDATURE, Petītiō, rogātiō, rogātus."}
+{"id":"gallico:1139","headword":"Candidat","text":"Candidat, Petitor, candidātus."}
+{"id":"gallico:1140","headword":"De candidature","text":"De candidature, Candidātōrius."}
+{"id":"gallico:1141","headword":"CANDIDĒ","text":"CANDIDE, Simplex, sincērus, crēdulus."}
+{"id":"gallico:1142","headword":"CANĪCULE","text":"CANICULE, Canīcula."}
+{"id":"gallico:1143","headword":"CANŌN","text":"CANON, Tormentum."}
+{"id":"gallico:1144","headword":"Abattre à coups de canōn","text":"Abattre à coups de canon, Crēbrīs tormentōrum ictibus mœnia verberō."}
+{"id":"gallico:1145","headword":"CANŌN (de la messe)","text":"CANON (de la messe), Canōn missæ."}
+{"id":"gallico:1146","headword":"Sacrés canons","text":"Sacrés canons, Canonēs sacrī, scīta Pontificum."}
+{"id":"gallico:1147","headword":"Canonicat","text":"Canonicat, Canonicatus."}
+{"id":"gallico:1148","headword":"Canoniser","text":"Canoniser, Canonizō, in sanctōrum numerum refero."}
+{"id":"gallico:1149","headword":"CANTONNEMENT","text":"CANTONNEMENT, Statīva, statiō."}
+{"id":"gallico:1150","headword":"CAPACITÉ","text":"CAPACITÉ, Capācitās, amplitūdō, spatium capiendī."}
+{"id":"gallico:1151","headword":"CAPITAINE (il fut grand)","text":"CAPITAINE (il fut grand), Dux fuit præstantissimus."}
+{"id":"gallico:1152","headword":"CAPITAL (ne pas toucher à son)","text":"CAPITAL (ne pas toucher à son), Nihil dētrahō de vīvō."}
+{"id":"gallico:1153","headword":"CAPITAL","text":"CAPITAL, Capitālis."}
+{"id":"gallico:1154","headword":"Capitāle (ville)","text":"Capitale (ville), Urbs rēgnī caput."}
+{"id":"gallico:1155","headword":"CAPITULATION","text":"CAPITULATION, Dēditiō."}
+{"id":"gallico:1156","headword":"Capituler","text":"Capituler, Dēditiōnem subeō, in dēditiōnem veniō."}
+{"id":"gallico:1157","headword":"Prendre pār capitulation","text":"Prendre par capitulation, In dēditiōnem accipiō, recipiō, capiō."}
+{"id":"gallico:1158","headword":"Refuser de capituler","text":"Refuser de capituler, Dēditiōnem dēsero."}
+{"id":"gallico:1159","headword":"Se proposer de capituler","text":"Se proposer de capituler, Dēditiōnem spectō."}
+{"id":"gallico:1160","headword":"Qui a capitulé","text":"Qui a capitulé, Dēditītius."}
+{"id":"gallico:1161","headword":"CAPRICE","text":"CAPRICE, Levitās, fūtilitās, vānitās."}
+{"id":"gallico:1162","headword":"Selon son caprice","text":"Selon son caprice, Libīdinōse."}
+{"id":"gallico:1163","headword":"Suivre son caprice","text":"Suivre son caprice, Ad arbitrium agō."}
+{"id":"gallico:1164","headword":"Capricieux","text":"Capricieux, Incōnstāns, mūtābilis."}
+{"id":"gallico:1165","headword":"CAPTATION","text":"CAPTATION, Captātiō."}
+{"id":"gallico:1166","headword":"Captieux","text":"Captieux, Captiōsus."}
+{"id":"gallico:1167","headword":"D’ūne façon captieuse","text":"D’une façon captieuse, Captiōse."}
+{"id":"gallico:1168","headword":"CAPTIVITÉ","text":"CAPTIVITÉ, Captīvitas, servitus."}
+{"id":"gallico:1169","headword":"Captif","text":"Captif, Captīvus, captus et vinctus."}
+{"id":"gallico:1170","headword":"CAR","text":"CAR, Nam, enim, namque, etenim, siquidem, quippe, nīmīrum, vidēlicet, sane, nempe."}
+{"id":"gallico:1171","headword":"CARACTÈRE","text":"CARACTÈRE, Indolēs, mōrēs, charactēr, nota, figūra, forma."}
+{"id":"gallico:1172","headword":"Caractère doux","text":"Caractère doux, Lēnitās."}
+{"id":"gallico:1173","headword":"CARDINAL","text":"CARDINAL, Cardinālis, purpurātus Ecclēsiæ Pater, Princeps."}
+{"id":"gallico:1174","headword":"Créer un cardinal","text":"Créer un cardinal, Cardinālem creo."}
+{"id":"gallico:1175","headword":"CARÊME","text":"CARÊME, Fēriæ ēsuriālēs."}
+{"id":"gallico:1176","headword":"CARESSES","text":"CARESSES, Blandīmenta, blanditia, palpum."}
+{"id":"gallico:1177","headword":"Caresser","text":"Caresser, Blandior, amplexor, palpō."}
+{"id":"gallico:1178","headword":"Caressant","text":"Caressant, Blandus, benignus, comis, lēnis, suāvis."}
+{"id":"gallico:1179","headword":"CARILLONNER","text":"CARILLONNER, Tinniō."}
+{"id":"gallico:1180","headword":"CARNAGE","text":"CARNAGE, Strāgēs, clādēs, cædēs, occīsiō, interneciō."}
+{"id":"gallico:1181","headword":"CARQUOIS","text":"CARQUOIS, Pharetra."}
+{"id":"gallico:1182","headword":"CARREFOUR","text":"CARREFOUR, Compita, trivium."}
+{"id":"gallico:1183","headword":"CARRIÈRE","text":"CARRIÈRE, Curriculum, cursus, stadium."}
+{"id":"gallico:1184","headword":"Carrière à pierres","text":"Carrière à pierres, Lapicīdīnæ."}
+{"id":"gallico:1185","headword":"CARROSSE","text":"CARROSSE, Carpentum."}
+{"id":"gallico:1186","headword":"CARTE (géōgraphīque)","text":"CARTE (géographique), Geōgraphica dēscrīptiō."}
+{"id":"gallico:1187","headword":"CAS (qui fait grand)","text":"CAS (qui fait grand), Observans, studiōsus, cupidus."}
+{"id":"gallico:1188","headword":"Faire grand cas de","text":"Faire grand cas de, Magnifaciō, magnī æstimō."}
+{"id":"gallico:1189","headword":"Ne faire aucun cas","text":"Ne faire aucun cas, Floccī faciō, nihili faciō, parvī faciō."}
+{"id":"gallico:1190","headword":"CASQUE","text":"CASQUE, Galea."}
+{"id":"gallico:1191","headword":"Coiffé d’un casque","text":"Coiffé d’un casque, Galeātus."}
+{"id":"gallico:1192","headword":"CANETTE","text":"CANETTE, Capsa."}
+{"id":"gallico:1193","headword":"CASTAGNETTES","text":"CASTAGNETTES, Crotalum."}
+{"id":"gallico:1194","headword":"CATADUPES","text":"CATADUPES, Catadupes."}
+{"id":"gallico:1195","headword":"CATAPULTE","text":"CATAPULTE, Catapulta."}
+{"id":"gallico:1196","headword":"CATÉ̄CHISME","text":"CATÉCHISME, Catēchismus."}
+{"id":"gallico:1197","headword":"Enseigner lē caté̄chisme","text":"Enseigner le catéchisme, Catēchismum trādō."}
+{"id":"gallico:1198","headword":"Caté̄chūmène","text":"Catéchumène, Catēchūmenus, sacrī lavācrī candidātus, primæ christiānæ disciplīnæ audītor, alumnus, discipulus."}
+{"id":"gallico:1199","headword":"CATHOLIQUE","text":"CATHOLIQUE, Catholicus."}
+{"id":"gallico:1200","headword":"Devenir catholique","text":"Devenir catholique, Catholicus fierī, amplectī catholica dogmata."}
+{"id":"gallico:1201","headword":"CAUSE","text":"CAUSE, Causa, caput, orīgō, fōns, rādīx, principium, occāsiō, ratiō."}
+{"id":"gallico:1202","headword":"Confier sa cause à qqn","text":"Confier sa cause à qqn, Apud aliquem causam meam dēpōnō."}
+{"id":"gallico:1203","headword":"Plaider sa cause","text":"Plaider sa cause, Litem meam faciō."}
+{"id":"gallico:1204","headword":"Gagner sa cause","text":"Gagner sa cause, Causam vincō."}

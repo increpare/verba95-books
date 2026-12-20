@@ -6,7 +6,9 @@
     "attribution": "William Smith, Theophilus D. Hall, the Distributed Proofreaders contributors, and Nitin Prasad (Morcus)",
     "license": "AGPL-3.0-only",
     "url": "https://github.com/nkprasad12/smithandhall",
-    "download": "https://github.com/increpare/verba95-books/archive/refs/tags/v1.0.zip"
+    "download": "https://github.com/increpare/verba95-books/archive/refs/tags/v1.0.zip",
+    "path": "smith-hall/entries",
+    "contents": "smith-hall/contents.md"
   },
   {
     "id": "riddle-arnold",
@@ -15,7 +17,9 @@
     "attribution": "J. E. Riddle, T. K. Arnold, C. Anthon, Fergus J. P. Walsh and the riddle-arnold contributors",
     "license": "CC-BY-SA-4.0",
     "url": "https://github.com/FergusJPWalsh/riddle-arnold",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/riddle-arnold.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/riddle-arnold.zip",
+    "path": "books/riddle-arnold/data",
+    "contents": "books/riddle-arnold/README.md"
   },
   {
     "id": "ainger-wintle-1891",
@@ -24,7 +28,9 @@
     "attribution": "Arthur Campbell Ainger and Henry Gilbert Wintle; scan contributed by University of California Libraries, digitised by Internet Archive",
     "license": "Public domain (1891 edition)",
     "url": "https://archive.org/details/englishlatingrad00aingiala",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/ainger-wintle-1891.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/ainger-wintle-1891.zip",
+    "path": "books/ainger-wintle-1891/data",
+    "contents": "books/ainger-wintle-1891/README.md"
   },
   {
     "id": "ogilvie-horae-latinae-1901",
@@ -33,7 +39,9 @@
     "attribution": "Robert Ogilvie; Alexander Souter, editor; Joseph Ogilvie, memoir; Longmans, Green, 1901; University of California Libraries and Cornell University Library copies digitised by Internet Archive",
     "license": "Public domain (1901 edition); project OCR and corrections CC0-1.0",
     "url": "https://archive.org/details/horaelatinaestud00ogilrich",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/ogilvie-horae-latinae-1901.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/ogilvie-horae-latinae-1901.zip",
+    "path": "books/ogilvie-horae-latinae-1901/data",
+    "contents": "books/ogilvie-horae-latinae-1901/README.md"
   },
   {
     "id": "meissner-auden-1894",
@@ -42,7 +50,9 @@
     "attribution": "Carl Meissner; H. W. Auden, translator and supplementary references; transcription produced by Carolus Raeticus for Project Gutenberg",
     "license": "Public domain (1894 text); Project Gutenberg License for supplied files",
     "url": "https://www.gutenberg.org/ebooks/50280",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/meissner-auden-1894.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/meissner-auden-1894.zip",
+    "path": "books/meissner-auden-1894/data",
+    "contents": "books/meissner-auden-1894/README.md"
   },
   {
     "id": "doderlein-latin-synonyms-1875",
@@ -51,7 +61,9 @@
     "attribution": "Ludwig von Döderlein; H. H. Arnold, translator; S. H. Taylor, introduction; Louise Hope, Irma Spehar and the Online Distributed Proofreading Team, transcription for Project Gutenberg",
     "license": "Public domain (1875 text); Project Gutenberg License for supplied files",
     "url": "https://www.gutenberg.org/ebooks/33197",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/doderlein-latin-synonyms-1875.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/doderlein-latin-synonyms-1875.zip",
+    "path": "books/doderlein-latin-synonyms-1875/data",
+    "contents": "books/doderlein-latin-synonyms-1875/README.md"
   },
   {
     "id": "yonge-english-latin-1855",
@@ -60,7 +72,9 @@
     "attribution": "Charles Duke Yonge; Richard Bentley, 1855; original Google Books scans hosted by Internet Archive",
     "license": "Public domain (1855 edition); project OCR and corrections CC0-1.0",
     "url": "https://archive.org/details/younge-c.-a-phraseological-latin-english-dictionary-1855/YOUNGE%2C%20C.%20-%20A%20Phraseological%20English%20-%20Latin%20Dictionary%20%5B1855%5D",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/yonge-english-latin-1855.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/yonge-english-latin-1855.zip",
+    "path": "books/yonge-english-latin-1855/data",
+    "contents": "books/yonge-english-latin-1855/README.md"
   },
   {
     "id": "popma-de-differentiis-1865",
@@ -69,7 +83,9 @@
     "attribution": "Ausonius Popma and successive editors, including Tommaso Vallauri; digital edition by Nikita Murzintcev (2022), doi:10.5788/32-1-1747",
     "license": "Public domain",
     "url": "https://latin-dict.github.io/dictionaries/Popma1865.html",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/popma-de-differentiis-1865.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/popma-de-differentiis-1865.zip",
+    "path": "books/popma-de-differentiis-1865/data",
+    "contents": "books/popma-de-differentiis-1865/README.md"
   },
   {
     "id": "georges-german-latin-1910",
@@ -78,7 +94,9 @@
     "attribution": "Karl Ernst Georges; Heinrich Georges, 7th edition; Zeno.org transcription; digital dictionary edition by Nikita Murzintcev",
     "license": "Public domain",
     "url": "https://latin-dict.github.io/dictionaries/Georges1910.html",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/georges-german-latin-1910.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/georges-german-latin-1910.zip",
+    "path": "books/georges-german-latin-1910/data",
+    "contents": "books/georges-german-latin-1910/README.md"
   },
   {
     "id": "cappelli-abbreviations-1928",
@@ -87,7 +105,9 @@
     "attribution": "Adriano Cappelli; University of Zürich, Ad fontes crowdsourcing contributors and expert reviewers",
     "license": "Public domain",
     "url": "https://www.adfontes.uzh.ch/en/ressourcen/abkuerzungen/cappelli-daten-zum-download",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/cappelli-abbreviations-1928.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/cappelli-abbreviations-1928.zip",
+    "path": "books/cappelli-abbreviations-1928/data",
+    "contents": "books/cappelli-abbreviations-1928/README.md"
   },
   {
     "id": "lila-igvll",
@@ -96,7 +116,9 @@
     "attribution": "Greta Franzini, Federica Zampedri, and Marco Passarotti; contributors Francesco Mambrini and Giovanni Moretti; source index by G. A. Saalfeld (1874)",
     "license": "CC-BY-NC-SA-4.0",
     "url": "https://github.com/CIRCSE/index-graecorum-vocabulorum",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/lila-igvll.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/lila-igvll.zip",
+    "path": "books/lila-igvll/data",
+    "contents": "books/lila-igvll/README.md"
   },
   {
     "id": "appleton-latin-latin-1914",
@@ -105,7 +127,9 @@
     "attribution": "Reginald Bainbridge Appleton; W. H. S. Jones (Pons tironum); Project Gutenberg contributors; digital dictionary by Nikita Murzintcev",
     "license": "CC0-1.0",
     "url": "https://latin-dict.github.io/dictionaries/Appleton1914.html",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/appleton-latin-latin-1914.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/appleton-latin-latin-1914.zip",
+    "path": "books/appleton-latin-latin-1914/data",
+    "contents": "books/appleton-latin-latin-1914/README.md"
   },
   {
     "id": "reyher-latin-german-1712",
@@ -114,7 +138,9 @@
     "attribution": "Andreas Reyher; Herzog August Bibliothek Wolfenbüttel, digital transcription; Nikita Murzintcev, digital dictionary and corrections",
     "license": "CC-BY-SA-3.0-DE",
     "url": "https://latin-dict.github.io/dictionaries/Reyher1712.html",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/reyher-latin-german-1712.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/reyher-latin-german-1712.zip",
+    "path": "books/reyher-latin-german-1712/data",
+    "contents": "books/reyher-latin-german-1712/README.md"
   },
   {
     "id": "diefenbach-glossary-1846",
@@ -123,7 +149,9 @@
     "attribution": "Lorenz Diefenbach; OCR transcription and targeted corrections by Fyndling",
     "license": "Public domain",
     "url": "https://fyndling.de/woerterbuecher.html",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/diefenbach-glossary-1846.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/diefenbach-glossary-1846.zip",
+    "path": "books/diefenbach-glossary-1846/data",
+    "contents": "books/diefenbach-glossary-1846/README.md"
   },
   {
     "id": "diefenbach-glossary-1857",
@@ -132,7 +160,9 @@
     "attribution": "Lorenz Diefenbach; OCR transcription and targeted corrections by Fyndling",
     "license": "Public domain",
     "url": "https://fyndling.de/woerterbuecher.html",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/diefenbach-glossary-1857.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/diefenbach-glossary-1857.zip",
+    "path": "books/diefenbach-glossary-1857/data",
+    "contents": "books/diefenbach-glossary-1857/README.md"
   },
   {
     "id": "diefenbach-glossary-1867",
@@ -141,7 +171,9 @@
     "attribution": "Lorenz Diefenbach; OCR transcription and targeted corrections by Fyndling",
     "license": "Public domain",
     "url": "https://fyndling.de/woerterbuecher.html",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/diefenbach-glossary-1867.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/diefenbach-glossary-1867.zip",
+    "path": "books/diefenbach-glossary-1867/data",
+    "contents": "books/diefenbach-glossary-1867/README.md"
   },
   {
     "id": "wagner-borgnet-1878",
@@ -150,7 +182,9 @@
     "attribution": "Franciscus Wagner, Auguste Borgnet, MWS, rmedinap and the Online Distributed Proofreading Team at https://www.pgdp.net",
     "license": "Public-domain printed work; Project Gutenberg notice retained",
     "url": "https://www.gutenberg.org/ebooks/71280",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/wagner-borgnet-1878.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/wagner-borgnet-1878.zip",
+    "path": "books/wagner-borgnet-1878/data",
+    "contents": "books/wagner-borgnet-1878/README.md"
   },
   {
     "id": "gardin-dumesnil-gosset-1825",
@@ -159,7 +193,9 @@
     "attribution": "Gardin-Dumesnil; English translation by J. M. Gosset; scan images: Biblioteca Nacional de España (CC BY 4.0 or equivalent); project AI-assisted transcription and targeted source-image checks",
     "license": "Public-domain printed works",
     "url": "https://bnedigital.bne.es/bd/es/viewer?id=9cce6c6e-f2d7-4b34-aaf4-e3a111e3aa7c",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/gardin-dumesnil-gosset-1825.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/gardin-dumesnil-gosset-1825.zip",
+    "path": "books/gardin-dumesnil-gosset-1825/data",
+    "contents": "books/gardin-dumesnil-gosset-1825/README.md"
   },
   {
     "id": "quicherat-thesaurus-1906",
@@ -168,7 +204,9 @@
     "attribution": "Quicherat; project source-image transcription",
     "license": "Public-domain printed work",
     "url": "https://archive.org/download/thesauruspoeticu00quic/thesauruspoeticu00quic.pdf",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/quicherat-thesaurus-1906.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/quicherat-thesaurus-1906.zip",
+    "path": "books/quicherat-thesaurus-1906/data",
+    "contents": "books/quicherat-thesaurus-1906/README.md"
   },
   {
     "id": "forcellini-1828-volume-1",
@@ -177,7 +215,9 @@
     "attribution": "Forcellini; project source-image transcription",
     "license": "Public-domain printed work; existing OCR attribution retained",
     "url": "https://archive.org/download/totiuslatinitati01forc/totiuslatinitati01forc.pdf",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/forcellini-1828-volume-1.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/forcellini-1828-volume-1.zip",
+    "path": "books/forcellini-1828-volume-1/data",
+    "contents": "books/forcellini-1828-volume-1/README.md"
   },
   {
     "id": "forcellini-1828-volume-2",
@@ -186,7 +226,9 @@
     "attribution": "Forcellini; project source-image transcription",
     "license": "Public-domain printed work; existing OCR attribution retained",
     "url": "https://archive.org/download/totiuslatinitati02forc/totiuslatinitati02forc.pdf",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/forcellini-1828-volume-2.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/forcellini-1828-volume-2.zip",
+    "path": "books/forcellini-1828-volume-2/data",
+    "contents": "books/forcellini-1828-volume-2/README.md"
   },
   {
     "id": "gesner-1749-volume-1",
@@ -195,7 +237,9 @@
     "attribution": "Gesner; project source-image transcription",
     "license": "Public-domain printed work",
     "url": "https://archive.org/download/novuslinguaeeter01gesn/novuslinguaeeter01gesn.pdf",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/gesner-1749-volume-1.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/gesner-1749-volume-1.zip",
+    "path": "books/gesner-1749-volume-1/data",
+    "contents": "books/gesner-1749-volume-1/README.md"
   },
   {
     "id": "gesner-1749-volume-2",
@@ -204,7 +248,9 @@
     "attribution": "Gesner; project source-image transcription",
     "license": "Public-domain printed work",
     "url": "https://archive.org/download/novuslinguaeeter02gesn/novuslinguaeeter02gesn.pdf",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/gesner-1749-volume-2.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/gesner-1749-volume-2.zip",
+    "path": "books/gesner-1749-volume-2/data",
+    "contents": "books/gesner-1749-volume-2/README.md"
   },
   {
     "id": "perseus-lewis-short-tei",
@@ -213,7 +259,9 @@
     "attribution": "Perseus Digital Library and Lewis and Short source editors",
     "license": "CC-BY-SA-4.0",
     "url": "https://github.com/PerseusDL/lexica/blob/master/CTS_XML_TEI/perseus/pdllex/lat/ls/lat.ls.perseus-eng2.xml",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/perseus-lewis-short-tei.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/perseus-lewis-short-tei.zip",
+    "path": "books/perseus-lewis-short-tei/data",
+    "contents": "books/perseus-lewis-short-tei/README.md"
   },
   {
     "id": "whitaker-words",
@@ -222,7 +270,9 @@
     "attribution": "William A. Whitaker and the WORDS contributors",
     "license": "Whitaker WORDS reuse permission (LICENCE.txt)",
     "url": "https://github.com/mk270/whitakers-words/tree/691e8c61a17f94598326c82308b0b997feae8420",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/whitaker-words.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/whitaker-words.zip",
+    "path": "books/whitaker-words/data",
+    "contents": "books/whitaker-words/README.md"
   },
   {
     "id": "enwiktionary-wiktextract-jsonl",
@@ -231,6 +281,8 @@
     "attribution": "English Wiktionary contributors; extraction by Tatu Ylonen's Wiktextract",
     "license": "CC-BY-SA-4.0",
     "url": "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz",
-    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/enwiktionary-wiktextract-jsonl.zip"
+    "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/enwiktionary-wiktextract-jsonl.zip",
+    "path": "books/enwiktionary-wiktextract-jsonl/data",
+    "contents": "books/enwiktionary-wiktextract-jsonl/README.md"
   }
 ]

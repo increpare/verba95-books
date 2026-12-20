@@ -1,5 +1,7 @@
 # Smith–Hall • Verba95 1.0
 
+[Browse by headword](contents.md) · [Start reading](read/0001.md) · [Library](../README.md)
+
 **Editable source for all 37,273 entries** of William Smith and Theophilus D. Hall’s *A Copious and Critical English–Latin Dictionary* (1871), as read in the Verba95 apps.
 
 The historical edition is in the public domain. The [Distributed Proofreaders transcription published by Nitin Prasad (Morcus)](https://github.com/nkprasad12/smithandhall/tree/9582f793bf424d8b2ee2cbca1289b7934a19a05c), this modified transcription and the conversion tools here are distributed under the [GNU Affero General Public License, version 3](LICENSE). You may copy, modify and redistribute the covered material under that licence. There is no warranty, including for accuracy, merchantability or fitness for a particular purpose. See the licence for details.
@@ -14,6 +16,8 @@ Verba95 recovers article boundaries, expands repeated headings, interprets the t
 * [index.json](index.json) contains the editable headings, aliases and identifiers for search. Keep the matching numeric `entry` and `row` values stable. If you change a headword, update its title and keys here too.
 * [upstream](upstream) preserves the unmodified source file. To inspect the first import before the editorial changes, run `python3 tools/import_dp.py > original.jsonl`. Run `python3 tools/import_dp.py --self-test` to check the importer. Importing again does not recreate subsequent editorial choices.
 * [web/smith-hall.jsonl.gz](web/smith-hall.jsonl.gz) is the older editable download from the Verba web credits page. Use `gzip -dc web/smith-hall.jsonl.gz` to read it. Use [entries](entries) for the apps.
+
+Run `python3 tools/reading.py` after editing to refresh the contents and reading pages.
 
 ## Rebuild
 
