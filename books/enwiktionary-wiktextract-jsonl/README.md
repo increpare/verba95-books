@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/01/0001.md) · [First data file](data/01/0001.jsonl)
 
+**Quality · Digital snapshot**
+
+The Latin records come from the English Wiktionary dump dated 2026-08-05. Wiktextract processed the dump on 2026-08-23. The linked Wiktionary pages may have changed since then.
+
 English Wiktionary contributors; extraction by Tatu Ylonen's Wiktextract
 
 [Credits and terms](../../notices/enwiktionary-wiktextract-jsonl/NOTICE.txt) · [Upstream source](https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/enwiktionary-wiktextract-jsonl.zip)

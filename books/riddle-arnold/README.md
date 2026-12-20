@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Full transcription**
+
+Both parts of the supplied transcription are included, with repeated headings preserved. Selected passages were checked against the scan. Corrections are ongoing.
+
 J. E. Riddle, T. K. Arnold, C. Anthon, Fergus J. P. Walsh and the riddle-arnold contributors
 
 [Credits and terms](../../notices/riddle-arnold/NOTICE.txt) · [Upstream source](https://github.com/FergusJPWalsh/riddle-arnold) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/riddle-arnold.zip)

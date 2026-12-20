@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Full transcription**
+
+The Project Gutenberg transcription covers the main lexicon and all three indexes. The wording was compared with OCR from the scan.
+
 Franciscus Wagner, Auguste Borgnet, MWS, rmedinap and the Online Distributed Proofreading Team at https://www.pgdp.net
 
 [Credits and terms](../../notices/wagner-borgnet-1878/NOTICE.txt) · [Upstream source](https://www.gutenberg.org/ebooks/71280) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/wagner-borgnet-1878.zip)

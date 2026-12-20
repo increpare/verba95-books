@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Incomplete**
+
+All 66,429 supplied records are grouped under 56,406 headings. Many Greek passages are missing and some article boundaries are uncertain.
+
 Andreas Reyher; Herzog August Bibliothek Wolfenbüttel, digital transcription; Nikita Murzintcev, digital dictionary and corrections
 
 [Credits and terms](../../notices/reyher-latin-german-1712/NOTICE.txt) · [Upstream source](https://latin-dict.github.io/dictionaries/Reyher1712.html) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/reyher-latin-german-1712.zip)

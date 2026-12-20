@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Digital dataset**
+
+These records contain Latin headwords, principal parts and English glosses from the electronic WORDS dictionary. The program and its inflection engine are separate.
+
 William A. Whitaker and the WORDS contributors
 
 [Credits and terms](../../notices/whitaker-words/NOTICE.txt) · [Upstream source](https://github.com/mk270/whitakers-words/tree/691e8c61a17f94598326c82308b0b997feae8420) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/whitaker-words.zip)

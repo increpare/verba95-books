@@ -8,7 +8,12 @@
     "url": "https://github.com/nkprasad12/smithandhall",
     "download": "https://github.com/increpare/verba95-books/archive/refs/tags/v1.0.zip",
     "path": "smith-hall/entries",
-    "contents": "smith-hall/contents.md"
+    "contents": "smith-hall/contents.md",
+    "quality": {
+      "coverage": "Full transcription",
+      "detail": "Includes proper names",
+      "note": "The Distributed Proofreaders transcription covers the dictionary and the proper-name supplement. The import was checked throughout for article boundaries and markup. Selected readings were compared with page images."
+    }
   },
   {
     "id": "riddle-arnold",
@@ -19,7 +24,12 @@
     "url": "https://github.com/FergusJPWalsh/riddle-arnold",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/riddle-arnold.zip",
     "path": "books/riddle-arnold/data",
-    "contents": "books/riddle-arnold/README.md"
+    "contents": "books/riddle-arnold/README.md",
+    "quality": {
+      "coverage": "Full transcription",
+      "detail": "Includes proper names",
+      "note": "Both parts of the supplied transcription are included, with repeated headings preserved. Selected passages were checked against the scan. Corrections are ongoing."
+    }
   },
   {
     "id": "ainger-wintle-1891",
@@ -30,7 +40,12 @@
     "url": "https://archive.org/details/englishlatingrad00aingiala",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/ainger-wintle-1891.zip",
     "path": "books/ainger-wintle-1891/data",
-    "contents": "books/ainger-wintle-1891/README.md"
+    "contents": "books/ainger-wintle-1891/README.md",
+    "quality": {
+      "coverage": "Full scan",
+      "detail": "442 pages, two passes",
+      "note": "All 442 dictionary pages, including the proper names and geographical names, were checked against the scan twice. Some printed marks are obscured by ink."
+    }
   },
   {
     "id": "ogilvie-horae-latinae-1901",
@@ -41,7 +56,12 @@
     "url": "https://archive.org/details/horaelatinaestud00ogilrich",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/ogilvie-horae-latinae-1901.zip",
     "path": "books/ogilvie-horae-latinae-1901/data",
-    "contents": "books/ogilvie-horae-latinae-1901/README.md"
+    "contents": "books/ogilvie-horae-latinae-1901/README.md",
+    "quality": {
+      "coverage": "Full scan",
+      "detail": "325 pages, one pass",
+      "note": "All 486 articles on the 325 dictionary pages were checked against the scan once. A second review remains outstanding."
+    }
   },
   {
     "id": "meissner-auden-1894",
@@ -52,7 +72,12 @@
     "url": "https://www.gutenberg.org/ebooks/50280",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/meissner-auden-1894.zip",
     "path": "books/meissner-auden-1894/data",
-    "contents": "books/meissner-auden-1894/README.md"
+    "contents": "books/meissner-auden-1894/README.md",
+    "quality": {
+      "coverage": "Full transcription",
+      "detail": "Includes appendix",
+      "note": "All 5,182 nonempty paragraphs in the Project Gutenberg book body were compared with the exported sections, including the appendix."
+    }
   },
   {
     "id": "doderlein-latin-synonyms-1875",
@@ -63,7 +88,12 @@
     "url": "https://www.gutenberg.org/ebooks/33197",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/doderlein-latin-synonyms-1875.zip",
     "path": "books/doderlein-latin-synonyms-1875/data",
-    "contents": "books/doderlein-latin-synonyms-1875/README.md"
+    "contents": "books/doderlein-latin-synonyms-1875/README.md",
+    "quality": {
+      "coverage": "Full transcription",
+      "detail": "All handbook paragraphs",
+      "note": "The Project Gutenberg transcription covers all 1,968 handbook paragraphs. The structure was checked throughout and selected passages were compared with the source HTML."
+    }
   },
   {
     "id": "yonge-english-latin-1855",
@@ -74,7 +104,12 @@
     "url": "https://archive.org/details/younge-c.-a-phraseological-latin-english-dictionary-1855/YOUNGE%2C%20C.%20-%20A%20Phraseological%20English%20-%20Latin%20Dictionary%20%5B1855%5D",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/yonge-english-latin-1855.zip",
     "path": "books/yonge-english-latin-1855/data",
-    "contents": "books/yonge-english-latin-1855/README.md"
+    "contents": "books/yonge-english-latin-1855/README.md",
+    "quality": {
+      "coverage": "Full scan",
+      "detail": "482 pages, two passes",
+      "note": "All 18,251 entries across the 482 dictionary pages were checked against the scan twice. Nineteen readings remained uncertain at review."
+    }
   },
   {
     "id": "popma-de-differentiis-1865",
@@ -85,7 +120,12 @@
     "url": "https://latin-dict.github.io/dictionaries/Popma1865.html",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/popma-de-differentiis-1865.zip",
     "path": "books/popma-de-differentiis-1865/data",
-    "contents": "books/popma-de-differentiis-1865/README.md"
+    "contents": "books/popma-de-differentiis-1865/README.md",
+    "quality": {
+      "coverage": "Full transcription",
+      "detail": "Selected page checks",
+      "note": "The digital edition supplies all 1,895 articles. Page openings were matched across 418 pages and 50 pages were checked visually."
+    }
   },
   {
     "id": "georges-german-latin-1910",
@@ -96,7 +136,12 @@
     "url": "https://latin-dict.github.io/dictionaries/Georges1910.html",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/georges-german-latin-1910.zip",
     "path": "books/georges-german-latin-1910/data",
-    "contents": "books/georges-german-latin-1910/README.md"
+    "contents": "books/georges-german-latin-1910/README.md",
+    "quality": {
+      "coverage": "Full transcription",
+      "detail": "Selected column checks",
+      "note": "All 27,044 records in the supplied digital edition were used. Splitting combined headings produced 35,618 articles. Some abbreviated headings remain uncertain."
+    }
   },
   {
     "id": "cappelli-abbreviations-1928",
@@ -107,7 +152,12 @@
     "url": "https://www.adfontes.uzh.ch/en/ressourcen/abkuerzungen/cappelli-daten-zum-download",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/cappelli-abbreviations-1928.zip",
     "path": "books/cappelli-abbreviations-1928/data",
-    "contents": "books/cappelli-abbreviations-1928/README.md"
+    "contents": "books/cappelli-abbreviations-1928/README.md",
+    "quality": {
+      "coverage": "Digital dataset",
+      "detail": "All Ad fontes rows",
+      "note": "The text covers all 14,329 rows in the Ad fontes dataset, including Latin and Italian abbreviations. The original glyph images are outside this text edition."
+    }
   },
   {
     "id": "lila-igvll",
@@ -118,7 +168,12 @@
     "url": "https://github.com/CIRCSE/index-graecorum-vocabulorum",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/lila-igvll.zip",
     "path": "books/lila-igvll/data",
-    "contents": "books/lila-igvll/README.md"
+    "contents": "books/lila-igvll/README.md",
+    "quality": {
+      "coverage": "Digital dataset",
+      "detail": "All LiLa records",
+      "note": "The LiLa index supplies 1,763 Latin–Greek borrowing records. The text retains its variants and uncertain origins."
+    }
   },
   {
     "id": "appleton-latin-latin-1914",
@@ -129,7 +184,12 @@
     "url": "https://latin-dict.github.io/dictionaries/Appleton1914.html",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/appleton-latin-latin-1914.zip",
     "path": "books/appleton-latin-latin-1914/data",
-    "contents": "books/appleton-latin-latin-1914/README.md"
+    "contents": "books/appleton-latin-latin-1914/README.md",
+    "quality": {
+      "coverage": "Full transcription",
+      "detail": "Vocabulary sections",
+      "note": "All 2,626 vocabulary paragraphs from the two textbooks are represented. Combining identical readings gives 2,460 entries. The surrounding lessons are outside the scope of this index."
+    }
   },
   {
     "id": "reyher-latin-german-1712",
@@ -140,7 +200,12 @@
     "url": "https://latin-dict.github.io/dictionaries/Reyher1712.html",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/reyher-latin-german-1712.zip",
     "path": "books/reyher-latin-german-1712/data",
-    "contents": "books/reyher-latin-german-1712/README.md"
+    "contents": "books/reyher-latin-german-1712/README.md",
+    "quality": {
+      "coverage": "Incomplete",
+      "detail": "Greek gaps",
+      "note": "All 66,429 supplied records are grouped under 56,406 headings. Many Greek passages are missing and some article boundaries are uncertain."
+    }
   },
   {
     "id": "diefenbach-glossary-1846",
@@ -151,7 +216,12 @@
     "url": "https://fyndling.de/woerterbuecher.html",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/diefenbach-glossary-1846.zip",
     "path": "books/diefenbach-glossary-1846/data",
-    "contents": "books/diefenbach-glossary-1846/README.md"
+    "contents": "books/diefenbach-glossary-1846/README.md",
+    "quality": {
+      "coverage": "Partial",
+      "detail": "A to Cicātrīx",
+      "note": "All 160 scan pages were reviewed, but this edition includes only 1,119 entries from A to Cicātrīx. The page review covered more text than the published entries."
+    }
   },
   {
     "id": "diefenbach-glossary-1857",
@@ -162,7 +232,12 @@
     "url": "https://fyndling.de/woerterbuecher.html",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/diefenbach-glossary-1857.zip",
     "path": "books/diefenbach-glossary-1857/data",
-    "contents": "books/diefenbach-glossary-1857/README.md"
+    "contents": "books/diefenbach-glossary-1857/README.md",
+    "quality": {
+      "coverage": "Partial",
+      "detail": "Selected entries",
+      "note": "This edition includes 91 complete entries checked against the printed pages of the main glossary. Other OCR text is omitted."
+    }
   },
   {
     "id": "diefenbach-glossary-1867",
@@ -173,7 +248,12 @@
     "url": "https://fyndling.de/woerterbuecher.html",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/diefenbach-glossary-1867.zip",
     "path": "books/diefenbach-glossary-1867/data",
-    "contents": "books/diefenbach-glossary-1867/README.md"
+    "contents": "books/diefenbach-glossary-1867/README.md",
+    "quality": {
+      "coverage": "Partial",
+      "detail": "Selected entries",
+      "note": "This edition includes 47 complete entries checked against the printed pages of the supplement. Other OCR text is omitted."
+    }
   },
   {
     "id": "wagner-borgnet-1878",
@@ -184,7 +264,12 @@
     "url": "https://www.gutenberg.org/ebooks/71280",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/wagner-borgnet-1878.zip",
     "path": "books/wagner-borgnet-1878/data",
-    "contents": "books/wagner-borgnet-1878/README.md"
+    "contents": "books/wagner-borgnet-1878/README.md",
+    "quality": {
+      "coverage": "Full transcription",
+      "detail": "Includes three indexes",
+      "note": "The Project Gutenberg transcription covers the main lexicon and all three indexes. The wording was compared with OCR from the scan."
+    }
   },
   {
     "id": "gardin-dumesnil-gosset-1825",
@@ -195,7 +280,12 @@
     "url": "https://bnedigital.bne.es/bd/es/viewer?id=9cce6c6e-f2d7-4b34-aaf4-e3a111e3aa7c",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/gardin-dumesnil-gosset-1825.zip",
     "path": "books/gardin-dumesnil-gosset-1825/data",
-    "contents": "books/gardin-dumesnil-gosset-1825/README.md"
+    "contents": "books/gardin-dumesnil-gosset-1825/README.md",
+    "quality": {
+      "coverage": "Full scan",
+      "detail": "579 pages, AI review",
+      "note": "All 2,541 numbered groups are included. AI readers compared all 579 dictionary pages with the scan. A human editor resolved 36 flagged readings. The review excluded the front matter and alphabetical index."
+    }
   },
   {
     "id": "quicherat-thesaurus-1906",
@@ -206,7 +296,12 @@
     "url": "https://archive.org/download/thesauruspoeticu00quic/thesauruspoeticu00quic.pdf",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/quicherat-thesaurus-1906.zip",
     "path": "books/quicherat-thesaurus-1906/data",
-    "contents": "books/quicherat-thesaurus-1906/README.md"
+    "contents": "books/quicherat-thesaurus-1906/README.md",
+    "quality": {
+      "coverage": "Partial",
+      "detail": "Selected entries",
+      "note": "This edition includes 105 entries checked against the scan. The larger working transcription has many uncertain readings and is excluded."
+    }
   },
   {
     "id": "forcellini-1828-volume-1",
@@ -217,7 +312,12 @@
     "url": "https://archive.org/download/totiuslatinitati01forc/totiuslatinitati01forc.pdf",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/forcellini-1828-volume-1.zip",
     "path": "books/forcellini-1828-volume-1/data",
-    "contents": "books/forcellini-1828-volume-1/README.md"
+    "contents": "books/forcellini-1828-volume-1/README.md",
+    "quality": {
+      "coverage": "Partial",
+      "detail": "Selected entries",
+      "note": "This edition includes 22 entries from volume 1 checked against the scan. The rest of the volume is omitted."
+    }
   },
   {
     "id": "forcellini-1828-volume-2",
@@ -228,7 +328,12 @@
     "url": "https://archive.org/download/totiuslatinitati02forc/totiuslatinitati02forc.pdf",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/forcellini-1828-volume-2.zip",
     "path": "books/forcellini-1828-volume-2/data",
-    "contents": "books/forcellini-1828-volume-2/README.md"
+    "contents": "books/forcellini-1828-volume-2/README.md",
+    "quality": {
+      "coverage": "Partial",
+      "detail": "Selected entries",
+      "note": "This edition includes 44 entries from volume 2 checked against the scan. The rest of the volume is omitted."
+    }
   },
   {
     "id": "gesner-1749-volume-1",
@@ -239,7 +344,12 @@
     "url": "https://archive.org/download/novuslinguaeeter01gesn/novuslinguaeeter01gesn.pdf",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/gesner-1749-volume-1.zip",
     "path": "books/gesner-1749-volume-1/data",
-    "contents": "books/gesner-1749-volume-1/README.md"
+    "contents": "books/gesner-1749-volume-1/README.md",
+    "quality": {
+      "coverage": "Partial",
+      "detail": "Selected entries",
+      "note": "This edition includes 27 entries from volume 1 checked against the scan. The rest of the volume is omitted."
+    }
   },
   {
     "id": "gesner-1749-volume-2",
@@ -250,7 +360,12 @@
     "url": "https://archive.org/download/novuslinguaeeter02gesn/novuslinguaeeter02gesn.pdf",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/gesner-1749-volume-2.zip",
     "path": "books/gesner-1749-volume-2/data",
-    "contents": "books/gesner-1749-volume-2/README.md"
+    "contents": "books/gesner-1749-volume-2/README.md",
+    "quality": {
+      "coverage": "Partial",
+      "detail": "Selected entries",
+      "note": "This edition includes 35 entries from volume 2 checked against the scan. The rest of the volume is omitted."
+    }
   },
   {
     "id": "perseus-lewis-short-tei",
@@ -261,7 +376,12 @@
     "url": "https://github.com/PerseusDL/lexica/blob/master/CTS_XML_TEI/perseus/pdllex/lat/ls/lat.ls.perseus-eng2.xml",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/perseus-lewis-short-tei.zip",
     "path": "books/perseus-lewis-short-tei/data",
-    "contents": "books/perseus-lewis-short-tei/README.md"
+    "contents": "books/perseus-lewis-short-tei/README.md",
+    "quality": {
+      "coverage": "Full transcription",
+      "detail": "Perseus edition",
+      "note": "The dictionary articles come from the Unicode edition of the Perseus transcription. The reading text preserves the source wording without reproducing the original page layout."
+    }
   },
   {
     "id": "whitaker-words",
@@ -272,7 +392,12 @@
     "url": "https://github.com/mk270/whitakers-words/tree/691e8c61a17f94598326c82308b0b997feae8420",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/whitaker-words.zip",
     "path": "books/whitaker-words/data",
-    "contents": "books/whitaker-words/README.md"
+    "contents": "books/whitaker-words/README.md",
+    "quality": {
+      "coverage": "Digital dataset",
+      "detail": "WORDS lexicon",
+      "note": "These records contain Latin headwords, principal parts and English glosses from the electronic WORDS dictionary. The program and its inflection engine are separate."
+    }
   },
   {
     "id": "enwiktionary-wiktextract-jsonl",
@@ -283,6 +408,13 @@
     "url": "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz",
     "download": "https://github.com/increpare/verba95-books/releases/download/v1.0/enwiktionary-wiktextract-jsonl.zip",
     "path": "books/enwiktionary-wiktextract-jsonl/data",
-    "contents": "books/enwiktionary-wiktextract-jsonl/README.md"
+    "contents": "books/enwiktionary-wiktextract-jsonl/README.md",
+    "quality": {
+      "coverage": "Digital snapshot",
+      "detail": "Dump 2026-08-05",
+      "note": "The Latin records come from the English Wiktionary dump dated 2026-08-05. Wiktextract processed the dump on 2026-08-23. The linked Wiktionary pages may have changed since then."
+    },
+    "dumpDate": "2026-08-05",
+    "extractionDate": "2026-08-23"
   }
 ]

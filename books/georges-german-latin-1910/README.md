@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Full transcription**
+
+All 27,044 records in the supplied digital edition were used. Splitting combined headings produced 35,618 articles. Some abbreviated headings remain uncertain.
+
 Karl Ernst Georges; Heinrich Georges, 7th edition; Zeno.org transcription; digital dictionary edition by Nikita Murzintcev
 
 [Credits and terms](../../notices/georges-german-latin-1910/NOTICE.txt) · [Upstream source](https://latin-dict.github.io/dictionaries/Georges1910.html) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/georges-german-latin-1910.zip)

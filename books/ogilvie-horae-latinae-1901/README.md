@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Full scan**
+
+All 486 articles on the 325 dictionary pages were checked against the scan once. A second review remains outstanding.
+
 Robert Ogilvie; Alexander Souter, editor; Joseph Ogilvie, memoir; Longmans, Green, 1901; University of California Libraries and Cornell University Library copies digitised by Internet Archive
 
 [Credits and terms](../../notices/ogilvie-horae-latinae-1901/NOTICE.txt) · [Upstream source](https://archive.org/details/horaelatinaestud00ogilrich) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/ogilvie-horae-latinae-1901.zip)

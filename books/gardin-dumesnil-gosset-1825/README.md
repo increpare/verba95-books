@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Full scan**
+
+All 2,541 numbered groups are included. AI readers compared all 579 dictionary pages with the scan. A human editor resolved 36 flagged readings. The review excluded the front matter and alphabetical index.
+
 Gardin-Dumesnil; English translation by J. M. Gosset; scan images: Biblioteca Nacional de España (CC BY 4.0 or equivalent); project AI-assisted transcription and targeted source-image checks
 
 [Credits and terms](../../notices/gardin-dumesnil-gosset-1825/NOTICE.txt) · [Upstream source](https://bnedigital.bne.es/bd/es/viewer?id=9cce6c6e-f2d7-4b34-aaf4-e3a111e3aa7c) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/gardin-dumesnil-gosset-1825.zip)

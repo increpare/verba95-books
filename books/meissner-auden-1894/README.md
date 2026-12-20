@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Full transcription**
+
+All 5,182 nonempty paragraphs in the Project Gutenberg book body were compared with the exported sections, including the appendix.
+
 Carl Meissner; H. W. Auden, translator and supplementary references; transcription produced by Carolus Raeticus for Project Gutenberg
 
 [Credits and terms](../../notices/meissner-auden-1894/NOTICE.txt) · [Upstream source](https://www.gutenberg.org/ebooks/50280) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/meissner-auden-1894.zip)

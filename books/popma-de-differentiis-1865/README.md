@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Full transcription**
+
+The digital edition supplies all 1,895 articles. Page openings were matched across 418 pages and 50 pages were checked visually.
+
 Ausonius Popma and successive editors, including Tommaso Vallauri; digital edition by Nikita Murzintcev (2022), doi:10.5788/32-1-1747
 
 [Credits and terms](../../notices/popma-de-differentiis-1865/NOTICE.txt) · [Upstream source](https://latin-dict.github.io/dictionaries/Popma1865.html) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/popma-de-differentiis-1865.zip)

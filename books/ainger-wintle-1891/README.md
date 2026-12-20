@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Full scan**
+
+All 442 dictionary pages, including the proper names and geographical names, were checked against the scan twice. Some printed marks are obscured by ink.
+
 Arthur Campbell Ainger and Henry Gilbert Wintle; scan contributed by University of California Libraries, digitised by Internet Archive
 
 [Credits and terms](../../notices/ainger-wintle-1891/NOTICE.txt) · [Upstream source](https://archive.org/details/englishlatingrad00aingiala) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/ainger-wintle-1891.zip)

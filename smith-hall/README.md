@@ -2,6 +2,10 @@
 
 [Browse by headword](contents.md) · [Start reading](read/0001.md) · [Library](../README.md)
 
+**Quality · Full transcription**
+
+The Distributed Proofreaders transcription covers the dictionary and the proper-name supplement. The import was checked throughout for article boundaries and markup. Selected readings were compared with page images.
+
 **Editable source for all 37,273 entries** of William Smith and Theophilus D. Hall’s *A Copious and Critical English–Latin Dictionary* (1871), as read in the Verba95 apps.
 
 The historical edition is in the public domain. The [Distributed Proofreaders transcription published by Nitin Prasad (Morcus)](https://github.com/nkprasad12/smithandhall/tree/9582f793bf424d8b2ee2cbca1289b7934a19a05c), this modified transcription and the conversion tools here are distributed under the [GNU Affero General Public License, version 3](LICENSE). You may copy, modify and redistribute the covered material under that licence. There is no warranty, including for accuracy, merchantability or fitness for a particular purpose. See the licence for details.

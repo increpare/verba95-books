@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Full transcription**
+
+All 2,626 vocabulary paragraphs from the two textbooks are represented. Combining identical readings gives 2,460 entries. The surrounding lessons are outside the scope of this index.
+
 Reginald Bainbridge Appleton; W. H. S. Jones (Pons tironum); Project Gutenberg contributors; digital dictionary by Nikita Murzintcev
 
 [Credits and terms](../../notices/appleton-latin-latin-1914/NOTICE.txt) · [Upstream source](https://latin-dict.github.io/dictionaries/Appleton1914.html) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/appleton-latin-latin-1914.zip)

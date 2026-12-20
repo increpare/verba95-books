@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Digital dataset**
+
+The text covers all 14,329 rows in the Ad fontes dataset, including Latin and Italian abbreviations. The original glyph images are outside this text edition.
+
 Adriano Cappelli; University of Zürich, Ad fontes crowdsourcing contributors and expert reviewers
 
 [Credits and terms](../../notices/cappelli-abbreviations-1928/NOTICE.txt) · [Upstream source](https://www.adfontes.uzh.ch/en/ressourcen/abkuerzungen/cappelli-daten-zum-download) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/cappelli-abbreviations-1928.zip)

@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Full transcription**
+
+The Project Gutenberg transcription covers all 1,968 handbook paragraphs. The structure was checked throughout and selected passages were compared with the source HTML.
+
 Ludwig von Döderlein; H. H. Arnold, translator; S. H. Taylor, introduction; Louise Hope, Irma Spehar and the Online Distributed Proofreading Team, transcription for Project Gutenberg
 
 [Credits and terms](../../notices/doderlein-latin-synonyms-1875/NOTICE.txt) · [Upstream source](https://www.gutenberg.org/ebooks/33197) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/doderlein-latin-synonyms-1875.zip)

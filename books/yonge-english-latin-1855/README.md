@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Full scan**
+
+All 18,251 entries across the 482 dictionary pages were checked against the scan twice. Nineteen readings remained uncertain at review.
+
 Charles Duke Yonge; Richard Bentley, 1855; original Google Books scans hosted by Internet Archive
 
 [Credits and terms](../../notices/yonge-english-latin-1855/NOTICE.txt) · [Upstream source](https://archive.org/details/younge-c.-a-phraseological-latin-english-dictionary-1855/YOUNGE%2C%20C.%20-%20A%20Phraseological%20English%20-%20Latin%20Dictionary%20%5B1855%5D) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/yonge-english-latin-1855.zip)

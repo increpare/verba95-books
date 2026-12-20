@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Full transcription**
+
+The dictionary articles come from the Unicode edition of the Perseus transcription. The reading text preserves the source wording without reproducing the original page layout.
+
 Perseus Digital Library and Lewis and Short source editors
 
 [Credits and terms](../../notices/perseus-lewis-short-tei/NOTICE.txt) · [Upstream source](https://github.com/PerseusDL/lexica/blob/master/CTS_XML_TEI/perseus/pdllex/lat/ls/lat.ls.perseus-eng2.xml) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/perseus-lewis-short-tei.zip)

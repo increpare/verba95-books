@@ -2,6 +2,10 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
+**Quality · Digital dataset**
+
+The LiLa index supplies 1,763 Latin–Greek borrowing records. The text retains its variants and uncertain origins.
+
 Greta Franzini, Federica Zampedri, and Marco Passarotti; contributors Francesco Mambrini and Giovanni Moretti; source index by G. A. Saalfeld (1874)
 
 [Credits and terms](../../notices/lila-igvll/NOTICE.txt) · [Upstream source](https://github.com/CIRCSE/index-graecorum-vocabulorum) · [Download ZIP with notices](https://github.com/increpare/verba95-books/releases/download/v1.0/lila-igvll.zip)
