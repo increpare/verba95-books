@@ -2,9 +2,11 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Partial**
+**Quantity** ≈0.15% · **Quality** Good
 
 This edition includes 44 entries from volume 2 checked against the scan. The rest of the volume is omitted.
+
+The estimate uses 44 published entries out of 28,455 in the automatically divided OCR text for this volume. Entry boundaries can differ between versions.
 
 Forcellini; project source-image transcription
 

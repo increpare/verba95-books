@@ -2,7 +2,7 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Full transcription**
+**Quantity** 100% · **Quality** Med
 
 The digital edition supplies all 1,895 articles. Page openings were matched across 418 pages and 50 pages were checked visually.
 

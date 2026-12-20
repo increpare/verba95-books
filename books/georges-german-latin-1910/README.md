@@ -2,7 +2,7 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Full transcription**
+**Quantity** 100% · **Quality** Med
 
 All 27,044 records in the supplied digital edition were used. Splitting combined headings produced 35,618 articles. Some abbreviated headings remain uncertain.
 

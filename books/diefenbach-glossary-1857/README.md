@@ -2,9 +2,11 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Partial**
+**Quantity** ≈0.2% · **Quality** Good
 
 This edition includes 91 complete entries checked against the printed pages of the main glossary. Other OCR text is omitted.
+
+The published entries contain 5,636 letters. The full dictionary text from optical character recognition (OCR) contains 2,792,423. This gives an approximate share by text length because a reliable total entry count is unavailable.
 
 Lorenz Diefenbach; OCR transcription and targeted corrections by Fyndling
 

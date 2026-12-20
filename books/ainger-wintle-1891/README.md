@@ -2,7 +2,7 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Full scan**
+**Quantity** 100% · **Quality** Good
 
 All 442 dictionary pages, including the proper names and geographical names, were checked against the scan twice. Some printed marks are obscured by ink.
 

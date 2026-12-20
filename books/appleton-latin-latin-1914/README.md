@@ -2,7 +2,7 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Full transcription**
+**Quantity** 100% · **Quality** Med
 
 All 2,626 vocabulary paragraphs from the two textbooks are represented. Combining identical readings gives 2,460 entries. The surrounding lessons are outside the scope of this index.
 

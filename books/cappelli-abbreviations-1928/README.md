@@ -2,9 +2,9 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Digital dataset**
+**Quantity** 100% · **Quality** Med
 
-The text covers all 14,329 rows in the Ad fontes dataset, including Latin and Italian abbreviations. The original glyph images are outside this text edition.
+The text covers all 14,329 rows in the Ad fontes dataset, including Latin and Italian abbreviations. The original glyph images are outside this text edition. The Ad fontes team reviewed the dataset. Verba95 checked selected readings.
 
 Adriano Cappelli; University of Zürich, Ad fontes crowdsourcing contributors and expert reviewers
 

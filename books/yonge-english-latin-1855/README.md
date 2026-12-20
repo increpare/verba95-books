@@ -2,7 +2,7 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Full scan**
+**Quantity** 100% · **Quality** Good
 
 All 18,251 entries across the 482 dictionary pages were checked against the scan twice. Nineteen readings remained uncertain at review.
 

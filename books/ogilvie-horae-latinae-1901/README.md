@@ -2,7 +2,7 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Full scan**
+**Quantity** 100% · **Quality** Good
 
 All 486 articles on the 325 dictionary pages were checked against the scan once. A second review remains outstanding.
 

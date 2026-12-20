@@ -2,9 +2,11 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Partial**
+**Quantity** ≈0.057% · **Quality** Good
 
 This edition includes 27 entries from volume 1 checked against the scan. The rest of the volume is omitted.
+
+The published entries contain 3,725 letters. The full dictionary text from optical character recognition (OCR) contains 6,485,120. This gives an approximate share by text length because a reliable total entry count is unavailable.
 
 Gesner; project source-image transcription
 

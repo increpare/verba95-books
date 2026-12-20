@@ -2,9 +2,11 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Partial**
+**Quantity** ≈0.35% · **Quality** Good
 
 This edition includes 105 entries checked against the scan. The larger working transcription has many uncertain readings and is excluded.
+
+The estimate uses 105 published entries out of 30,254 in the full working transcription. Entry boundaries can differ between versions.
 
 Quicherat; project source-image transcription
 

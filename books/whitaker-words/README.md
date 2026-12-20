@@ -2,7 +2,7 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Digital dataset**
+**Quantity** 100% · **Quality** Med
 
 These records contain Latin headwords, principal parts and English glosses from the electronic WORDS dictionary. The program and its inflection engine are separate.
 

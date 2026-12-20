@@ -2,7 +2,7 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Full scan**
+**Quantity** 100% · **Quality** Good
 
 All 2,541 numbered groups are included. AI readers compared all 579 dictionary pages with the scan. A human editor resolved 36 flagged readings. The review excluded the front matter and alphabetical index.
 

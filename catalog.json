@@ -12,7 +12,13 @@
     "quality": {
       "coverage": "Full transcription",
       "detail": "Includes proper names",
-      "note": "The Distributed Proofreaders transcription covers the dictionary and the proper-name supplement. The import was checked throughout for article boundaries and markup. Selected readings were compared with page images."
+      "note": "The Distributed Proofreaders transcription covers the dictionary and the proper-name supplement. The import was checked throughout for article boundaries and markup. Selected readings were compared with page images.",
+      "grade": "Med"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -28,7 +34,13 @@
     "quality": {
       "coverage": "Full transcription",
       "detail": "Includes proper names",
-      "note": "Both parts of the supplied transcription are included, with repeated headings preserved. Selected passages were checked against the scan. Corrections are ongoing."
+      "note": "Both parts of the supplied transcription are included, with repeated headings preserved. Selected passages were checked against the scan. Corrections are ongoing.",
+      "grade": "Med"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -44,7 +56,13 @@
     "quality": {
       "coverage": "Full scan",
       "detail": "442 pages, two passes",
-      "note": "All 442 dictionary pages, including the proper names and geographical names, were checked against the scan twice. Some printed marks are obscured by ink."
+      "note": "All 442 dictionary pages, including the proper names and geographical names, were checked against the scan twice. Some printed marks are obscured by ink.",
+      "grade": "Good"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -60,7 +78,13 @@
     "quality": {
       "coverage": "Full scan",
       "detail": "325 pages, one pass",
-      "note": "All 486 articles on the 325 dictionary pages were checked against the scan once. A second review remains outstanding."
+      "note": "All 486 articles on the 325 dictionary pages were checked against the scan once. A second review remains outstanding.",
+      "grade": "Good"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -76,7 +100,13 @@
     "quality": {
       "coverage": "Full transcription",
       "detail": "Includes appendix",
-      "note": "All 5,182 nonempty paragraphs in the Project Gutenberg book body were compared with the exported sections, including the appendix."
+      "note": "All 5,182 nonempty paragraphs in the Project Gutenberg book body were compared with the exported sections, including the appendix.",
+      "grade": "Good"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -92,7 +122,13 @@
     "quality": {
       "coverage": "Full transcription",
       "detail": "All handbook paragraphs",
-      "note": "The Project Gutenberg transcription covers all 1,968 handbook paragraphs. The structure was checked throughout and selected passages were compared with the source HTML."
+      "note": "The Project Gutenberg transcription covers all 1,968 handbook paragraphs. The structure was checked throughout and selected passages were compared with the source HTML.",
+      "grade": "Med"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -108,7 +144,13 @@
     "quality": {
       "coverage": "Full scan",
       "detail": "482 pages, two passes",
-      "note": "All 18,251 entries across the 482 dictionary pages were checked against the scan twice. Nineteen readings remained uncertain at review."
+      "note": "All 18,251 entries across the 482 dictionary pages were checked against the scan twice. Nineteen readings remained uncertain at review.",
+      "grade": "Good"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -124,7 +166,13 @@
     "quality": {
       "coverage": "Full transcription",
       "detail": "Selected page checks",
-      "note": "The digital edition supplies all 1,895 articles. Page openings were matched across 418 pages and 50 pages were checked visually."
+      "note": "The digital edition supplies all 1,895 articles. Page openings were matched across 418 pages and 50 pages were checked visually.",
+      "grade": "Med"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -140,7 +188,13 @@
     "quality": {
       "coverage": "Full transcription",
       "detail": "Selected column checks",
-      "note": "All 27,044 records in the supplied digital edition were used. Splitting combined headings produced 35,618 articles. Some abbreviated headings remain uncertain."
+      "note": "All 27,044 records in the supplied digital edition were used. Splitting combined headings produced 35,618 articles. Some abbreviated headings remain uncertain.",
+      "grade": "Med"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -156,7 +210,13 @@
     "quality": {
       "coverage": "Digital dataset",
       "detail": "All Ad fontes rows",
-      "note": "The text covers all 14,329 rows in the Ad fontes dataset, including Latin and Italian abbreviations. The original glyph images are outside this text edition."
+      "note": "The text covers all 14,329 rows in the Ad fontes dataset, including Latin and Italian abbreviations. The original glyph images are outside this text edition. The Ad fontes team reviewed the dataset. Verba95 checked selected readings.",
+      "grade": "Med"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -172,7 +232,13 @@
     "quality": {
       "coverage": "Digital dataset",
       "detail": "All LiLa records",
-      "note": "The LiLa index supplies 1,763 Latin–Greek borrowing records. The text retains its variants and uncertain origins."
+      "note": "The LiLa index supplies 1,763 Latin–Greek borrowing records. The text retains its variants and uncertain origins. The index was corrected by its editors and imported as structured records.",
+      "grade": "Med"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -188,7 +254,13 @@
     "quality": {
       "coverage": "Full transcription",
       "detail": "Vocabulary sections",
-      "note": "All 2,626 vocabulary paragraphs from the two textbooks are represented. Combining identical readings gives 2,460 entries. The surrounding lessons are outside the scope of this index."
+      "note": "All 2,626 vocabulary paragraphs from the two textbooks are represented. Combining identical readings gives 2,460 entries. The surrounding lessons are outside the scope of this index.",
+      "grade": "Med"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -202,9 +274,15 @@
     "path": "books/reyher-latin-german-1712/data",
     "contents": "books/reyher-latin-german-1712/README.md",
     "quality": {
-      "coverage": "Incomplete",
-      "detail": "Greek gaps",
-      "note": "All 66,429 supplied records are grouped under 56,406 headings. Many Greek passages are missing and some article boundaries are uncertain."
+      "coverage": "Full source records",
+      "detail": "Uncertain article boundaries and four incomplete Greek readings",
+      "note": "All 66,429 supplied records are represented under 56,406 headings. Most article boundaries remain unverified. Four Greek readings retain gaps marked ⟦…⟧ and ten are provisional. Check the original before quoting.",
+      "grade": "Low"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -219,8 +297,16 @@
     "contents": "books/diefenbach-glossary-1846/README.md",
     "quality": {
       "coverage": "Partial",
-      "detail": "A to Cicātrīx",
-      "note": "All 160 scan pages were reviewed, but this edition includes only 1,119 entries from A to Cicātrīx. The page review covered more text than the published entries."
+      "detail": "46,946 of 205,056 letters",
+      "note": "The 1,119 entries from A to Cicātrīx were checked individually against the scan. The page review covered all 160 pages, but only these entries appear in this edition.",
+      "grade": "Good"
+    },
+    "quantity": {
+      "percent": 23.0,
+      "estimated": true,
+      "basis": "letters",
+      "included": 46946,
+      "total": 205056
     }
   },
   {
@@ -235,8 +321,16 @@
     "contents": "books/diefenbach-glossary-1857/README.md",
     "quality": {
       "coverage": "Partial",
-      "detail": "Selected entries",
-      "note": "This edition includes 91 complete entries checked against the printed pages of the main glossary. Other OCR text is omitted."
+      "detail": "5,636 of 2,792,423 letters",
+      "note": "This edition includes 91 complete entries checked against the printed pages of the main glossary. Other OCR text is omitted.",
+      "grade": "Good"
+    },
+    "quantity": {
+      "percent": 0.2,
+      "estimated": true,
+      "basis": "letters",
+      "included": 5636,
+      "total": 2792423
     }
   },
   {
@@ -251,8 +345,16 @@
     "contents": "books/diefenbach-glossary-1867/README.md",
     "quality": {
       "coverage": "Partial",
-      "detail": "Selected entries",
-      "note": "This edition includes 47 complete entries checked against the printed pages of the supplement. Other OCR text is omitted."
+      "detail": "2,884 of 790,953 letters",
+      "note": "This edition includes 47 complete entries checked against the printed pages of the supplement. Other OCR text is omitted.",
+      "grade": "Good"
+    },
+    "quantity": {
+      "percent": 0.36,
+      "estimated": true,
+      "basis": "letters",
+      "included": 2884,
+      "total": 790953
     }
   },
   {
@@ -268,7 +370,13 @@
     "quality": {
       "coverage": "Full transcription",
       "detail": "Includes three indexes",
-      "note": "The Project Gutenberg transcription covers the main lexicon and all three indexes. The wording was compared with OCR from the scan."
+      "note": "The Project Gutenberg transcription covers the main lexicon and all three indexes. The wording was compared with OCR from the scan.",
+      "grade": "Med"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -284,7 +392,13 @@
     "quality": {
       "coverage": "Full scan",
       "detail": "579 pages, AI review",
-      "note": "All 2,541 numbered groups are included. AI readers compared all 579 dictionary pages with the scan. A human editor resolved 36 flagged readings. The review excluded the front matter and alphabetical index."
+      "note": "All 2,541 numbered groups are included. AI readers compared all 579 dictionary pages with the scan. A human editor resolved 36 flagged readings. The review excluded the front matter and alphabetical index.",
+      "grade": "Good"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -299,8 +413,16 @@
     "contents": "books/quicherat-thesaurus-1906/README.md",
     "quality": {
       "coverage": "Partial",
-      "detail": "Selected entries",
-      "note": "This edition includes 105 entries checked against the scan. The larger working transcription has many uncertain readings and is excluded."
+      "detail": "105 of 30,254 entries",
+      "note": "This edition includes 105 entries checked against the scan. The larger working transcription has many uncertain readings and is excluded.",
+      "grade": "Good"
+    },
+    "quantity": {
+      "percent": 0.35,
+      "estimated": true,
+      "basis": "entries",
+      "included": 105,
+      "total": 30254
     }
   },
   {
@@ -315,8 +437,16 @@
     "contents": "books/forcellini-1828-volume-1/README.md",
     "quality": {
       "coverage": "Partial",
-      "detail": "Selected entries",
-      "note": "This edition includes 22 entries from volume 1 checked against the scan. The rest of the volume is omitted."
+      "detail": "22 of 24,180 entries",
+      "note": "This edition includes 22 entries from volume 1 checked against the scan. The rest of the volume is omitted.",
+      "grade": "Good"
+    },
+    "quantity": {
+      "percent": 0.091,
+      "estimated": true,
+      "basis": "entries",
+      "included": 22,
+      "total": 24180
     }
   },
   {
@@ -331,8 +461,16 @@
     "contents": "books/forcellini-1828-volume-2/README.md",
     "quality": {
       "coverage": "Partial",
-      "detail": "Selected entries",
-      "note": "This edition includes 44 entries from volume 2 checked against the scan. The rest of the volume is omitted."
+      "detail": "44 of 28,455 entries",
+      "note": "This edition includes 44 entries from volume 2 checked against the scan. The rest of the volume is omitted.",
+      "grade": "Good"
+    },
+    "quantity": {
+      "percent": 0.15,
+      "estimated": true,
+      "basis": "entries",
+      "included": 44,
+      "total": 28455
     }
   },
   {
@@ -347,8 +485,16 @@
     "contents": "books/gesner-1749-volume-1/README.md",
     "quality": {
       "coverage": "Partial",
-      "detail": "Selected entries",
-      "note": "This edition includes 27 entries from volume 1 checked against the scan. The rest of the volume is omitted."
+      "detail": "3,725 of 6,485,120 letters",
+      "note": "This edition includes 27 entries from volume 1 checked against the scan. The rest of the volume is omitted.",
+      "grade": "Good"
+    },
+    "quantity": {
+      "percent": 0.057,
+      "estimated": true,
+      "basis": "letters",
+      "included": 3725,
+      "total": 6485120
     }
   },
   {
@@ -363,8 +509,16 @@
     "contents": "books/gesner-1749-volume-2/README.md",
     "quality": {
       "coverage": "Partial",
-      "detail": "Selected entries",
-      "note": "This edition includes 35 entries from volume 2 checked against the scan. The rest of the volume is omitted."
+      "detail": "9,363 of 5,972,995 letters",
+      "note": "This edition includes 35 entries from volume 2 checked against the scan. The rest of the volume is omitted.",
+      "grade": "Good"
+    },
+    "quantity": {
+      "percent": 0.16,
+      "estimated": true,
+      "basis": "letters",
+      "included": 9363,
+      "total": 5972995
     }
   },
   {
@@ -380,7 +534,13 @@
     "quality": {
       "coverage": "Full transcription",
       "detail": "Perseus edition",
-      "note": "The dictionary articles come from the Unicode edition of the Perseus transcription. The reading text preserves the source wording without reproducing the original page layout."
+      "note": "The dictionary articles come from the Unicode edition of the Perseus transcription. The reading text preserves the source wording without reproducing the original page layout. The text was checked against the digital edition. Printed pages were not systematically compared.",
+      "grade": "Med"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -396,7 +556,13 @@
     "quality": {
       "coverage": "Digital dataset",
       "detail": "WORDS lexicon",
-      "note": "These records contain Latin headwords, principal parts and English glosses from the electronic WORDS dictionary. The program and its inflection engine are separate."
+      "note": "These records contain Latin headwords, principal parts and English glosses from the electronic WORDS dictionary. The program and its inflection engine are separate.",
+      "grade": "Med"
+    },
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
     }
   },
   {
@@ -412,9 +578,15 @@
     "quality": {
       "coverage": "Digital snapshot",
       "detail": "Dump 2026-08-05",
-      "note": "The Latin records come from the English Wiktionary dump dated 2026-08-05. Wiktextract processed the dump on 2026-08-23. The linked Wiktionary pages may have changed since then."
+      "note": "The Latin records come from the English Wiktionary dump dated 2026-08-05. Wiktextract processed the dump on 2026-08-23. The linked Wiktionary pages may have changed since then. Coverage counts records marked as Latin in that snapshot. The reading pages show a selection of examples from the full JSON data.",
+      "grade": "Med"
     },
     "dumpDate": "2026-08-05",
-    "extractionDate": "2026-08-23"
+    "extractionDate": "2026-08-23",
+    "quantity": {
+      "percent": 100,
+      "estimated": false,
+      "basis": "source entries represented"
+    }
   }
 ]

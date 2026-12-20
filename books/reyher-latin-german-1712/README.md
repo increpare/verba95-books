@@ -2,9 +2,9 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Incomplete**
+**Quantity** 100% · **Quality** Low
 
-All 66,429 supplied records are grouped under 56,406 headings. Many Greek passages are missing and some article boundaries are uncertain.
+All 66,429 supplied records are represented under 56,406 headings. Most article boundaries remain unverified. Four Greek readings retain gaps marked ⟦…⟧ and ten are provisional. Check the original before quoting.
 
 Andreas Reyher; Herzog August Bibliothek Wolfenbüttel, digital transcription; Nikita Murzintcev, digital dictionary and corrections
 

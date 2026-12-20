@@ -2,7 +2,7 @@
 
 [Browse by headword](contents.md) · [Start reading](read/0001.md) · [Library](../README.md)
 
-**Quality · Full transcription**
+**Quantity** 100% · **Quality** Med
 
 The Distributed Proofreaders transcription covers the dictionary and the proper-name supplement. The import was checked throughout for article boundaries and markup. Selected readings were compared with page images.
 

@@ -2,7 +2,7 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Full transcription**
+**Quantity** 100% · **Quality** Med
 
 The Project Gutenberg transcription covers the main lexicon and all three indexes. The wording was compared with OCR from the scan.
 

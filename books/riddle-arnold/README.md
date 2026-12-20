@@ -2,7 +2,7 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Full transcription**
+**Quantity** 100% · **Quality** Med
 
 Both parts of the supplied transcription are included, with repeated headings preserved. Selected passages were checked against the scan. Corrections are ongoing.
 

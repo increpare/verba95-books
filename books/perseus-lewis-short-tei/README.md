@@ -2,9 +2,9 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Full transcription**
+**Quantity** 100% · **Quality** Med
 
-The dictionary articles come from the Unicode edition of the Perseus transcription. The reading text preserves the source wording without reproducing the original page layout.
+The dictionary articles come from the Unicode edition of the Perseus transcription. The reading text preserves the source wording without reproducing the original page layout. The text was checked against the digital edition. Printed pages were not systematically compared.
 
 Perseus Digital Library and Lewis and Short source editors
 

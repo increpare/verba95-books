@@ -2,9 +2,11 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Partial**
+**Quantity** ≈23% · **Quality** Good
 
-All 160 scan pages were reviewed, but this edition includes only 1,119 entries from A to Cicātrīx. The page review covered more text than the published entries.
+The 1,119 entries from A to Cicātrīx were checked individually against the scan. The page review covered all 160 pages, but only these entries appear in this edition.
+
+The published entries contain 46,946 letters. The full dictionary text from optical character recognition (OCR) contains 205,056. This gives an approximate share by text length because a reliable total entry count is unavailable.
 
 Lorenz Diefenbach; OCR transcription and targeted corrections by Fyndling
 

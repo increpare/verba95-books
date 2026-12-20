@@ -2,7 +2,7 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Full transcription**
+**Quantity** 100% · **Quality** Good
 
 All 5,182 nonempty paragraphs in the Project Gutenberg book body were compared with the exported sections, including the appendix.
 

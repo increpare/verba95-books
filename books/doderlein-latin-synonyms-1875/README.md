@@ -2,7 +2,7 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Full transcription**
+**Quantity** 100% · **Quality** Med
 
 The Project Gutenberg transcription covers all 1,968 handbook paragraphs. The structure was checked throughout and selected passages were compared with the source HTML.
 

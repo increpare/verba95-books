@@ -2,9 +2,9 @@
 
 [Library](../../README.md) · [Start reading](read/0001.md) · [First data file](data/0001.jsonl)
 
-**Quality · Digital dataset**
+**Quantity** 100% · **Quality** Med
 
-The LiLa index supplies 1,763 Latin–Greek borrowing records. The text retains its variants and uncertain origins.
+The LiLa index supplies 1,763 Latin–Greek borrowing records. The text retains its variants and uncertain origins. The index was corrected by its editors and imported as structured records.
 
 Greta Franzini, Federica Zampedri, and Marco Passarotti; contributors Francesco Mambrini and Giovanni Moretti; source index by G. A. Saalfeld (1874)
 
