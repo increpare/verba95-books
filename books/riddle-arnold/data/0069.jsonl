@@ -1,450 +1,174 @@
-{"id":"proper-names:6497","headword":"Sabrina","text":"Sabrīna, -ae (m.)"}
-{"id":"proper-names:6498","headword":"Sabus","text":"Sabus, -i (m.)"}
-{"id":"proper-names:6499","headword":"Sacae","text":"Sacae, -arum (m.); in sing., Saces, -ae (m.)"}
-{"id":"proper-names:6500","headword":"Sacer","text":"Sacer, -cri (m.)"}
-{"id":"proper-names:6501","headword":"Sacerdos","text":"Sacerdos, -otis (m.)"}
-{"id":"proper-names:6502","headword":"Sacrani","text":"Sacrānī, -orum (m.); of or relating to the Sacrani, Sacranus, -a, -um"}
-{"id":"proper-names:6503","headword":"Sacrata","text":"Sacrāta, -ae (f.)"}
-{"id":"proper-names:6504","headword":"Sacrovir","text":"Sacrovir, -iri (m.); of or relating to Sacrovir, Sacroviriānus, -a, -um"}
-{"id":"proper-names:6505","headword":"Sacred","text":"(applied to places) Sacer, Sacra, Sacrum; as, Sacred Mount, Sacer Mons (m.); Sacred Way, Sacra Via (f.); Sacred Promontory, Sacrum Prōmontorium (n.). etc"}
-{"id":"proper-names:6506","headword":"Sadales","text":"Sadalēs or Sadala, -ae (m.)"}
-{"id":"proper-names:6507","headword":"Sadducees","text":"Saddūcaeī, -orum (m.); of or relating to the Sadducees, Saddūcaeus, -a, -um"}
-{"id":"proper-names:6508","headword":"Saepinum","text":",Saepīnum, -i (n.); the inhabitants of Sarpinum, Saepinates, -ium (m.)"}
-{"id":"proper-names:6509","headword":"Saetabis","text":"Saetabis, -is (f.); of or relating to Saetabis, Saetabus, -a, -um; the inhabitants of Saetabis, Saetabitānī, -orum (m.)"}
-{"id":"proper-names:6510","headword":"Safinius","text":"Safinius, -ii (m.)"}
-{"id":"proper-names:6511","headword":"Sagana","text":"Sagana, -ae (f.)"}
-{"id":"proper-names:6512","headword":"Saganis","text":"Saganīs, -is, and Saganus, -i (m.)"}
-{"id":"proper-names:6513","headword":"Sagaris","text":"Sagaris, -is (m.); of or relating to the Sagaris, Sagarītis, -idis (feminine, adj.)"}
-{"id":"proper-names:6514","headword":"Sages","text":"Sages, -ae or -is (m.)"}
-{"id":"proper-names:6515","headword":"Sagis","text":"Sagis, -is (m.)"}
-{"id":"proper-names:6516","headword":"Sagitta","text":"Sagitta, -ae (m.)"}
-{"id":"proper-names:6517","headword":"Sagra","text":"Sagrās, -ae (m.)"}
-{"id":"proper-names:6518","headword":"Saguntum","text":"Saguntum, -i (n.); Saguntus or -tos, -i (f.); of or belonging to Saguntum, Saguntine, Saguntinus, -a, -um"}
-{"id":"proper-names:6519","headword":"Sahara (Desert of)","text":"Libyae Dēserta, -orum (n.)"}
-{"id":"proper-names:6520","headword":"Saint","text":"v. St., in alphabetical order"}
-{"id":"proper-names:6521","headword":"Saintes","text":"Mediolānum, -i (n.). Santonom; Santones, -um (m.)"}
-{"id":"proper-names:6522","headword":"Sais","text":"Sais, -is (f.); of or belonging to Sais, Saiticus, -a, -um; pecul. masculine, Saītes, -ae; the inhabitants of Sais, Saītae, -arum (m.)"}
-{"id":"proper-names:6523","headword":"Salacia","text":"Salācia, -ae (f.), a goddess, — 2. a city; of or belonging to Salacia, Salaciensis, -e"}
-{"id":"proper-names:6524","headword":"Salaco","text":"Salacō, -onis (m.)"}
-{"id":"proper-names:6525","headword":"Salamanca","text":",Salmantica, -ae (f.), q. v"}
-{"id":"proper-names:6526","headword":"Salamis","text":"Salamīs, -inis (f.); of or belonging to Salamis, Salaminian, Salamīnius, -a, -um, and Salamīniacus, -a, -um"}
-{"id":"proper-names:6527","headword":"Salanus","text":"Salanus, -i (m.)"}
-{"id":"proper-names:6528","headword":"Salapia","text":"Salapia, -ae (f.); of or belonging to Salapia, Salapīnus, -a, -um, and Salapitanus, -a, -um"}
-{"id":"proper-names:6529","headword":"Solaria","text":"Salāria, -ae (f.). a city; of or belonging to Solaria, Salariensis, -e. — 2. (adj,) Salāria Via, the Salarian Way; of or relating to the Salarian Way, Salāriānus, -a, -um"}
-{"id":"proper-names:6530","headword":"Salassi","text":"Salassī, -orum (m.)"}
-{"id":"proper-names:6531","headword":"Salassus","text":"Salassus, -i (m.)"}
-{"id":"proper-names:6532","headword":"Salathiel","text":"Salathiel, -elis (m.)"}
-{"id":"proper-names:6533","headword":"Salduba","text":"Salduba, -ae (f.)"}
-{"id":"proper-names:6534","headword":"Salee","text":"Sala, -ae (f.)"}
-{"id":"proper-names:6535","headword":"Saleius","text":"Saleius, -ii (m.)"}
-{"id":"proper-names:6536","headword":"Salentum","text":"Salentum, -i (n.); of or belonging to Salentum, Salentine, Sālentīnus, -a, -um; the inhabitants of Salentum, Sālentīnī (or Sallent), -orum (m.)"}
-{"id":"proper-names:6537","headword":"Solera","text":"Salera, -ae (f.)"}
-{"id":"proper-names:6538","headword":"Salerno","text":"Salernum, Salernum, -i (n.); of or belonging to Salernum, Salernitānus, -a, -um; Gulf of Salerno, Paestānus Sinus"}
-{"id":"proper-names:6539","headword":"Salienus","text":"Saliēnus, -i (m.)"}
-{"id":"proper-names:6540","headword":"Salii","text":"Saliī, -orum (m.); of or relating to the Salii, Saliāris, -e, and Salius, -a, -um"}
-{"id":"proper-names:6541","headword":"Salina","text":"Salīnae, -arum (f)"}
-{"id":"proper-names:6542","headword":"Salinator","text":"Salīnātor, -oris (m.)"}
-{"id":"proper-names:6543","headword":"Salins","text":"Salīnae, -arum (f.)"}
-{"id":"proper-names:6544","headword":"Salisbury","text":"Sarisburia, -ae (f.); of or belonging to Salisbury, Sarisburiensis, -e"}
-{"id":"proper-names:6545","headword":"Salius","text":"Salius, -ii (m.)"}
-{"id":"proper-names:6546","headword":"Sallust","text":"Sallustius, -ii (m.); of or relating to Sallust, Sallustian, Sallustiānus, -a, -um"}
-{"id":"proper-names:6547","headword":"Salyes","text":"Salyes, -um, and Salyri, -orum (m.)"}
-{"id":"proper-names:6548","headword":"Salmacis","text":"Salmacis, -idis (f.)"}
-{"id":"proper-names:6549","headword":"Salmani","text":"Salmānī, -orum (m.)"}
-{"id":"proper-names:6550","headword":"Salmantica","text":"Salmantica, -ae (f.); of or belonging to Salmantica, Salmanticensis, -e"}
-{"id":"proper-names:6551","headword":"Salmon","text":"Salmon, -onis (f.). a city. — 2. (m.) a man’s name"}
-{"id":"proper-names:6552","headword":"Salmone","text":"Salmōne, -es (f.)"}
-{"id":"proper-names:6553","headword":"Salmoneus","text":"Salmōneus, -eos or -ei (m.); daughter of Salmoneus, Salmōnis, -idis (f.)"}
-{"id":"proper-names:6554","headword":"Salo","text":"Salō, -onis (m.)"}
-{"id":"proper-names:6555","headword":"Salome","text":"Salome, -es (f.)"}
-{"id":"proper-names:6556","headword":"Salomon","text":"Salomon, -onis (m.); of or relating to Salomon or Solomon, Salomōniacus, -a, -um, and Salomōnius, -a, -um"}
-{"id":"proper-names:6557","headword":"Salona","text":"Salōna, -ae, and Salōnae, -arum (f.); of or belonging to Salona, Salonensis, -e, and Salōnīnus, -a, -um. — 2. (in Livadia), Amphissa, -ae (f.). q. v.; Gulf of Salona, Crissaeus Sinus"}
-{"id":"proper-names:6558","headword":"Salonichi","text":"Thessalonīca, -ae (f.). q. v.; Gulf of Salonichi, Thermaeus Sinus"}
-{"id":"proper-names:6559","headword":"Salonina","text":"Salonina, -ae (f.)"}
-{"id":"proper-names:6560","headword":"Saloninus","text":"Salōnīnus, -i (m.)"}
-{"id":"proper-names:6561","headword":"Salonius","text":"Salōnius, -ii (m.); of or relating to Salonius, Salonianus, -a, -um"}
-{"id":"proper-names:6562","headword":"Salpe","text":"Salpe, -es (f.)"}
-{"id":"proper-names:6563","headword":"Salpesa","text":"Salpesa, -ae (f.); of or belonging to Salpesa, Salpesanus, -a, -um"}
-{"id":"proper-names:6564","headword":"Salpis","text":"Salpīs, -is (f.); of or belonging to Salpis, Salpinus, -a, -um, and Salpinas, -atis (adj.)"}
-{"id":"proper-names:6565","headword":"Salus","text":"salūs, -utis (f.)"}
-{"id":"proper-names:6566","headword":"Salutio","text":"Salūtio, -onis (m.)"}
-{"id":"proper-names:6567","headword":"Salvia","text":"Salvia, -ae (f.)"}
-{"id":"proper-names:6568","headword":"Salvianus","text":"Salviānus -i (m.)"}
-{"id":"proper-names:6569","headword":"Salvidienus","text":"Salvidiēnus, -i (m.)"}
-{"id":"proper-names:6570","headword":"Salvius","text":"Salvius, -ii (m.); of or relating to Salvius, Salviānus, -a, -um"}
-{"id":"proper-names:6571","headword":"Salzburg","text":"Salisburgum, -i (n.); of or belonging to Salzburg, Saltsburgensis, -e"}
-{"id":"proper-names:6572","headword":"Samarcand","text":"Maracanda, -orum (n.)"}
-{"id":"proper-names:6573","headword":"Samaria","text":"Samaria, -ae (f.); the inhabitants of Samaria, the Samaritans, Samarītae, -arum, and Samarītānī, -orum (m.); of or belonging to Samaria, Samaritan, Samarēus, -a, -um; Samarītānus, -a, -um; and Samarīticus, -a, -um; pecul., feminine, Samarītis, -idis"}
-{"id":"proper-names:6574","headword":"Samarobriva","text":"Samarobrīva, -ae (f.)"}
-{"id":"proper-names:6575","headword":"Sombre","text":"Sabis, -is (m.); of or relating to the Sombre, Sambricus, -a, -um (late)"}
-{"id":"proper-names:6576","headword":"Same","text":"Same, -es (f.); the inhabitants of Same, Samaei, -orum (m.)"}
-{"id":"proper-names:6577","headword":"Samiarius","text":"Samiarius, -ii (m.)"}
-{"id":"proper-names:6578","headword":"Sammonicus","text":"Sammonicus, -i (m.)"}
-{"id":"proper-names:6579","headword":"Sammonium","text":"Sammonium, -ii (n.)"}
-{"id":"proper-names:6580","headword":"Samnites","text":"Samnītēs, -um and -ium (m.). in sing., Samnīs, -itis; of or belonging to the Samnites, Samnite, Samnīticus, -a, -um"}
-{"id":"proper-names:6581","headword":"Samnium","text":"Samnium, -ii (n.); the Samnites, v. foregoing"}
-{"id":"proper-names:6582","headword":"Samos","text":"Samos or Samos, -i (f.); of or belonging to Samos, Samian, Samius, -a, -um"}
-{"id":"proper-names:6583","headword":"Samosata","text":"Samosata, -orum (n.), and Samosata, -ae (f.); of or belonging to Samosata, Samosatensis, -e"}
-{"id":"proper-names:6584","headword":"Samothrace","text":"Samothraki, Samothrāca, -ae, Samothrācia, -ae, and Samothrāce, -es (f.); of or belonging to Samothrace, Samothrācēnus, -a, -um; Samothrācicus, -a, -um; and Samothrācius, -a, -um"}
-{"id":"proper-names:6585","headword":"Sampso","text":"Sampso, -us or -onis (f.)"}
-{"id":"proper-names:6586","headword":"Samson","text":"Samsōn, indeclinable, and Samsōn, -onis (m.)"}
-{"id":"proper-names:6587","headword":"Samsoun","text":"Amīsus, -i (f.). q. v"}
-{"id":"proper-names:6588","headword":"Samuel","text":"Samūēl, -elis (m.)"}
-{"id":"proper-names:6589","headword":"Sancia","text":"Sancia, -ae (f.)"}
-{"id":"proper-names:6590","headword":"Sanctio","text":"Sānctiō, -onis (f.)"}
-{"id":"proper-names:6591","headword":"Sanctus","text":"Sanctus, -i (m.)"}
-{"id":"proper-names:6592","headword":"Sancus","text":"Sancus, -i (m.)"}
-{"id":"proper-names:6593","headword":"Sanda","text":"Sanda, -ae (m.)"}
-{"id":"proper-names:6594","headword":"Sandarion","text":"Sandarion, -onis (m.)"}
-{"id":"proper-names:6595","headword":"Sandwich","text":"Sabulovicum, -i (n.)"}
-{"id":"proper-names:6596","headword":"Sanga","text":"Sanga, -ae (m.)"}
-{"id":"proper-names:6597","headword":"Sangarius","text":"Sangarius, -ii (m.); of or belonging to the Sangarius, Sangarius, -a, -um"}
-{"id":"proper-names:6598","headword":"Sanni","text":"Sannī, -orum (m.)"}
-{"id":"proper-names:6599","headword":"Sannio","text":"Sanniō, -onis (m.)"}
-{"id":"proper-names:6600","headword":"Sanquinius","text":"Sanquīnius, -ii (m.)"}
-{"id":"proper-names:6601","headword":"Santones","text":"Santones, -um, and Santonī, -orum (m.); of or relating to the Santones, Santonicus, -a, -um"}
-{"id":"proper-names:6602","headword":"Saone","text":"the Arar, -aris (m.)"}
-{"id":"proper-names:6603","headword":"Sapaei","text":"Sapaeī, -orum (m.)"}
-{"id":"proper-names:6604","headword":"Sapandus","text":"Sapandus, -i (m.)"}
-{"id":"proper-names:6605","headword":"Sapharus","text":"Sapharus, -i (m.)"}
-{"id":"proper-names:6606","headword":"Saphon","text":"Saphōn, -onis (f.)"}
-{"id":"proper-names:6607","headword":"Sapis","text":"Sapis, -is (m.)"}
-{"id":"proper-names:6608","headword":"Sapor","text":"Sapor, -oris (m.)"}
-{"id":"proper-names:6609","headword":"Sapphira","text":"Sapphira, -ae (f.)"}
-{"id":"proper-names:6610","headword":"Sappho","text":"Sapphō, -us (f.); of or relating to Sappho, Sapphic, Sapphicus, -a, -um"}
-{"id":"proper-names:6611","headword":"Sarabat","text":"Hermus, -i (m.)"}
-{"id":"proper-names:6612","headword":"Saracens","text":"Sarracēnī, -orum (m.)"}
-{"id":"proper-names:6613","headword":"Saragossa","text":"Caesaraugusta, -ae (f.)"}
-{"id":"proper-names:6614","headword":"Sarah","text":"Sara, -ae (f.)"}
-{"id":"proper-names:6615","headword":"Sarangae","text":"Sarangae, -arum (m.)"}
-{"id":"proper-names:6616","headword":"Sardanapalus","text":"Sardanapalus, -i (m.); of or belonging to Sardanapalus, Sardanapālicus, -a, -um"}
-{"id":"proper-names:6617","headword":"Sardes","text":"v. Sardis"}
-{"id":"proper-names:6618","headword":"Sardinia","text":"Sardinia, -ae (f.); of or belonging to Sardinia, Sardinian, Sardōus, -a, -um; Sardus, -a, -um; and Sardiniānus, -a, -um; Sardiniensis, -e, and Sardonius, -a, -um"}
-{"id":"proper-names:6619","headword":"Sardis","text":"Sardes or Sardīs, -ium (f.); of or belonging to Sardis, Sardius, -a, -um, and Sardiānus, -a, um; the inhabitants of Sardis, Sardiāni, -orum (m.)"}
-{"id":"proper-names:6620","headword":"Sardones","text":"Sardones, -um (m.)"}
-{"id":"proper-names:6621","headword":"Sare","text":"Sare, -es (f.)"}
-{"id":"proper-names:6622","headword":"Sarepta","text":"Sarepta and Sarephta, -ae (f.); of or belonging to Sarepta, Sareptenus, -a, -um"}
-{"id":"proper-names:6623","headword":"Sariolenus","text":"Sariolēnus, -i (m.)"}
-{"id":"proper-names:6624","headword":"Sarmatia","text":"Sarmatia, -ae (f.); the Sarmatians, Sarmatae, -arum (m.); of or belonging to Sarmatia, Sarmaticus, -a, -um; pecul. feminine, Sarmatis, -idis"}
-{"id":"proper-names:6625","headword":"Sarmentus","text":"Sarmentus, -i (m.)"}
-{"id":"proper-names:6626","headword":"Sarnus","text":"Sarno, the, Sarnus, -i (m.)"}
-{"id":"proper-names:6627","headword":"Saronic (Gulf)","text":"Saronicus Sinus (m.); Saronic, Saronicus, -a, -um; pecul. feminine, Saronis, -idis"}
-{"id":"proper-names:6628","headword":"Sarpedon","text":"Sarpēdōn, -onis (m.)"}
-{"id":"proper-names:6629","headword":"Sarrastes","text":"Sarrastēs, -um (m.)"}
-{"id":"proper-names:6630","headword":"Sarsina","text":"Sarsina, -ae (f.); of or belonging to Sarsina, Sarsinās, -atis (adj.)"}
-{"id":"proper-names:6631","headword":"Sart","text":"v. Sardis"}
-{"id":"proper-names:6632","headword":"Sarus","text":"Sarus, -i (m.). — 2. (m.) a man’s name"}
-{"id":"proper-names:6633","headword":"Saseno","text":"Sason, -onis (f.)"}
-{"id":"proper-names:6634","headword":"Sassaei","text":"Sasssaei, -orum (m.)"}
-{"id":"proper-names:6635","headword":"Sassia","text":"Sassia, -ae (f.)"}
-{"id":"proper-names:6636","headword":"Sissula","text":"Sassula, -ae (f.)"}
-{"id":"proper-names:6637","headword":"Satellius","text":"Satellius, -ii (m.)"}
-{"id":"proper-names:6638","headword":"Saticula","text":"Satīcula, -ae (f.); of or belonging to Saticula, Saticalanus, -a, -um"}
-{"id":"proper-names:6639","headword":"Satrapene","text":"Satrapene, -es, (f.)"}
-{"id":"proper-names:6640","headword":"Satriano","text":"Satrianum, -i (m.)"}
-{"id":"proper-names:6641","headword":"Stricum","text":"Stricum, -i (n.); of or belonging to Satricum, Satricanus, -a, -um"}
-{"id":"proper-names:6642","headword":"Satricus","text":"Satricus, -i (m.)"}
-{"id":"proper-names:6643","headword":"Satrius","text":"Satrius, -ii (m.)"}
-{"id":"proper-names:6644","headword":"Satureium","text":"Saturēium, -ii (n.); of or belonging to Satureium, Saturēiānus, -a, -um"}
-{"id":"proper-names:6645","headword":"Saturius","text":"Saturius, -ii (m.)"}
-{"id":"proper-names:6646","headword":"Saturn","text":"Sāturnus, -i (m.); of or relating to Saturn, Sāturnius, -a, -um"}
-{"id":"proper-names:6647","headword":"Saturnia","text":"Sāturnia, -ae (f.). of or belonging to Saturnia, Sāturnīnus, -a -um"}
-{"id":"proper-names:6648","headword":"Saturninus","text":"Sāturnīnus, -i (m.)"}
-{"id":"proper-names:6649","headword":"Saturnus","text":"v. Saturn"}
-{"id":"proper-names:6650","headword":"Satyrus","text":"Satyrus, -i (m.)"}
-{"id":"proper-names:6651","headword":"Saufeia","text":"Saufeia, -ae (f.)"}
-{"id":"proper-names:6652","headword":"Saufeius","text":"Saufeius, -ii (m.)"}
-{"id":"proper-names:6653","headword":"Saufellus","text":"Saufellus, -i (m.)"}
-{"id":"proper-names:6654","headword":"Saul","text":"Saūl, indeclinable, and Saūl, -ulis (m.)"}
-{"id":"proper-names:6655","headword":"Sauromatae","text":"Sauromatae, -arum (m.); qf the Sauromatae, Sauromatian, Sauromates, -ae (m.), Sauromatis, -idis (f.)"}
-{"id":"proper-names:6656","headword":"Save","text":"Save, -es (f.). — 2 the Save, v. Savus"}
-{"id":"proper-names:6657","headword":"Saverrio","text":"Saverriō, -onis (f.)"}
-{"id":"proper-names:6658","headword":"Savo","text":"Savō, -onis (m.)"}
-{"id":"proper-names:6659","headword":"Savone","text":"Savō, -onis (f.)"}
-{"id":"proper-names:6660","headword":"Savoy","text":"Sabaudia, -ae (f.)"}
-{"id":"proper-names:6661","headword":"Savus","text":"Savus, -i (m.); of or relating to the Savus, Savensis, -e"}
-{"id":"proper-names:6662","headword":"Saxa","text":"Saxa, -ae (m.)"}
-{"id":"proper-names:6663","headword":"Saxons","text":"Saxonēs, -um (m.); in sing., Saxō, -onis; the country of the Saxon, Saxonicus, -a, -um"}
-{"id":"proper-names:6664","headword":"Scaean","text":"(Gate), the, Scaea Porta, and Scaeae Portae"}
-{"id":"proper-names:6665","headword":"Scaeva","text":"Scaeva, -ae (m.)"}
-{"id":"proper-names:6666","headword":"Scaevinus","text":"Scaevinus, -i (m.)"}
-{"id":"proper-names:6667","headword":"Scaevola","text":"Scaevola, -ae (m.)"}
-{"id":"proper-names:6668","headword":"Scala","text":"Scālae, -arum (f.)"}
-{"id":"proper-names:6669","headword":"Scalabis","text":"Scalabis, -is (f.); of or belonging to Scalabis, Scalabitanus, -a, -um"}
-{"id":"proper-names:6670","headword":"Scaldis","text":"Scaldis, -is (m.)"}
-{"id":"proper-names:6671","headword":"Scamander","text":"Scamander, -dri (m.); of or belonging to the Scamander, Scamandrius, -a, -um"}
-{"id":"proper-names:6672","headword":"Scammos","text":"Scammos -i (f.)"}
-{"id":"proper-names:6673","headword":"Scandilius","text":"Scandilius, -ii (m.)"}
-{"id":"proper-names:6674","headword":"Scandinavia","text":"Scandia, -ae, and Scandināvia, -ae (f.)"}
-{"id":"proper-names:6675","headword":"Scantinius","text":"Scantīnius, -ii (m.); of or relating to Scantinius, Scantīnius, -a, -um"}
-{"id":"proper-names:6676","headword":"Scantius","text":"Scantius, -ii (m.); of or relating to Scantius, Scantiānus, -a„ -um"}
-{"id":"proper-names:6677","headword":"Scaptia","text":"Scaptia, -ae (f.); of or belonging to Scaptia, Scaptian, Scaptius, -a, -um; of or belonging to the Scaptian tribe, Scaptiensis"}
-{"id":"proper-names:6678","headword":"Scaptius","text":"Scaptius, -ii (m.)"}
-{"id":"proper-names:6679","headword":"Scapula","text":"Scapula, -ae (m.); of or belonging to Scapula, Scapulānus, -a, -um"}
-{"id":"proper-names:6680","headword":"Scarpanto","text":"Carpathus, -i (f.). q. v"}
-{"id":"proper-names:6681","headword":"Scarphea","text":"Scarphēa, -ae (f.)"}
-{"id":"proper-names:6682","headword":"Scarpona","text":"Scarpona, -ae (f.)"}
-{"id":"proper-names:6683","headword":"Scaurinus","text":"Scaurinus, -i (m.)"}
-{"id":"proper-names:6684","headword":"Scaurus","text":"Scaurus, -i (m.); of or relating to Scaurus, Scaurian, Scauriānus, -a, -um"}
-{"id":"proper-names:6685","headword":"Scenitae","text":"Scēnītae, -arum (m.)"}
-{"id":"proper-names:6686","headword":"Scepsis","text":"Scēpsis, -is (f.); of or belonging to Scepsis, Scepsian, Scēpsius -a, -um"}
-{"id":"proper-names:6687","headword":"Scepsius","text":"Scēpsius, -ii (m.); of or relating to Scepsius, Scepsianus, -a -um"}
-{"id":"proper-names:6688","headword":"Scerdilaedus","text":"Scerdilaedus, -i (m.)"}
-{"id":"proper-names:6689","headword":"Schaffhausen","text":"Scaphusia, -ae (f.)"}
-{"id":"proper-names:6690","headword":"Schera","text":"Schēra, -ae (f.); of or belonging to Schera, Scherinus, -a, -um"}
-{"id":"proper-names:6691","headword":"Schinussa","text":"Schinussa, -ae (f.)"}
-{"id":"proper-names:6692","headword":"Schleswig","text":"Heideba, -ae (f.)"}
-{"id":"proper-names:6693","headword":"Schönbrunn","text":"Fōns Bellus (m.)"}
-{"id":"proper-names:6694","headword":"Schoenos","text":"Schoenos, -i (f.)"}
-{"id":"proper-names:6695","headword":"Schoenus","text":"Schoenus, -i, (m.); of or relating to Schoenus, Schoenēius, -a, -um; daughter of Schoenus, Schoenēis and Schoenis, -idis (f.)"}
-{"id":"proper-names:6696","headword":"Sciathus","text":"Sciathus of Sciathos, -i (f.)"}
-{"id":"proper-names:6697","headword":"Scilla","text":"Scillaeum, -i (n.)"}
-{"id":"proper-names:6698","headword":"Scilly Islands","text":"Cassiteridēs, -um (f.), Īnsula"}
-{"id":"proper-names:6699","headword":"Scio","text":"Chios, -ii (f.). q. v"}
-{"id":"proper-names:6700","headword":"Scione","text":"Sciōnē, -es (f.)"}
-{"id":"proper-names:6701","headword":"Scipio","text":"Scīpio, -onis (m.); -poet. (in form patr.) Scīpiades, -ae (m.); of or belonging to Scipio, Scipionius, -a, -um"}
-{"id":"proper-names:6702","headword":"Sciron","text":"Scīron, -onis (m.); of or belonging to Sciron, Scironian, Scīrōnius, -a, -um; pecul. feminine, Scīrōnis, -idis"}
-{"id":"proper-names:6703","headword":"Scissis","text":"Scissis, -is (f.)"}
-{"id":"proper-names:6704","headword":"Scavini","text":"v. Slavonia"}
-{"id":"proper-names:6705","headword":"Sclavini","text":"v. Slavonia"}
-{"id":"proper-names:6706","headword":"Sclavonia","text":"v. Slavonia"}
-{"id":"proper-names:6707","headword":"Scodra","text":"Scodra, -ae (f.); of or belonging to Scodra, Scodrensia, -e"}
-{"id":"proper-names:6708","headword":"Scopas","text":"Scope, -ae (m.)"}
-{"id":"proper-names:6709","headword":"Scope","text":"Scope, -es (f.)"}
-{"id":"proper-names:6710","headword":"Scopinas","text":"Scopinas, -ae (m.)"}
-{"id":"proper-names:6711","headword":"Scopius","text":"Scopius, -ii (m.)"}
-{"id":"proper-names:6712","headword":"Scoardisci","text":"Scordiscī, -orum (m.)"}
-{"id":"proper-names:6713","headword":"Scordus, Mount Scordus","text":"Scordus, -i (m.)"}
-{"id":"proper-names:6714","headword":"Scotland","text":"Scotia, -ae (f.); of or relating to Scotland, Scottish, Scōticus, -a, -um; the Scots of Scotch, Scotī, -orum (m.)"}
-{"id":"proper-names:6715","headword":"Scotussa","text":"Scotussa, -ae (f.); of or belonging to Scotussa, Scotussaeus, -a, -um"}
-{"id":"proper-names:6716","headword":"Scribonia","text":"Scribonia, -ae (f.)"}
-{"id":"proper-names:6717","headword":"Scribonian","text":"Scribonianus, -i (m.)"}
-{"id":"proper-names:6718","headword":"Scribonius","text":"Scrībōnius, -ii (m.); of or relating to Scribonius, Scribonianus, -a, -um"}
-{"id":"proper-names:6719","headword":"Scrofa","text":"Scrōfa, -ae (m.)"}
-{"id":"proper-names:6720","headword":"Scultenna","text":"Scultenna, -ae (m.)"}
-{"id":"proper-names:6721","headword":"Sctari","text":"Chrȳsopolis, -is (f.)"}
-{"id":"proper-names:6722","headword":"Scydrothemis","text":"Scydrothemis, -is (m.)"}
-{"id":"proper-names:6723","headword":"Scylace","text":"Scylace, -es (f.)"}
-{"id":"proper-names:6724","headword":"Scylaceum","text":"Scylaceum, -i (n.); of or belonging to Scylaceum, Scylaceius, -a, -um; Scylaceus, -a, -um; and Scylacinus, -a, -um"}
-{"id":"proper-names:6725","headword":"Scylax","text":"Scylax, -acis (m.)"}
-{"id":"proper-names:6726","headword":"Scylla","text":"Scylla, -ae (f.); of or relating to Scylla, Scyllaeus, -a, -um"}
-{"id":"proper-names:6727","headword":"Scyllaeum","text":"Scyllaeum, -i (n.)"}
-{"id":"proper-names:6728","headword":"Scyllis","text":"Scyllīs, -is (m.)"}
-{"id":"proper-names:6729","headword":"Scymnus","text":"Scymnus, -i (m.)"}
-{"id":"proper-names:6730","headword":"Scyron","text":"Scȳron, -onis (m.)"}
-{"id":"proper-names:6731","headword":"Scyros","text":"Scȳros or Scȳrus, -i (f.); of or belonging to Scyros, Scyrian, Scȳrius, -a, -um, and Scȳrēticus, -a, -um; pecul. feminine, Scȳrias, -adis, and Scȳrēis, -idis"}
-{"id":"proper-names:6732","headword":"Scytala","text":"Scytala, -ae (f.). of or belonging to Scytala, Scytalicus, -a, -um"}
-{"id":"proper-names:6733","headword":"Scythia","text":"Scythia, -ae (f.); of or belonging to Scythia, Scythian, Scythicus -a, -um; pecul. feminine, Scythis, -idis; the Scythians, Scythae, -arum (m.), a Scythian, Scythes, -ae (m.), Scythissa, -ae (f.)"}
-{"id":"proper-names:6734","headword":"Scythopolis","text":"Scythopolis, -is (f.); the inhabitants of Scythopolis, Scythopolitae, -arum"}
-{"id":"proper-names:6735","headword":"Sebaste","text":"Sebastē, -es (f.); of or belonging to Sebaste, Sebastenus, -a, -um"}
-{"id":"proper-names:6736","headword":"Sebastia","text":"Sebastia, -ae (f.)"}
-{"id":"proper-names:6737","headword":"Sebastian","text":"Sebastiānus, -i (m.)"}
-{"id":"proper-names:6738","headword":"Sebastopolis","text":"Sebastopolis, -is (f.)"}
-{"id":"proper-names:6739","headword":"Sebennytic","text":"Sebennyticus, -a, -um; the Sebennytic mouth (of the Nile), Sebennyticum Ōstium"}
-{"id":"proper-names:6740","headword":"Sebethus","text":"Sebethus -i (m.); of or relating to the Sebethus, Sēbēthis, -idis (feminine, adj.)"}
-{"id":"proper-names:6741","headword":"Sebinus","text":"Sēbīnus, -i (m.). Lacus"}
-{"id":"proper-names:6742","headword":"Sebosus","text":"Sēbōsus, -i (m.)"}
-{"id":"proper-names:6743","headword":"Secchio","text":"Gabellus, -i (m.)"}
-{"id":"proper-names:6744","headword":"Seckan","text":"Secovium, -ii (n.)"}
-{"id":"proper-names:6745","headword":"Secundilla","text":"Secundilla, -ae (f.)"}
-{"id":"proper-names:6746","headword":"Secundinus","text":"Secundinus, -i (m.)"}
-{"id":"proper-names:6747","headword":"Secundus","text":"Secundus, -i (m.)"}
-{"id":"proper-names:6748","headword":"Sedecias","text":"Sedecīās, -ae (m.)"}
-{"id":"proper-names:6749","headword":"Sedigitus","text":"Sedigitus, -i (m.)"}
-{"id":"proper-names:6750","headword":"Sedochezi","text":"Sedochezi, -orum (m.)"}
-{"id":"proper-names:6751","headword":"Sedulius","text":"Sedulius, -ii (m.)"}
-{"id":"proper-names:6752","headword":"Sedunum","text":"Sedūnum, -i (n.); of or belonging to Sedunum, Sedūnī, -orum (m.)"}
-{"id":"proper-names:6753","headword":"Sedusii","text":"Sedusiī, -orum (m.)"}
-{"id":"proper-names:6754","headword":"Segeda","text":"Segeda, -ae (f.)"}
-{"id":"proper-names:6755","headword":"Segedin","text":"Segedunum, -i (n.)"}
-{"id":"proper-names:6756","headword":"Segedunum","text":"Segodunum, Segodūnum, -i (n.), or Segedunum"}
-{"id":"proper-names:6757","headword":"Segesta","text":"Segesta, -ae, or Segeste, -es (f.) , of or belonging to Segesta, Segestānus, -a, -um, and Segestensis, -e"}
-{"id":"proper-names:6758","headword":"Segestes","text":"Segestes, -ae (m.)"}
-{"id":"proper-names:6759","headword":"Segestica","text":"Segestica, -ae (f.)"}
-{"id":"proper-names:6760","headword":"Segida","text":"Segida, -ae (f.)"}
-{"id":"proper-names:6761","headword":"Segimerus","text":"Segimerus, -i (m.)"}
-{"id":"proper-names:6762","headword":"Segimund","text":"Segimundus, -i (m.)"}
-{"id":"proper-names:6763","headword":"Segisama","text":"Segisama, -ae, and Segisamō, -onis (f.); of or belonging to Segisama, Segisamononsis, -e"}
-{"id":"proper-names:6764","headword":"Segni","text":"Segnī, -orum (m.)"}
-{"id":"proper-names:6765","headword":"Segobriga","text":"Segobriga, -ae (f.); of or belonging to Segobriga, Segobrigensis, -e"}
-{"id":"proper-names:6766","headword":"Segonax","text":"Sogonax, -actis (m.)"}
-{"id":"proper-names:6767","headword":"Segontia","text":"Segontia or Seguntia, -ae (f.); of or belonging to Segontia, Segontinus, -a, -um"}
-{"id":"proper-names:6768","headword":"Segontiaci","text":"Segontiacī, -orum (m.)"}
-{"id":"proper-names:6769","headword":"Segontium","text":"Segōntium, -ii (n.)"}
-{"id":"proper-names:6770","headword":"Segorbe","text":"Segobriga, -ae (f.)"}
-{"id":"proper-names:6771","headword":"Segovellauni","text":"Segovellauni, -orum (m.)"}
-{"id":"proper-names:6772","headword":"Segovia","text":"Segovia, -ae (f.)"}
-{"id":"proper-names:6773","headword":"Segre","text":"Siccris, -is (m.)"}
-{"id":"proper-names:6774","headword":"Segulius","text":"Segulius, -ii (m.)"}
-{"id":"proper-names:6775","headword":"Segusiani","text":"Segusiani, -orum (m.)"}
-{"id":"proper-names:6776","headword":"Segusio","text":"Segusiō, -onis (f.)"}
-{"id":"proper-names:6777","headword":"Segusium","text":"Segusium, -ii (n.); of or belonging to Segusium, Segusiensis, -o"}
-{"id":"proper-names:6778","headword":"Seia","text":"Seia, -ae (f.)"}
-{"id":"proper-names:6779","headword":"Seine","text":"Sēquana, -ae (f.)"}
-{"id":"proper-names:6780","headword":"Seissel","text":"Sesselium, -ii (n.)"}
-{"id":"proper-names:6781","headword":"Seius","text":"Seius,-ii (m.); of or relating to Seius, Seiānus, -a, -um"}
-{"id":"proper-names:6782","headword":"Sejanus","text":"Sejānus, -i (m.); of or relating to Sejanus, Sejānus, Sejāniānus, -a, -um"}
-{"id":"proper-names:6783","headword":"Selachusa","text":"Selachusa, -ae (f.)"}
-{"id":"proper-names:6784","headword":"Selambina","text":"Solambina, -ae (f.)"}
-{"id":"proper-names:6785","headword":"Sele","text":"Silarus, -i (m.)"}
-{"id":"proper-names:6786","headword":"Selena","text":"Selēnē, -es (f.)"}
-{"id":"proper-names:6787","headword":"Seleucia","text":"Seleucia, -ae (f.); of or belonging to Seleucia, Seleuciensis, -e; Seleucianus, -a, -um; and (late) Seleucenus, -a, -um; pecul, feminine, Seleucia, -idis"}
-{"id":"proper-names:6788","headword":"Seleucis","text":"Seleucis, -idis (f.), v. the foregoing"}
-{"id":"proper-names:6789","headword":"Seleucus","text":"Seleucus, -i (m.)"}
-{"id":"proper-names:6790","headword":"Selge","text":"Selgē, -es (f.); of or belonging to Selge, Selgiticus, -a, -um"}
-{"id":"proper-names:6791","headword":"Selicia","text":"Selicia, -ae (f.)"}
-{"id":"proper-names:6792","headword":"Selicius","text":"Selicius, iī (m.); of or relating to Selicius, Selicianus, -a, -um"}
-{"id":"proper-names:6793","headword":"Selimbria","text":"Pēnēus, -i (m.)"}
-{"id":"proper-names:6794","headword":"Selinus","text":"Selīnūs, -untis (f.); of or belonging to Selinus, Selīnūsius, -a, -um; the inhabitants of Selinus, Selīnuntiī, -orum (m.)"}
-{"id":"proper-names:6795","headword":"Selivria","text":"Sēlymbria, -ae (f.), q. v"}
-{"id":"proper-names:6796","headword":"Sellasia","text":"Sellasia, -ae (f.)"}
-{"id":"proper-names:6797","headword":"Selle","text":"Selle, -es (f.)"}
-{"id":"proper-names:6798","headword":"Selli","text":"Sellī, -orum (m.)"}
-{"id":"proper-names:6799","headword":"Sellium","text":"Sellium, -ii (m.)"}
-{"id":"proper-names:6800","headword":"Sellius","text":"Sellius, -ii (m.)"}
-{"id":"proper-names:6801","headword":"Selsey","text":"Seolesia, -ae (f.)"}
-{"id":"proper-names:6802","headword":"Selymbria","text":"Sēlymbria, -ae (f.). of or bolonging to Selymbria, Selymbrianus, -a, -um"}
-{"id":"proper-names:6803","headword":"Sem or Shem","text":"Sēm, indeclinable, (m.)"}
-{"id":"proper-names:6804","headword":"Semele","text":"Semelē, -es, and Semela, -ae (f.), of or relating to Semele, Semelēius, -a, -um, and Semelēus, -a, -um"}
-{"id":"proper-names:6805","headword":"Semiramis","text":"Semīramis, -is and -idis (f.); of or relating to Semiramis, Semiramius, -a, -um"}
-{"id":"proper-names:6806","headword":"Semnones","text":"Semnonēs, -um (m.)"}
-{"id":"proper-names:6807","headword":"Semo","text":"Sēmo, -onis (m.)"}
-{"id":"proper-names:6808","headword":"Sempronia","text":"Semprōnia, -ae (f.)"}
-{"id":"proper-names:6809","headword":"Sempronius","text":"Semprōnius, -ii (m.); of or relating to Sempronius, Sempronian, Semprōnius , -a, -um, and Semprōniānus, Sēmi -a, -um"}
-{"id":"proper-names:6810","headword":"Sena","text":"Sena, -ae (f.); of or belonging to Sena, Sēnānus, -a, -um, and Sēnensis, -e"}
-{"id":"proper-names:6811","headword":"Senear","text":"v. Sennaar"}
-{"id":"proper-names:6812","headword":"Seneca","text":"Seneca, -ae (m.)"}
-{"id":"proper-names:6813","headword":"Senegal","text":"Daradus, -i (m.)"}
-{"id":"proper-names:6814","headword":"Senia","text":"Senia, -ae (f.); of or belonging to Senia, Sēniensis, -e"}
-{"id":"proper-names:6815","headword":"Senigaglia","text":"Sena, -ae (f.), Gallica; Senogallia, -ae (f.), q. v"}
-{"id":"proper-names:6816","headword":"Sennaar","text":"Sirbitum, -i (n.)"}
-{"id":"proper-names:6817","headword":"Sennacherib","text":"Sennachērīb, indeclinable, (m.)"}
-{"id":"proper-names:6818","headword":"Senogallia","text":"Senogallia, -ae (f.); of or belonging to Senogallia, Senogalliensis, -e"}
-{"id":"proper-names:6819","headword":"Sennones","text":"Sennones, -um (m.); of or belonging to the Sennones, Sennonicus, -a, -um; the country of the Sennones, Sennonia, -ae (f.)"}
-{"id":"proper-names:6820","headword":"Sens","text":"Agendicum, -i (n.); Senonēs, -um (m.)"}
-{"id":"proper-names:6821","headword":"Sentinum","text":"Sentīnum, -i (n.); of or belonging to Sentinum, Sentīnas, -atis (adj.)"}
-{"id":"proper-names:6822","headword":"Sentinus","text":"Sentīnus, -i (m.)"}
-{"id":"proper-names:6823","headword":"Sentius","text":"Sentius, -ii (m.)"}
-{"id":"proper-names:6824","headword":"Sepias","text":"Sēpias, -adis (f.)"}
-{"id":"proper-names:6825","headword":"Sepiussa","text":"Sepiussa, -ae (f.)"}
-{"id":"proper-names:6826","headword":"Seplasia","text":"Sēplasia, -ae (f.), and Sēplasia, -orum"}
-{"id":"proper-names:6827","headword":"Seppius","text":"Seppius, -ii (m.)"}
-{"id":"proper-names:6828","headword":"Septa","text":"Sēpta, -orum (n.)"}
-{"id":"proper-names:6829","headword":"Septicius","text":"Septicius, -ii (m.); of or relating to Septicius, Septiciānus, -a, -um"}
-{"id":"proper-names:6830","headword":"Septimania","text":"Septimania, -ae (f.)"}
-{"id":"proper-names:6831","headword":"Septimia","text":"Septimia, -ae (f.)"}
-{"id":"proper-names:6832","headword":"Septiminus","text":"Septiminus, -i (m.)"}
-{"id":"proper-names:6833","headword":"Septimius","text":"Septimius, -ii (m.)"}
-{"id":"proper-names:6834","headword":"Septimuncia","text":"Septimuncia, -ae (f.); of or belonging to Septimuncia, Septimunciensis, -e"}
-{"id":"proper-names:6835","headword":"Septimus","text":"Septimus, -i (m.)"}
-{"id":"proper-names:6836","headword":"Saquana","text":"v. Seine"}
-{"id":"proper-names:6837","headword":"Sequani","text":"Sēquanī, -orum (m.); of or relating to the Sequani, Sequinicus, -a, -um, and Sēquanus, -a, -um"}
-{"id":"proper-names:6838","headword":"Serachi","text":"Serāchī, -orum (m.)"}
-{"id":"proper-names:6839","headword":"Serapion","text":"Serapion, -onis (m.)"}
-{"id":"proper-names:6840","headword":"Serapis","text":"Serāpis, -is and -idis (m.); of or relating to Serapis, Serapicns, -a, -um"}
-{"id":"proper-names:6841","headword":"Serbi","text":"Serbī, -orum (m.)"}
-{"id":"proper-names:6842","headword":"Serbonis, Lake Serbonis","text":"Serbonis, -idis (f.)"}
-{"id":"proper-names:6843","headword":"Serchio","text":"Aesar, -aris (m.). q.v"}
-{"id":"proper-names:6844","headword":"Serdica","text":"Serdica, -ae (f.); of or belonging to Serdica, Serdicensis, -e, and Serdicēnus, -a, -um"}
-{"id":"proper-names:6845","headword":"Serena","text":"Serēna, -ae (f.)"}
-{"id":"proper-names:6846","headword":"Serenianus","text":"Serenianus, -i (m.)"}
-{"id":"proper-names:6847","headword":"Serenus","text":"Serēnus, -i (m.); of or relating to Serenus, Serenianus, -a, -um"}
-{"id":"proper-names:6848","headword":"Seres","text":"Seres, -um (m.); in sing, Sēr, -eris; of or relating to the Seres, Sēricus, -a, -um"}
-{"id":"proper-names:6849","headword":"Serestus","text":"Serestus, -i (m.)"}
-{"id":"proper-names:6850","headword":"Sergestus","text":"Sergestus, -i (m.)"}
-{"id":"proper-names:6851","headword":"Sergia","text":"Sergia, -ae (f.)"}
-{"id":"proper-names:6852","headword":"Sergiolus","text":"Sergiolus, -i (m.)"}
-{"id":"proper-names:6853","headword":"Sergius","text":"Sergius, -ii (m.); of or relating to Sergius, Sergian, Sergiua, -a, -um"}
-{"id":"proper-names:6854","headword":"Seria","text":"Seria, -ae (f.)"}
-{"id":"proper-names:6855","headword":"Seringapatam","text":"Brachme, -es (f.)"}
-{"id":"proper-names:6856","headword":"Seriphus","text":"Serīphus or Serīphos, -i (f.); of or belonging to Seriphus, Serīphius, -a, -um"}
-{"id":"proper-names:6857","headword":"Serippo","text":"Serippō, -onis (f.)"}
-{"id":"proper-names:6858","headword":"Serphant","text":"Sarepta, -ae (f.)"}
-{"id":"proper-names:6859","headword":"Serphanto","text":"Serīphus, -i (f.). q. v"}
-{"id":"proper-names:6860","headword":"Serranus","text":"Serrānus, -i (m.)"}
-{"id":"proper-names:6861","headword":"Serretes","text":"Serretēs, -um (m.)"}
-{"id":"proper-names:6862","headword":"Serri","text":"Serrī, -orum (m.)"}
-{"id":"proper-names:6863","headword":"Serrium","text":"Serrium, -ii (n.)"}
-{"id":"proper-names:6864","headword":"Sertoria","text":"Sertoria, -ae (f.)"}
-{"id":"proper-names:6865","headword":"Sertorius","text":"Sertōrius, -ii (m.); of or relating to Sertorius, Sertōriānus, -a, -um"}
-{"id":"proper-names:6866","headword":"Servaeus","text":"Servaeus, -i (m.)"}
-{"id":"proper-names:6867","headword":"Servia","text":"Servia, -ae (f.); Moesia Superior"}
-{"id":"proper-names:6868","headword":"Servian","text":"Scrvianus, -i (m.)"}
-{"id":"proper-names:6869","headword":"Servilia","text":"Servīlia, -ae (f.)"}
-{"id":"proper-names:6870","headword":"Servilius","text":"Servīlius, -ii (m.); of or relating to Servilius, Servilian, Servīlius, -a, -um, and Servīliānus, -a, -um"}
-{"id":"proper-names:6871","headword":"Servius","text":"Servius, -ii (m.); of or relating to Servius, Serviānus, -a, -um"}
-{"id":"proper-names:6872","headword":"Sesamum","text":"Sēsamum, -i (n.)"}
-{"id":"proper-names:6873","headword":"Sesanium","text":"Sesanium, -ii (n.)"}
-{"id":"proper-names:6874","headword":"Sesoosis","text":"= Sesostris"}
-{"id":"proper-names:6875","headword":"Sesostris","text":"Sesōstris, -is, also Sesoosis, -is (m.)"}
-{"id":"proper-names:6876","headword":"Sessa","text":"Suessa, -ae (f.)"}
-{"id":"proper-names:6877","headword":"Sessia","text":"Sessia, -ae (f.)"}
-{"id":"proper-names:6878","headword":"Sestinum","text":"Sestīnum, -i (n.); of or belonging to Sestinum, Sestinas, -atis (adj.)"}
-{"id":"proper-names:6879","headword":"Sestius","text":"Sestius, -ii (m.)"}
-{"id":"proper-names:6880","headword":"Sesto","text":"Sextium, -ii (n.)"}
-{"id":"proper-names:6881","headword":"Sestos","text":"Sēstos, -i (f.); of or belonging to Sestos, Sestiacus, -a, -um; pecul. feminine, Sēstis, -idis, and Sestias, -adia"}
-{"id":"proper-names:6882","headword":"Setabis","text":"v. Saetabis"}
-{"id":"proper-names:6883","headword":"Seth","text":"Seth, indecl., (m.); of or relating to Seth, Sethianus, -a, -um"}
-{"id":"proper-names:6884","headword":"Setia","text":"Sētia, -ae (f.); of or relating to Setia, Sētīnus, -a, -um"}
-{"id":"proper-names:6885","headword":"Setius, Mount Setius","text":"Setius, -ii (m.). Mons; of or belonging to Mount Setius, Setianus, a, -um"}
-{"id":"proper-names:6886","headword":"Seuthes","text":"Seuthēs, -ae (m.)"}
-{"id":"proper-names:6887","headword":"Seuthusa","text":"Seuthusa, -ae (f.)"}
-{"id":"proper-names:6888","headword":"Severa","text":"Sevēra, -ae (f.)"}
-{"id":"proper-names:6889","headword":"Severian","text":"Sevēriānus, -i (m.)"}
-{"id":"proper-names:6890","headword":"Severinus","text":"Sevērīnus, -i (m.)"}
-{"id":"proper-names:6891","headword":"Severn","text":"Sabrīna, -ae (m.)"}
-{"id":"proper-names:6892","headword":"Severus","text":"Sevērus, -i (m.); of or relating to Severus, Sevēriānus, -a, -um"}
-{"id":"proper-names:6893","headword":"Seville","text":"Hispalis, -is (f.). q. v."}
-{"id":"proper-names:6894","headword":"Serinus","text":"Sēvīnus, -i (m.)"}
-{"id":"proper-names:6895","headword":"Sevo, Mount Sevo","text":"Sevo, -onis (m.)"}
-{"id":"proper-names:6896","headword":"Sextia","text":"Sextia, -ae (f.)"}
-{"id":"proper-names:6897","headword":"Sextilia","text":"Sextīlia, -ae (f.)"}
-{"id":"proper-names:6898","headword":"Sextilius","text":"Sestilius, -ii (m.); of or relating to Sextilius, Sextiliānus, -a, -um"}
-{"id":"proper-names:6899","headword":"Sextillus","text":"Sextillus, -i (m.)"}
-{"id":"proper-names:6900","headword":"Sextius","text":"Sextius, -ii (m.); of or relating to Sextius, Sextius, -a, -um, and Sextiānus, -a, um"}
-{"id":"proper-names:6901","headword":"Sextus","text":"Sextus, -i (m.)"}
-{"id":"proper-names:6902","headword":"Shadrach","text":"Shadrach, indecl., (m.)"}
-{"id":"proper-names:6903","headword":"Shannon","text":"Juernus, -i (m.)"}
-{"id":"proper-names:6904","headword":"Shippey","text":"Toliapis, -is (f.)"}
-{"id":"proper-names:6905","headword":"Shrewsbury","text":"Salopia, -ae (f.); of or belonging to Shrewsbury, Salopiēnsis, -e"}
-{"id":"proper-names:6906","headword":"Shetland, Shetland Islands","text":"Aemolae, -arum (f.). Īnsulae"}
-{"id":"proper-names:6907","headword":"Siambis","text":"Siambis, -is (f.)"}
-{"id":"proper-names:6908","headword":"Sibde","text":"Sibde, -es (f.)"}
-{"id":"proper-names:6909","headword":"Siberia","text":"Sibēria, -ae (f.)"}
-{"id":"proper-names:6910","headword":"Sibuzates","text":"Sibuzātes, -ium (m.)"}
-{"id":"proper-names:6911","headword":"Sibyll","text":"Sibylla, -ae (f.)"}
-{"id":"proper-names:6912","headword":"Sica","text":"Sīca, -ae (m.)"}
-{"id":"proper-names:6913","headword":"Sicambri","text":"Sicambri, -orum (m.); of or relating to the Sicambri, Sicamber, -bra, -brum"}
-{"id":"proper-names:6914","headword":"Sicambria","text":"Sicambria, -ae (f.)"}
-{"id":"proper-names:6915","headword":"Sicani","text":"Sicānī, -orum (m.); of or relating to the Sicani, Sīcanius, -a, -um, and Sicinus, -a, -um (poet. for Sicilian)"}
-{"id":"proper-names:6916","headword":"Sicca","text":"Sicca, -ae (f.); of or relating to Sicca, Siccensis, -e"}
-{"id":"proper-names:6917","headword":"Siccius","text":"Siccius, -ii (m.)"}
-{"id":"proper-names:6918","headword":"Sichaeus","text":"Sichaeus, -i (m.)"}
-{"id":"proper-names:6919","headword":"Sichem","text":"Sichem, indecl. 1 (m.), a man’s name, — 2, (f.), a city"}
-{"id":"proper-names:6920","headword":"Sicily","text":"Sicilia, -ae (f.); of or belonging to Sicily, Sicilian, Siculus, -a, -um, and Siciliensis, -e; pecul. feminine, Sīcelis, -idis; the Sicilians, Siculī, -orum (m.)"}
-{"id":"proper-names:6921","headword":"Sicinius","text":"Sicinius, -ii (m.)"}
-{"id":"proper-names:6922","headword":"Sicinus","text":"Sicinus, -i (f.)"}
-{"id":"proper-names:6923","headword":"Sicoris","text":"Sicoris -is (m.)"}
-{"id":"proper-names:6924","headword":"Siculi","text":"Siculī, -orum (m.), v. Sicily"}
-{"id":"proper-names:6925","headword":"Siculus","text":"Siculus, -i (m.)"}
-{"id":"proper-names:6926","headword":"Sicyon","text":"Sicyon, -onis (f.); of or belonging to Sicyon, Sicyonian, Sicyonius, -a, -um"}
-{"id":"proper-names:6927","headword":"Side","text":"Sīda, -ae, and Side, -es (f.); of or belonging to Side, Sidensis, -e; the inhabitants of Side, Sīdētae, -arum (m.)"}
-{"id":"proper-names:6928","headword":"Sidicinum","text":"Sidicīnum, -i (n.); of or belonging to Sidicinum, Sidicīnus, -a, -um"}
-{"id":"proper-names:6929","headword":"Sidon","text":"Sīdon, -onis (f.), a city; of or belonging to Sidon, Sidonian, Sīdonius, -a, -um; pecul. feminine, Sidonis, -idis, — 2. (m.) a man’s name"}
-{"id":"proper-names:6930","headword":"Sidonius","text":"Sīdonius, -ii (m.)"}
-{"id":"proper-names:6931","headword":"Sidra, Gulf of Sidra","text":"Syrtis, -is (f.) Major"}
-{"id":"proper-names:6932","headword":"Sidus","text":"Sidus, -untis (f.)"}
-{"id":"proper-names:6933","headword":"Sidusa","text":"Sidūsa, -ae (f.)"}
-{"id":"proper-names:6934","headword":"Sienna","text":"Sena, -ae (f.)"}
-{"id":"proper-names:6935","headword":"Sifanto","text":"Siphnus, -i (f.). q. v"}
-{"id":"proper-names:6936","headword":"Siga","text":"Siga, -ae (f.); of or belonging to Siga, Sigensis, -e"}
-{"id":"proper-names:6937","headword":"Sigambri","text":"v. Sicambri"}
-{"id":"proper-names:6938","headword":"Sigeum","text":"Sīgēum and Sigeon, -i (n.); of or belonging to Sigeum, Sīgēus, -a, -um, and Sigeius, -a, -um"}
-{"id":"proper-names:6939","headword":"Sigida","text":"Sigida, -ae (m.)"}
-{"id":"proper-names:6940","headword":"Sigipedes","text":"tlte, Sigipedes, -um (m.)"}
-{"id":"proper-names:6941","headword":"Signia","text":"Signia, -ae (f.); of or belonging to Signia, Signīnus, -a, -um"}
-{"id":"proper-names:6942","headword":"Signias, Mount Signias","text":"Signias, -ae (m.)"}
-{"id":"proper-names:6943","headword":"Sigovesus","text":"Sigovesus, -i (m.)"}
-{"id":"proper-names:6944","headword":"Sila","text":"Sila, -ae (f.); of or relating to Sila, Sīlānus, -a, -um"}
-{"id":"proper-names:6945","headword":"Silana","text":"Silana, -ae (f.)"}
-{"id":"proper-names:6946","headword":"Silanio","text":"Silanio, -onis (m.)"}
+{"id":"main:11387","headword":"HOME-BRED","text":"domesticus (found, existing, bred, etc., in our own country; opposed to foreign, externus, adventicius; and also of persons; opposed to alienigena; also = born in or belonging to our own family). (The words are found in this connection and order.) domesticus et intestīnus: vernāculus (PROP., adjective from verna [slave born in the family]; but especially = domestic, truly Roman, etc.; opposed to peregrinus). (The words are found in this connection and order.) domesticus ac vernāculus (e.g., crīmen; opposed to de prōvincia apportātum): *domī atque intrā prīvātōs parietēs ēducātus (educated at home; opposed to one sent to a public school, etc.): nostras (ours, as having its origin in our country; of persons or things; nostrātēs philosophī, our home-bred philosophers; nostrātēs facētiae; both Cic.). Home-bred evils, mala domestica, or domestica et intestīna, or domestica et vernācula: our genuine home-bred virtues, genuīnae domesticaeque virtūtēs (Cic.). If= rustic, unpolished, etc., Vid:"}
+{"id":"main:11387:homeless","headword":"HOMELESS","text":"patria carens (general term): profugus (that wanders about in flight): extorris, with and without patria, patria et domō (one who, being driven from his native land, has no longer a home). To be homeless, patria or domō patriaque carere."}
+{"id":"main:11388","headword":"HOMELINESS","text":"no exact term, sometimes rūsticitās or (if with praise) rūsticitās antīqua (the homely simplicity of our fathers; Plin., Ep., 1, 14, 4); inconditum genus (e.g., dicendi, without artificial arrangement, etc.): a certain homeliness, subagreste quiddam or subagreste quiddam planeque subrusticum (Cic.; the latter with more of fault implied)."}
+{"id":"main:11389","headword":"HOMELY","text":"adj., subagrestis or subrusticus (Freund, surrusticus; both Cic.; of what approaches to rusticity): tenuis (slight; e.g., esca, cibus). (The words are found in this connection and order.) tenuis et simplex (of what is provided with little expense or trouble, etc.); tenuis et angustus (with reference to a scanty supply; e.g., vēna ingeniī, Quint.): tenuiculus (Cic.; very slight, etc.; e.g., apparātus, Cic.; of a meal): vernāculus (opposed to peregrinus, etc.). (The words are found in this connection and order.) antīquus et vernāculus (what was in old times characteristic of our country, etc.): inconditus (not artificially arranged; e.g., genus d’cendi, Cic.; carmina [mīlitum], Liv., 40, 20): inōrnātus (unadorned; of persons, and of style; both Cic.). (The words are found in this connection and order.) tenuis et inōrnātus (of style): rudis (uninsiructed, untaught, unpracticed). (The words are found in this connection and order.) admodum impolītus et plane rudis (e.g., forma ingeniī, very homely; of Cato’s speeches, Cic.): incultus (without cultivation, or the habits or polish of civilized life): sōbrius (e.g., mensa sōbria, homely fare, a frugal table)."}
+{"id":"main:11390","headword":"HOMELY","text":"adverb, incondite: rustice: inornāte: inculte or inculte atque horride (e.g., dicere): subrustice (Gell.; but Cic. uses the adjective)."}
+{"id":"main:11391","headword":"HOME-MADE","text":"domesticus or vernāculus (opposed to peregrinus, made or produced in our own country): *domī factus (made at home)."}
+{"id":"main:11392","headword":"HOMESICK","text":"To be or become homesick. I am homesick, miserum me dēsīderium tenet domus (in Cic., urbis); domus subit, dēsīderiumque locōrum (Ov., Trist., 3, 2, 21); *capit me dēsīderium domus or patriae: to be very homesick, *dēsīderiō domus or patriae flagrāre; *dēsīderiō domus or patriae tābēscere."}
+{"id":"main:11393","headword":"HOME-SPUN","text":"Manufactured at home, domesticus: nostras (having its origin in our own country; so “our home-spun youths,” nostrātēs adolēscentēs, after nostrātēs philosophī, Cic.). || Homely, Vid:"}
+{"id":"main:11394","headword":"HOMESTALL, HOMESTEAD","text":" Mansion, Vid: || Original residence, sedēs majōrum: sedēs solumque suum: incūnābula (with genitive, or mea, nostra, sua, etc.)."}
+{"id":"main:11395","headword":"HOMEWARD","text":"domum (toward one’s house or one’s country): in patriam (toward one’s country; e.g. revertere, redīre, revocārī, etc.)."}
+{"id":"main:11396","headword":"HOMICIDE","text":"hominis caedēs, or, from context, caedēs only: homicīdium (post-Augustan, Quint., Plin.): mors alicui sed nōn per scelus illāta (after Cic., Mil., 7, 17; to distinguish it from the crime of murder). To be guilty of homicide, hominis caedem facere; hominem caedere, interficere. To be only guilty of homicide (not of murder), tantum homicīdam esse (Sen., though not in our sense); perhaps mortem alicui, sed nōn per scelus, īnferre (mortem per scelus īnferre, Cic., Mil., 7, 17): to be put on his trial for homicide, homicīdiī accūsārī (Quint.)."}
+{"id":"main:11397","headword":"HOMICIDE","text":"(the person), homicīda: qui hominem interfēcit, etc. (Vid: preceding word): *qui mortem alicui, sed nōn per scelus intulit."}
+{"id":"main:11398","headword":"HOMICIDAL","text":"by genitive, homicīdae, etc.: ☞ homicīdārius, very late; Auct., Paneg. ad Constant."}
+{"id":"main:11399","headword":"HOMILY","text":"Vid: SERMON."}
+{"id":"main:11400","headword":"HOMOEOPATHIC","text":"*homoeopathicus. A homoeopathic doctor, *medicus homoeopathicus; *medicus similia morbīs adhibēns remedia."}
+{"id":"main:11401","headword":"HOMOEOPATHY","text":"*homoeopathia: *ea medendī ratiō, quae similia morbīs adhibet remedia."}
+{"id":"main:11402","headword":"HOMOGENEAL, HOMOGENEOUS","text":"ejusdem generis: eōdem genere."}
+{"id":"main:11403","headword":"HOMOGENEITY","text":"ratiō pār: idem genus."}
+{"id":"main:11404","headword":"HOMONYMOUS","text":"homōnymus (Quint., 8, 2, 13; haec, quae homōnyma vocantur), or by circumlocution with eōdem nōmine."}
+{"id":"main:11405","headword":"HOMONYMY","text":"by circumlocution with homōnymus (adjective), or eōdem esse nōmine."}
+{"id":"main:11406","headword":"HOMOOUSIAN","text":"homoūsius (ὁμοούσιος, homoiisiam praedicāns Trīnitātem, Hier.)."}
+{"id":"main:11407","headword":"HONE","text":"cos (genitive, cotis)."}
+{"id":"main:11408","headword":"HONEST","text":"Upright, guileless, etc., bonus: probus: sanctus (SYN. in HONORABLE): sincērus (PROP., without strange or foreign addition; hence pure, genuine; opposed to fucatus): verus (true; opposed to falsus, simulatus). (The words are found in this connection and order.) sincērus atque verus: incorruptus (uncorrupted: opposed to corruptus; these three of persons and things): candidus (pure; of character): simplex (plain, straightforward, simple): integer (not influenced by any corrupt motive, impartial; these three ofpersons): apertus (open, not dissembling). (The words are found in this connection and order.) apertus et simplex. An honest friend, ex animō amīcus; amīcus fīdus: an honest man, vir bonus or probus; homo integer, or innocēns, or religiōsus; homo sine fūcō et fallāciīs (straightforward and honest); homo apertae voluntātis, simplicis ingeniī, vēritātis amīcus; homo antīqua fide; vir minime fallāx: anybody looks like an honest man, alicujus probitātem ex ōre ac fronte ejus cognōscere potes (after Cic., Fat., 5, 10): an honest simple-minded man, homo antīquus (hence easily taken in) an honest judgement, jūdicium incorruptum. || Honorable, etc., Vid:"}
+{"id":"main:11408:honestly","headword":"HONESTLY","text":"probe: integrē: sancte: recte (with moral rectitude): sine fraude: sine fūcō et fallāciīs (without pretence and trickiness): sincēre: vere: candide: simpliciter: genuīne: aperte: fidēliter: ex animō: ex animī sententia: sincēra fide: sine dolō: sine fraude (in a guileless, upright, sincere manner): honestly? bona fide? (e.g., are you in earnest?): to act honestly, sincēre, ex animō, sincēra fide agere; with anybody, *sine fraude agere cum aliquō: to confess honestly, aperte et ingenue cōnfitērī: to judge honestly, incorrupte et integrē jūdicāre: to speak honestly, loquī sincēre, sine dolō or fraude: I will tell you honestly my own opinion, quid ipse sentiam vere, ingenue, aperte, ex animī sententia dicam: to speak honestly, ne mentiar; sī quaeris, or quaeritis, or quaerimus; sī verum scīre vis; ut ingenue or aperte dicam."}
+{"id":"main:11409","headword":"HONESTY","text":"probitās: integritās: sānctitās (moral purity): innocentia (blameless life): fides (fidelity). (The words are found in this connection and order.) integritās et fides: sincēritās (candor, guilelessness): probitās et ingenuitās: simplicitās (plainness, straightforwardness, in behavior): animus apertus (open-heartedness). ☞ Honestas is more than the English honesty = virtue as displaying itself in virtuous and noble sentiments; Döderlein. It may, however, be used for it when “honesty” is used in a very strong sense."}
+{"id":"main:11410","headword":"HONEY","text":"mel: strained honey, mel liquātum: refined honey, mel pūrum; mel quod nullam habet spurcitiem: impure honey, mel inquinātum: of or like honey, melleus (e.g., sapor, color): seasoned with honey, mellītus: belonging to honey, mellārius: to make or prepare honey, mel facere or cōnficere; mellificāre: to take honey, mel eximere, dēmetere; favōs dēmetere: his speech is sweeter than honey, ōrātiō ejus melle dulcior fluit; loquentī illī mella prōfluunt. My honey! mea mellilla! (Plaut.): mea mellītula! (Apul.): mi mellīte! (to a husband; M. Aur. ap. Front.). Honey-bee, apis mellificāns or quae mellificiō studet (☞ mellifera, †)."}
+{"id":"main:11411","headword":"HONEY-COMB","text":"favus. To build, make, etc., a honey-comb, favum fingere (Cic., Varr.). The cells of a honey-comb are Hexagonal, (favī) singula cava sēna latera habent. Bees make a honey-comb with many waxen cells, opes favum fingunt multicavātum ē cēra (Varr., R.R., 3, 16, 24)."}
+{"id":"main:11412","headword":"HONEYED","text":"mellītus: dulcēdine mellōsa (late). To give honeyed words with bitterness in their hearts, in melle sitae sunt linguae aliquōrum, lacteque; corda felle sunt lita (Plaut.)."}
+{"id":"main:11413","headword":"HONEY-SUCKLE","text":"*lonicera (Linn.). The common honey-suckle, *lonicera periclymenum."}
+{"id":"main:11414","headword":"HONEYWORT","text":"*sison (Linn., *sison amōmum, hedge honeywort; *sison segetum, corn honeywort)."}
+{"id":"main:11415","headword":"HONOR","text":"v. honōrāre: ōrnāre: decorāre: prōsequī (by giving outward demonstrations by anything, aliqua re): honestāre (to confer a permanent mark of honor upon anybody): reverērī aliquem: reverentiam adhibēre adversus aliquem: reverentiam praestāre alicui (by showing due respect): observāre: observantia colere: officiīs prōsequī (general term, by external signs of respect, as by going to meet anybody, by accompanying him, waiting upon him, etc.): magnī facere: admīrārī: suspicere (to value highly; admirari, with admiration; suspicere, with a sense of our own inferiority; ☞ Cic., Off., 2, 10, 36): colere: colere et observāre: verērī et colere: venerārī: venerātiōne prōsequī (in heart and with reverence). A person or thing is honored, aliquis or aliquid in honōre est; honōs est or tribuitur alicui reī; justly, jūstam venerātiōnem habet aliquis or aliquid: I am honored by anybody, in honōre sum apud aliquem: to honor anybody with tears, aliquem lacrimīs decorāre (poetical) or prōsequī (especially the dead): to honor and love anybody above all others, aliquem praeter cēterōs et colere et observāre et dīligere. To honor anybody with anything, honōrāre aliquem (to do anybody an honor, absolutely, or with anything, aliqua re): aliquem ōrnāre aliqua re (to distinguish anybody with anything): aliquem colere aliqua re (to show one’s respect to anybody by anything): to honor anybody with a letter, litterīs colere aliquem; with presents, dōnīs aliquem honōrāre, colere, prōsequī; with a visit, salūtandī causa ad aliquem venīre; with one’s presence, praesentia sua (of one) or frequentia (of several) ōrnāre aliquem; with one’s confidence, cōnsiliōrum suōrum cōnscium aliquem facere et participem."}
+{"id":"main:11416","headword":"HONOR","text":"s. (1) External pre-eminence, external dignity, honōs (in almost all the relations of the English word, whether the honor consist in pre-eminence before others, in outward dignity, in general and real esteem, or objectively in posts of honor): dignitās: auctōritās (external dignity, grounded on the estimate of our desert): decus: ōrnāmentum (anything which gives pre-eminence): laus: glōria: fāma (praise, glory, jame; an extensive recognition of one’s merits): observantia (actual respect shown). The last honors, the honors paid to the dead, honōs suprēmus; officium suprēmum: to tend or conduce to honor, honōrī, laudī, decorī or ōrnāmentō esse: it is a very great honor to me, that, etc., summō honōrī mihi est, quod etc.: to be an honor to, to bring honor to, alicui honōrificum esse: to be no honor to, pudōrī esse: to be an honor to a family, to bring honor to it, domum honestāre: your son is an honor to you, does honor to you, dignus te est fīlius: your behavior does you no honor, nōn te dignum facis (comically): that causes or confers honor, honestus; honōrificus: to get honor, laudārī; laudem merēre: to consider, esteem, or hold as an honor, to place one’s honor in, honōrī or laudī dūcere; in honōre pōnere: do us the honor of an early call or visit, fac, ut quam prīmum ad nōs veniās; cūra, ut te quam prīmum videāmus: I wish or hope for the honor of your presence or company, optābilis mihi erit tui praesentis facultās (Vid: Planc, in Cic., Ep., 10, 4, 3): to be or stand in honor, in honōre esse (of persons and things): esse in aliquō numerō et honōre; cum dignitāte vīvere (of persons): to be held in honor by anybody, apud aliquem esse in honōre et in pretiō: in very great honor, honōre or dignitāte flōrēre, dignitāte excellere (of persons): one who is held in honor by all, in quō est magna auctōritās: to deprive anybody of his honor, honōre aliquem prīvāre: to hold in honor, in honōre habēre (a person and thing): colere, colere et observāre, observāre et colere (a person; colere also a personified thing, as urbem): anything is held in great honor, honōs est alicui reī: to hold anything just as much in honor, alicui reī eundem honōrem tribuere (Vid: Cic., Fin., 3, 22, 73): to hold anybody in great honor, aliquem magnō in honōre habēre; aliquem colere maxime or summa observantia; aliquem praecipuō semper honōre habēre: to undertake anything in honor of anybody, honōris alicujus causa aliquid suscipere: a great feast is given in honor of a victory, est grande convīvium in honōrem victōriae: to do or show honor to anybody, alicui honōrem dare, habēre, tribuere, dēferre, dēferre et dare; honōre aliquem afficere, ōrnāre, deornare, prōsequī: to do or show especial honor to anybody, praecipuum honōrem habēre alicui: to show all possible honor to anybody, omnī honōre colere aliquem; nullum honōrem praetermittere, qui alicui habērī potest: to heap honors upon anybody, effundere, sī ita vis, honōrēs in aliquem (Pseudo-Cic., Ep., ad Brut., 1, 15, p. med; the sī ita vis is used, because the expression was unusual): to treat anybody with all possible affection and honor, aliquem līberālissime atque honōrificentissime tractāre: to show just and due honor to anybody, honōrem jūstum ac dēbitum habēre: the Senate conferred upon him the extraordinary honor of erecting a statue to him in the Palatium, senātus honōre rārissimō statua in Palātiō posita prōsecūtus est eum: to pay divine honors to anybody, deōrum honōrēs alicui tribuere (Cic., Milon., 29, 79); aliquem inter deōs colere, prō deō venerārī, in deōrum numerō venerārī et colere: to cause divine honors to be paid to one’s self, coelestēs honōrēs ūsūrpāre (Curt., 8, 5, 5): to enjoy divine honors, deōrum honōribus colī: to pay the last honors to anybody, suprēmō in aliquem officiō fungī; suprēmum officium in aliquem celebrāre (of or with several; Curt., 3, 12, 11 and 14); suprēma alicui solvere; justa alicui facere, praestāre, persolvere: to endeavor or strive after honor, fāmam quaerere: to try or endeavor to promote one’s own honor, honōrī suō vēlificārī; honōris adjumenta sibi quaerere (to look for a way to attain to honor): to strive after honors, honōribus īnservīre: to attain to honors, honōrēs assequī (e.g., gradually, gradātim); ad honōrēs ascendere, pervenīre; honōribus augērī: to reach or attain to higher or greater honors, honōribus prōcēdere longius; altiōrem dignitātis gradum cōnsequī; ascendere (ad) altiōrem gradum; in ampliōrem gradum prōmovērī: to attain to or reach the highest honors, ad summōs honōrēs prōvehī; ad summum honōrem pervenīre; ascendere in celsissimam sēdem dignitātis atque honōris: gradually to attain to or to reach the highest honors, efferrī per honōrum gradus ad summum imperium: to be restored to one’s former honors, in antīquum honōris locum restituī: to raise anybody to honor, ad dignitātem aliquem perdūcere: to bring or help anybody to the highest honor, aliquem ad amplissimōs honōrēs or ad summam dignitātem perdūcere. (2) Good name, etc., exīstimātiō (good opinion which others have of us; also with bona): fāma (good report, especially, also, the honor of a female; also with bona; Vid: Herzog, Sall., Cat., 25, 3): dignitās (good opinion acquired among the people by moral and political prudent conduct). To wound the honor of anybody, alicujus existimātiōnem offendere; alicujus dignitātem labefactāre: to injure or lessen the honor of anybody, alicujus existimātiōnem violāre; de alicujus fāma dētrahere: to impugn or attack the honor of anybody, alicujus existimātiōnem oppugnāre: to have a regard to honor, fāmae or dignitātī cōnsulere; fāmae servīre: not to have a regard to honor, dignitātī, or modestiae, or fāmae nōn parcere (the last; e.g., Tac., Ann., 13, 45, 3, of a woman): only a few looked to the honor of their country, paucīs decus pūblicum cūrae (Tac., Ann., 12, 48, 1): to sully one’s honor, fāmam suam laedere: to guard one’s honor, collectam fāmam cōnservāre: to suffer some loss of honor, de existimātiōne sua aliquid perdere or dēperdere; existimātiōnis dētrīmentum or dignitātis jactūram facere: to forfeit one’s honor, in īnfāmia esse; īnfāmia labōrāre (Ulp., Dig., 3, 2, 6): my honor is at stake in that matter, mea exīstimātiō in. ea re agitur; veniō in existimātiōnis discrīmen: upon my honor, bona fide: to promise anything upon one’s honor, bona or optima fide pollicērī; fide sua spondēre (Plin., Ep., 1, 14, 10). (b) In a narrower sense = maidenly innocence, decus muliebre (Liv., 1, 48): pudīcitia, pudor (chastity). To rob a woman of her honor, decus muliebre expugnāre (Liv., loc. cit.); pudīcitiam alicui ēripere or expugnāre; vitium afferre alicujus pudīcitiae; aliquam vitiāre: to lose one’s honor, pudīcitiam āmittere: to preserve the honor of a maid, alicui pudīcitiam servāre. (3) Dignity, external prosperity, honōs: with honor, in all honor, honeste (e.g., dīvitiās habēre): I do not know how to get off with honor in any other manner, aliō pactō honeste quōmodo hinc abeam, nesciō (Ter., Eun. 4, 4, 49): to return with disgrace to the place from which one went out with honor, unde cum honōre dēcesseris, eōdem cum ignōminia revertī: as a mark of honor, honōris causa or grātia (e.g., nōmināre aliquem). (4) The sense, principle, or feeling of honor, integrity, honestās (e.g., ubi est dignitās, nisi ubi honestās? etc., virtue as exhibiting itself in virtuous and noble sentiments; Döderlein): probitās: integritās: sānctitās (moral purity): innocentia (innocent course of life): animus ingenuus: ingenuitās (noble manner of thinking): fides (credit, trustworthiness); (The words are found in this connection and order.) integritās et fides; probitās et ingenuitās: (fāmae) pudor (shame; fearing the loss of one’s good name). A wretch not only without honor, but who does not even pretend to it, ab omnī nōn modo honestāte, sed etiam simulātiōne honestātis relictus (Cic.): one that has no honor in him, *homo nullō pudōre: one that has a deep sense of honor, homo summō pudōre: if he has even a slight sense of honor, in quō est aliquis fāmae pudor. (5) A person or thing which is an honor to others, ōrnāmentum, decus. He was the light and the honor of our state, lūmen et ōrnāmentum reīpūblicae fuit. || Debts of honor (according to the unjust code of the fashionable world), damna āleātōria. || Post of honor [Vid: POST]. || To do the honors to anybody, aliquem omnibus officiīs prōsequī (general term): hospitiō aliquem accipere (to receive him as his host). Guard of honor; Vid: GUARD."}
+{"id":"main:11417","headword":"HONORABLE","text":"Receiving or conferring honor, etc., honōrātus (receiving much honor; e.g., militia): honestus: honōrificus (that brings much honor): decōrus (respectable, decent, becoming): glōriōsus (glorious). An honorable wound, vulnus adversum: an honorable peace, pāx honesta: an honorable title, nōminis honōs: honorable exile, exsiliī honōs (Tac., Hist., 1, 21, 2): to receive an honorable discharge, cum honōre dīmittī (Tac., Hist., 4, 46, 6): honorable terms or expressions, verbōrum honōs: to thank anybody in the most honorable terms, alicui grātiās agere singulāribus (or amplissimīs) verbīs: to make (very) honorable mention of anybody, mentiōnem alicujus cum summō honōre prōsequī; multa de aliquō honōrifice praedicāre; in one’s writings, celebrāre alicujus nomen in scriptīs: always to make honorable mention of anybody, numquam mentiōnem de aliquō nisi honōrificam facere; numquam nisi honōrificentissime appellāre. || Worthy of honor, venerandus: venerābilis: honōre dignus: very honorable, quōvīs honōre dignus. || Upright, bonus (good): probus (honest): integer: sanctus (morally pure, blameless): an honorable man, vir bonus or probus; homo integer or innocēns; homo religiōsus (a conscientious man): homo sine fūcō et fallāciīs (who has nothing counterfeit about him; who is what he appears to be) homo antīquus (a man of integrity, but deficient in necessary prudence; Vid: Cic., Rosc., Am., 9, 26): to look like an honorable man, speciem bonī virī prae se ferre: to lose the name of an honorable man, virī bonī nomen āmittere: an honorable man keeps his word, *bonī virī est datam fidem servāre; *nōn cadit in bonum virum fallere fidem."}
+{"id":"main:11418","headword":"HONORABLY","text":"In a manner that confers honor, etc., honeste: honōrifice: cum dignitāte. Most honorably, honōrificentissime, summō cum honōre (e.g., aliquem excipere): to salute anybody honorably, aliquem honōrifice salūtāre: to die honorably, bene morī. || Uprightly, probe: integrē: sancte: recte: sine fraude: sine fūcō et fallāciīs (without deceit): candide (uprightly): to deal honorably with anybody, *sine fraude agere cum aliquō. He does not mean honorably, hominī fides nōn habenda: to pay honorably, recte solvere."}
+{"id":"main:11419","headword":"HONORARY","text":"(e.g., member), *socius (or sodālis) honōrārius; *honōris causa in societātem ascrīptus or receptus. Honorary title, honōs; honōris nomen; titulus."}
+{"id":"main:11420","headword":"HOOD","text":"cucullus: Having a hood, cucūllātus (e.g., of articles of dress)."}
+{"id":"main:11421","headword":"HOODED","text":"cucūllātus."}
+{"id":"main:11422","headword":"HOODED MILFOIL","text":"*utricularia (vulgaris, the greater; intermedia, intermediate; Linn.)."}
+{"id":"main:11423","headword":"HOODWINK","text":"PROPR., oculum alicujus alligāre (Cic.), obligāre (Sen.). || IMPROPR., caecāre aciem animī: occaecāre mentem: aliquem caecum efficere (to blind anybody’s mind by passion, bribery, etc.): speciē alicujus reī dēcipere (Hor.), fallere (Quint., ; e.g., recti, Hor., boni, Quint.): speciē alicujus reī assimulātae tenere aliquem (Sall.; of retaining anybody in one’s party, etc.): Vid: “to throw DUST in anybody’s eyes,” fin."}
+{"id":"main:11424","headword":"HOOF","text":"ungula: A divided hoof, ungulae bīnae: an undivided hoof, ungula solida. The mark of a (horse’s) hoof, vestīgium ungulae (Cic.)."}
+{"id":"main:11425","headword":"HOOFED","text":"ungulās habēns: ☞ ungulātus, very late, Tert.; cornipēs, poetical."}
+{"id":"main:11426","headword":"HOOK","text":"s. hāmus (general term): uncus (such as was fixed under the chin of condemned persons when they were dragged to the Tiber; also, for surgical purposes; Cels.): fish-hook, hāmus or hāmus piscārius: to fish with a hook, [Vid: “to FISH with a rod “]: to throw in the hook, hāmum dēmittere: to bite at the hook, hāmum vorāre: the fish swims to the hook, piscis dēcurrit ad hāmum (Hor., Ep., 1, 4, 74)."}
+{"id":"main:11427","headword":"HOOK","text":"v. inuncāre aliquid or aliquem (to attack with hooks; e.g., a lamb with claws; Apul., Flor., p. 341, 9); uncum impingere or īnfīgere alicui (to fix a hook in anybody’s body, in order to drag him along, as was done at Rome to criminals; Vid: Cic., Phil., 1, 2, 5; Ov., in lb., 166)."}
+{"id":"main:11428","headword":"HOOKED","text":"[Vid. CROOKED, where the SYN. terms are given], aduncus (poetical, and post-Augustan prose; hamus, ungues, etc.): recurvus († and post-Augustan prose)."}
+{"id":"main:11429","headword":"HOOP","text":"s. circulus (circle; used for a cooper’s hoop): trochus (τροχός, the iron hoop with which the young Greeks and Romans played; it was hung with little bells [garrulus ānnulus in orbe trochī, Martisalis, 14, 169]): ānnulus (ring, or whatever is circular like a ring): ferrum, quō aliquid vincitur or vincta est (iron hoop; e.g., round a wheel). To put hoops round a cask, dolum cingere circulīs."}
+{"id":"main:11430","headword":"HOOP","text":"v. circulīs cingere (to hoop a cask, dolium); or (general term) vincīre aliquid aliqua re (e.g., ferro)."}
+{"id":"main:11431","headword":"HOOP","text":"s. (shout). Vid: WHOOP."}
+{"id":"main:11432","headword":"HOOP","text":"v. (to shout). Vid. WHOOP, v."}
+{"id":"main:11433","headword":"HOOPER, HOOP-MAKER","text":"Vid: COOPER."}
+{"id":"main:11434","headword":"HOOPING-COUGH","text":"*tussis clangosa, clāmōsa, or ferīna (medical technical term)."}
+{"id":"main:11435","headword":"HOOT","text":"v. (1) Absolutely, clāmōrem or clāmōrēs tollere: obstrepere ingentī clāmōre (as interruption to a speaker, Quint.). (2) To hoot (or hoot at) a person, acclāmāre alicui (always in Cic. of a hostile clamor): clāmōre or clāmōribus aliquem prōsequī: vōciferārī et alicui obstrepere (to try to hoot down a speaker): clāmōribus cōnsectārī aliquem (Cic.). To hoot and hiss anybody, aliquem clāmōribus (et convīciīs) et sībilīs cōnsectārī aliquem (Cic., Att., 2, 18); aliquem īnfestō clāmōre et sībilīs vexāre (Valerius Max.)."}
+{"id":"main:11436","headword":"HOOTING, HOOTS","text":"clāmor ingēns or īnfestus: clāmōrēs maximī: contumēliōsissimum atque acerbissimum acclāmātiōnum genus (Suet.)."}
+{"id":"main:11437","headword":"HOP","text":"v. salīre (also of birds). To hop on one leg, singulīs crūribus saltuātim currere (Gell.); *in pedem alterum or pedī alterī īnsistentem, sublātō alterō, salīre: to hop upon anything, īnsilīre in aliquid or suprā aliquid; down from anything, dēsilīre de aliqua re: to hop over anything, trānsilīre aliquid or trāns aliquid: to hop about here and there, (of a bird), circumsilīre modo hūc modo illuc (Catullus)."}
+{"id":"main:11438","headword":"HOP","text":"s. Jump on one leg, only the general term saltus. || The plant, lupus: *humulus lupus (Linn.). Hop gardens, ager lupīs cōnsitus: hop pole, *palus lupī."}
+{"id":"main:11439","headword":"HOPE","text":"s. spes (the proper word, as opposed to fiducia, full confidence; as Sen., Ep., 16, 2, jam de te spem habeō, nondum fīdūciam. By metonymy, also for the person on whom one has fixed his hope; e.g., spes reliqua nostra, Cic., Cic., Fam., 14, 4, extr.): opīniō (the opinion or conjecture; the hope which considers anything probable because it thinks it possible): exspectātiō (expectation; the hope that anything will follow, the following of which one has sufficient reason to assume as likely): hope of anything, spes alicujus reī (e.g., immortālitātis); opīniō alicujus reī (e.g., auxiliōrum): a disappointed hope, spes ad irritum redācta or ad irritum cadēns: there is hope (of a sick person), alicui spes est: I am in hopes that, etc., spērō fore, ut, etc.: I entertain some, no hope, about or of anything, spem habeō, dēspērō de re (e.g., de rēpublicā): to have the best hopes in respect of anything, aliquid in optima spē pōnere: I am in great hopes that, etc., magna spē sum, magna spes me tenet, followed by an accusative and infinitive: I have the greatest hope, maxima in spē sum: I entertain well-founded hope, recte spērāre possum (Cic., Fam., 14, 4, 5): I have conceived a hope that, etc., spes mihi injecta est, followed by an accusative and infinitive: I am beginning to entertain a hope that, etc., spes mihi affulget, with accusative and infinitive: a person is influenced by the hope of being able, etc., aliquis spē dūcitur se posse, etc.: there is hope of anything; e.g., of peace, in spē pāx est: hope still exists, spes subest (Vid: Liv., 1, 41, in.): if there is or shall be hope, sī est or erit spes (of anything, alicujus reī; e.g., reditus): if, as I fear, all hope has disappeared, sī, ut ego metuō, trānsāctum est (Vid: both, Cic., Fam., 14, 4, 3): if there is no hope, sī nihil speī est: very little hope of deliverance exists, spes salūtis pertenuis ostenditur: to have before one the hope of, alicujus reī spem prōpositam habēre (Cic., Rab. perd., 5, 15; ☞ in Coecilius, 22, 72): to begin to entertain hopes of anything, in spem alicujus reī ingredī or venīre; of obtaining anything, spem impetrandī nancīscī: to form or conceive new hope, spem redintegrāre: to inspire anybody with hope, aliquem in spem vocāre or addūcere (the latter also of things): to inspire anybody with the hope of anything, alicujus reī spem alicui afferre, or ostendere, or ostentāre; spem alicujus reī alicui offerre (of things); spem alicujus reī praebēre: to conceive a hope of anything, spem alicujus reī concipere (e.g., rēgnī): again to form or conceive hope of anything, spem alicujus reī (e.g., cōnsulātus) in partem revocāre: to entertain good hopes of anything, aliquid in optima spē pōnere: to fill anybody with the greatest hope, aliquem summa spē complēre: to fill anybody with hope and courage, aliquem implēre spē animōque (both of an occurrence): to excite, raise, awaken hope in anybody, aliquem ad spem excitāre or ērigere: to confirm a person in his hope, spem alicujus cōnfirmāre: to give or raise good hopes of one’s self, dare spem bonae indolis (☞ but bene spērāre aliquem jubēre, Cic., pr. Deiot., 14, 38, means to tell anybody to hope the best): to have good hopes of anybody, bene spērāre de aliquō; bonam spem de aliquō capere or concipere: you look upon public affairs with hope, bonam spem de rēpublicā habēs: to weaken the hopes of anybody, alicujus spem īnfringere or dēbilitāre: to take away hope from anybody; to rob or deprive anybody of hope, alicui spem adimere, or auferre, or ēripere; alicui spem incidere or praecīdere (to cut it away, cut it short): to be deprived or robbed of the hope of anything, spē alicujus reī prīvārī; opīniōne alicujus reī dējicī (Vid: Caes., B.G., 5, 48): all hope of anything is cut off, omnis spes alicujus reī (e.g., reditus) incīsa est: hope deceives me, spes fallit, dēstituit me: should hope deceive me, sī dēstituat spes: to follow an uncertain hope, spem īnfīnītam sequī or persequī: my hope draws near to its accomplishment, veniō ad exitum speī: to give up hope, spem dēpōnere, or abjicere or prōjicere: to give up all hope of anything, dēspērāre de re: all the doctors give up hope of his recovery, omnes medicī diffīdunt: the doctors have given up all hope of his recovery, a medicis dēsertus est: to lose all hope of anything, spem alicujus reī perdere; spē alicujus reī dējicī: to rest one’s hopes upon a person or thing, spem suam pōnere, repōnere, cōnstituere in aliquō; spem suam pōnere, repōnere, dēfīgere or pōnere et dēfīgere in aliqua re: to place one’s hopes of anything upon a thing, spem alicujus reī pōnere, or positam habēre, or collocāre in aliqua re: the hope of anything depends upon, etc., spes alicujus reī vertitur in aliqua re (Liv., 37, 26, 2): my whole hope depends upon you; I have placed all my hopes in you, spes omnis sita est in te: I have no hope but in myself, in me omnis spes mihi est: our only hope is a sally, nulla alia nisi in ēruptiōne spes est. A glimpse, gleam, ray of hope [Vid: GLIMPSE]. While there is life, there is hope, aegrōtō dum anima est, spes esse dīcitur: not to have the slightest hope, nōn (or nec) habēre ne speī quidem extrēmum. || The forlorn hope, *qui prīmī jubentur, scālīs admōtīs, in moenia ēvādere, or *qui eo jubentur proficīscī, unde nēmo se reditūrum putat."}
+{"id":"main:11440","headword":"HOPE","text":"v. spērāre: To hope confidently, cōnfīdere: to hope this, shows boldness; to effect it, courage, hoc spē concipere, audācis animī esse; ad effectum addūcere, virtūtis: to hope well of anybody, bene spērāre de aliquō: not to hope well of anybody, nihil bonī spērāre de aliquō: to hope every thing from the victory, omnia spērāre ex victōria: to cause to hope anything, ostendere aliquid (e.g., futūrōs frūctus; Vid: Cic., Cat. Maj., 19, 17): a thing makes me hope that I shall effect something, aliqua re in spem addūcor aliquid faciendī or cōnficiendī (Vid: Sall., Jug., 37, 3): to bid anybody be of good heart and hope for the best, jubēre aliquem bene spērāre bonōque esse animō: anything makes me hope that all will turn out well, aliquid me recte spērāre jubet: to have ceased to hope anything, dēspērāre de re: to begin to hope that anything will take place; e.g., that peace will be concluded, in spem pacis venīre or ingredī: to hope for anything, spērāre aliquid; spem habēre alicujus reī: to have hopes of obtaining anything, exspectāre aliquid (to look forward to it as probable): to hope for anything from anybody, aliquid ab aliquō exspectāre (opposed to postulare): I hope (as inserted parenthetically), spērō; ut spērō; id quod spērō (parenthetical)."}
+{"id":"main:11441","headword":"HOPEFUL","text":"(a) That has much hope, plēnus speī; spē animōque implētus (filled with hope and courage). (b) That affords much hope (as a son, daughter, pupil, etc.), bonae speī; qui spem bonae indolis dat; de quō bene spērāre possīs (Vid: Nep., Milt., 1, 1): very hopeful, optimae or ēgregiae speī. A hopeful daughter, ēgregiae speī fīlia (Tac.)."}
+{"id":"main:11442","headword":"HOPEFULLY","text":"by circumlocution. To regard anything hopefully., bonam spem de aliqua re habēre."}
+{"id":"main:11443","headword":"HOPELESS","text":"spē carens: spē orbātus: spē dejectus (that no longer has any hope: ☞ exspes is only poetical): dēspērātus (also = that is given up): my affairs are hopeless, omnī spē orbātus sum; nulla spes in me reliqua est: a hopeless state or condition, dēspērātiō rērum: in a hopeless manner [Vid: HOPELESSLY]: he lies in a hopeless state, omnes medicī diffīdunt (all the doctors give him up)."}
+{"id":"main:11444","headword":"HOPELESSLY","text":"sine spē; dēspēranter: almost hopelessly., exigua cum spē (e.g., animum trahere)."}
+{"id":"main:11445","headword":"HOPELESSNESS","text":"omnium rērum dēspērātiō."}
+{"id":"main:11446","headword":"HOPPER","text":"(of a mill), īnfundibulum."}
+{"id":"main:11447","headword":"HOPPING","text":"Vid. HOP, To HOP."}
+{"id":"main:11448","headword":"HORAL","text":"by genitive, hōrae, hōrārum: ☞ horalis very late."}
+{"id":"main:11449","headword":"HORDE","text":"Migratory tribe, vaga gēns (Quint.): vaga multitūdō (Quint.). Wandering hordes, vagae gentēs (Quint.); gentēs sēdem subinde mūtantēs (Plin., 2, 108, 112; but this use of subinde is post-classical). [Vid: NOMAD.] || Gang, Vid."}
+{"id":"main:11450","headword":"HOREHOUND","text":"*marrubium vulgāre (Linn.; the common white horehound). The black horehound, *marrubium ballotta (Linn.). The water horehound, *lycopus Eurōpaeus (Linn.)."}
+{"id":"main:11451","headword":"HORIZON","text":"orbis fīniens (Cic.): orbis, qui adspectum nostrum dēfīnit (Cic.): circulus fīniens: fīnītor or fīniens; or linea, quae inter aperta et occulta est, or horizōn (Sen.; all N. Quaest., 5, 17): linea, quae dīcitur horizōn (Vitr.). To cut the horizon at right angles, horizonta rectīs angulīs secāre (Sen., N. Quaest., 5, 17). The sun rises above the horizon, sōl ēmergit de subterrānea parte or suprā terram: anything bounds our horizon, aliquid aspectum nostrum dēfīnit."}
+{"id":"main:11452","headword":"HORIZONTAL","text":"lībrātus: aequus (level): dīrectus (going straight on). To make anything horizontal, ad rēgulam et lībellam exigere: a horizontal surface, *locus ad lībellam aequus: lībrāmentum. A horizontal line, linea dīrecta."}
+{"id":"main:11453","headword":"HORIZONTALLY","text":"ad lībram: ad lībellam."}
+{"id":"main:11454","headword":"HORN","text":"PROPR., cornu. A little horn, corniculum: to butt with the horns, cornibus ferīre, petere (†); against each other, cornibus inter se luctārī (†): to threaten with one’s horns, cornua obvertere alicui, or tollere in aliquem (also, figuratively, of setting one’s self to oppose him): to give anybody a pair of horns, adulterāre alicujus uxōrem; cum alicujus uxōre rem habēre: to receive a pair of horns, *dēcipī uxōris adulterio: of horns, corneus: to turn to horn, cornēscere (Plin). || By metonymy, what resembles a horn: (a) the horns of the moon, cornua lūnae; (b) a drinking-horn, cornu; (c) wind instrument, cornu: buccina [Vid: TRUMPET]. To blow the horn, cornu or būccinam īnflāre."}
+{"id":"main:11455","headword":"HORNBEAM","text":"*carpinus. The common hornbeam, *carpinus betulus."}
+{"id":"main:11456","headword":"HORN-BOOK","text":"liber, quō puerī īnstituuntur ad lectiōnem (after Quint., 1, 7, 17): *libellus elementōrum: *tabulae litterāriae."}
+{"id":"main:11457","headword":"HORNED","text":"cornūtus: corniger (poetical)."}
+{"id":"main:11458","headword":"HORNED CATTLE","text":"cornūta, plur., (sc. animalia). Herds of horned cattle, armenta cornūta: cornigera and armenta bucera are poetical."}
+{"id":"main:11459","headword":"HORNET","text":"crābrō: *vespa crābrō (Linn.). To bring a hornet’s nest about one’s ears, irritāre crābrōnēs (Prov., Plaut.)."}
+{"id":"main:11460","headword":"HORN-LANTERN","text":"lāterna cornea (Martisalis): cornu (Plaut., poetical)."}
+{"id":"main:11461","headword":"HORNY","text":"corneus: corneolus: To become horney, cornēscere."}
+{"id":"main:11462","headword":"HOROSCOPE","text":"hōroscopīum (Sid., Ep., 4, 13; instrument for calculating nativities): hōroscopus (Persius, 6, 18; Manil., 3, 190, etc.; anybody’s nativity): genesis (the constellation under which one is born; nativity; Juv., Suet.). Vid: NATIVITY."}
+{"id":"main:11463","headword":"HOROSCOPY","text":"genethliologia (γενεθλιολογία, Vitr., 9, 6, 2), or by circumlocution, praedictiō et notātiō cujusque vītae ex nātālī sīdere (Cic., Divin., 2, 42, 87)."}
+{"id":"main:11464","headword":"HORRIBLE","text":"horribilis (to be shuddered at, etc.; e.g., spectaculum, pestis, tempestas): horrendus (mostly †): foedus: abōminandus: dētestandus: dētestābilis (āversābilis, Lucr.): nefārius. Vid: HORRID."}
+{"id":"main:11465","headword":"HORRIBLY","text":"horrendum in modum: valdē, vehementer (excessively)."}
+{"id":"main:11466","headword":"HORRID","text":"Abominable, detestable, foedus: abōminandus: dētestābilis: āversābilis (the last in Lucr.; all of persons): nefārius (of persons, their designs and actions): immānis (horrible; of acts): horribilis (e.g., sonitus, spectāculum, species, pestis, tempestās): horrendus (†): horrid person, homo omnī parte dētestābilis: horrid man! o hominem impūrum! mōnstrum hominis"}
+{"id":"main:11467","headword":"HORRIDNESS","text":"Vid: FEARFULNESS (= terrible nature of anything)."}
+{"id":"main:11468","headword":"HORRIFIC","text":"Vid. DREADFUL, and FEARFUL = dreadful."}
+{"id":"main:11469","headword":"HORRIFY","text":"terrēre: exterrēre: perterrēre, etc. (horrificare, poetical)."}
+{"id":"main:11470","headword":"HORROR","text":"Shivering, shuddering, horror (i. e., ubi totum corpus intremit, Cels.). || Dread, extreme fear, horror (cold trembling, from fear; Cic.): terror, of anything, alicujus reī. Horror seizes anybody, horror perfundit aliquem (Cic.); horror subit alicujus animum; terror mihi incidit or me invādit. || Extreme aversion, āversātio, of anything, alicujus reī (Silver Age): dētestātio (of anything, alicujus reī, in Gell.; the connection does not occur in Cic. in this sense): animus āversissimus ab aliquō (a very great horror of anybody): to have a horror of anything, dētestārī aliquid: to have a horror of anybody, abhorrēre aliquem; animō esse āversissimō ab aliquō. || Horrible action, rēs nefanda or īnfanda: rēs atrōx or nefāria: tragoediae (tragic occurrences; ☞ Cic., Mil., 7, 18). The horrors of war, bellī vastātio: to perpetrate and suffer unutterable horrors, facere et patī īnfanda."}
+{"id":"main:11471","headword":"HORSE","text":"equus (general term, and the usual word in the more elevated prose style): caballus (for ordinary services; a hack): mannus (a Gallic horse or pony, kept for luxury; a palfrey, short, well-set, and fast-going): verēdus (light horse, hunter or courier’s horse, not used for drawing): cantērius (a gelding). A wild horse, equus ferus, equiferus (in a state of nature): a spirited horse, equus ferōcitāte exsultans. A horse rears, [Vid: REAR]: the horse reared and threw his rider, equus priōribus pedibus ērectīs excussit equitem (Liv., 8, 7): to fall over one’s horse’s neck, trāns cervīcem equī ēlābī (Liv., ib.): to wheel one’s horse round, circumagere equum (ib.): to teach a horse to amble, equōrum cursum minūtīs passibus frangere (Quint., 9, 4, 13): to rub down a horse, equum manibus cōnfricāre or perfricāre (both Veg.): to bring a horse into good condition again, equum ad corporis firmitātem revocāre (Veg.): a horse gets too fat, equus ultra modum sagīna prōvenit (Vegetious): to mount a horse, in equum ascendere: to alight from one’s horse, ex equō dēscendere (Prov.). One must not look a gift horse in the mouth, equī dōnātī dentēs nōn īnspiciuntur (Hier., Ep., ad Ephes. prooem.). Saddle-horse, sellāre jūmentum."}
+{"id":"main:11472","headword":"HORSEBACK","text":"To ride on horseback, equitāre: equō vehī. To take exercise on horseback, equō gestārī or vectārī (to show one’s self on horseback, etc.; e.g., of ladies; ☞ Plin., Ep., 9, 36, 5; Curt., 3, 3, 22). Exercise on horseback, vectātio (assidua) equī (Suet., Cal., 3). [Vid: To RIDE.] To hold a conference on horseback, ex equis colloquī (of two or several). To fight on horseback, ex equō (or ex equis, of more than one) pugnāre; also, equitem or equitēs pugnāre (i. e., as cavalry; opposed to peditem or pedites, of their dismounting to fight on foot)."}
+{"id":"main:11473","headword":"HORSE-BANE","text":"*phellandrium aquāticum (Linn., water-hemlock)."}
+{"id":"main:11474","headword":"HORSE-BEAN","text":"*vicia faba (Linn.)."}
+{"id":"main:11475","headword":"HORSE-BOY","text":"*puer equārius."}
+{"id":"main:11476","headword":"HORSE-BREAKER","text":"domitor equōrum, or, from context, domitor only."}
+{"id":"main:11477","headword":"HORSE-CHESTNUT","text":"*aesculus hippocastanum (Linn.)."}
+{"id":"main:11478","headword":"HORSE-CLOTH","text":"tegumentum equī (general term)."}
+{"id":"main:11479","headword":"HORSE-COMB","text":"*strigilis equis cōmendīs."}
+{"id":"main:11480","headword":"HORSE-DEALER","text":"mangō. To be a horse-dealer, negōtium equārium exercēre (Vid: Aurelius Victor, De Vir. III.)."}
+{"id":"main:11481","headword":"HORSE-DEALING","text":"quaestus mangōnicus (Suet., Vesp., 4): negōtiātiō equāria (Ulp.)."}
+{"id":"main:11482","headword":"HORSE-DOCTOR","text":"Vid: FARRIER."}
+{"id":"main:11483","headword":"HORSE-DUNG","text":"stercus equīnum: fimus equīnus or caballīnus. SYN. in DUNG."}
+{"id":"main:11484","headword":"HORSE-FLESH","text":"carō equī: caballīna (carō). To live upon horse-flesh, vītam corporibus equōrum tolerāre (Vid: Tac., Ann., 2, 24, 2)."}
+{"id":"main:11485","headword":"HORSE-FLY","text":"oestrus (so also, Linn.)."}
+{"id":"main:11486","headword":"HORSE-HAIR","text":"pilus equīnus (general term): seta equīna (the stronger hair; as a collective, plur., setae equinae): stuffed with horse-hair, equīnō fartus (☞ Cic., Verr., 5, 11, 27)."}
+{"id":"main:11487","headword":"HORSE-LAUGH","text":"cachinnus: cachinnātiō (as act): mīrus rīsus (portentous or astounding laughter, Cic.). To burst into a horse-laugh, cachinnum tollere (Cic.), edere (Suet.); in cachinnōs subitō effundī (Suet.); cachinnō concutī (to shake one’s sides with laughter, with majore, Juv.; hence magno, maximo, etc.); mīrum rīsum (mīrōs rīsus, of several) edere (Cic., Qu., Fr., 2, 10, 2): to burst out again into a horse-laugh, cachinnōs revocāre (Suet., Claud., 41)."}
+{"id":"main:11488","headword":"HORSE-LEECH","text":"Farrier, Vid: || Kind of leech; Vid: LEECH."}
+{"id":"main:11489","headword":"HORSEMAN","text":"eques (general term). To be a good horsemann, equō habilem esse; equis optime uti; equitandī perītissimum esse: to aim at the reputation of being a good horseman, equitandī laudem petessere (Cic., Tusc., 2, 26, 62). || Horsemen = cavalry, Vid."}
+{"id":"main:11490","headword":"HORSEMANSHIP","text":"*equitandī ars. Good horsemanship is highly thought of among us, equitandī laus apud nōs viget (Cic., Tusc., 2, 26, 62). To take great pains to acquire skill in horsemanship, equitandī laudem petessere (ib.). An exhibition of horsemanship, lūdicrum circēnse (Liv., 44, 9); or spectāculum circī (both, PROP., of the circus maximus, at Rome); or *spectāculum dēsultōrum (the desultores who leaped from horse to horse in the Roman circus being the nearest to exhibitors in our circuses)."}
+{"id":"main:11491","headword":"HORSE-POND","text":"locus ubi adaquari solent equī (Vid: Suet., Vit., 7): ☞ not fons caballinus, Persius, Prol., 1 = “fountain of Hippocrene.” HORSE-RACE, curriculum equōrum: cursus equōrum or equester: certāmen equōrum (as contest between the horses). ☞ Equiria were horse-races in honor of Mars."}
+{"id":"main:11492","headword":"HORSERADISH","text":"*cochleāria Armorica (Linn.)."}
+{"id":"main:11493","headword":"HORSE-ROAD","text":"*via, qua equō vectī commeant."}
+{"id":"main:11494","headword":"HORSESHOE","text":"solea ferrea: vestīgium equī (Plin. 28, 20, 81). The old Romans knew only the iron shoe they put on and took off at pleasure; with the country people this shoe consisted only of broom, hence called solea spartea, or spartea only; Vid: Schneider, Ind. ad Script. R.R. in v. solea, but that the later Romans, even in the time of Veg., knew of the modern horseshoe, as nailed on, is made very probable by modern scholars; Vid: John’s Jahrbb., 6, 3, p 366, sq. To put a horse’s shoes on, equō soleās ferreās induere; equum calceāre (in the ancient method), *equō soleās ferreās clāvis suppingere: to cast a shoe, vestīgium or soleam ferream ungula excutere (Vid: Plin., l. c.)."}
+{"id":"main:11495","headword":"HORSESHOE VETCH","text":"hippocrepis. Tufted horseshoe vetch, *hippocrepis comōsa (Linn.)."}
+{"id":"main:11496","headword":"HORSE-STEALER","text":"equī, or equōrum, fūr (in a single case) abigeus, abāctor (habitually)."}
+{"id":"main:11497","headword":"HORSE-STEALING","text":"fūrtum equī or equōrum (in a single case): abigeātus: abigendī studium (of the habit)."}
+{"id":"main:11498","headword":"HORSE-TAIL","text":"(the plant), *equisetum (Linn.)."}
+{"id":"main:11499","headword":"HORSE-TRAPPINGS","text":"Vid: TRAPPINGS."}
+{"id":"main:11500","headword":"HORSEWHIP","text":"virga, qua ad regendum equum ūtor, though this is a “stick” or “cane”: *flagellum, quō ad regendum equum ūtor, or, from context, flagellum only. Vid. WHIP, s."}
+{"id":"main:11501","headword":"HORTATION","text":"Vid: EXHORTATION."}
+{"id":"main:11502","headword":"HORTATORY","text":"hortātīvus (Quint.), or by circumlocution. A hortatory address, suāsiō (☞ hortatorius, adhortatorius, etc., are modern Latin)."}
+{"id":"main:11503","headword":"HORTICULTURE","text":"Vid: GARDENING."}
+{"id":"main:11504","headword":"HOSE","text":"Trowsers or breeches, Vid: || Stockings, Vid."}
+{"id":"main:11505","headword":"HOSPITABLE","text":"hospitālis (who gladly receives guests): līberālis: largus epulis (who gladly entertains). A hospitable house, domus, quae hospitibus patet: in a hospitable manner, hospitāliter; līberāliter."}
+{"id":"main:11506","headword":"HOSPITABLY","text":"hospitāliter (Liv.; e.g., invitare): līberāliter (with reference to the liberal entertainment given by the host). I liked my visit at Talna’s, nor could I have been more hospitably received, fuī libenter apud Talnam, nec potuī accipī līberālius (Cic., Att., 16, 6)."}
+{"id":"main:11507","headword":"HOSPITAL","text":"nosocomīum (νοσοκομεῖον, *Cod. Just., 1, 2, 19 and 22), or pure Latin, valētūdinārium (in the time of the emperors, when hospitals were first established). Lying-in hospital, *lechodochium: domus pūblica, ubi parturientibus opera praestātur."}
+{"id":"main:11508","headword":"HOSPITALITY","text":"hospitālitās (of one who cheerfully receives friends): līberālitās (of one who entertains his friends bountifully)."}
+{"id":"main:11509","headword":"HOST","text":"hospes (who receives friends under his roof): convīvātor or cēnae pater (who gives a party): caupō (publican). To reckon without one’s host, spē frūstrārī. || Army, exercitus, etc., Vid: || Consecrated wafer, pānis eucharisticus (ecclesiastical)."}
+{"id":"main:11510","headword":"HOSTAGE","text":"obses. To give hostages, obsidēs dare: to demand hostages, obsidēs exigere ab aliquō; obsidēs imperāre alicui: to retain anybody as a hostage, aliquem obsidem retinēre."}
+{"id":"main:11511","headword":"HOSTEL, HOSTELRY","text":"Vid: INN."}
+{"id":"main:11512","headword":"HOSTESS","text":"(a) From friendship, hospita or hospes. (b) For pay, domina caupōnās or tabernae [SYN. in INN]; opposed to ministra cauponae (bar-maid, servant at an inn)."}
+{"id":"main:11513","headword":"HOSTILE","text":"hostīlis (having, showing, or, of things, indicating the feeling of an enemy; inclined to break out in open acts of hostility): inimīcus (of an unfriendly disposition): īnfēnsus (incensed, enraged, embittered; denoting an excited state; it can only be used of persons or minds): īnfestus (whose hostile disposition threatens to show itself: denoting a quiescent state, it may also be used of things; spīculum, oculī, exercitus; and of countries). (The words are found in this connection and order.) inimīcus atque īnfestus; īnfestus atque inimīcus; īnfēnsus atque inimīcus; inimīcus īnfēnsusque: adversus (general term; opposed to); to anybody, alicui. To be hostile to anybody, inimīcō īnfēnsōque animō esse in aliquem: a hostile feeling, animus īnfestus or inimīcus; īnfēnsus animus atque inimīcus; animus hostīlis; animus aliēnus (dislike, estrangement): to entertain hostile sentiments or feelings against anybody, inimīcum, īnfestum, inimīcum et īnfestum, or īnfestum et inimīcum esse alicui; inimīcō īnfēnsōque animō esse in aliquem: very hostile feelings, āversissimō animō esse ab aliquō: to make anybody entertain hostile feelings against another, alicujus odium in aliquem concitāre: to adapt a hostile feeling, spīritus hostīlēs induere (Tac., Hist. 4, 57, 3): to regard anybody with the most hostile feelings, aliquem animō inīquissimō īnfēstissimōque intueri: to inspire anybody with hostile sentiments against another, odium alicujus in aliquem concitāre; aliquem or alicujus voluntātem ab aliquō abaliēnāre (to render averse or disinclined to): to become hostile to anybody, odium in aliquem concipere: in a hostile manner, hostīlem in modum: a hostile country, hostium terra (an enemy’s country), hostīlis terra or regiō (Cic.), or armīs animīsque īnfesta inimīcaque (Cic.)."}
+{"id":"main:11514","headword":"HOSTILELY","text":"hostīliter: inimīce: infense."}
+{"id":"main:11515","headword":"HOSTILITY","text":"animus īnfēnsus: inimīcus, or īnfēnsus atque inimīcus: animus hostīlis [Vid: ENMITY]. Hostilities, hostīlia, -ium. To commence hostilities, hostīlia coeptāre, facere, audēre: to cease hostilities, ab armīs recēdere."}
+{"id":"main:11516","headword":"HOSTLER","text":"servus equārius, or equārius (late; adjective, Valerius Max.; substantively, Solin., 45)."}
+{"id":"main:11517","headword":"HOT","text":"PROPR., calidus (warm, more or less; opposed to frigidus): candens (of a glowing heat, red hot): fervens: fervidus (boiling hot): aestuans (that really, or, as it were, boils up or ferments with heat): aestuōsus (full of boiling or fermenting heat, sultry; e.g., a wind, a day, road, etc.): ardens: flagrans (on fire, inflames; figuratively, of the passions): red hot, rutilus: a hot day, dies calidus, fervens, aestuōsus: in hot weather, and along a dusty road, I ended my journey, iter cōnficiēbāmus aestuōsa et pulverulenta via: to be hot, calēre, candēre, fervere, aestuāre (with the same difference as the adjectives above): to grow or become hot, calefierī: calēscere: incalēscere: fervēscere: effervēscere: candēscere: incandēscere, also with aestū (this, however, only with the poets): to make or render hot, calefacere (also figuratively = to roast anybody; to attack or set upon him with words; Vid: Cic., Quint. Fr., 3, 2, in.); fervefacere (PROP.). To be hot, candēre (to grow red by the heat of fire): ārdēre (to be on fire): fervere (to be boiling hot): aestuāre (stronger than fervere = to be in agitation and ferment through heat). FIG., ārdēre (of the glow of the eyes; then, also, of the heat of the passions): flagrāre (stronger than ardere, of the wild bursting forth of violent passions): to be hot with anger, īra ārdēre or flagrāre: to be hot after anybody (i. e., to feel violent love), ārdēre amōre alicujus (☞ poetically, ārdēre aliquō or aliquem). A hot soil, solum fervens or (stronger) aestuōsum (Plin., 15, 5, 6; 17, 19, 31): hot wines, vīna fervida (Hor., Sat., 2, 8, 38). Hot oven, furnus calidus (Plaut.). Hot-air pipes, impressī parietibus tubī, per quōs circumfunditur calor, qui ima simul et summa fovet aequāliter. Hot springs, aquae calidae or calentēs; aquae calidae, or aquārum calentium fontēs. || figuratively, (a) Too lively, too violent, calidus: ardens: fervens or fervidus: acer (violent; then, also, very lively): a hot horse, equus calidus or acer: a hot temper, ingenium ardens or fervidum: a hot youth, a youth of hot temperament, juvenis ferventis animī: hot in one’s decisions, rapidus in cōnsiliīs suis (Liv., 22, 12): a hot engagement, pugna acris; proelium ācre: where the battle is at the hottest, ubi Mars est atrōcissimus (Liv., 2, 46): when the contest became hotter, certāmine acoenso: there was some hot fighting, ācriter pugnābātur; magna vī certabatur; ācriter or ācerrime proeliabantur (sc. nostrī et equitēs): hot after anything (too eager or desirous for it), flagrans cupiditāte alicujus reī; cupidissimus alicujus reī. (b) Angry, inclined to anger, īrātus: īrācundus: praeceps ingeniō in īram: prōnus in īram (general terms): concitātus (roused, excited, as a mob): īra incēnsus, flagrans, ardens (very angry): to be hot, īra flagrāre, ārdēre (figuratively, to be very angry): anybody is terribly hot, aliquis furenter īrāscitur."}
+{"id":"main:11518","headword":"HOT-BATH","text":"balneum calidum. Hot-baths, thermae. [Vid: “Hot springs. “] To take a hot-bath, calida lavārī."}
+{"id":"main:11519","headword":"HOT-BED","text":"*ārea stercore satiāta: *ārea vitreīs mūnīta (if under glass; ☞ Plin., 9, 5, 23)."}
+{"id":"main:11520","headword":"HOTCH-POTCH","text":"farrāgō (with reference to the contents; Juv., 1, 86): sartāgō (with reference to the words; Persius, 1, 80)."}
+{"id":"main:11521","headword":"HOTEL","text":"Inn, Vid: || Town mansion of a wealthy person, īnsula (large private house, with no adjoining houses): turris (any towering edifice; hence=castle, etc.): but ☞ domus (as general term) is the usual term."}
+{"id":"main:11522","headword":"HOT-HEADED","text":"fervidioris animī: īrācundus (passionate): praeceps (ingeniō). A hot-headed young man, juvenis ferventis animī."}
+{"id":"main:11523","headword":"HOT-HOUSE","text":"*hypocaustum hortēnse; or by circumlocution, plantārum hīberna, quibus objecta sunt speculāria or objectae sunt vitreae (after Martisalis, 8, 14): or *plantārum hīberna vitreīs mūnīta."}
+{"id":"main:11524","headword":"HOTLY","text":"FIG., (a) Too violently, ārdenter: ferventer: ācriter: cupide: avide (desirously). To pursue the enemy too hotly, cupidius or avidius hostem īnsequī; ācrius īnstāre hostibus: to speak hotly, ferventer loquī: to act hotly, calide agere. (b) Angrily: to write too hotly, īrācundius scrībere."}
+{"id":"main:11525","headword":"HOTNESS","text":"Vid: HEAT."}
+{"id":"main:11526","headword":"HOTSPUR","text":"homo stolide ferōx: homo īrācundus (passionate)."}
+{"id":"main:11527","headword":"HOUGH","text":"s. genus commissūra: poples."}
+{"id":"main:11528","headword":"HOUGH","text":"v. succidere poplitem or (of several animals, or of more legs than one) poplitēs (succīsīs feminibus, poplitibusque, Liv., 22, 51)."}
+{"id":"main:11529","headword":"HOUND","text":"canis vēnāticus: (☞ Canis vēnātor poetic; canis ad venandum is bad Latin without some addition, as in, a good hound, canis ad vēnandum nobilis, where ad venandum depends on nobilis): to keep hounds, canes alere ad vēnandum (where ad venandum depends upon alere). (Prov.) To hold with the hounds and run with the hare, utrīque partī favēre; duābus sellīs sedēre."}
+{"id":"main:11530","headword":"HOUND’S-TONGUE","text":"cynoglossus (Plin.): *cynoglōssum (Linn.)."}
+{"id":"main:11531","headword":"HOUR","text":"hōra (both as the twenty-fourth part of a day and as an indefinite portion of time): hōrae spatium (the definite space of one hour): hōrae mōmentum (the short space of an hour, considered as the space within which something happens). Half an hour, sēmihōra: an hour and a half, sēsquihōra: three quarters of an hour, dōdrāns hōrae (Plin., 2, 14, 11): the twenty-fourth part of an hour, sēmuncia hōrae (ib.): in an hour, in hōra: in a single hour, in hōra ūna (Plaut.): above an hour, more than an hour, hōra amplius or hōram amplius (e.g., hōra or hōram amplius... jam mōliebantur, Cic., Verr., 4, 43, 95, where Zumpt reads hora, Orell., horam: ☞ Zumpt’s note, who shows that both forms are allowable): an hour before, etc., hōra ante, quara, etc.: in or within three hours, intrā trēs hōrās; tribus hōrīs: in the short space of an hour, hōrae mōmentō: in a few hours, brevī hōrārum mōmentō (Justinus, 2, 14); paucīs mōmentīs (in a short space of time; e.g., multa nātūra aut affingit, aut mūtat, etc., Cic.): in a very few hours, paucīs admodum hōrīs: three hours (long), trēs hōrās; per trēs hōrās: for several hours, per aliquot hōrārum spatia: from hour to hour, in hōrās: every hour; [Vid: HOURLY]: from this very hour, inde ab hoc temporis mōmentō: to have hardly four hours start of anybody, vix quatuor hōrārum spatiō antecēdere (i. e., to be four hours’ march before him, Caes.): at or to the hour (the fixed hour), ad hōram: every hour, omnī tempore: up to this hour, adhūc (☞ not hucusque, which never relates to time). In dating his letters he always added the hour at which they were finished, ad omnes epistolās hōrārum mōmenta, quibus datae significārentur, addēbat: in the last years of his life, Maecenas never got an hour’s sleep, Maecēnātī trienniō suprēmō nullō hōrae mōmentō contigit somnus: to sleep for several hours together, plūres hōrās et eās continuās dormīre (after Suet., Oct., 78): hardly to utter a word an hour, hōrīs decem verba novem dicere (Martisalis, 8, 7): day and hour, tempus et dies: the hour of anybody’s birth, hōra nātālis (Hor., Od., 2, 17, 18), or hōra qua aliquis gignitur or genitus est (after Justinus, 37, 2, 2; both of the hour of a child’s birth); tempus pariendī (with reference to the mother): anybody’s last hour, hōra novissima or suprēma: in his last hours, eo ipsō die, quō ē vīta excessit: leisure hours, ōtium: tempus ōtiōsum (when we have no business on our hands), tempus subsecīvum (the time one gets or steals, as it were, from one’s business or studies): to steal an hour or two from one’s studies, aliquid subsecīvī temporis studiīs suis subtrahere: to grant a few hours’ delay, diēculam addere (Ter., Andr., 5, 2, 27): lost hours, hōrae perditae (after Plin., Ep., 3, 5, 16, poterās hās hōrās nōn perdere). || The Hours (goddesses), Horae."}
+{"id":"main:11532","headword":"HOURLY","text":"singulīs hōrīs (in every hour): singulīs interpositīs hōrīs (at the end of each hour; e.g., singulōs cyathōs vīnī dare): omnibus hōrīs (at all hours; every hour): in hōrās (from hour to hour)."}
+{"id":"main:11533","headword":"HOUR-PLATE","text":"Vid: DIAL."}
+{"id":"main:11534","headword":"HOUSE","text":"s. domus (a house or a place for living in, with all its appurtenances, as, the house PROP. so called, the court, garden, etc. [hence = mansion, palace]; also that of animals, as, of the turtle; then, also, metonymy = house affairs; again = the family inhabiting the house; and, general term, the house of a citizen): aedēs, plur.; aedificium (the dwelling-house, the building; opposed to other places or single parts of it; Vid: Nep., Att., 13, 4, domus amoenitās nōn aedificiō sed silva cōnstābat. Ipsum enim tectum, etc.): domicilium (general term, a dwelling-place or residence, which anyone occupies for a certain space of time; Vid: Caes., B.G., 6, 30, aedificium circumdatum est silva, ut fere sunt domicilia Gallōrum, etc.): īnsula (a large building, separated on all sides from other buildings; the slave who had the superintendence of such was called insularius): tectum (PROP., a roof, frequently used by the Romans for “house,” considered as a place of protection): familia (the inhabitants of a house, especially the servants; then, also, the family from which anyone is descended): genus (the family from which anyone is descended): rēs familiāris (house affairs): A small house, domuncula: aediculae: casa (a cottage, hut): a large town house, palātium: molēs (in respect of immense extent): in the house, domī: in or at my house, domī meae; in domō mea; domī apud me (☞ domī meae, tuae, suae, nostrae, vestrae, aliēnae; but with any other adjective, or with genitive of the possessor, the preposition is preferred; e.g., in domō Caesaris, though even Cic. says domī Caesaris; Vid: HOME): from house to house, per domōs; ostiātim (from door to door): to search anybody’s house, inquīrere apud aliquem (general term, Cic., Att., 1, 16, 12); to order anybody’s house to be searched, immissīs (līctōribus cēterīsque) pūblicīs ministrīs angulātim sēdulō cūncta perlūstrārī jubēre (Apul., Met., 9, p. 237, 25; ☞ Petronius, 98, 1): to search anybody’s house for stolen goods, apud aliquem rem furtīvam quaexeie (Justinus, Inst., 4, 1); fūrtum quaerere in domō alicujus (Fest. p. 199, Dac.). ☞ The “act of searching anybody’s house” was scrutinium (Apul., Met., 9, p. 237, 25): to find the stolen goods in anybody’s house, rem furtīvam in alicujus domō dēprēndere: to set one’s house in order, omnes rēs dīligentissime cōnstituere (Hirt., B. Afr., 88): sarcinās colligere, antequam proficīscar ē vīta (= prepare for death, Varr., R.R., 1, init.): to leave or quit a house, ēmigrāre (ē) domō (opposed to immigrāre in domum, to get into a new house): to keep open house, alicui quotīdiē sīc cēna coquitur, ut invocātis amicīs ūna cēnāre liceat (after Nep., Cim., 4, 3): property in houses, urbānum praedium (applying not only to property in towns, but to the possession of any buildings: ☞ Ulp., Dig., 50, 16, 198). The affairs of the house; Vid: “DOMESTIC affairs” || House and home, sedēs (a residence): fundus (an estate, land and house): domus et fundus, or domus et possessiōnēs (a house and estate or possession). To drive anyone from house and home, exturbāre aliquem ē possessiōnibus, or bonīs patriīs, or laribus patriīs, or fortūnīs omnibus: to leave house and home (in order to go into a foreign country), domum et propinquōs relinquere (to leave one’s home and relations): to fight for house and home, prō tectīs moenibusque dīmicāre; prō aris et focis pugnāre (both of the inhabitants of a town, country, etc.). The master, the mistress of a house, herus, hera (in respect of those under them); pater, māter familiās or familiae (in respect of the family): the people (servants) of the house, domesticī, familia: back of the house, postīca pars or postīcae partēs aedium, domus postīca (the building or buildings behind); āversa domus pars (as opposed to the front of the house; the windows of which look into the court): to creep out through the back of the house, domō postīca clam ēgredī; per āversam domus partem fūrtim dēgredī: from my, our house, a me, a nōbīs (especially in Plaut. and Terentianus): to keep the house, domī or domō se tenere or retinēre (general terms): pūblicō carere or se abstinēre; in pūblicum nōn prōdīre (to show one’s self seldom in public); domō nōn excēdere or nōn ēgredī (not to stir from the house); domō abdī (to hide one’s self in one’s house): never to quit the house, domō pedem nōn efferre: to be in the house [Vid: “to be at HOME”]: to drive anybody from one’s house, aliquem domō expellere, extrūdere, or ējicere; aliquem forās trūdere. To entertain in one’s house, hospitiō accipere or excipere aliquem; hospitiō domum ad se recipere aliquem, hospitium alicui praebēre (as a guest); in domum suam recipere aliquem tectō accipere or recipere aliquem; tectum praebēre alicui (general terms, to receive into one’s house, under one’s roof; accipere, more as a friend; excipere and recipere, as a protector, etc.); recipere, receptāre aliquem or aliquem ad se (to receive to one’s self, especially of those who conceal thieves, etc.; hence called receptores): to be received into anybody’s house, esse in hospitiō apud aliquem; hospitiō alicujus uti."}
+{"id":"main:11535","headword":"HOUSE","text":"v. To place under shelter for protection, condere (e.g., frūmentum): contegere. (The words are found in this connection and order.) condere et repōnere (e.g., frūctus); repōnere contegereque (e.g., arma omnia, Caes.): in tecta contegere (e.g., troops, mīlitēs). || Receive under one’s roof, tectō recipere aliquem (Caes., B.G., 7, 66, 7): recipere aliquem in tectum (Plaut., Rud., 2, 7, 16): hospitiō aliquem excipere: moenibus tectīsque accipere aliquem: tectīs et sēdibus recipere aliquem (these two of the inhabitants of a town harboring soldiers, exiles, etc.): stabulare (general term, to place animals in a stall, Varr., R.R., 1, 21). To be housed, tectum subiisse (of a person): stabulari (post- Augustan, of animals): or the passives of the verbs above given. || INTRANS., To reside under anybody’s roof, habitāre cum aliquō (also used IMPROP., as Milton, etc., use “to house;” e.g., hiems habitat in Alpīnīs jugis). Vid: RESIDE."}
+{"id":"main:11536","headword":"HOUSE-BREAKER","text":"effractārius (Sen., Ep., 68): effractor (Jurisconsulti, Paullus, Dig., 1, 15; Ulp., Dig., 47, 17, 1), or, by circumlocution, qui domōs perfringit or in domibus fūrta facit."}
+{"id":"main:11537","headword":"HOUSE-BREAKING","text":"effrāctūra (Jurisconsulti, Paullus, Dig., 15, 3, 2; Scaevola, ib., 38, 2, 48). Or by circumlocution with domum perfringere."}
+{"id":"main:11538","headword":"HOUSE-DOG","text":"canis domesticus, or *canis tectī, aedium, etc., custos (as guard; custos, of dogs, Verg., 3, 406; Col., 7, 12): catēnārius canis (as chained up, Petronius, Sat., 72, 7; Sen., De Ir., 3, 37)."}
+{"id":"main:11539","headword":"HOUSE-DOOR","text":"Vid: DOOR."}
+{"id":"main:11540","headword":"HOUSEHOLD","text":"domus (e.g., domus tota te nostra salūtat, etc.): familia [Vid: FAMILY]. A well-conducted household (morally), domus pudīca (Quint.): the whole household, ūniversa domus: household expenses, sumtus domesticus."}
+{"id":"main:11541","headword":"HOUSEHOLD-BREAD","text":"pānis cibārius or plēbeius."}
+{"id":"main:11542","headword":"HOUSEHOLD GOD","text":"lār: household gods, larēs: (dii) penātēs (gods of the family)."}
+{"id":"main:11543","headword":"HOUSEHOLD-STUFF","text":"Vid: FURNITURE."}
+{"id":"main:11544","headword":"HOUSEHOLDER","text":"pater familiās (as father of the family): aedium or aedificiī dominus (as owner of a house): qui domum habet."}
+{"id":"main:11545","headword":"HOUSEKEEPER","text":"Householder, Vid: || Upper female servant, quae rēs domesticās dispēnsat: dispēnsātrīx (late)."}
+{"id":"main:11546","headword":"HOUSEKEEPING","text":"*administrātiō or cūra reī familiāris. Anybody’s housekeeping is very expensive, domus est sumtuosa (Terentianus): expenses of housekeeping [Vid: “DOMESTIC expenses”]. Careful or economical housekeeping, dīligentia domestica; dīligentia in re familiārī tuenda: to be economical in one’s housekeeping, parce or frūgāliter vīvere."}
+{"id":"main:11547","headword":"HOUSELEEK","text":"*sempervīvum tectōrum (Linn.), HOUSELESS, qui domum nōn habet (who does not possess a house): quem tectum nullum accipit (after Cic., Att., 5, 16, 3; who finds no roof to shelter him). To run up temporary buildings to receive the houseless poor, subitāria aedificia exstruere, quae multitūdinem inopem accipiant (Tac., Ann., 15, 39)."}
+{"id":"main:11548","headword":"HOUSEMAID","text":"ancilla (general term): cubiculāria (chamber-maid; sc. ancilla or famula)."}
+{"id":"main:11549","headword":"HOUSE-RENT","text":"merces habitātiōnis. What house-rent does he pay? quantī habitat? to pay a heavy house-rent, magnī habitāre: his house-rent is 30, 000 asses, trīginta mīllibus (sc. aeris) habitat: not to call upon anybody for his house-rent, alicui annuam habitātiōnem remittere, or annuam mercēdem habitātiōnis dōnāre."}
+{"id":"main:11550","headword":"HOUSE-ROOM","text":"spatium (general term): laxitās (ample size, e.g., aedium). Plenty of house-room, spatiōsa et capāx domus; laxior domus (Velleius, 2, 81): to have plenty of house-room, bene habitāre (general term); laxe (et magnifice) habitāre: not to have house-room enough, *anguste habitāre or parum laxe habitāre. No house, however large, could furnish house-room for such a multitude of slaves, turba servōrum quamvīs magnam domum angustet (Sen., Cons, ad Helv., 11 angustare, post-Augustan). Not house-room enough; a house in which there is not house-room enough, domus angusta (Cic.)."}
+{"id":"main:11551","headword":"HOUSE-SPARROW","text":"*passer domesticus."}
+{"id":"main:11552","headword":"HOUSE-TAX","text":"tribūtum in singulās domōs impositum (after Caes., B.C., 3, 32)."}
+{"id":"main:11553","headword":"HOUSE-TOP","text":"aedium, domus, etc., culmen or summum culmen (Liv., 1, 34)."}
+{"id":"main:11554","headword":"HOUSE-WARMING","text":"To give a house-warming, *initium in domum aliquam immigrandī epulis datis (cēna data, etc.) auspicārī (after initium in scēnam prōdeundī auspicārī, Suet., Cal., 54): cēna et pōculīs magnīs inaugurātur aliquis aedium dominus (after Apul., Met., 7, 191, where it is inaugurātur dux latrōnum)."}
+{"id":"main:11555","headword":"HOUSEWIFE","text":"māter familiās (as the mother): hera (as mistress): quae rēs domesticās dispēnsat (as managing the stores, etc). A good housewife, mulier frūgi, attenta ad rem: to be a good housewife, rēs domesticās or rem familiārem bene administrāre; attentam esse ad rem: to be a bad housewife, rem familiārem negligere."}
+{"id":"main:11556","headword":"HOUSEWIFERY","text":"cūra rērum domesticārum. Vid: HOUSEKEEPING."}
+{"id":"main:11557","headword":"HOUSINGS","text":"Vid: HORSE-CLOTH, TRAPPINGS."}
+{"id":"main:11558","headword":"HOVEL","text":"tugurium or (Apul.) tuguriolum (poor cottage, covered with straw, etc.; any hut to protect against wind and weather): casa, diminutive, casula (Petronius, Plin., Juv.; cottage): casa repentīna (as hastily run up to protect from the rain, etc.): gurgustium (small and wretched dwelling, Cic.)."}

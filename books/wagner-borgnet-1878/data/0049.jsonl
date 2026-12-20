@@ -1,450 +1,230 @@
-{"id":"gallico:8855","headword":"Trente fois","text":"Trente fois, Trīcies."}
-{"id":"gallico:8856","headword":"Pār trente","text":"Par trente, Tricēni."}
-{"id":"gallico:8857","headword":"Trentième","text":"Trentième, Trīcēsimus, trīgēsimus."}
-{"id":"gallico:8858","headword":"TRÉPIGNER","text":"TRÉPIGNER, Tripudiō, supplōdō."}
-{"id":"gallico:8859","headword":"TRÈ̄S","text":"TRÈS, Perquam, valdē, oppidō."}
-{"id":"gallico:8860","headword":"TRÉSOR","text":"TRÉSOR, Thēsaurus, opes, dīvitiæ."}
-{"id":"gallico:8861","headword":"Trésor public","text":"Trésor public, Pecūniæ pūblicæ."}
-{"id":"gallico:8862","headword":"Trésor royal","text":"Trésor royal, Gaza, ærārium, pecūnia, thēsaurus."}
-{"id":"gallico:8863","headword":"TRESSAILLIR de joie","text":"TRESSAILLIR de joie, Gestiō."}
-{"id":"gallico:8864","headword":"TRÈVE","text":"TRÈVE, Indūciæ."}
-{"id":"gallico:8865","headword":"TRIANGULAIRE","text":"TRIANGULAIRE, Triangulus."}
-{"id":"gallico:8866","headword":"TRIBŪ","text":"TRIBU, Tribus, curia, corpus."}
-{"id":"gallico:8867","headword":"Pār tribus","text":"Par tribus, Tribūtim."}
-{"id":"gallico:8868","headword":"TRIBŪNAL","text":"TRIBUNAL, Tribūnal, sella jūdiciāria."}
-{"id":"gallico:8869","headword":"Siéger sur son tribūnal","text":"Siéger sur son tribunal, Jūra reddō."}
-{"id":"gallico:8870","headword":"TRIBŪNE","text":"TRIBUNE, Suggestum, rostra, locus cōnciōnum."}
-{"id":"gallico:8871","headword":"Monter à la tribūne","text":"Monter à la tribune, Suggestum ascendō."}
-{"id":"gallico:8872","headword":"TRIBUNAT","text":"TRIBUNAT, Tribūnātus."}
-{"id":"gallico:8873","headword":"Tribun","text":"Tribun, Tribūnus."}
-{"id":"gallico:8874","headword":"TRIBUT","text":"TRIBUT, Tribūtum, vectīgal, stīpendium."}
-{"id":"gallico:8875","headword":"Payer lē tribut","text":"Payer le tribut, Vectīgal pendō, do tribūta, stīpendia dēpendō."}
-{"id":"gallico:8876","headword":"Tributaire","text":"Tributaire, Tribūtārius, vectīgālis, stipendiārius."}
-{"id":"gallico:8877","headword":"TRIDENT","text":"TRIDENT, Fuscina, tridēns."}
-{"id":"gallico:8878","headword":"TRIER","text":"TRIER, Diribeo, discernō, sēparō."}
-{"id":"gallico:8879","headword":"TRIOMPHE","text":"TRIOMPHE, Triumphus, victōris pompa, palma, victōria, laurus."}
-{"id":"gallico:8880","headword":"Obtenir lēs honneurs du triomphe","text":"Obtenir les honneurs du triomphe, Triumphō, triumphum agō."}
-{"id":"gallico:8881","headword":"Triompher","text":"Triompher, Vincō, dēvincō, expugnō, prœliīs frangō, triumphō."}
-{"id":"gallico:8882","headword":"Triomphal","text":"Triomphal, Triumphālis."}
-{"id":"gallico:8883","headword":"TRIPLE","text":"TRIPLE, Triplex, triplus, Cf. Trois."}
-{"id":"gallico:8884","headword":"TRISTESSE","text":"TRISTESSE, Mœror, mœstitia, trīstitia, squālor."}
-{"id":"gallico:8885","headword":"Trīste","text":"Triste, Mœstus, trīstis, mœrens, sordidātus, squālidus."}
-{"id":"gallico:8886","headword":"Tristement","text":"Tristement, Mœste, cum mœrore, nēquiter, flēbiliter, miserabiliter."}
-{"id":"gallico:8887","headword":"TRIUMVIRAT","text":"TRIUMVIRAT, Triumvirātus, triumvirōrum magistrātus."}
-{"id":"gallico:8888","headword":"Triumvir","text":"Triumvir, Triumvir."}
-{"id":"gallico:8889","headword":"TRIVIAL","text":"TRIVIAL, Trītus, contemptus."}
-{"id":"gallico:8890","headword":"TRŌIS","text":"TROIS, Trēs."}
-{"id":"gallico:8891","headword":"De trōis façons","text":"De trois façons, Tripliciter."}
-{"id":"gallico:8892","headword":"Trōis fois","text":"Trois fois, Ter."}
-{"id":"gallico:8893","headword":"Trōis pār trōis","text":"Trois par trois, Terni."}
-{"id":"gallico:8894","headword":"Espace de trōis jours","text":"Espace de trois jours, Trīduum."}
-{"id":"gallico:8895","headword":"Espace de trōis ans","text":"Espace de trois ans, Triennium."}
-{"id":"gallico:8896","headword":"Tiers (lē)","text":"Tiers (le), Triēns."}
-{"id":"gallico:8897","headword":"Troisième","text":"Troisième, Tertius."}
-{"id":"gallico:8898","headword":"Trōis cents","text":"Trois cents, Trecenti."}
-{"id":"gallico:8899","headword":"TROMPERIE","text":"TROMPERIE, Fraus, dolus."}
-{"id":"gallico:8900","headword":"Tromper","text":"Tromper, Dēcipiō, circumveniō, fraudō, fallō, dēfraudo."}
-{"id":"gallico:8901","headword":"Se tromper","text":"Se tromper, Errō, errōre dūcor, vagor, ēvagor, labor, fallor, dēcipior."}
-{"id":"gallico:8902","headword":"TROMPETTE","text":"TROMPETTE, Buccina, tuba bellī."}
-{"id":"gallico:8903","headword":"Trompette guerrière","text":"Trompette guerrière, Classicum, sonus tubārum."}
-{"id":"gallico:8904","headword":"TROMPETTE (lē)","text":"TROMPETTE (le), Buccinātor, præcō."}
-{"id":"gallico:8905","headword":"TRONC","text":"TRONC, Truncus."}
-{"id":"gallico:8906","headword":"Tronqué","text":"Tronqué, Decurtatus."}
-{"id":"gallico:8907","headword":"TRÔNE","text":"TRÔNE, Solium, sedēs."}
-{"id":"gallico:8908","headword":"TROP","text":"TROP, Nimiō, nimis, nimium."}
-{"id":"gallico:8909","headword":"TROPHÉE","text":"TROPHÉE, Tropæum, victōriæ monumentum."}
-{"id":"gallico:8910","headword":"TROU","text":"TROU, Forāmen."}
-{"id":"gallico:8911","headword":"Trouer","text":"Trouer, Perterebrō, exterebro."}
-{"id":"gallico:8912","headword":"TROUBLE","text":"TROUBLE, Cōnsternātiō, perturbātiō, conturbātiō, cōnfūsiō."}
-{"id":"gallico:8913","headword":"TROUBLE (Désordre)","text":"— (Désordre), Tumultus, tumultuātio, sēditiō, turba."}
-{"id":"gallico:8914","headword":"Troubler","text":"Troubler, Turbō, perturbō, misceō, permisceō, conturbō, cōnfundō."}
-{"id":"gallico:8915","headword":"Se troubler","text":"Se troubler, Trepidō."}
-{"id":"gallico:8916","headword":"TROUBLE (adj.)","text":"TROUBLE (adj.), Turbidus, impūrus, sordidus."}
-{"id":"gallico:8917","headword":"Voir trouble","text":"Voir trouble, Cæcūtiō."}
-{"id":"gallico:8918","headword":"Troublé","text":"Troublé, Turbidus, perturbātus, confūsus."}
-{"id":"gallico:8919","headword":"Avec trouble","text":"Avec trouble, Turbulente, turbide."}
-{"id":"gallico:8920","headword":"Avec trouble (Tumultueusement)","text":"— (Tumultueusement), Tumultuōse."}
-{"id":"gallico:8921","headword":"TROUPE","text":"TROUPE, Agmen, multitūdō armāta, turma."}
-{"id":"gallico:8922","headword":"En troupe serrée","text":"En troupe serrée, Cōnfertim."}
-{"id":"gallico:8923","headword":"Pār troupes","text":"Par troupes, Gregātim, per gregēs."}
-{"id":"gallico:8924","headword":"TROUPEAU","text":"TROUPEAU, Grex, cœtus, turba."}
-{"id":"gallico:8925","headword":"Troupeau de gros bétail","text":"Troupeau de gros bétail, Armentum."}
-{"id":"gallico:8926","headword":"TROUVER","text":"TROUVER, Inveniō, reperio, dēprehendō, nancīscor."}
-{"id":"gallico:8927","headword":"TŪ, TOI","text":"TU, TOI, Tū."}
-{"id":"gallico:8928","headword":"TUBE","text":"TUBE, Tubus, fistula."}
-{"id":"gallico:8929","headword":"TUER","text":"TUER, Interficiō, mortem afferō, necō, interimō, occido."}
-{"id":"gallico:8930","headword":"Se tuer à travailler","text":"Se tuer à travailler, Studiīs immorior."}
-{"id":"gallico:8931","headword":"TUILE","text":"TUILE, Tegula."}
-{"id":"gallico:8932","headword":"TUMEUR","text":"TUMEUR, Tumor."}
-{"id":"gallico:8933","headword":"Tuméfié","text":"Tuméfié, Tumidus, turgidus."}
-{"id":"gallico:8934","headword":"TUMULTE","text":"TUMULTE, Tumultus, tumultuātio."}
-{"id":"gallico:8935","headword":"Faire du tumulte","text":"Faire du tumulte, Strepō."}
-{"id":"gallico:8936","headword":"TUNIQUE longue","text":"TUNIQUE longue, Tunica tālāris."}
-{"id":"gallico:8937","headword":"Vêtu d’ūne tunique","text":"Vêtu d’une tunique, Tunicātus."}
-{"id":"gallico:8938","headword":"TUTELLE","text":"TUTELLE, Tūtēla, dēfēnsiō."}
-{"id":"gallico:8939","headword":"TYPE","text":"TYPE, Typus, signum, forma, norma, rēgula, species."}
-{"id":"gallico:8940","headword":"TYRANNIE","text":"TYRANNIE, Tyrannia."}
-{"id":"gallico:8941","headword":"Tyrān","text":"Tyran, Tyrannus, oppressor cīvitātis, ēreptor lībertātis."}
-{"id":"gallico:8942","headword":"Tyranniquement","text":"Tyranniquement, Tyrannice, crūdēliter, superbe."}
-{"id":"gallico:8943","headword":"ULCÈRE","text":"ULCÈRE, Ulcus."}
-{"id":"gallico:8944","headword":"Couvert d’ulcèrēs","text":"Couvert d’ulcères, Ulcerōsus, plēnus ulceribus."}
-{"id":"gallico:8945","headword":"Ulcérer","text":"Ulcérer, Ulcerō, ulcus faciō, corrumpō."}
-{"id":"gallico:8946","headword":"Ulcéré","text":"Ulcéré, Ulcerātus, exulcerātus."}
-{"id":"gallico:8947","headword":"UN (seul)","text":"UN (seul), Ūnus, solus, singulāris."}
-{"id":"gallico:8948","headword":"UN (Quelconque)","text":"— (Quelconque), Ullus, aliquis, ūnus."}
-{"id":"gallico:8949","headword":"Un à un (adj.)","text":"Un à un (adj.), Singuli, ūnusquisque."}
-{"id":"gallico:8950","headword":"Un à un (adv.)","text":"Un à un (adv.), Singillātim, singulātim."}
-{"id":"gallico:8951","headword":"L’un l’autre","text":"L’un l’autre, Vicissim, inter se."}
-{"id":"gallico:8952","headword":"L’un après l’autre","text":"L’un après l’autre, Super alium alius, alia super alia, singulātim, singillātim."}
-{"id":"gallico:8953","headword":"L’un et l’autre","text":"L’un et l’autre, Uterque."}
-{"id":"gallico:8954","headword":"L’un ou l’autre","text":"L’un ou l’autre, Alteruter, e duōbus alter."}
-{"id":"gallico:8955","headword":"L’un est meilleur que l’autre","text":"L’un est meilleur que l’autre, Alius aliō melior."}
-{"id":"gallico:8956","headword":"UNANIMITÉ","text":"UNANIMITÉ, Ūnanimitas."}
-{"id":"gallico:8957","headword":"Ūnanime","text":"Unanime, Ūnanimis."}
-{"id":"gallico:8958","headword":"UNION","text":"UNION, Junctio, conjunctio, colligatio."}
-{"id":"gallico:8959","headword":"Unir","text":"Unir, Jungō, conjungō, jugō, misceō, cōnfundō, sociō, conciliō."}
-{"id":"gallico:8960","headword":"ŪNĪQUE","text":"UNIQUE, Ūnicus, ūnus."}
-{"id":"gallico:8961","headword":"Uniquement","text":"Uniquement, Ūnice, solum, tantum, modo."}
-{"id":"gallico:8962","headword":"ŪNĪTÉ (l’)","text":"UNITÉ (l’), Simplum."}
-{"id":"gallico:8963","headword":"UNIVERS","text":"UNIVERS, Mundus, ūniversitas rērum, orbis ūniversus."}
-{"id":"gallico:8964","headword":"UNIVERSALITÉ","text":"UNIVERSALITÉ, Universalitas."}
-{"id":"gallico:8965","headword":"Universel","text":"Universel, Ūniversālis."}
-{"id":"gallico:8966","headword":"UNIVERSITÉ","text":"UNIVERSITÉ, Artium ac disciplīnārum omnium palæstra."}
-{"id":"gallico:8967","headword":"URBANITÉ","text":"URBANITÉ, Urbānitās, comitās, cīvīlis vīta."}
-{"id":"gallico:8968","headword":"URNE","text":"URNE, Urna, hydria."}
-{"id":"gallico:8969","headword":"USAGE","text":"USAGE, Mōs, cōnsuētūdō, īnstitūtum, ūsus, modus."}
-{"id":"gallico:8970","headword":"C’est l’usage, il est d’usage","text":"C’est l’usage, il est d’usage, Moris est, in more est."}
-{"id":"gallico:8971","headword":"Contre l’usage","text":"Contre l’usage, Inūsitāte, īnsolenter."}
-{"id":"gallico:8972","headword":"Conformément à l’usage","text":"Conformément à l’usage, Ūsitāte, vulgāriter, populāriter."}
-{"id":"gallico:8973","headword":"Selon l’usage","text":"Selon l’usage, Ūsitātō more."}
-{"id":"gallico:8974","headword":"Faire usage de","text":"Faire usage de, Ūtor, ūsūrpō."}
-{"id":"gallico:8975","headword":"Ūser (de)","text":"User (de), Ūsūrpō, ūtor, in ūsum adhibeō."}
-{"id":"gallico:8976","headword":"Usité","text":"Usité, Ūsitātus, pervulgātus, ūsū receptus."}
-{"id":"gallico:8977","headword":"USTENSILES","text":"USTENSILES, Ūtēnsilia."}
-{"id":"gallico:8978","headword":"Usufruit","text":"Usufruit, Ūsusfructus."}
-{"id":"gallico:8979","headword":"ŪSŪRE","text":"USURE, Feneratio, fēnoris exercitātiō."}
-{"id":"gallico:8980","headword":"Prê̄ter à ūsūre","text":"Prêter à usure, Fēneror, fēnorī do, fēnorī locō."}
-{"id":"gallico:8981","headword":"Usurier","text":"Usurier, Fenerātor."}
-{"id":"gallico:8982","headword":"Usuraire","text":"Usuraire, Fēnebris."}
-{"id":"gallico:8983","headword":"Usurairement","text":"Usurairement, Fenerātō."}
-{"id":"gallico:8984","headword":"ŪSER","text":"USER, Terō, conterō, cōnsūmō."}
-{"id":"gallico:8985","headword":"S’ūser","text":"S’user, Obsolēscō."}
-{"id":"gallico:8986","headword":"Ūsé","text":"Usé, Obsolētus."}
-{"id":"gallico:8987","headword":"Utilité","text":"Utilité, Ūtilitās, ēmolumentum, frūctus, commoditās, opportūnitās."}
-{"id":"gallico:8988","headword":"Il ne songe qu’à son utilité personnelle","text":"Il ne songe qu’à son utilité personnelle, Ad suam ūtilitātem refert omnia."}
-{"id":"gallico:8989","headword":"Ūtile","text":"Utile, Ūtilis, frūctuōsus, commodus, frūgifer, salūtāris."}
-{"id":"gallico:8990","headword":"Être ūtile","text":"Être utile, Prōsum, ūtilitātem afferō."}
-{"id":"gallico:8991","headword":"Il est ūtile","text":"Il est utile, Condūcit, ūtile est, prōdest, cōnfert, interest, pertinet."}
-{"id":"gallico:8992","headword":"Il est ūtile à la science","text":"Il est utile à la science, Cōnfert multum ad scientiam."}
-{"id":"gallico:8993","headword":"Utilement","text":"Utilement, Salutariter, ūtiliter, commode."}
-{"id":"gallico:8994","headword":"VACANCES","text":"VACANCES, Fēriæ, dies quiētis."}
-{"id":"gallico:8995","headword":"Vacances dēs tribunaux","text":"Vacances des tribunaux, Justitium."}
-{"id":"gallico:8996","headword":"VACARME","text":"VACARME, Strepitus, fragor."}
-{"id":"gallico:8997","headword":"Faire du vacarme","text":"Faire du vacarme, Strepō, perstrepō."}
-{"id":"gallico:8998","headword":"VACHE","text":"VACHE, Vacca."}
-{"id":"gallico:8999","headword":"VACILLER","text":"VACILLER, Vacillo, titubō, hæsitō."}
-{"id":"gallico:9000","headword":"VAGABOND","text":"VAGABOND, Vagus, errāns, errāticus, omnivagus."}
-{"id":"gallico:9001","headword":"VAISSEAU","text":"VAISSEAU, Nāvis, nāvigium."}
-{"id":"gallico:9002","headword":"Vaisseau (sans pont)","text":"Vaisseau (sans pont), Aphractus."}
-{"id":"gallico:9003","headword":"Équiper un vaisseau","text":"Équiper un vaisseau, Nāvim comparō."}
-{"id":"gallico:9004","headword":"Radouber un vaisseau","text":"Radouber un vaisseau, Colligō nāvim de integrō."}
-{"id":"gallico:9005","headword":"Commandant de vaisseau","text":"Commandant de vaisseau, Navarchus."}
-{"id":"gallico:9006","headword":"VAISSELLE","text":"VAISSELLE, Vāsa."}
-{"id":"gallico:9007","headword":"VALET de pied","text":"VALET de pied, Pedissequus, famulus."}
-{"id":"gallico:9008","headword":"VALEUR","text":"VALEUR, Pretium."}
-{"id":"gallico:9009","headword":"Valoir","text":"Valoir, Valeō, polleō."}
-{"id":"gallico:9010","headword":"Il vaut mieux","text":"Il vaut mieux, Præstat, melius est, satius est."}
-{"id":"gallico:9011","headword":"Cēlā ne vaut pas la peine de","text":"Cela ne vaut pas la peine de, Vix erit operæ pretium."}
-{"id":"gallico:9012","headword":"Qui est de grande valeur","text":"Qui est de grande valeur, Pretiōsus, magnī pretiī."}
-{"id":"gallico:9013","headword":"VALISE","text":"VALISE, Pēra viātōria."}
-{"id":"gallico:9014","headword":"VALLÉE","text":"VALLÉE, Vallis."}
-{"id":"gallico:9015","headword":"VANITÉ","text":"VANITÉ, Jactātio, ostentātiō, vānitās."}
-{"id":"gallico:9016","headword":"Tirer vanité de","text":"Tirer vanité de, Glōrior de aliqua re."}
-{"id":"gallico:9017","headword":"Vain","text":"Vain, Inānis, vacuus, supervacuus, levis, cassus, vānus, fūtilis, inānis."}
-{"id":"gallico:9018","headword":"En vain","text":"En vain, Frūstrā, sine causa, incassum."}
-{"id":"gallico:9019","headword":"VANNER","text":"VANNER, Ventilō."}
-{"id":"gallico:9020","headword":"Vanneur","text":"Vanneur, Ventilātor."}
-{"id":"gallico:9021","headword":"VANTER","text":"VANTER, Jactō, magnificō."}
-{"id":"gallico:9022","headword":"Se vanter","text":"Se vanter, Jactō, glōrior, de me prædicō, ostentō."}
-{"id":"gallico:9023","headword":"Se vanter sans mesure","text":"Se vanter sans mesure, Īnstanter glōrior de aliquō."}
-{"id":"gallico:9024","headword":"VAPEUR","text":"VAPEUR, Vapor, anhēlitus terræ."}
-{"id":"gallico:9025","headword":"VAQUER","text":"VAQUER, Operam do, nāvō, vacō."}
-{"id":"gallico:9026","headword":"VARIATION","text":"VARIATION, Variātio."}
-{"id":"gallico:9027","headword":"VARIÉTÉ","text":"VARIÉTÉ, Varietas."}
-{"id":"gallico:9028","headword":"Varier","text":"Varier, Variō, distinguō, muto, commūtō, vertō."}
-{"id":"gallico:9029","headword":"Varié̄","text":"Varié, Varius, dīversus, multifōrmis, multimodīs, multiplex, cōpiōsus, vermiculātus."}
-{"id":"gallico:9030","headword":"Variable","text":"Variable, Volubilis."}
-{"id":"gallico:9031","headword":"VĀSE","text":"VASE, Vas."}
-{"id":"gallico:9032","headword":"VASTĒ","text":"VASTE, Vāstus, immānis."}
-{"id":"gallico:9033","headword":"VAURIEN","text":"VAURIEN, Nebulō, nēquam."}
-{"id":"gallico:9034","headword":"VAUTOUR","text":"VAUTOUR, Vultur."}
-{"id":"gallico:9035","headword":"VAUTRER dāns la boue (se)","text":"VAUTRER dans la boue (se), In lutō volūtor."}
-{"id":"gallico:9036","headword":"VEAU","text":"VEAU, Vitulus."}
-{"id":"gallico:9037","headword":"VÉHÉMENCE","text":"VÉHÉMENCE, Incitātiō."}
-{"id":"gallico:9038","headword":"VEILLE (la)","text":"VEILLE (la), Prīdiē, ante eum diem."}
-{"id":"gallico:9039","headword":"VEILLÉE","text":"VEILLÉE, Lūcubrātiō, vigilia."}
-{"id":"gallico:9040","headword":"Veillée religieuse","text":"Veillée religieuse, Pervigilātio, vigilia."}
-{"id":"gallico:9041","headword":"Veiller","text":"Veiller, Pervigilō, pernoctō, vigiliam agō."}
-{"id":"gallico:9042","headword":"Veiller à","text":"Veiller à, Invigilō, cōnsulō."}
-{"id":"gallico:9043","headword":"Veiller au bien général","text":"Veiller au bien général, Cōnsulō in medium, in pūblicum."}
-{"id":"gallico:9044","headword":"Veiller sur","text":"Veiller sur, Tueor, tūtor, servō, caveō."}
-{"id":"gallico:9045","headword":"VEINE","text":"VEINE, Vēna, artēria."}
-{"id":"gallico:9046","headword":"Ouvrir la veine","text":"Ouvrir la veine, Vēnam incidō."}
-{"id":"gallico:9047","headword":"VELU","text":"VELU, Hispidus, villōsus."}
-{"id":"gallico:9048","headword":"VENDANGE","text":"VENDANGE, Vindēmia."}
-{"id":"gallico:9049","headword":"VENDREDI Saint","text":"VENDREDI Saint, Cōnsecrāta Christō morientī dies."}
-{"id":"gallico:9050","headword":"VÉNÉRATION","text":"VÉNÉRATION, Venerātio, honor, reverentia."}
-{"id":"gallico:9051","headword":"Vénérer","text":"Vénérer, Veneror, colō."}
-{"id":"gallico:9052","headword":"Vénérable","text":"Vénérable, Venerābilis."}
-{"id":"gallico:9053","headword":"VENGEANCE","text":"VENGEANCE, Vindicātio, ultiō, vindicta."}
-{"id":"gallico:9054","headword":"Brûler du désir de la vengeance","text":"Brûler du désir de la vengeance, Vindictæ cupīdine exārdēscō."}
-{"id":"gallico:9055","headword":"Tirer vengeance","text":"Tirer vengeance, Expetō pœnās ab aliquō."}
-{"id":"gallico:9056","headword":"Venger","text":"Venger, Vindicō, vindictam sūmō, ulcīscor."}
-{"id":"gallico:9057","headword":"Se venger de","text":"Se venger de, Ulcīscor, vindicō, pūnio, injūriās persequor."}
-{"id":"gallico:9058","headword":"Vengeur","text":"Vengeur, Pūnītor, vindex, ultor."}
-{"id":"gallico:9059","headword":"VENIN","text":"VENIN, Virus, venēnum."}
-{"id":"gallico:9060","headword":"Répandre son venin","text":"Répandre son venin, Venēnum īnspīrō."}
-{"id":"gallico:9061","headword":"Venimeux","text":"Venimeux, Venēnātus, venēnum habēns."}
-{"id":"gallico:9062","headword":"Vénéneux","text":"Vénéneux, Venēnātus, venēnō imbūtus."}
-{"id":"gallico:9063","headword":"VENIR","text":"VENIR, Veniō, adveniō."}
-{"id":"gallico:9064","headword":"Lēs choses en vinrent à ce point","text":"Les choses en vinrent à ce point, Eo rēs rediit."}
-{"id":"gallico:9065","headword":"C’est de là que vient tout lē mal","text":"C’est de là que vient tout le mal, Inde veniunt hæc mala."}
-{"id":"gallico:9066","headword":"Venir à l’esprit","text":"Venir à l’esprit, Occurro animō."}
-{"id":"gallico:9067","headword":"Lē premier vēnū","text":"Le premier venu, Quīlibet, quīvīs."}
-{"id":"gallico:9068","headword":"VENT","text":"VENT, Ventus, aura, flāmen, spīritus."}
-{"id":"gallico:9069","headword":"Lē vent souffle","text":"Le vent souffle, Spīrat ventus."}
-{"id":"gallico:9070","headword":"Lē vent tombe","text":"Le vent tombe, Ventī concidunt."}
-{"id":"gallico:9071","headword":"Avoir lē vent favorable","text":"Avoir le vent favorable, Secundō ūtimur ventō."}
-{"id":"gallico:9072","headword":"Lē vent est contraīre","text":"Le vent est contraire, Ventī adversī sunt, adversīs ventīs ūtimur."}
-{"id":"gallico:9073","headword":"Plein de vent","text":"Plein de vent, Ventōsus."}
-{"id":"gallico:9074","headword":"Avoir vent de qqe chose","text":"Avoir vent de qqe chose, Suboleo."}
-{"id":"gallico:9075","headword":"VENTE","text":"VENTE, Venditio, abaliēnātiō."}
-{"id":"gallico:9076","headword":"Vente à l’encan","text":"Vente à l’encan, Sectiō, auctiō, pūblicātiō."}
-{"id":"gallico:9077","headword":"Faire ūne vente à l’encan","text":"Faire une vente à l’encan, Auctiōnor, auctiōnem faciō, auctiōne vendō, per præcōnem vendō."}
-{"id":"gallico:9078","headword":"Vente aux enchères","text":"Vente aux enchères, Licitātiō."}
-{"id":"gallico:9079","headword":"Exposer en vente","text":"Exposer en vente, Vēnditō."}
-{"id":"gallico:9080","headword":"Être exposé en vente","text":"Être exposé en vente, Vēneō, sub præcōne subjicior."}
-{"id":"gallico:9081","headword":"Vendre","text":"Vendre, Vendō, venditiōnem faciō, vēnālī habeō, vēnumdō, dīvendo."}
-{"id":"gallico:9082","headword":"Vendre argent comptant","text":"Vendre argent comptant, Numerāta pecūnia vendō."}
-{"id":"gallico:9083","headword":"Vendre à la criée","text":"Vendre à la criée, Præcōnis vōcī subjicio."}
-{"id":"gallico:9084","headword":"Vendre pār autorité de justice","text":"Vendre par autorité de justice, Bona sub hasta vendō."}
-{"id":"gallico:9085","headword":"Vendeur","text":"Vendeur, Vēnditor, vēnālītius."}
-{"id":"gallico:9086","headword":"Vendu (être)","text":"Vendu (être), Vēneō, vēndor, pretiō addīcor."}
-{"id":"gallico:9087","headword":"Facile à vendre","text":"Facile à vendre, Vēndibilis."}
-{"id":"gallico:9088","headword":"Vénal","text":"Vénal, Vēnālis."}
-{"id":"gallico:9089","headword":"VENTRE","text":"VENTRE, Alvus, venter, intestīna, uterus."}
-{"id":"gallico:9090","headword":"VENTRICULE","text":"VENTRICULE, Ventriculus."}
-{"id":"gallico:9091","headword":"VÊPRĒS","text":"VÊPRES, Vespertīnæ preces."}
-{"id":"gallico:9092","headword":"VERBEUX","text":"VERBEUX, Verbōsus, loquāx."}
-{"id":"gallico:9093","headword":"Verbeusement","text":"Verbeusement, Verbōse, loquāciter, cōpiōse, multīs verbīs."}
-{"id":"gallico:9094","headword":"VERDURE","text":"VERDURE, Viriditās."}
-{"id":"gallico:9095","headword":"Vert","text":"Vert, Viridis, habēns viriditātem."}
-{"id":"gallico:9096","headword":"Vert (Pas encore mûr)","text":"— (Pas encore mûr), Crūdus, immātūrus."}
-{"id":"gallico:9097","headword":"Être vert","text":"Être vert, Vireō."}
-{"id":"gallico:9098","headword":"Devenir vert","text":"Devenir vert, Virēscō."}
-{"id":"gallico:9099","headword":"VERGE","text":"VERGE, Virga, flagellum."}
-{"id":"gallico:9100","headword":"Battre de vergēs","text":"Battre de verges, Flagellīs lacerō."}
-{"id":"gallico:9101","headword":"VERGER","text":"VERGER, Pōmārium."}
-{"id":"gallico:9102","headword":"VERGUE","text":"VERGUE, Antenna."}
-{"id":"gallico:9103","headword":"VÉRITÉ","text":"VÉRITÉ, Veritās, verum."}
-{"id":"gallico:9104","headword":"A la vérité","text":"A la vérité, Etenim, nam, enim, sed enim, quippe."}
-{"id":"gallico:9105","headword":"Véridique","text":"Véridique, Vērāx, vēridicus, minime fallāx, vēritātis cultor."}
-{"id":"gallico:9106","headword":"Véritable","text":"Véritable, Verus, sincērus, certus."}
-{"id":"gallico:9107","headword":"VERRE","text":"VERRE, Vitrum."}
-{"id":"gallico:9108","headword":"VERROU","text":"VERROU, Pessulus, sera, repāgula, vectēs."}
-{"id":"gallico:9109","headword":"Fermer au verrou","text":"Fermer au verrou, Obserō."}
-{"id":"gallico:9110","headword":"Verrouillé","text":"Verrouillé, Oppessulātus."}
-{"id":"gallico:9111","headword":"VERRUE","text":"VERRUE, Verrūca."}
-{"id":"gallico:9112","headword":"Couvert de verrues","text":"Couvert de verrues, Verrūcōsus."}
-{"id":"gallico:9113","headword":"VERS","text":"VERS, Ad, in, apud, circa, versus."}
-{"id":"gallico:9114","headword":"VERSĀTILE","text":"VERSATILE, Versātilis."}
-{"id":"gallico:9115","headword":"VERSER","text":"VERSER, Diffundō, spargo, effundō, fundō, profundō."}
-{"id":"gallico:9116","headword":"Verser dāns","text":"Verser dans, Īnfundō, fundō, īnstīllō."}
-{"id":"gallico:9117","headword":"VERTU","text":"VERTU, Virtūs, honestās, honestum, dignitās, decus, locus."}
-{"id":"gallico:9118","headword":"Il n’a aucune vertu","text":"Il n’a aucune vertu, Virtūtem ne de faciē quidem nōscit."}
-{"id":"gallico:9119","headword":"Pratiquer la vertu","text":"Pratiquer la vertu, Ad virtūtem incumbō, virtūtem colō."}
-{"id":"gallico:9120","headword":"Vertueux","text":"Vertueux, Probus, bonus, morātus, bene īnstitūtus, frūgi, sanctus, religiōsus."}
-{"id":"gallico:9121","headword":"VESSIE","text":"VESSIE, Vēsīca."}
-{"id":"gallico:9122","headword":"VESTIBULE","text":"VESTIBULE, Propylæum, vestibulum."}
-{"id":"gallico:9123","headword":"VESTIGE","text":"VESTIGE, Vestīgium."}
-{"id":"gallico:9124","headword":"VÊTEMENT","text":"VÊTEMENT, Vestīmentum, amictus, vestis, vestītus, indūmentum."}
-{"id":"gallico:9125","headword":"Changer de vêtements","text":"Changer de vêtements, Vestem muto."}
-{"id":"gallico:9126","headword":"Vêtir","text":"Vêtir, Vestiō, induō."}
-{"id":"gallico:9127","headword":"Vêtu","text":"Vêtu, Amictus, vestītus, indūtus, tectus, opertus."}
-{"id":"gallico:9128","headword":"Vêtu à l’espagnole","text":"Vêtu à l’espagnole, Hispānōrum more."}
-{"id":"gallico:9129","headword":"VÉTUSTÉ̄","text":"VÉTUSTÉ, Vetustās."}
-{"id":"gallico:9130","headword":"VEUVE","text":"VEUVE, Vidua."}
-{"id":"gallico:9131","headword":"VIBRER","text":"VIBRER, Vibrō, agitō."}
-{"id":"gallico:9132","headword":"VICE","text":"VICE, Vitiōsitas, vitium, prāvitās animī."}
-{"id":"gallico:9133","headword":"Vicieux","text":"Vicieux, Vitiōsus, dēprāvātus, corruptus."}
-{"id":"gallico:9134","headword":"VICISSITUDE","text":"VICISSITUDE, Vicissitūdō."}
-{"id":"gallico:9135","headword":"VICTIME","text":"VICTIME, Victima, hostia."}
-{"id":"gallico:9136","headword":"VICTOIRE","text":"VICTOIRE, Victōria, palma, triumphus, tropæum."}
-{"id":"gallico:9137","headword":"Bulletin de victoire","text":"Bulletin de victoire, Litteræ laureātæ."}
-{"id":"gallico:9138","headword":"La victoire est assurée","text":"La victoire est assurée, Victōria nōbīs cessit."}
-{"id":"gallico:9139","headword":"Remporter la victoire","text":"Remporter la victoire, Victōriam cōnsequor."}
-{"id":"gallico:9140","headword":"Vaincre","text":"Vaincre, Dēvincō, vincō, superō, expugnō, dēbellō."}
-{"id":"gallico:9141","headword":"Vaincre de nouveau","text":"Vaincre de nouveau, Revincō."}
-{"id":"gallico:9142","headword":"Il a vaincu tout lē monde","text":"Il a vaincu tout le monde, Omnibus palmam ēripuit."}
-{"id":"gallico:9143","headword":"VIDĒ","text":"VIDE, Vacuus, nūdus, inānis, exhaustus."}
-{"id":"gallico:9144","headword":"Vider","text":"Vider, Exsiccō, vacuum faciō, ēvacuo."}
-{"id":"gallico:9145","headword":"VIĒ","text":"VIE, Vīta."}
-{"id":"gallico:9146","headword":"Viē commūne","text":"Vie commune, Convictus, convictio."}
-{"id":"gallico:9147","headword":"Sur ma viē!","text":"Sur ma vie! Ita vīvam!"}
-{"id":"gallico:9148","headword":"Mener ūne viē frūgāle","text":"Mener une vie frugale, Victū tenuī ūtor."}
-{"id":"gallico:9149","headword":"Mener ūne viē dure","text":"Mener une vie dure, Vītam insuāvem agō."}
-{"id":"gallico:9150","headword":"Mener joyeuse viē","text":"Mener joyeuse vie, Epulis et pōtātiōnibus inserviō."}
-{"id":"gallico:9151","headword":"Jouir de la viē","text":"Jouir de la vie, Vīvō arbitrātū meō."}
-{"id":"gallico:9152","headword":"Offrir sa viē","text":"Offrir sa vie, Collum, jugulum prō tua salūte præbeō."}
-{"id":"gallico:9153","headword":"Passer sa viē dāns lē forum","text":"Passer sa vie dans le forum, Ætātem omnem in forō terō."}
-{"id":"gallico:9154","headword":"Attenter à la viē","text":"Attenter à la vie, Vītam alicujus persequor."}
-{"id":"gallico:9155","headword":"Épargner la viē","text":"Épargner la vie, Vītæ alicujus parco."}
-{"id":"gallico:9156","headword":"Ôter la viē","text":"Ôter la vie, Vītam alicui exhauriō."}
-{"id":"gallico:9157","headword":"Plein de viē","text":"Plein de vie, Vīvidus, plēnus vigōris. Cf. Vivacité."}
-{"id":"gallico:9158","headword":"Vital","text":"Vital, Vītālis."}
-{"id":"gallico:9159","headword":"Vīvant","text":"Vivant, Spīrāns, vīvus."}
-{"id":"gallico:9160","headword":"Vivifiant","text":"Vivifiant, Animābilis."}
-{"id":"gallico:9161","headword":"Vivre","text":"Vivre, Vīvō, spīrō, vītam agō, vīta fruor."}
-{"id":"gallico:9162","headword":"Ne vivre que pour soi","text":"Ne vivre que pour soi, Mēcum vīvō ac habitō."}
-{"id":"gallico:9163","headword":"Vivre au jour lē jour","text":"Vivre au jour le jour, In horam, in diem, more barbarōrum vīvō."}
-{"id":"gallico:9164","headword":"VIEILLESSE","text":"VIEILLESSE, Senectus."}
-{"id":"gallico:9165","headword":"Vieillir","text":"Vieillir, Cōnsenēscō, inveterāscō, senex fīō, veterāscō, obsolēscō."}
-{"id":"gallico:9166","headword":"Vieillard","text":"Vieillard, Senīlis, senex, ætāte cōnfectus, annīs prōvectus, annōsus."}
-{"id":"gallico:9167","headword":"Vieux","text":"Vieux, Priscus, antīquus, cānus, veterānus, vetus, grandævus."}
-{"id":"gallico:9168","headword":"Vieille femme","text":"Vieille femme, Anicula, anus, mulier vetula."}
-{"id":"gallico:9169","headword":"Vieillot","text":"Vieillot, Vetulus, senex."}
-{"id":"gallico:9170","headword":"VIERGE","text":"VIERGE, Virgō. Cf. Virginité."}
-{"id":"gallico:9171","headword":"VIF (jusqu’au)","text":"VIF (jusqu’au), Ad vīvum. Cf. Vivacité."}
-{"id":"gallico:9172","headword":"VIGILANCE","text":"VIGILANCE, Vigilantia, dīligentia, cūra, studium, circumspectiō, accūrāta cōnsīderātiō."}
-{"id":"gallico:9173","headword":"Vigilant","text":"Vigilant, Vigilans, attentus, sollicitus."}
-{"id":"gallico:9174","headword":"Vigilemment","text":"Vigilemment, Vigilanter."}
-{"id":"gallico:9175","headword":"VIGNE","text":"VIGNE, Vīnea, vitis."}
-{"id":"gallico:9176","headword":"Vigneron","text":"Vigneron, Vīnitor, vitiscultor."}
-{"id":"gallico:9177","headword":"Vignoble","text":"Vignoble, Vīnētum."}
-{"id":"gallico:9178","headword":"VIGUEUR","text":"VIGUEUR, Vigor, firmitās, rōbur, virtūs, fortitūdō."}
-{"id":"gallico:9179","headword":"Vigoureux","text":"Vigoureux, Vegetus, sānus, firmus, valens."}
-{"id":"gallico:9180","headword":"Vigoureux (être)","text":"Vigoureux (être), Vigeō, vireō."}
-{"id":"gallico:9181","headword":"Vigoureusement","text":"Vigoureusement, Nervōse, valide, fortiter."}
-{"id":"gallico:9182","headword":"VIL","text":"VIL, Vīlis, vulgāris, contemptus, objectus, humilis, sordidus."}
-{"id":"gallico:9183","headword":"VILLAGE","text":"VILLAGE, Vīcus, pāgus."}
-{"id":"gallico:9184","headword":"De village en village","text":"De village en village, Vīcātim."}
-{"id":"gallico:9185","headword":"VILLE","text":"VILLE, Urbs, cīvitas, oppidum."}
-{"id":"gallico:9186","headword":"Fonder ūne ville","text":"Fonder une ville, Cōnstituō oppidum."}
-{"id":"gallico:9187","headword":"VĪN","text":"VIN, Vīnum."}
-{"id":"gallico:9188","headword":"Vīn gâté","text":"Vin gâté, Vīnum fugiens."}
-{"id":"gallico:9189","headword":"Vinaigre","text":"Vinaigre, Acētum."}
-{"id":"gallico:9190","headword":"VINGT","text":"VINGT, Vīginti."}
-{"id":"gallico:9191","headword":"Vingtième","text":"Vingtième, Vīgēsimus."}
-{"id":"gallico:9192","headword":"VIOLENCE","text":"VIOLENCE, Violentia, vis, impetus, intemperies, procācitās."}
-{"id":"gallico:9193","headword":"Employer la violence","text":"Employer la violence, Ad vim veniō, ad vim dēscendō."}
-{"id":"gallico:9194","headword":"Faire violence","text":"Faire violence, Violō, lædō, offendō, vim alicui īnferō."}
-{"id":"gallico:9195","headword":"Violent","text":"Violent, Violentus, vehemēns, effrēnātus, furiōsus, furēns, vēsānus."}
-{"id":"gallico:9196","headword":"Violemment","text":"Violemment, Vehementer, ācriter, acerbe, asperē, afflictim, violenter, per vim."}
-{"id":"gallico:9197","headword":"VIPÈRE","text":"VIPÈRE, Vīpera, anguis."}
-{"id":"gallico:9198","headword":"De vipère","text":"De vipère, Vīperīnus."}
-{"id":"gallico:9199","headword":"VIRGINITÉ","text":"VIRGINITÉ, Virginitās, castīmōnia, castitās."}
-{"id":"gallico:9200","headword":"Virginal","text":"Virginal, Virgineus."}
-{"id":"gallico:9201","headword":"VIRIL","text":"VIRIL, Virīlis, virī proprius."}
-{"id":"gallico:9202","headword":"Virilement","text":"Virilement, Virīliter, fortiter, animō magnō."}
-{"id":"gallico:9203","headword":"VISAGE","text":"VISAGE, Facies, species oris, vultus, os."}
-{"id":"gallico:9204","headword":"VIS-A-VIS","text":"VIS-A-VIS, Coram, ad, apud, ante, in cōnspectū, ante oculōs, ante pedes, in oculīs."}
-{"id":"gallico:9205","headword":"VISCÈRĒS","text":"VISCÈRES, Vīscera, intestīna."}
-{"id":"gallico:9206","headword":"VISER","text":"VISER, Collīneō, dīrigo."}
-{"id":"gallico:9207","headword":"VISION","text":"VISION, Visio, vīsum."}
-{"id":"gallico:9208","headword":"VĪSITER","text":"VISITER, Adeo, accēdō, conveniō, vīsō, vīsitō."}
-{"id":"gallico:9209","headword":"VĪSITER (Exāminer)","text":"— (Examiner), Inspiciō, aspiciō, conspicio, īnspectō."}
-{"id":"gallico:9210","headword":"Vīsiter avec soin","text":"Visiter avec soin, Perscrūtor, exquīrō, explōrō."}
-{"id":"gallico:9211","headword":"Visiteur","text":"Visiteur, Interventor."}
-{"id":"gallico:9212","headword":"VISQUEUX","text":"VISQUEUX, Viscōsus."}
-{"id":"gallico:9213","headword":"VITESSE","text":"VITESSE, Festīnātiō, vēlōcitās."}
-{"id":"gallico:9214","headword":"Vite","text":"Vite, Expedīte, prompte, cito, celeriter, mātūre, quamprīmum, sine mora."}
-{"id":"gallico:9215","headword":"VIVACITÉ","text":"VIVACITÉ, Ācrimōnia, vis animī, impetus, vehementia."}
-{"id":"gallico:9216","headword":"Vif","text":"Vif, Vehemēns, ferōx, incēnsus."}
-{"id":"gallico:9217","headword":"Vīvāce","text":"Vivace, Vīvax."}
-{"id":"gallico:9218","headword":"Vivement","text":"Vivement, Ācriter."}
-{"id":"gallico:9219","headword":"VIVANDIER","text":"VIVANDIER, Lixa."}
-{"id":"gallico:9220","headword":"VIVRES","text":"VIVRES, Cibāria, commeātus, annōna, victus."}
-{"id":"gallico:9221","headword":"VOCIFÉRATION","text":"VOCIFÉRATION, Vōciferātio, clāmor, vōx ēlāta."}
-{"id":"gallico:9222","headword":"Vōciférer","text":"Vociférer, Vōciferor, clāmōrem edo, clāmōrem tollō, clāmō."}
-{"id":"gallico:9223","headword":"VŒU","text":"VŒU, Optātum, optiō, vōtum."}
-{"id":"gallico:9224","headword":"Faire vœu de","text":"Faire vœu de, Spondeō, prōmittō."}
-{"id":"gallico:9225","headword":"Accomplir un vœu","text":"Accomplir un vœu, Fidem votaque exsolvō."}
-{"id":"gallico:9226","headword":"Vouer","text":"Vouer, Dicō, consecro, voveō, vota faciō."}
-{"id":"gallico:9227","headword":"Voué","text":"Voué, Vōtīvus."}
-{"id":"gallico:9228","headword":"Votif (tableau)","text":"Votif (tableau), Vōtī tabulæ."}
-{"id":"gallico:9229","headword":"VOGUE (être en)","text":"VOGUE (être en), Vigeō, flōreō, in grātia sum."}
-{"id":"gallico:9230","headword":"VOICI","text":"VOICI, En, ecce."}
-{"id":"gallico:9231","headword":"VOIE","text":"VOIE, Iter, via, sēmita."}
-{"id":"gallico:9232","headword":"Rentrer dāns la bonne voie","text":"Rentrer dans la bonne voie, Ad bonam frūgem me recipiō."}
-{"id":"gallico:9233","headword":"Voie lactée","text":"Voie lactée, Circulus lacteus."}
-{"id":"gallico:9234","headword":"VOILA","text":"VOILA, En, ecce."}
-{"id":"gallico:9235","headword":"VOILE","text":"VOILE, Vēlum, tegumentum."}
-{"id":"gallico:9236","headword":"Voiler","text":"Voiler, Vēlō, tegō, obdūcō."}
-{"id":"gallico:9237","headword":"Voiler dēs méfaits","text":"Voiler des méfaits, Objiciō nūbem fraudibus."}
-{"id":"gallico:9238","headword":"VOILE de navire","text":"VOILE de navire, Carbasus."}
-{"id":"gallico:9239","headword":"Faire voile pour","text":"Faire voile pour, Cursum dīrigo, vela faciō in regiōnem aliquam."}
-{"id":"gallico:9240","headword":"Mettre à la voile","text":"Mettre à la voile, Ex portū prōdeō."}
-{"id":"gallico:9241","headword":"Déployer lēs voiles","text":"Déployer les voiles, Vēlificor, vela faciō."}
-{"id":"gallico:9242","headword":"VOISINAGE","text":"VOISINAGE, Vīcīnitās, propinquitās."}
-{"id":"gallico:9243","headword":"Dāns lē voisinage","text":"Dans le voisinage, Prope, juxtā."}
-{"id":"gallico:9244","headword":"Voisin","text":"Voisin, Propinquus, vīcīnus, proximus, fīnitimus, citimus."}
-{"id":"gallico:9245","headword":"VOITURE","text":"VOITURE, Vehiculum, rhēda, carpentum."}
-{"id":"gallico:9246","headword":"Voiturer","text":"Voiturer, Dēvehō, vehō, convehō, comportō."}
-{"id":"gallico:9247","headword":"Voiturier","text":"Voiturier, Rhēdārius."}
-{"id":"gallico:9248","headword":"VOIX","text":"VOIX, Vōx, sonus, verbum."}
-{"id":"gallico:9249","headword":"Parler à voix basse","text":"Parler à voix basse, Vōce dēmissa loquor."}
-{"id":"gallico:9250","headword":"Il parla à haute voix","text":"Il parla à haute voix, Magna vōce dīxit."}
-{"id":"gallico:9251","headword":"VOL","text":"VOL, Fūrtum, ēreptiō."}
-{"id":"gallico:9252","headword":"Voler","text":"Voler, Furor, fūrtum faciō, expīlō, dīripiō, exhauriō, rapiō, subripio."}
-{"id":"gallico:9253","headword":"Voler à main armée","text":"Voler à main armée, Latrōcinor, prædor, excurrō, grassor."}
-{"id":"gallico:9254","headword":"Voleur","text":"Voleur, Ēreptor, latrō, fūr."}
-{"id":"gallico:9255","headword":"Comme lēs voleurs","text":"Comme les voleurs, Fūracissime."}
-{"id":"gallico:9256","headword":"Enclin au vol","text":"Enclin au vol, Fūrāx."}
-{"id":"gallico:9257","headword":"VOL (d’oiseau)","text":"VOL (d’oiseau), Advolātus, involātus."}
-{"id":"gallico:9258","headword":"Voler","text":"Voler, Trānsvolō."}
-{"id":"gallico:9259","headword":"Voler vers","text":"Voler vers, Advolō, accurrō."}
-{"id":"gallico:9260","headword":"Volière","text":"Volière, Aviārium."}
-{"id":"gallico:9261","headword":"Qui volē","text":"Qui vole, Volātilis, volucer."}
-{"id":"gallico:9262","headword":"VOLAGE","text":"VOLAGE, Vagāns."}
-{"id":"gallico:9263","headword":"VOLONTÉ","text":"VOLONTÉ, Voluntās, arbitrium, cōnsilium, prōpositum, sententia, īnstitūtum."}
-{"id":"gallico:9264","headword":"Volonté dīvīne","text":"Volonté divine, Nūmen, dīvīna potestās, prōvidentia."}
-{"id":"gallico:9265","headword":"Faire lēs volontés de qqn","text":"Faire les volontés de qqn, Mōrem alicui gero."}
-{"id":"gallico:9266","headword":"Vouloir","text":"Vouloir, Volo, voluntātem habeō."}
-{"id":"gallico:9267","headword":"Ne pas vouloir","text":"Ne pas vouloir, Nōlō, nōn volo, nōn libet."}
-{"id":"gallico:9268","headword":"Volontaire","text":"Volontaire, Voluntārius."}
-{"id":"gallico:9269","headword":"Volontaires (soldats)","text":"Volontaires (soldats), Volōnes."}
-{"id":"gallico:9270","headword":"Volontiers","text":"Volontiers, Libens, lubens, libenter, nōn gravāte, nōn repugnanter, sponte."}
-{"id":"gallico:9271","headword":"VOLTIGER","text":"VOLTIGER, Volitō, discurro, vagor."}
-{"id":"gallico:9272","headword":"VOLUBILITÉ","text":"VOLUBILITÉ, Volūbilitās."}
-{"id":"gallico:9273","headword":"VOLUPTÉ","text":"VOLUPTÉ, Voluptās."}
-{"id":"gallico:9274","headword":"Voluptueux","text":"Voluptueux, Voluptuōsus, asōtus, prōdigus, in luxum effūsus, libīdinōsus."}
-{"id":"gallico:9275","headword":"Voluptueusement","text":"Voluptueusement, Incontinenter."}
-{"id":"gallico:9276","headword":"VOMISSEMENT","text":"VOMISSEMENT, Vomitus."}
-{"id":"gallico:9277","headword":"Vomir","text":"Vomir, Vomō, vomitiōne me pūrgō; vomitū ēgerō, exspuō, ērumpō."}
-{"id":"gallico:9278","headword":"VORACITÉ","text":"VORACITÉ, Edācitās."}
-{"id":"gallico:9279","headword":"Vorāce","text":"Vorace, Vorāx, helluō, edāx."}
-{"id":"gallico:9280","headword":"VŌTE","text":"VOTE, Suffrāgium."}
-{"id":"gallico:9281","headword":"Donner son vōte","text":"Donner son vote, Suffrāgor, suffrāgium ferō."}
-{"id":"gallico:9282","headword":"Voter","text":"Voter, Suffrāgor."}
-{"id":"gallico:9283","headword":"Qui vōte","text":"Qui vote, Suffrāgātor."}
-{"id":"gallico:9284","headword":"VOTRE","text":"VOTRE, lē vôtre, Vester."}
-{"id":"gallico:9285","headword":"VOÛTE","text":"VOÛTE, Camera, testūdō, fornix."}
-{"id":"gallico:9286","headword":"Voûte (en)","text":"Voûte (en), Fornicātus."}
-{"id":"gallico:9287","headword":"VOYAGE","text":"VOYAGE, Peregrīnātiō, iter."}
-{"id":"gallico:9288","headword":"Aller en voyage","text":"Aller en voyage, Proficiscor, discēdō, iter faciō."}
-{"id":"gallico:9289","headword":"Lē voyage fut heureux","text":"Le voyage fut heureux, Iter belle prōcessit."}
-{"id":"gallico:9290","headword":"Voyager","text":"Voyager, Peregrīnor, peregrīnus sum, peregrīnātiōnem agō."}
-{"id":"gallico:9291","headword":"Voyager à pied","text":"Voyager à pied, Iter pedibus cōnficiō."}
-{"id":"gallico:9292","headword":"Voyager à cheval","text":"Voyager à cheval, Iter equō cōnficiō."}
-{"id":"gallico:9293","headword":"Voyageur","text":"Voyageur, Viātor."}
-{"id":"gallico:9294","headword":"Qui voyage partout","text":"Qui voyage partout, Peregrīnābundus."}
-{"id":"gallico:9295","headword":"Relatif aux voyages","text":"Relatif aux voyages, Viāticus."}
-{"id":"gallico:9296","headword":"VOYELLE","text":"VOYELLE, Vōcālis."}
-{"id":"gallico:9297","headword":"VRAI (lē)","text":"VRAI (le), Veritās, verum."}
-{"id":"gallico:9298","headword":"Vrai","text":"Vrai, Germānus, verus, sincērus."}
-{"id":"gallico:9299","headword":"Pour dīre vrai","text":"Pour dire vrai, Quod rēs est, ut vere dicam."}
-{"id":"gallico:9300","headword":"Vraiment","text":"Vraiment, Vere, rēvērā, Cf. Vérité."}
-{"id":"gallico:9301","headword":"VRAISEMBLANCE","text":"VRAISEMBLANCE, Vērisimilitūdō, probābilitās, similitūdō verī."}
-{"id":"gallico:9302","headword":"Vraisemblable","text":"Vraisemblable, Vērisimilis, crēdibilis, probābilis, ratiōnī cōnsentāneus."}
-{"id":"gallico:9303","headword":"Vraisemblablement","text":"Vraisemblablement, Crēdibiliter, vērisimiliter, probābiliter."}
-{"id":"gallico:9304","headword":"Vrille","text":"Vrille, Terebra."}
+{"id":"html:PUS","headword":"PŪS","text":"PŪS, pūris, n. Pus, humeur blanche et visqueuse. Syn. Sanies."}
+{"id":"html:PUSILLUS","headword":"PŬSILLUS","text":"PŬSILLUS, a, um, Très petit, faible, insignifiant. Syn. Parvus, brevis. Adv. Valdē. Usus: Pusilla epistola, liber. Cf. Parvus."}
+{"id":"html:PUSIO","headword":"PŪSĬŌ","text":"PŪSĬŌ, ōnis, m. Petit garçon. Puerulus."}
+{"id":"html:PUSTULA","headword":"PUSTŬLA","text":"PUSTŬLA, æ, f. Pustule, cloche. Syn. Tūberculum in summō cutis nascens."}
+{"id":"html:PUTAMEN","headword":"PŬTĀMEN","text":"PŬTĀMEN, ĭnīs, n. Coupure, rognure; écales, coquilles de la noix. Syn. Nucis dūrior cortex."}
+{"id":"html:PUTATIO","headword":"PŬTĀTĬŌ","text":"PŬTĀTĬŌ, ōnis, f. Action de couper, d’élaguer; d’émonder les arbres. Usus: Putātiō vitium et arborum."}
+{"id":"html:PUTEO","headword":"PŪTĔŌ","text":"PŪTĔŌ, es, ere, n. Puer, sentir mauvais, Syn. Male oleō. Cf. Fœtor."}
+{"id":"html:PUTEUS","headword":"PŬTĔUS","text":"PŬTĔUS, i, m. Puits. Usus: Haurīre aquam de puteō."}
+{"id":"html:PUTIDE","headword":"PŪTĬDĒ","text":"PŪTĬDĒ, Avec affectation, avec afféterie. Syn. Fastīdiōse, moleste, inepte, odiōse dicere."}
+{"id":"html:PUTIDUS","headword":"PŪTĬDUS","text":"PŪTĬDUS, a, um, Puant, qui sent mauvais; incommode, insupportable; affecté, exagéré. Syn. Odōris malī, male olens, insuāvis, molestus, gravis, fastīdiōsus. Usus: Hæc molesta fortāsse tibi et pūtida videntur. Cf. Odiōsus."}
+{"id":"html:PUTO","headword":"PUTŌ","text":"PUTŌ, as, avi, atum, are, a. Penser, croire, juger, être d’avis; apprécier estimer. Syn. Reor; sentiō, cēnseo, jūdicō, exīstimō, æstimō, autumō, mihi persuadeo. Adv. Acūte, ad extrēmum, etiam atque etiam, falsō, plane ita, recte, nōn valdē. Phras. 1. Certō putābam, je croyais. In animum indūxī; in ea opīniōne eram; opīniō mea ferēbat; ea me opīniō tenēbat; prō certō habēbam; in eam opīniōnem venī, incidī; in eam opīniōnem adductus sum; eam opīniōnem imbibī; ea opīniōne imbūtus eram; opīniō ea īnsēdit animō. 2. Ut ego putō, ainsi que je pense. Ut mea fert opīniō; quantum ego quidem assequī jūdiciō possum; ut ego equidem sentiō; quōmodo ego quidem exīstimō; ut est opīniō mea; ut ego quidem statuō; ut mihi vidētur; quantum conjicio; quantum conjectūra cōnsequor. Cf. Opīniō, Jūdicō. Usus: 1. Prīmum illud debes putāre, nihil esse, quod, etc. Prō nihilo putāre aliquem. Ego te ūnum plūrimī putō. 2. Disceptō, débattre. Rem ipsam putēmus. 3. Ineō, cōnficiō, apurer un compte, le régler. Putāre ratiōnēs cum pūblicānīs."}
+{"id":"html:PUTREFACIO","headword":"PŬTRĔFĂCĬŌ","text":"PŬTRĔFĂCĬŌ, is, fēcī, factum, ere, a. Pourrir, gâter, corrompre. Syn. Corrumpō, dissolvō."}
+{"id":"html:PUTRESCO","headword":"PŬTRĒSCŌ","text":"PŬTRĒSCŌ, is, cere, n. Se pourrir, tomber en pourriture. Usus: Sui, ne putrēsceret, anima prō sale data est."}
+{"id":"html:PUTRIDUS","headword":"PŬTRĬDUS","text":"PŬTRĬDUS, a, um, Gâté, pourri. Syn. Rancidus."}
+{"id":"html:PUTRIS","headword":"PŬTRIS","text":"PŬTRIS, e, gen. com. Gâté, pourri. Syn. Putridus, corruptus."}
+{"id":"html:PUTUS","headword":"PŬTUS","text":"PŬTUS, a, um, Pur, net, sans mélange. Syn. Pūrus, sincērus."}
+{"id":"html:PYXIS","headword":"PYXIS","text":"PYXIS, īdīs, f. Boîte pour conserver les parfums, etc. Usus: Venēnī pyxidem trādere, tenere."}
+{"id":"html:QUA","headword":"QUĀ","text":"QUĀ, Du côté que, par où; aussi bien ... que, tant ... que, et ... et. Syn. Partim; qua parte vel ratiōne. Usus: Qua dominī, qua servī, et les maîtres, et les serviteurs. Qua itineris, qua nāvigātiōnis cōnsiliō. Licet mihi vagārī, qua volo, il m’est permis d’aller où bon me semble."}
+{"id":"html:QUACUMQUE","headword":"QUĀCUMQUE","text":"QUĀCUMQUE, Partout où, en quelque endroit que. Usus: Quācumque velīs vagārī."}
+{"id":"html:QUADRAGENI","headword":"QUĂDRĀGĒNI","text":"QUĂDRĀGĒNI, æ, a, Qui sont quarante. Usus: Quadrāgēna mīllia."}
+{"id":"html:QUADRAGESIMA","headword":"Quadrāgēsima","text":"Quadrāgēsima, æ, f. Le Carême. Quadraginta dierum solemne jejunium; vernum jejunium; quadraginta dies solemnis jejunii; feriæ quadraginta dierum jejunio nobis statæ ac solemnes; feriæ in quas jejunium majus nobis constitutum est; hebdomades, quæ anniversarium Christi morientis memoriam præcurrunt. Cf. Jejunium."}
+{"id":"html:QUADRAGINTA_HORARUM_PRECES","headword":"Quadrāgintā horārum preces","text":"Quadrāgintā horārum preces, Prières des quarante heures. Quadraginta horarum comprecatio; preces publicæ coram augustissimo Christi Corpore in horas quadraginta indictæ, extractæ; quadraginta horarum supplicatio ad sanctissimum Christi Corpus in ara propositum."}
+{"id":"html:QUADRANS","headword":"QUADRĀNS","text":"QUADRĀNS, antis, m. Petite monnaie qui valait la quatrième partie de l’as. Syn. Quarta pars assis."}
+{"id":"html:QUADRANTARIUS","headword":"QUADRANTĀRĬUS","text":"QUADRANTĀRĬUS, a, um, Qui coute le quart d’un as. Syn. Qui quadrante nummī meret."}
+{"id":"html:QUADRATUS","headword":"QUADRĀTUS","text":"QUADRĀTUS, a, um, Carré. Usus: Quadrātō agmine. Triangula illa Geōmetrārum et quadrāta."}
+{"id":"html:QUADRIENNIUM","headword":"QUĂDRĬENNĬUM","text":"QUĂDRĬENNĬUM, ĭi, n. Espace de quatre ans."}
+{"id":"html:QUADRIFARIAM","headword":"QUĀDRĬFĀRĬAM","text":"QUĀDRĬFĀRĬAM, En quatre parts. Usus: Quadrifāriam dīvīsō exercitū."}
+{"id":"html:QUADRIGÆ","headword":"QUĂDRĪGÆ","text":"QUĂDRĪGÆ, arum, f. pl. Attelage de quatre animaux; quadrige. Syn. Rhēda quatuor equis tracta. Epith. Poēticæ, pōmerīdiānæ. Usus: Brūtī adolēscentia per mediās laudēs, quadrīgīs vecta."}
+{"id":"html:QUADRIGARIUS","headword":"QUĂDRĪGĀRĬUS","text":"QUĂDRĪGĀRĬUS, garĭi, m. Cocher de quadrige. Syn. Qui quadrīgās agitat."}
+{"id":"html:QUADRIJUGUS","headword":"QUADRĬJŬGUS","text":"QUADRĬJŬGUS, a, um, Attelé de quatre chevaux. Usus: Currū quadrijugō raptārī."}
+{"id":"html:QUADRIMUS","headword":"QUĂDRĪMUS","text":"QUĂDRĪMUS, a, um, Âgé de quatre ans. Syn. Quatuor annōs habēns."}
+{"id":"html:QUADRINGENTI","headword":"QUĂDRINGENTI","text":"QUĂDRINGENTI, æ, a, Quatre cents."}
+{"id":"html:QUADRINGENTESIMUS","headword":"QUĂDRINGENTĒSĬMUS","text":"QUĂDRINGENTĒSĬMUS, a, um, Quatre centième."}
+{"id":"html:QUADRINGENTIES","headword":"QUĂDRINGENTĬES","text":"QUĂDRINGENTĬES, Quatre cent fois."}
+{"id":"html:QUADRINGENI","headword":"QUĂDRINGĒNI","text":"QUĂDRINGĒNI, æ, a, Qui sont quatre cents."}
+{"id":"html:QUADRIPARTITUS","headword":"QUĂDRĬPARTĪTUS","text":"QUĂDRĬPARTĪTUS, a, um, Partagé en quatre, quadruple."}
+{"id":"html:QUADRIREMIS","headword":"QUĂDRĬRĒMIS","text":"QUĂDRĬRĒMIS, is, f. Quadrirème, galère à quatre rangs de rames."}
+{"id":"html:QUADRO","headword":"QUĂDRŌ","text":"QUĂDRŌ, as, avi, atum, are, a. et n. Rendre carré; convenir, cadrer, être séant. Syn. In quadrum redigō; conveniō. Adv. Aperte. Phras. 1. Hæc optime in te quadrant, cela vous convient parfaitement. Hæc in te belle cadunt; ista nullum in hominem aptius, quam in te conveniunt, accidunt. 2. Calceus quadrat optime, ce soulier vous chausse admirablement. Calceus apte ad pedem vel optime convenit. Usus: Omnia turpia in hunc hominem quadrant. Hoc ad multa quadrat. Vīsum est hoc mihi quadrāre ad multa, cela m’a paru convenir à beaucoup de choses, c. à d., j’y trouve mon compte de plus du d’une manière. Cf. Aptus."}
+{"id":"html:QUADRUM","headword":"QUĂDRUM","text":"QUĂDRUM, i, n. Carré, objet de forme carrée. Usus: Redigere sententiās in quadrum numerumque, donner de la proportion et du nombre à toutes les pensées. Arripe inconditam alicujus sententiam et dissipātam, eamque verbōrum commūtātō ōrdine in quadrum redige."}
+{"id":"html:QUADRUPES","headword":"QUĂDRŬPĒS","text":"QUĂDRŬPĒS, ĕdis, omn. gen. Qui a quatre pieds; quadrupède. Syn. Bēstia. Epith. Vāsta, multæ. Usus: Nihil inter te et quadrupedem interest, entre toi et une brute."}
+{"id":"html:QUADRUPLATOR","headword":"QUĂDRŬPLĀTOR","text":"QUĂDRŬPLĀTOR, ōris, m. Espèce de délateur qui recevait pour prix de sa délation le quart du bien de l’accusé. Syn. Index et accūsātor pūblicōrum crīminum, cui pars quarta cēdit bonōrum ejus quem dētulit. Usus: Homo omnium quadruplātōrum tēterrimus."}
+{"id":"html:QUADRUPLEX","headword":"QUĂDRŬPLEX","text":"QUĂDRŬPLEX, ĭcis, omn. gen. Quadruple."}
+{"id":"html:QUADRUPLUM","headword":"QUĂDRŬPLUM","text":"QUĂDRŬPLUM, i, n. Le quadruple. Usus: Jūdicium in aliquem in quadruplum dare, condamner qqn à fournir quatre fois autant de la chose que la loi lui ordonnait de fournir. Quadruplī condemnārī, être condamné à une amende du quadruple."}
+{"id":"html:QUÆRO","headword":"QUÆRŌ","text":"QUÆRŌ, is, sĭī vel sīvī, situm, ere, a. Chercher. Syn. Scrūtor, vestīgo, indāgō, exquīrō, requīrō, aucupor. )( Respondeō. Adv. Aliunde, amplius, aperte, contumēliōse, cōpiōsius, cūriōse de aliquō, dīligenter, extrīnsecus, falsō, foris, honeste, magnopere, multum diūque, ōtiōse, nōn proprie, omnīnō, prīvātim, procul, recte, omnīnō, sēparātim, sigillātim, subtīlius, usquequāque. Quærī commodius, comparāte, commūniter, generātim; obscūre, sēcrētō, simpliciter vehementer, maxime. Phras. 1. Undique hominem quæsīvī, j’ai cherché partout un homme. Hominem oculīs quærēbam, vōce poscēbam, scrūtātus sum omnia, circumspexī, lūstrāvī, perquīsīvī omnia, neque tamen vestīgium illius ūllum apparēbat. Dēfessus sum urbem totam pervestīgandō; omnia circumcursāvī, omnes latebrās perrēptāvī, ut hominem reperīrem. Multum studiī posuī in perquīrendō homine; quō nōn īvī, quō nōn accessī, ut hominem reperīrem? perlūstrāvī omnia, omnes latebrās excussī, ut in hominem inciderem. 2. Quærit ubique glōriam, il cherche partout la gloire. Omnes umbrās falsæ etiam glōriæ cōnsectātur; omnem occāsiōnem cōnsectandæ glōriæ aucupātur; totus est in captanda populārī aura. Cf. Glōria. Usus: 1. Rem mercātūrīs faciendīs honeste quærere. 2. Interrogō, percunctor, scīscitor. Multa ex eo quæsīvī. 3. Quæstiōnem habeō, faire un enquête judiciaire, une instruction. More majōrum de servīs in dominum quærere nōn licet. Quærere de cæde, de repetundīs. Cf. Indāgō, Aucupor, Inquīrō."}
+{"id":"html:QUÆSITOR","headword":"QUÆSĪTOR","text":"QUÆSĪTOR, ōris, m. Celui qui cherche; celui qui instruit une affaire, juge instructeur. Syn. Jūdex, prætor, qui jūdicium exercet, qui præest quæstiōnī rērum capitālium, cognitor causārum capitālium. Epith. Æquus, gravis, firmus. Usus: Hunc quæsītōrem et jūdicem fugiēbant."}
+{"id":"html:QUÆSO","headword":"QUÆSŌ","text":"QUÆSŌ, Je vous prie. Syn. Obsecrō, amābō te, rogō, petō. Adv. Magnopere, maximopere. Usus: Quæsō, quid mihi faciendum? quid cōnsiliī dās? quid agendum suādēs?"}
+{"id":"html:QUÆSTIO","headword":"QUÆSTĬŌ","text":"QUÆSTĬŌ, ōnis, f. Action de chercher; recherche, étude, information, question. Syn. Contrōversia, dubitātiō, disceptātiō. Epith. Absolūta, ācerrima, commūnis, dēfīnīta, constitūta, diffūsa, ficta, incorrupta, īnfīnīta, inīqua, integra, jūdiciālis, lēgitima, magna; nova, obscūra, perīculōsa, perdifficilis, perpetua, plēna catēnārum, pūblica, pulcherrima, necessāria, superior, tota. Quæstiōnēs crūdēlissimæ, maximæ, minimæ, salūtārēs, nātūrālēs, perpetuæ, remōtæ, ūniversæ, modicæ et paucæ. Phras. 1. Nōn est quæstiō de hoc, il n’est pas question de cela. Nōn id agitur, nōn id quæritur; nōn venit in quæstiōnem; nōn vocātur in contrōversiam istud. Hāc de re nōn disceptātur, nōn quæritur, nōn contenditur; nōn est contrōversia; nōn versātur id in quæstiōne. 2. Hic occurrit difficilis quæstiō, ici arrive une question, un problème difficile. Exsistit, oritur, nāscitur hoc locō difficilis quæstiō; ācriter hoc locō disceptātur inter doctōs; quæstiō hāc de re perdifficilis sapientum torquet ingenia; hic vero nōn parva contentiō est inter doctōs; incidit hoc locō rēs contrōversa et plēna dissensiōnis inter doctōs. Usus: 1. Aliquid in quæstiōnem ac disceptātiōnem vocāre. Id in quæstiōne versātur. Quæstiōnem pōnere, afferre, movēre; quæstiōnem explicāre, ēnōdāre, dissolvere. In quæstiōnem venit; in quæstiōne est. (Est quæstiō de nōmine, Vulg.), ce n’est qu’une question de mot. Omnis contentiō est in verbī contrōversia posita. 2. Forēnsis inquīsītiō crīminis, enquête publique, judiciaire; instruction criminelle. Quæstiōnem de injūria a jūdice postulāre. Quæstiōnem dēcernere, cōnstituere. Quæstiōnem habēre, exercēre de perduelliōne; in caput alicujus de fūrtō quæstiōnem habēre."}
+{"id":"html:QUÆSTOR","headword":"QUÆSTOR","text":"QUÆSTOR, ōris, m. Questeur, magistrat romain. Syn. Ærāriī et pecūniæ pūblicæ præfectus. Epith. Ædīlītius, bonus, custos pecūniæ, dignus, īnfirmus et inops, levis, libīdinōsus, optātior, salāx, sordidior, urbānus."}
+{"id":"html:QUÆSTORIUM","headword":"QUÆSTŌRĬUM","text":"QUÆSTŌRĬUM, ĭi, n. Demeure du questeur. Syn. Domus quæstōris."}
+{"id":"html:QUÆSTORIUS","headword":"QUÆSTŌRĬUS","text":"QUÆSTŌRĬUS, a, um, De questeur, appartenant au questeur. Usus: Vis, comitia quæstōria."}
+{"id":"html:QUÆSTUOSUS","headword":"QUÆSTŬŌSUS","text":"QUÆSTŬŌSUS, a, um, Âpre au gain, intéressé; avantageux, utile. Syn. Qui quæstum facit, et ex quō quæstus capitur. Usus: Homo quæstuōsus; mercātūra, prædia."}
+{"id":"html:QUÆSTURA","headword":"QUÆSTŪRA","text":"QUÆSTŪRA, æ, f. Dignité, fonction de questeur, questure. Syn. Quæstōris mūnus. Epith. Fūnesta, grāta et clāra, hērēditāria, nefāria, tota."}
+{"id":"html:QUÆSTUS","headword":"QUÆSTŪS","text":"QUÆSTŪS, ūs, m. Acquisition, gain, profit. Syn. Lucrum, compendium, commodum, ēmolumentum. Epith. Domesticus, paternus, fēcundus, ūber, totus, campestris, forēnsis, frūmentārius, honestus, concessus, illīberālis, sordidus, immortālis, improbissimus, judiciarius, magnus, maximus, mediocris, nocturnus, precārius, quotīdiānus, turpis et odiōsus. Illīberālēs et sordidī, immanēs, immēnsī et intolerābilēs, improbissimī, līberālēs, magnī et ūberēs. Phras. Ubique quæstum suum spectat, il cherche partout son avantage. In re quālibet prīvātās ūtilitātēs, compendia, ēmolumenta, commoda sua spectat; suō prīvātō compendiō servit; quæstū suō, suis commodīs omnia metitur; omnia refert ad ūtilitātēs et prīvāta commoda; ex re quālibet, imo vel ex incommodō aliēnō occāsiōnem petit; occāsiōnem crēscendī sibi datam cēnset; omnia quæstus ac compendiī sui causa facit; rēs omnes quæstuī habet. Usus: Rempūblicam quæstuī habet. Quibus fides, decus, pietas, postrēmō honesta atque inhonesta omnia quæstuī sunt, qui trafiquent de tout, bonne foi, honneur, etc. Nullum in amīcitia tua faciō quæstum, je ne gagne rien à votre amitié, je n’en retire aucun avantage. Quæstuī dēditum esse, n’avoir que le gain en vue. In quæstū relinquere pecūniam, laisser son argent à intérêt, le laisser travailler. Cf. Lucrum, Commodum."}
+{"id":"html:QUALIS","headword":"QUĀLIS","text":"QUĀLIS, e, gen. com. Quel, de quelle nature, de quelle sorte ou manière. Syn. Cujusmodi, qui, quod genus. Usus: Quālis sit status rērum, inde cognōscēs. Quid hominis et cujusmodi, qui vir sit quālisque, nesciō."}
+{"id":"html:QUALISCUMQUE","headword":"QUĀLISCUMQUE","text":"QUĀLISCUMQUE, qualecumque, gen. com. Quel qu’il soit, tel......tel. Syn. Quālis is cumque, cujusmodicumque, cuicuimodi, cujus modī, cujuscemodi, cujusquemodi."}
+{"id":"html:QUALITAS","headword":"QUĀLĬTĀS","text":"QUĀLĬTĀS, ātis, f. Nature, qualité, propriété. Usus: Quālitātum aliæ sunt principēs, aliæ ex iis ortæ."}
+{"id":"html:QUAM","headword":"QUAM","text":"QUAM, Que. Usus: 1. Cum Ante, Post, etc. Duōbus ante sæculīs, quam Plato flōrēret. Tertio post die quam vēneram. 2. Cum comparātīvō, plus.... que. Sed hoc majus est, quam ut a te postulem. Vehementior dolor, quam ut ferrī possit. Suscipere plūs, quam quantum præstāre possīs. 3. Cum Possum et Superlātīvō, le plus.... que. Dicō ergō, quam possum, maxima vōce. Nīdōs quam mollissimōs struunt avēs. 4. Contrā, quam, autrement que, non comme. Suprā, quam, plus que. Contrā faciunt quam pollicentur, ils agissent autrement qu’ils ne promettent. Suprā fere quam fierī possit, plus qu’il n’est possible. 5. Prō Valdē, beaucoup, fort, grandement. Sunt vestrum quam multī. Sane quam gaudeō. Quam volueris, multa dicam. Ōrātiō quam ēlūcubrāta."}
+{"id":"html:QUAMDIU","headword":"QUAMDĬU","text":"QUAMDĬU, Aussi longtemps que, tant que; (avec interr.) combien de temps? Syn. Dum, quantum, quoad, quousque, usque dum, quem ad fīnem? Usus: Quamdiu nōs furor iste tuus ēlūdet? Quamdiu potuit, tacuit, tant qu’il l’a pu, il s’est tu."}
+{"id":"html:QUAMOBREM","headword":"QUĂMOBREM","text":"QUĂMOBREM, Pour quelle raison, par quel motif, pourquoi. Syn. Quārē, quid ita, cūr, quō. Usus: Quamobrem ita statuās velim."}
+{"id":"html:QUAMPRIMUM","headword":"QUAMPRĪMUM","text":"QUAMPRĪMUM, Au plus tôt, le plus tôt possible. Syn. Prīmō quoque tempore, quam mox, nulla mora, quam mātūrissime, e vestīgiō, sine cuncatione, abjecta omnī mora."}
+{"id":"html:QUAMVIS","headword":"QUAMVĪS","text":"QUAMVĪS, Autant que tu voudras; quoique, bien que. Syn. Quantumvīs, quanquam, licet, etsī, tametsī."}
+{"id":"html:QUANDO","headword":"QUANDO","text":"QUANDO, Quand, en quel temps, à quelle époque. Syn. Cum, ubi; ecquando. Usus: 1. Quando tandem? 2. Cum, quia, quoniam, quandoquidem, postquam, quand, lorsque, puisque, vu que. Quando te videō ita dēsīderāre, obsequar voluntātī tuæ."}
+{"id":"html:QUANDOCUMQUE","headword":"QUANDŌCUMQUE","text":"QUANDŌCUMQUE, En quelque temps que, toutes les fois que, dès que. Syn. Quōcumque tempore."}
+{"id":"html:QUANDOQUE","headword":"QUANDŌQUE","text":"QUANDŌQUE, Quand, lorsque; un jour, quelque jour. Syn. Aliquando."}
+{"id":"html:QUANDOQUIDEM","headword":"QUANDŌQUĬDEM","text":"QUANDŌQUĬDEM, Puisque, vu que, comme. Syn. Nam, quia. Usus: 1. Quandoquidem potes, fac prōmissa. Quandoquidem honestum ipsa virtūs est. Quandoquidem tū istōs ōrātōrēs tantopere laudās, puisque tu exaltes tant ces orateurs. Quandoquidem apud te nec auctōritās senātus, nec ætās mea valet, puisque rien n’a de pouvoir sur toi, ni l’autorité du Sénat, ni mon âge."}
+{"id":"html:QUANQUAM","headword":"QUANQUAM","text":"QUANQUAM, Quoique, bien que, encore que. Syn. Tametsī, etsī, scīlicet, quamvīs. Usus: Quanquam ea verba satis sunt impropria."}
+{"id":"html:QUANTOPERE","headword":"QUANTOPĔRE","text":"QUANTOPĔRE, Combien, à quel point. )( Tantopere. Usus: Nōn tantopere dēsīderābam, quantopere nunc dēlector."}
+{"id":"html:QUANTULUSCUMQUE","headword":"QUANTŬLUSCUMQUE","text":"QUANTŬLUSCUMQUE, quantulacumque, quantulumcumque, Quelque petit que, si petit que. Usus: Quantulum id cumque tibi est. De hāc mea, quantulacumque est, quæritis, sur mon talent, quelque faible qu’il soit."}
+{"id":"html:QUANTUM","headword":"QUANTUM","text":"QUANTUM, Combien; que. Syn. Quam, ut maxime, quātenus. Phras. Ēnītar quantum possum, je ferai tout mon possible. Qua licēbit; quoad fierī poterit; prō virīlī parte ēnītar; quam poterō, studiōsissime, quoad rēs patietur, contendam; operam dabō et quam dignum est amīcitia nostra, ēlabōrābō; labōrābō, quantum maxime poterō; quantum in me erit; quantum in me situm est, adnītar. Usus: Quantum ex illō cognōvī. Quantum est in occāsiōne, celeritāte. Labōrābō, quantum possum maxime."}
+{"id":"html:QUANTUMVIS","headword":"QUANTUMVĪS","text":"QUANTUMVĪS, Autant qu’on voudra; quoique, bien que. Syn. Licet, quamvīs."}
+{"id":"html:QUANTUS","headword":"QUANTUS","text":"QUANTUS, a, um, Que grand, combien grand. Usus: Dīxī tanta contentiōne, quantum forum est, autant... que. Ignōrās quæ, quālis et quanta sit vis amīcitiæ. Quantī quantī, à quelque prix que ce soit, coûte que coûte. Sed quantī quantī, bene emitur quod necesse est."}
+{"id":"html:QUANTO","headword":"QUANTŌ","text":"QUANTŌ, Plus.... d’autant plus que. Syn. Quō. Usus: Quantō magis philosophārī dēlectābit."}
+{"id":"html:QUANTUSCUMQUE","headword":"QUANTUSCUMQUE","text":"QUANTUSCUMQUE, quantacumque, quantumcumque, Quelque grand que, si grand que. Usus: Totum hoc, quantumcumque est, tuum est."}
+{"id":"html:QUAPROPTER","headword":"QUAPROPTER","text":"QUAPROPTER, C’est pourquoi. Syn. Quārē, quamobrem, quōcircā. Usus: Quapropter vos ōrō jūdicēs."}
+{"id":"html:QUAQUAVERSUS","headword":"QUĀQUĀVERSUS","text":"QUĀQUĀVERSUS, De tous côtés."}
+{"id":"html:QUARE","headword":"QUĀRĒ","text":"QUĀRĒ, Pourquoi, pour quelle raison, par quel motif? c’est pourquoi. Syn. Quamobrem, quapropter, ex quō. Phras. Quārē id cōnsiliī cēpistī? Pourquoi avez-vous pris cette résolution? Quem in fīnem? quid erat, quod ita statuerēs? Ut quid, quid ita, quam ob causam ita apud te cōnstituistī; quid erat, quamobrem; quid accidit, cūr ista vellēs? Quibus rēbus adductus, quid erat causæ, cūr ita potissimum vellēs? Quō tandem nōmine ita consuluistī? Qua grātia, quid erat, quapropter ita statuerēs? Quid tibi isthoc in mentem venit? Qua de causa, quibus de causīs id cōnsilium suscēpistī? Usus: 1. Quārē istud restat. 2. Cūr? Quārē hoc negāstī? 3. Adv. Pour que, afin que. Permulta sunt, quæ dīcī possunt, quārē intelligātur, etc., il y a beaucoup de choses à dire pour faire comprendre, etc."}
+{"id":"html:QUARTANA","headword":"QUĀRTĀNA","text":"QUĀRTĀNA, æ, f. La fièvre quarte. Usus: In quārtānam conversa est vis morbī."}
+{"id":"html:QUASI","headword":"QUĂSI","text":"QUĂSI, Comme si. Syn. Tanquam, quōdammodo, perinde ac si. Phras. Negōtium tuum, quasi rem meam prōcūrābō, je m’occuperai de vos affaires, comme si elles étaient les miennes. Tanquam mea rēs esset; perinde quasi de me agerētur? velut meam causam tractābō. Negōtium tuum, instar rērum mearum, mearum rērum modo cūrābō; nōn secus ac rēs meās cūrābō; mearum rērum similem cūram de tuīs negōtiīs geram; sīc tuam causam agam, ut si vel quasi si meam tuendam susciperem. Usus: Quasi dēspērātōs eōs relinquāmus. Quasi in extrēma pāgina, presque à la fin de la page."}
+{"id":"html:QUASSATUS","headword":"QUASSĀTUS","text":"QUASSĀTUS, a, um, Ébranlé, fracassé. Syn. Fractus, dēbilitātus."}
+{"id":"html:QUATEFACIO","headword":"QUĂTĔFĂCĬŌ","text":"QUĂTĔFĂCĬŌ, is, fēcī, factum, ere, a. Ébranler, affaiblir. Syn. Concutiō. Usus: Nullō præsidiō quatefeci Antōnium."}
+{"id":"html:QUATENUS","headword":"QUĀTĔNUS","text":"QUĀTĔNUS, Jusqu’où, jusqu’à quel point. Syn. Quantum (fīnis, terminī, mēnsūræ ratiōne). Usus: 1. In omnī re videndum et statuendum est, quātenus. Id videāmus, quātenus amor in amīcitiīs prōgredī dēbeat. 2. Quod attinet, ex ea parte, quō, qua in parte, dans quelle mesure. Advertendum est, quātenus sermō dēlectat. Accipiō excūsātiōnem ex ea parte, quātenus, etc."}
+{"id":"html:QUATER","headword":"QUĂTER","text":"QUĂTER, Quatre. Quaterdecies, quarante fois."}
+{"id":"html:QUATERNI","headword":"QUĂTERNI","text":"QUĂTERNI, æ, a, Qui sont quatre à quatre. Usus: Quaternōs dēnāriōs in singulās vinī amphorās exēgit."}
+{"id":"html:QUATIO","headword":"QUĂTĬO","text":"QUĂTĬO, is, quassum, tere, a. Secouer, agiter. Syn. Quatefaciō. Usus: Est in animīs tenerum quiddam, quod ægritūdine, quasi tempestāte quatiātur."}
+{"id":"html:QUATRIDUUM","headword":"QUĂTRĬDŬUM","text":"QUĂTRĬDŬUM, i, n. Espace de quatre jours. Usus: Quatriduī abest. Quatriduō ante venit."}
+{"id":"html:QUATUOR","headword":"QUĂTŬOR","text":"QUĂTŬOR, Quatre. Phras. 1. Quatuor annī tempora, les quatre saisons de l’année. Quadripartītæ temporum commūtātiōnēs; annuæ commūtātiōnēs temporum. 2. Les quatre-temps. Statī per quatuor annī tempestātēs jejūniō dies; quadripartīta per annum jejūnia per legēs institūta."}
+{"id":"html:QUATUORDECIM","headword":"QUĂTŬORDĔCIM","text":"QUĂTŬORDĔCIM, Quatorze."}
+{"id":"html:QUATUORVIRI","headword":"QUĂTŬORVĬRI","text":"QUĂTŬORVĬRI, ōrum, m. pl. Collége de 4 magistrats romains chargés de surveiller la voie publique."}
+{"id":"html:QUATUORVIRATUS","headword":"QUĂTŬORVĬRĀTŬS","text":"QUĂTŬORVĬRĀTŬS, ūs, m. Quatuorvirat, charge de quatuorvir."}
+{"id":"html:QUE","headword":"QUE","text":"QUE, encl. Et. Syn. Ac, atque, et. Usus: Quique optime dīcunt, quique faciunt."}
+{"id":"html:QUEMADMODUM","headword":"QUĔMADMŎDUM","text":"QUĔMADMŎDUM, Comment, de quelle manière. Syn. Ut, ita ut, perinde ut, sīcut. Usus: 1. Interrog. Exquīre, quemadmodum se nunc gerat. 2. Quōmodo, qua ratiōne, qua via, relat. Semper prōvidī, quemadmodum salvī esse possēmus, comment nous pouvions être sauvés. Cf. Sīcut."}
+{"id":"html:QUEO","headword":"QUĔŌ","text":"QUĔŌ, is, quĭī et quīvī, quĭtum, quire, n. Pouvoir. Syn. Possum. Usus: Nōn queō ad te sine lacrimīs scrībere. Cf. Possum."}
+{"id":"html:QUERCUS","headword":"QUERCŬS","text":"QUERCŬS, ūs, f. Chêne. Syn. Arbor querna."}
+{"id":"html:QUERELA","headword":"QUĔRĒLA","text":"QUĔRĒLA, æ, f. Plainte, grief. Syn. Querimōnia, conquestiō, lāmentātiō, questus. Epith. Gravissima, inīquissima, inveterāta, invidiōsa, justa, magna, mīra, misera, lūctuōsa, necessāria. Pūblicæ, assiduæ, inaudītæ, multæ, quotīdiānæ. Usus: Nunc veniō ad querēlam et suspīciōnem tuam. Querēlīs quotīdiānīs nihil prōficiō. Epistola plēna stomachī et querēlārum, lettre pleine de colère et de plaintes. Cf. Queror, Lāmentātiō."}
+{"id":"html:QUERIBUNDUS","headword":"QUĔRĬBUNDUS","text":"QUĔRĬBUNDUS, a, um, Qui se plaint, plaintif, gémissant. Syn. Lāmentābilis."}
+{"id":"html:QUERIMONIA","headword":"QUĔRĬMŌNĬA","text":"QUĔRĬMŌNĬA, æ, f. Plaintes, regrets, douleur exprimée. Syn. Querēla lāmentātiō. Epith. Commūnis, justa, magna, quotīdiāna, ficta, lībera."}
+{"id":"html:QUEROR","headword":"QUĔROR","text":"QUĔROR, eris, questus sum, queri, d. Se plaindre, exprimer sa douleur, son mécontentement. Syn. Conqueror, expostulō, dēplōrō, querēlam vel querimōniam habeō. Phras. 1. Jūre de te queror, c’est à bon droit que je me plains de vous. Æqua est mea de te expostulātiō; æquitātem querēlæ meæ cognōscere ipse potes; jūre te accūsō; quod in me commeruistī, jūstam habet querēlam; æquam de te querimōniam habeō. Locus hic est tecum expostulandī. 2. Omnes querebantur, tous se plaignaient. Plēna erant omnia querēlārum; lacrimantēs questī sunt, dolōrem suum nōbīs impertīvērunt; fremēbat urbs tota; querebantur cum lūctū et gemitū; jactābantur tota urbe querimōniæ; querimōniæ de injūriīs conventusque tota urbe habēbantur; fuit commūnis omnium vōciferātio dēplōrantium querēlās suās; tempestās querēlārum secūta est. Secūta est complōrātiō omnium; concursus plōrantium magis magisque augēscēbat. Prīmō sēcrētæ multōrum indignātiōnēs exaudiēbantur, dein ad crīminātiōnem et pūblicam querimōniam rēs excessit. Cf. Lāmentātiō. Usus: Quererer tecum atque expostulārem, je me plaindrais à toi ou auprès de toi. Quid est, quod cum fortūna hoc nōmine querī possīs? Querī de injūriīs aliōrum. Multa de rege questus est."}
+{"id":"html:QUESTUS","headword":"QUESTŬS","text":"QUESTŬS, ūs, m. Plainte, gémissement. Syn. Querēla, lāmentātiō. Usus: Qui questus, qui mœror invenīrī in tanta calamitāte potest? Quelles plaintes, quels gémissements pourront égaler une si grande infortune? Cf. Querēla."}
+{"id":"html:QUI_1","headword":"QUI","text":"QUI, QUÆ, QUOD, Qui, lequel, laquelle. Usus: 1. Qui Platōnem superāret, nullus fuit. Mīsī, qui hoc tibi nūntiāret. Negat jūs ei esse, qui mīles nōn sit, cum hoste pugnāre. 2. Quis, qui? quel? quelle? Qui erit rumor populī si id fēceris? 3. Ut, pour que. Nōn sum tam dēmēns, qui hoc crēdam. 4. Quia, quoniam, parce que, attendu que. Vātem te esse oportet, qui futūra prædīxeris. Vigilantem enimvēro cōnsulem, qui somnum totō cōnsulātū suō nōn vīderit. 5. Quālis, qui, quel. Eum te esse putō, qui esse debes. Qui vir ille fuerit, cōnsīderā."}
+{"id":"html:QUI_2","headword":"QUI","text":"QUI? Comment, de quelle manière? Syn. Quōmodo? Usus: Qui hoc esse poterit?"}
+{"id":"html:QUIA","headword":"QUĬA","text":"QUĬA, Parce que. Syn. Quod. Usus: Nēmo dolōrem, quia dolor est, amat."}
+{"id":"html:QUICUMQUE","headword":"QUĪCUMQUE","text":"QUĪCUMQUE, quæcumque, quodcumque, Quel ... que; quelque soit; quelque que. Syn. Quisquis, quīvīs, quisque."}
+{"id":"html:QUID","headword":"QUID","text":"QUID? Comment? pourquoi? Usus: 1. Quid est cūr? Quid pecūnia fīet? Quid ejus sit, videō. Expōnam vōbīs quid hominis, gaudiī, cōnsiliī sit. Ēloquere, quid vēnistī? Parle, dans quel but es-tu venu? 2. In quō, en quoi? Quid offendī? Quid ille indiget meī? 3. (Subaudītō verbō), quoi? Quid multa? Quid multīs? Quid plūra? Quid pater? vīvitne? 4. (Augendī causa), que dirai-je de ce que. Quid? quod sapientissimus quisque animō æquissimō moritur."}
+{"id":"html:QUIDAM","headword":"QUĪDAM","text":"QUĪDAM, quædam, quoddam et subst. quiddam, Un certain, un, quelqu’un; qqche de. Syn. Aliquis, ullus, quisquam, certus, nonnullus, ūnus. Usus: Hoc majus est quiddam quam tū cēnseās. Quīdam ex amicīs."}
+{"id":"html:QUIDEM","headword":"QUĬDEM","text":"QUĬDEM, Même; à la vérité; il faut l’avouer; du moins, certes, sans doute. Syn. Etiam, profectō. Usus: Cupiō quidem certe. Hoc quidem verum est profectō. Nōn satis prūdenter ille quidem."}
+{"id":"html:QUIDQUID","headword":"QUIDQUID","text":"QUIDQUID, Tout ce qui. Syn. Quodcumque, quod velīs."}
+{"id":"html:QUIES","headword":"QUĬĒS","text":"QUĬĒS, ētis, f. Repos, vie calme, tranquillité. Syn. Requiēs, tranquillitās, laxāmentum, ōtium, vacātio, cessātiō, remissiō, fīnis, respīrātiō. )( Actiō. Epith. Diurna et nocturna, placidissima, sempiterna. Phras. Ūtimur summa quiēte, nous jouissons d’un profond repos. Summa nōbīs pāx, summa tranquillitās data; in summō ōtiō vīvimus; respīrāmus dēnique et acquiēscimus; ōtiōsam ætātem et quiētam agimus. Locō vīvimus quiētis et tranquillitātis plēnissimō; vītam tranquillam, remōtam a procellis invidiārum et jūdiciōrum ānfrāctū sequimur; in viam beātæ, plācātæ, tranquillæ vītæ dēductī sumus. Sine vī, sine metū, sine perīculō ad ōtium nōs totōs referimus; tranquillīs rēbus, tacitīs et pacātis ūtimur; in utramque, ut aiunt, aurem dormīmus. Animīs vacuīs, sine tumultū aut perīculō jūcundissime respīrāmus. Cf. Quiēscō. Usus: 1. Excubābat animō, nec partem ullam quiētis admittēbat. Me nōn quiēs, nōn remissiō dēlectābat, nōn labor ad quiētem revocābat. Nunquam sibi quiētem dabat aut ōtium. Quiēte uti et suāvitātibus nefas habēbat. 2. Somnus, sommeil. Ad quiētem eāmus; quiētī nōs trādāmus. Sumpta quiēte. In quiēte, secundum quiētem sæpe nōbīs vidēre aliqua et audīre vidēmur. Cf. Ōtium."}
+{"id":"html:QUIESCO","headword":"QUĬĒSCŌ","text":"QUĬĒSCŌ, is, ēvi, ētum, ere, Reposer, se reposer. Syn. Acquiēscō, conquiēscō. )( Labōrō. Adv. Contrā, ita. Phras. 1. Post tot molestiās quiēscās licet, après tant de traverses, il vous est permis de vous reposer. A tot molestiīs quiēscās, respīrēs licet; post tot molestiās quiētem capiās; quiētī te trādās; quiētō animō vīvās; quiētus sīs; vītam trādūcās quiētam et ōtiōsam; vītam trādūcās quiēte; vītam in quiēte dēgās, licet; ōtium sequī et clēmentem vītam licet; solūtīs animīs esse licet; in ōtiō esse licet 2. Paulum quiēvī, je me suis reposé, j’ai dormi un peu. Horam ūnam, duās quiētī dedī; quiētem sūmpsī; quiētem cēpī; quiētī me trādidī; lassitūdinem brevī quiēte sēdāvī. Cf. Quiētus, Somnus, Dormiō. Usus: Quiēscāmus dēnique et taceāmus."}
+{"id":"html:QUIETE","headword":"QUIĒTĒ","text":"QUIĒTĒ, Tranquillement, en repos. Syn. Tranquille."}
+{"id":"html:QUIETUS","headword":"QUĬĒTUS","text":"QUĬĒTUS, a, um, Qui reste en repos, calme paisible. Syn. Tranquillus, compositus. )( Agitātus, flūctuans. Phras. 1. Quiētō esse licet a negōtiīs, il permis de se reposer des affaires. Quiēs nunc est a negōtiīs; negōtiōrum nihil est; quiēscunt negōtia; fēriæ sunt a negōtiīs; forum silet, a cæterīs etiam est silentium; conticēscit negōtiōrum tumultus; nihil nunc geritur negōtiōrum; tranquillum nunc pācem agere licet; līberāle nunc contigit ōtium; cūra domesticārum ac forēnsium rērum omnis dēflūxit; vacātio est a rēbus gerendīs; quiētem a negōtiīs, vacātiōnem a rēbus gerendīs ipsum tempus concēdit. 2. Nunquam quiētō esse licuit, jamais je n’ai pu être tranquille. Usque ad extrēmum spatium nullum tranquillum atque ōtiōsum spīritum dūcere mihi licuit; nunquam per negōtia quiētus fuī; cūræ pūblicārum rērum nullam mihi partem neque diurnæ, neque nocturnæ quiētis impertiunt; nunquam sinunt me respīrāre, nunquam acquiēscere; nunquam licuit mihi animō cōnsistere et ad ōtium me referre; nunquam conquiēscere et animō vacuō esse mihi licuit. Cf. Tranquillus, Tranquillō, Pacō. Usus: Quiēta mente cōnsistere. Vītam quiētam sine ullō labōre et contentiōne trādūcere."}
+{"id":"html:QUILIBET","headword":"QUĪLĬBET","text":"QUĪLĬBET, quælibet, quodlibet et quidlibet, Celui qu’on voudra, quelqu’il soit, le premier venu. Syn. Quīvīs, ūnusquisque, unusquivis."}
+{"id":"html:QUIN","headword":"QUĪN","text":"QUĪN, Que ... ne; comment ne pas. Syn. Ut nōn, cūr nōn, qui nōn. Usus: Prōrsus nihil abest quīn sim miserrimus. Nēmo est quīn acūtius, etc. Nēmo est quīn mālit. Quīn etiam, et même, bien plus, que dis-je. Syn. Quīn imo, atque etiam, quīn prætereā. Usus: Id meum dolōrem nōn levābat, quīn etiam augēbat. Crēdibile nōn est, quantum scrībam die: quīn etiam noctibus, nihil enim somnī, on ne saurait croire combien j’écris le jour: et même les nuits, je ne dors pas."}
+{"id":"html:QUINCUNX","headword":"QUĪNCUNX","text":"QUĪNCUNX, uncis, m. Les ⁵⁄₁₂ d’un tout; arbres plantés en formes de quinconce, c. à d., quincunx ⁙ les cinq points d’un dé. Usus: Prōcēritātēs arborum, et dīrectī in quīncuncem ōrdinēs."}
+{"id":"html:QUINDECIM","headword":"QUINDĔCIM","text":"QUINDĔCIM, Quinze. Usus: Dies circiter quindecim."}
+{"id":"html:QUINDECIES","headword":"QUINDĔCĬES","text":"QUINDĔCĬES, Quinze fois."}
+{"id":"html:QUINGENI","headword":"QUINGĒNI","text":"QUINGĒNI, æ, a, Qui sont cinq cents."}
+{"id":"html:QUINGENTESIMUS","headword":"QUINGENTĒSĬMUS","text":"QUINGENTĒSĬMUS, a, um, Cinq-centième."}
+{"id":"html:QUINQUAGENI","headword":"QUINQUĀGĒNI","text":"QUINQUĀGĒNI, æ, a, Qui sont cinquante."}
+{"id":"html:QUINQUAGESIMUS","headword":"QUINQUĀGĒSĬMUS","text":"QUINQUĀGĒSĬMUS, a, um, Cinquantième."}
+{"id":"html:QUINQUAGINTA","headword":"QUINQUĀGINTA","text":"QUINQUĀGINTA, Cinquante."}
+{"id":"html:QUINQUE","headword":"QUINQUE","text":"QUINQUE, Cinq."}
+{"id":"html:QUINQUENNALIS","headword":"QUĪNQUENNĀLIS","text":"QUĪNQUENNĀLIS, e, gen. com. Qui a lieu tous les cinq ans, quinquennal."}
+{"id":"html:QUINQUENNIUM","headword":"QUĪNQUENNĬUM","text":"QUĪNQUENNĬUM, ĭi, n. Espace de cinq ans, lustre."}
+{"id":"html:QUINQUEVIRI","headword":"QUĪNQUĔVĬRĪ","text":"QUĪNQUĔVĬRĪ, ōrum, m. pl. Magistrats romains au nombre de cinq, chargés soit du partage des terres, soit des dettes et des constructions."}
+{"id":"html:QUINQUIES","headword":"QUĪNQUĬĒS","text":"QUĪNQUĬĒS, Cinq fois."}
+{"id":"html:QUINTILIS","headword":"QUINTĪLIS","text":"QUINTĪLIS (subaud. mensis), Le cinquième mois de l’année (en la comm. en Mars), Juillet."}
+{"id":"html:QUINTUS","headword":"QUINTUS","text":"QUINTUS, a, um, Cinquième."}
+{"id":"html:QUINUS","headword":"QUĪNUS","text":"QUĪNUS, a, um, Cinquième."}
+{"id":"html:QUIPPE","headword":"QUIPPE","text":"QUIPPE, Oui, en vérité, assurément, en effet. Syn. Nam, etenim, nempe, nec mīrum, utpote, vidēlicet. Usus: Tibi vero aliud vidētur, quippe viro ērudītō."}
+{"id":"html:QUIRITATIO","headword":"QUĬRĪTĀTĬO","text":"QUĬRĪTĀTĬO, ōnis, f. Cris de détresse, d’effroi. Syn. Lāmentātiō. Usus: Fuga comitum, ut quirītātio facta est. Cf. Querēla."}
+{"id":"html:QUIRITES","headword":"QUĬRĪTES","text":"QUĬRĪTES, um et ĭum, m. pl. Les quirites, les Romains. Syn. Populus Rōmānus."}
+{"id":"html:QUIRITO","headword":"QUĬRĪTŌ","text":"QUĬRĪTŌ, as, avi, atum, are, n. et a. Demander l’appui des citoyens romains; dire en criant. Syn. Fidem alicujus implōrō. Usus: Quirītantī, cīvis Rōmānus sum, respondit; abī nunc, populī Rōmānī fidem implōrā, à ce malheureux, qui criait dans ses angoisses: je suis citoyen romain, etc."}
+{"id":"html:QUIS","headword":"QUIS","text":"QUIS, quæ, quod vel quid? Qui? lequel? laquelle? quoi? Usus: Quis autem dubitet?"}
+{"id":"html:QUISNAM","headword":"QUISNAM","text":"QUISNAM, quidnam? Qui donc? quoi donc? Syn. Quis? ecquisnam?"}
+{"id":"html:QUISPIAM","headword":"QUISPĬAM","text":"QUISPĬAM, quæpiam, quodpiam et quidpiam, Quelque, quelqu’un, quelque chose. Syn. Aliquis, quisquam."}
+{"id":"html:QUISQUAM","headword":"QUISQUAM","text":"QUISQUAM, quæquam, quicquam, Quelque, quelqu’un, quelque chose. Syn. Aliquis, quispiam. Usus: Si quisquam est, qui Cicerōnem legit. Nec quemquam omnium plūris facit, quam me. Nec quisquam ūnus crēdet deinceps. Nōn est alter hodiē quisquam me fēlīcior. Nec melior vir fuit Āfricānō quisquam nec clārior. Virtūs, sine qua nihil quicquam ēgregium."}
+{"id":"html:QUISQUE","headword":"QUISQUE","text":"QUISQUE, quæque, quodque et quidque, Qui que ce soit, chaque, chacun, tout. Syn. Ūnusquisque, quīvīs, quīlibet. Usus: 1. Prō se quisque vim queritur. Cum Comparātīvō. Quō quisque est solertior, hoc docet labōriōsius, plus on a de talent, plus on se donne de peine pour enseigner. Ut quisque optime nātus est, ita honōris cupidissimus."}
+{"id":"html:QUISQUILIÆ","headword":"QUISQUĬLĬÆ","text":"QUISQUĬLĬÆ, arum, f. pl. Tout ce qui est mauvais, déchet, rebut. Syn. Sordēs."}
+{"id":"html:QUISQUIS","headword":"QUISQUIS","text":"QUISQUIS, quæque, quodquod et quicquid, Quel qu’il soit, qui que ce soit, quiconque. Usus: Quisquis ille est, si modo est aliquis."}
+{"id":"html:QUIVIS","headword":"QUĪVĪS","text":"QUĪVĪS, quævis, quodvis et quidvis, qui vous voudrez, qui que ce soit, quiconque, quelconque. Syn. Quīlibet, ūnusquisque."}
+{"id":"html:QUO","headword":"QUŌ","text":"QUŌ, Où? A cause de quoi, par conséquent; afin que, pour que. Usus: Quō tibi tantum opus erat? Quō tantam pecūniam? Quō facilius, hoc turpius. Nōn quō dubitem. Quō se miser vertet? Quō te agis? Quō te pedes? Quō magis cavendum est, ne quis introeat. Quō dītior, eo līberālior. Quō minus ingeniō potest, hoc cūriōsior est."}
+{"id":"html:QUOAD","headword":"QUŎAD","text":"QUŎAD, Tant que; jusqu’à quel point, jusqu’où; autant que. Syn. Dōnec, usque dum, ut. Usus: Quoad ejus fierī poterit. Eātenus progredere, quoad licēbit. Commoda te ei, quoad tua fides patietur. Quoad fas erit, utque facultās foret, juvābō."}
+{"id":"html:QUOCIRCA","headword":"QUŌCIRCĀ","text":"QUŌCIRCĀ, C’est pourquoi, en conséquence, donc. Syn. Unde, quārē, quapropter, ex quō, quō, itaque, quamobrem. Usus: Quōcircā bene majōrēs nostrī."}
+{"id":"html:QUOCUMQUE","headword":"QUŌCUMQUE","text":"QUŌCUMQUE, Partout où, en quelque lieu que (avec mouv.). Syn. Quōcumque veneris, quamcumque in partem te dederis. Quōcumque rēs cadant, quoi qu’il arrive."}
+{"id":"html:QUOD","headword":"QUOD","text":"QUOD, Parce que. Syn. Quia. Usus: 1. Grātum est quod quiēveris. Quod utinam minus cupidus vītæ fuissem. 2. Nam si, que si. Quodsī mihi permīsissēs."}
+{"id":"html:QUODAMMODO","headword":"QUŌDAMMŎDO","text":"QUŌDAMMŎDO, Jusqu’à un certain point, en quelque façon. Syn. Quasi."}
+{"id":"html:QUOMODO","headword":"QUŌMŎDO","text":"QUŌMŎDO, De la manière que, comme, comment. Syn. Quō pactō, qua ratiōne, quemadmodum, qua via, qui, ut, quibus præsidiīs et adjumentīs. Usus: Quōmodo nunc sum, miserrimus certe sum. Quōmodo exsultat in victōria? Quōmodo, si quis me roget, etc."}
+{"id":"html:QUOMODOCUMQUE","headword":"QUŌMŎDŎCUMQUE","text":"QUŌMŎDŎCUMQUE, De quelque manière que. Syn. Utut, utcumque, quō, quōmodo, quōcumque modo, quibus rēbus possīs, quōquō pactō, quōquō animō. Phras. Quōmodocumque rēs sēsē habent, de quelque manière que les choses se passent. Utcumque erit; quōcumque rēs cadant; quōquō pactō rēs se habēbit; quōcumque rēs ēvādat; quemcumque rēs exitum habēbit. Usus: Quōmodocumque se rēs habet, advolā."}
+{"id":"html:QUONDAM","headword":"QUONDAM","text":"QUONDAM, Autrefois, jadis. Syn. Ōlim, alias, quōdam tempore; fuit ōlim tempus cum, etc. Usus: Et alias sæpe et quondam in Hortensiī villa."}
+{"id":"html:QUONIAM","headword":"QUŎNĬAM","text":"QUŎNĬAM, Puisque, parce que; après que. Syn. Quia, prō eo, quod, quando. Usus: Moriendum fuit, quoniam homo erat."}
+{"id":"html:QUOQUAM","headword":"QUŌQUAM","text":"QUŌQUAM, Vers un lieu quelconque, quelque part. Syn. Aliquō."}
+{"id":"html:QUOQUO","headword":"QUŌQUŌ","text":"QUŌQUŌ, En quelque lieu que, partout ou (avec mouv.). Syn. Quōcumque."}
+{"id":"html:QUOQUOMODO","headword":"QUŌQUŌMŎDO","text":"QUŌQUŌMŎDO, De quelque manière que. Syn. Quōmodocumque, quōcumque modo, quācumque ratiōne, omnī ratiōne. Usus: Quōquōmodo sīs meritus. Tū quōquōmodo hominem investīgēs velim, par tous les moyens possibles."}
+{"id":"html:QUORSUM","headword":"QUŌRSUM","text":"QUŌRSUM, Vers quel lieu, dans quelle direction, de quel côté; où, dans quel but, dans quel dessein? Syn. Quō, ad quid, quem in locum, quem in fīnem? Usus: Quōrsum hæc ōrātiō? Quōrsum hæc spectant, pertinent? Quōrsum hæc ēvādent, recident, ērumpent?"}
+{"id":"html:QUOT","headword":"QUOT","text":"QUOT, Combien, en quel nombre. Usus: Quot quantæque calamitātēs."}
+{"id":"html:QUOTANNIS","headword":"QUŎTANNIS","text":"QUŎTANNIS, Tous les ans, chaque année. Syn. Singulis annīs."}
+{"id":"html:QUOTCUMQUE","headword":"QUOTCUMQUE","text":"QUOTCUMQUE, En quelque nombre que, autant que."}
+{"id":"html:QUOTENI","headword":"QUŎTĒNI","text":"QUŎTĒNI, æ, a. En quel nombre. Usus: Nesciō quotēnōrum jūgerum, je ne sais combien d’arpents."}
+{"id":"html:QUOTIDIANUS","headword":"QUŎTĪDĬĀNUS","text":"QUŎTĪDĬĀNUS, a, um, Journalier, quotidien. Syn. Vulgāris, commūnis. Usus: Sermō victus, cultus vulgāris et quotīdiānus."}
+{"id":"html:QUOTIDIE","headword":"QUŎTĪDĬĒ","text":"QUŎTĪDĬĒ, Chaque jour. Syn. Singulis diēbus, in dies, in singulōs dies, nulla nōn die, quōvīs die. Usus: Quotīdiē magis obdūrēscit. Quotīdiē vel potius in dies singulōs litterās ad te mittō; quotīdiē enim te profectum suspicor."}
+{"id":"html:QUOTIES","headword":"QUŎTĬĒS","text":"QUŎTĬĒS, Combien de fois? toutes les fois que. Usus: Quotiēs et quot nōminibus auferēs? Quotiēs jam extorta est tibi sīca de manibus? Illud soleō mīrārī, nōn me totiēs accipere litterās, quotiēs a Quintō mihi frātre afferuntur, j’ai coutume de m’étonner de ce que je ne reçois pas de lettres de toi aussi souvent que de mon frère Quintus."}
+{"id":"html:QUOTIESCUMQUE","headword":"QUOTĬĒSCUMQUE","text":"QUOTĬĒSCUMQUE, Toutes les fois que. Quocumque tempore, quandocumque."}
+{"id":"html:QUOTQUOT","headword":"QUOTQUOT","text":"QUOTQUOT, Tous, tant que. Usus: Duo vel quotquot fuerint, deux ou tous ceux qu’il y aura."}
+{"id":"html:QUOTUS","headword":"QUŎTUS","text":"QUŎTUS, a, um, En quel nombre, le quantième, le combien. Usus: Quotus quisque est qui, etc. Quotus est ille dēnārius?"}
+{"id":"html:QUOUSQUE","headword":"QUŎUSQUE","text":"QUŎUSQUE, Jusques à quand? Syn. Quamdiu, quem ad fīnem, quoad, quātenus. Usus: Quousque, inquiēs? quoad erit integrum. Quousque ita dicis? Jusques à quand tiendrez-vous ce langage? Quousque tandem abūtere patientia nostra."}
+{"id":"html:QUUM","headword":"QUUM","text":"QUUM, Quand, lorsque, dès que. Syn. Cum."}
+{"id":"html:RABIDE","headword":"RĂBĬDĒ","text":"RĂBĬDĒ, Avec fureur, avec rage ou violence. Syn. Rabiōse, furiōse, furenter. Usus: Omnia rabide appetens cum inexplicābilī cupiditāte."}
+{"id":"html:RABIDUS","headword":"RĂBĬDUS","text":"RĂBĬDUS, a, um, Furieux, enragé. Syn. Furēns, rabiōsus. Usus: Aspectū rabidō. Cf. Furēns."}
+{"id":"html:RABIES","headword":"RĂBĬES","text":"RĂBĬES, ēi, f. Rage, fureur. Syn. Furor. Epith. Inūsitāta. Usus: Hecubam propter animī acerbitātem et rabiem in canem versam putant, on pense qu’Hécube fut changée en chienne, sans doute à cause de la rage extrême que ses chagrins lui causèrent. Cf. Furor, Īra."}
+{"id":"html:RABIOSE","headword":"RĂBĬŌSĒ","text":"RĂBĬŌSĒ, Avec fureur, rage. Syn. Rabide, furiōse. )( Lēniter, quiēte."}
+{"id":"html:RABIOSUS","headword":"RĂBĬŌSUS","text":"RĂBĬŌSUS, a, um, Furieux, enragé. Syn. Rabidus. Cf. Furēns."}
+{"id":"html:RABULA","headword":"RABŬLA","text":"RABŬLA, æ, f. Avocat brailleur, chicaneur, robin. Syn. Causidicus rabiōsus et ineptus; qui nimia verbōsitāte aurēs obtundit. Epith. Probābilis. Usus: Dēclāmātor de lūdō, rabula de forō."}
+{"id":"html:RADICITUS","headword":"RĀDĪCĬTUS","text":"RĀDĪCĬTUS, En arrachant la racine. Syn. Stirpitus, funditus, omnīnō. Usus: Opīniōnēs aliquās, religiōnem rādīcitus ex animīs hominum extrahere, ēvellere, déraciner des opinions de l’esprit, arracher la religion du cœur. Cf. Omnīnō."}
+{"id":"html:RADIO","headword":"RĂDĬŌ","text":"RĂDĬŌ, as, avi, atum, are, n. Briller, rayonner. Syn. Radiōs ēmittō, fulgeō."}
+{"id":"html:RADIOSUS","headword":"RĂDĬŌSUS","text":"RĂDĬŌSUS, a, um, Rayonnant, radieux. Usus: Sōl radiōsus."}
+{"id":"html:RADIUS","headword":"RĂDĬUS","text":"RĂDĬUS, ĭi, m. Rayon. Usus: In radiō solis cernuntur."}
+{"id":"html:RADIX","headword":"RĀDĪX","text":"RĀDĪX, īcis, f. Racine. Syn. Stirps. Epith. Altissima. Usus: Rādīcēs agere; rādīcēs mittere, plonger ses racines. Vēra virtūs altissimīs est dēfīxa rādīcibus; firmissimīs rādīcibus nītitur, sīc, ut nulla vī labefactārī possit. Cōnsuētūdō altissimās habet rādīcēs. Nōn ramōs solum amputāre vitiōrum, sed ipsās rādīcum fibrās ēvellere necesse est, ne pas seulement couper les branches de nos vices, mais extirper jusqu’aux fibres les plus déliées de leurs racines."}
+{"id":"html:RADO","headword":"RĀDŌ","text":"RĀDŌ, is, rāsī, rāsum, ere, a. Râcler, gratter, raser. Usus: Superciliīs rāsis."}
+{"id":"html:RAMENTA","headword":"RĀMENTA","text":"RĀMENTA, ōrum, n. pl. Ce qui tombe quand on râcle, copeaux, paillettes. Usus: Argentī, aurī rāmenta."}
+{"id":"html:RAMOSUS","headword":"RĀMŌSUS","text":"RĀMŌSUS, a, um, * Qui a beaucoup de branches, rameux."}
+{"id":"html:RAMUS","headword":"RĀMUS","text":"RĀMUS, i, m. Branche, rameau. Usus: Arboris ramum dēfringere."}
+{"id":"html:RANA","headword":"RĀNA","text":"RĀNA, æ, f. Grenouille."}
+{"id":"html:RANCIDUS","headword":"RANCĬDUS","text":"RANCĬDUS, a, um, Gâté, qui sent, rance. Usus: Carō rancida."}
+{"id":"html:RAPACITAS","headword":"RĂPĀCĬTĀS","text":"RĂPĀCĬTĀS, ātis, f. Rapacité, penchant au vol. Rapiendi cupiditas."}
+{"id":"html:RAPAX","headword":"RĂPĀX","text":"RĂPĀX, ācis, omn. gen. Rapace, ravisseur, enclin au vol. Syn. Prædō. Usus: 1. Iste crūdēlis, ōlim fūrunculus, nunc etiam rapāx. 2. Citus, vēlōx, qui entraîne tout. Rapāx fluvius. Cf. Prædō, Rapiō."}
+{"id":"html:RAPIDE","headword":"RĂPĬDĒ","text":"RĂPĬDĒ, Rapidement. Usus: Vēlōciter et rapide ferrī."}
+{"id":"html:RAPIDITAS","headword":"RĂPĬDĬTĀS","text":"RĂPĬDĬTĀS, ātis, f. Rapidité entraînante d’un cours d’eau. Usus: Rapiditāte flūminis ad trānseundum impediuntur."}
+{"id":"html:RAPIDUS","headword":"RĂPĬDUS","text":"RĂPĬDUS, a, um, Rapide, agile. Syn. Vēlōx."}
+{"id":"html:RAPINA","headword":"RĂPĪNA","text":"RĂPĪNA, æ, f. (Adhibetur tantum plurali.) Rapine, vol, pillage. Syn. Fūrtum vī factum. Usus: Spes prædæ et rapīnārum."}
+{"id":"html:RAPIO","headword":"RĂPĬŌ","text":"RĂPĬŌ, is, pŭi, ptum, ere, a. Prendre par force, emporter. Syn. Abripiō, auferō, ēripiō, prædor, furor; impellō, agō. Phras. Hostis omnia rapuit, l’ennemi pilla tout. Rem nostram furōre suam fēcit; prædam omnem āvertit; loca omnia dīripuit; quidquid agi ferrīque poterat, āvertit. Cf. Dīripiō, Prædō. Usus: 1. Dētrahere aliquid alterī et sibi rapere. 2. Impellō, agō, alliciō, emporter, entraîner en parl. d’une passion. Voluptās omnes ad se rapit. Quō te effrēnāta tua cupiditās rapiet? Cūra omnī ac studiō ad philosophiam rapitur. Mīlitēs in aciem rapit. 3. Addūcō, emmener. In invidiam, in odium aliquem rapere, rendre qqn odieux. Cf. Auferō."}
+{"id":"html:RAPTIM","headword":"RAPTIM","text":"RAPTIM, A la hâte, rapidement. Syn. Cursim, subsecīvīs operis. Phras. Raptim in hostem dūcere mīlitēs, enlever ses troupes et les lancer contre l’ennemi. Manipulōs in aciem rapere; raptāre legiōnēs; agmen in hostem agere; plēnō gradū in hostem indūcere, quam proxime ad hostem dūcere. Usus: Raptim cum ageret ac turbulente. Hæc scrīpsī raptim, j’ai écrit ces lignes à la hâte."}
+{"id":"html:RAPTO","headword":"RAPTŌ","text":"RAPTŌ, as, avi, atum, are, a. (sæp. poet.) Emmener, entraîner de force. Quem vexastis, raptastis, omni crudelitate lacerastis."}
+{"id":"html:RAPTOR","headword":"RAPTOR","text":"RAPTOR, ōris, m. Voleur, ravisseur."}
+{"id":"html:RAPTUS","headword":"RAPTŬS","text":"RAPTŬS, ūs, m. Vol, rapt. Usus: Raptus virginum. Cf. Abstractus, Aliēnātus."}
+{"id":"html:RARITAS","headword":"RĀRĬTĀS","text":"RĀRĬTĀS, ātis, f. Le peu d’épaisseur, la légèreté; faible quantité, rareté. Usus: In pulmōnibus inest rāritās quædam, la substance des poumons est rare et molle."}
+{"id":"html:RARO","headword":"RĀRŌ","text":"RĀRŌ, Rarement, peu souvent. Syn. Īnsolenter, rārenter, minime sæpe, nōn sæpe, minus sæpe. )( Frequenter. Usus: Acipēnser rārō admodum capitur."}
+{"id":"html:RARUS","headword":"RĀRUS","text":"RĀRUS, a, um, Peu serré, clairsemé; étendu, espacé; rare, qui arrive peu fréquemment. Syn. Paucus, singulāris, quotus? )( Multus, frequēns, confertus. Adv. Maxime. Phras. 1. Rāriōrēs jam hostēs erant in aciē, déjà les ennemis étaient moins nombreux dans la mêlée. Vanior jam erat hostium aciēs; īnfrequēns jam erat hostīlis aciēs; nūdāta erat jam magna sui parte aciēs; dissipāverat aciem hostīlem equestris procella; in aciē summa infrequentia; rārus erat ad signa mīles; ex hostīlī exercitū magna pars dēflūxerat; ex aciē dīlāpsa erat. 2. Rārum est, cela est rare. Rārō, perrārō accidit; ita rārum est, ut si quando audītum sit, portentī ac prōdigiī simile numerētur; īnfrequēns illud ac omnīnō peregrīnum; id si quando accidat, tanquam albam avem vidēre sibi hominēs videntur. Usus: In omnī re optimum est rārissimum."}
+{"id":"html:RATIO","headword":"RĂTĬŌ","text":"RĂTĬŌ, ōnis, f. Faculté de raisonner, intelligence, bon sens; méthode, règle. Syn. Vis cōgitandī; jūdicium, mēns, cōnsilium; argūmentum; modus. Phras. Hoc est contrā ratiōnem, cela est contre la raison. Hoc ne ratiōnī quidem cōnsentāneum est; id agere hominis est a tota mente et recta ratiōne dēficientis; a præscriptiōne ratiōnis āversī; id vero a sāna ratiōne aliēnum est. Cf. Prūdentia. Usus: 1. Mēns, animus, âme, intelligence. Ratiō præsit, appetītus obtemperet. 2. Jūdicium, intelligentia, cōnsilium, prūdentia, jugement, prudence. Ratiō, dux lūmenque vītæ, domina omnium et rēgīna. Ratiōnis participem esse; ratiōne uti, avoir la raison, être raisonnable. Ratiōnī ac cōnsiliō locum dare; ratiōnī parere, obēdīre, obéir à la raison. De ratiōne dēducī, abīre, discēdere; a mente et ratiōne dēficere, perdre la raison. 3. Argūmentum, raisonnement, argumentation. Ratiōnibus solum pugnās; vēritātem ratiōnibus exquīris, vous recherchez la vérité par le raisonnement. Ratiōnēs suæ sententiæ colligere, afferre, expōnere, explicāre, donner les raisons de son sentiment. Ratiōnem suæ sententiæ reddere, ostendere; ratiōnibus disputāre, argumenter. Adversāriōrum ratiōnēs refūtāre, rejicere, réfuter les raisonnements de son adversaire. Probāre suam ratiōnem alicui, prouver son idée à qqn. 4. Modus, via, cōnsilium, īnstitūtum, genus, conditio, méthode, procédé, manière, plan. Bellī gerendī modus et ratiō hæc solet esse. Meæ vītæ ratiōnēs me inde āvocant. Tua ratiō postmodum est commūtāta. Nunc alia ratiō est rērum omnium, 5. Rēs, negōtium, considération, souci, soin. Meās ratiōnēs semper tuæ salūtī posthabuī. Incumbe totō animō in eam ratiōnem, qua adhūc ūsus es. Adjungere se ad ratiōnēs alicujus, se joindre au parti de qqn. 6. Commercium, societās, rapport, relation, commerce. Aliquem in suam ratiōnem et consuētūdinem indūcere; ratiōnem contrahere cum aliquō, lier des relations avec qqn. Quibuscum mihi ratiō fuit; quibuscum mihi ratiō intercessit, avec qui j’ai eu affaire. 7. Cūra, respectus, état (que l’on fait) de, compte (qu’on tient) de. Habēre, dūcere ratiōnem absentis. Sui commodī ratiōnem dūcere; aliēnæ dignitātis ratiōnem habēre. Habenda erat Tarentī ratiō, sed vīcit respectus Capuæ, il fallait tenir compte de Tarente, mais la considération de Capoue l’emporta. 8. Ratiō administrātiōnis et reī pecūniāriæ, compte; calcul. Ratiōnem vītæ ab aliquō dēposcere; ratiōnem vītæ suæ reddere, rendre compte de sa vie. Ratiōnēs cum aliquō putāre, ratiōnēs subdūcere, inīre, tractāre, cōnficere; cum aliquō cōnferre, rendre ses comptes à qqn. Ratiōnēs alicui edere; ad ærārium referre, rendre ses comptes au trésor. Ratiōnēs in tabulās trānsferre, transcrire ses comptes sur des tablettes. Pecūniam in ratiōnem indūcere, faire entrer une somme en ligne de compte. Ad calculōs vocāre amīcitiam ut pār sit ratiō acceptōrum et datōrum, faire de l’amitié un calcul et vouloir que la balance soit égale entre ce qu’on a reçu et ce qu’on a donné."}
+{"id":"html:RATIOCINATIO","headword":"RĂTĬŌCĬNĀTĬŌ","text":"RĂTĬŌCĬNĀTĬŌ, ōnis, f. Raisonnement, syllogisme. Epith. Dīligens et consīderāta. Usus: Nullæ legēs afferuntur e quibus ratiōcinātiō nāscitur."}
+{"id":"html:RATIOCINATIVUS","headword":"RĂTĬŌCĬNĀTĪVUS","text":"RĂTĬŌCĬNĀTĪVUS, a, um, T. de rhét., où l’on emploie le raisonnement syllogistique. Usus: Ratiōcinātīvum genus ōrātiōnis."}
+{"id":"html:RATIOCINATOR","headword":"RĂTĬŌCĬNĀTOR","text":"RĂTĬŌCĬNĀTOR, ōris, m. Calculateur; appréciateur. Syn. Ratiōnum subdūcendārum peritus, (Vulg. Calculātor). Epith. Hilaris. Usus: Bonī ratiōcinātōrēs vident quæ reliquī summa fīat."}
+{"id":"html:RATIOCINOR","headword":"RĂTĬŌCĬNOR","text":"RĂTĬŌCĬNOR, aris, atus sum, ari, d. Calculer; raisonner. Syn. Ratiōnem ineō. Adv. Recte. Usus: Ratiōcinari quid in similibus fierī soleat. De pecūnia ratiōcinari sordidum est, faire des calculs d’argent. Cf. Arguō."}
+{"id":"html:RATIONALIS","headword":"RĂTĬŌNĀLIS","text":"RĂTĬŌNĀLIS, e, gen. com. Raisonnable; où l’on emploie le raisonnement. Syn. Quod in ratiōne versātur. Usus: In causa ratiōnālī prīmum quærētur, ecquid, etc."}
+{"id":"html:RATIS","headword":"RATIS","text":"RATIS, is, f. Radeau. Syn. Genus nāvigiī planum et trabibus tantum inter se nexis aptīsque vinctum."}
+{"id":"html:RATUS","headword":"RATUS","text":"RATUS, a, um, part. v. Reor. Calculé, compté, d’où: Arrêté, déterminé, fixé, régulier, certain. Syn. Firmus, fixus. Usus: Astrōrum ratī et immūtābilēs cursus. Acta Cæsaris omnia rata habēbantur, on ratifiait tous les actes de César. Hoc fixum et in perpetuum ratum firmumque sit. Ratō tempore fierī aliquid dēbet. Prō rata parte, dans la même proportion. Cf. Firmus, Approbō."}
+{"id":"html:RAUCUS","headword":"RAUCUS","text":"RAUCUS, a, um, Enroué; rauque, bruyant, criard. Syn. Qui vocem obtundit dīcendō, clāmandō fessus. Usus: Vōx nātūra subrauca. Ipse rumor jam raucus est factus, déjà le tapage est devenu plus faible, est assoupi."}
+{"id":"html:RAUDUSCULUM","headword":"RAUDUSCŬLUM","text":"RAUDUSCŬLUM, i, n. Petit morceau de métal employé comme monnaie. Syn. Pecūniola."}
+{"id":"html:RAVIS","headword":"RAVIS","text":"RAVIS, is, acc. ravim, f. Enrouement. Usus: Ad ravim clāmōre poscere, s’enrouer à demander qqche."}
+{"id":"html:RE","headword":"RĒ","text":"RĒ, En réalité. Syn. Exitū. Usus: Nōn tam verbō quam re et exitū præstāre aliquid, accorder qqche non seulement en paroles, mais en fait et en réalité."}
+{"id":"html:REAPSE","headword":"RĔAPSE","text":"RĔAPSE, En effet, en réalité. Syn. Reipsa. Usus: Formæ reapse nullæ sunt, speciem tamen exhibent, en réalité ne sont rien, mais présentent une apparence."}
+{"id":"html:REBELLATRIX","headword":"RĔBELLĀTRĪX","text":"RĔBELLĀTRĪX, īcis, f. Celle qui se révolte. Usus: Ingeniō ferōcem et rebellātrīcem prōvinciam cōnficere."}
+{"id":"html:REBELLIO","headword":"RĔBELLĬŌ","text":"RĔBELLĬŌ, ōnis, f. Révolte, rébellion. Syn. Sēditiō, tumultus. Cf. Sēditiō."}
+{"id":"html:REBELLO","headword":"RĔBELLŌ","text":"RĔBELLŌ, as, avi, atum, are, n. Se soulever, s’insurger de nouveau. Usus: Plūres dīversīs locīs rebellāre cœperunt. Cf. Dēficiō, Dēscīscō, Sēditiō."}
+{"id":"html:RECALCITRO","headword":"RĔCALCĬTRŌ","text":"RĔCALCĬTRŌ, as, avi, atum, are, n. * Regimber, ruer; empêcher d’approcher. Syn. Calcitro."}
+{"id":"html:RECALESCO","headword":"RECĂLESCŌ","text":"RECĂLESCŌ, is, calŭī, escere, n. Se réchauffer, s’échauffer. Syn. Concalēscō, refervescō."}
+{"id":"html:RECANTO","headword":"RĔCANTO","text":"RĔCANTO, as, avi, atum, are, n. Retirer, rétracter, désavouer. Jacta in aliquem probra recantare. Cf. Revoco."}
+{"id":"html:RECEDO","headword":"RĔCĒDŌ","text":"RĔCĒDŌ, is, cessi, cessum, ere, n. Reculer en arrière, se retirer, rebrousser chemin. Syn. Discēdō, abeō, dēfluō, dēcēdō. Adv. Longius, ne tantulum quidem, necessāriō, paulum. Usus: Ab armīs, officiō, causa, a veterī consuētūdine recēdere. Dēcēdere de fide, dēfluere ex amīcitia, ab officiō recēdere. Cf. Dēficiō, Discēdō."}
+{"id":"html:RECENS_1","headword":"RĔCĒNS","text":"1. RĔCĒNS, Il n’y a pas longtemps, récemment, naguère. Syn. Nūper. Usus: Recēns nātus."}
+{"id":"html:RECENS_2","headword":"RĔCĒNS","text":"2. RĔCĒNS, entis, omn. gen. Nouveau, jeune, récent. Syn. Novus. )( Antīquus, vetus. Usus: Nōn ex recentī hominum sermōne, sed annālibus. Aliter inveterāta, aliter recentia. Est rēs in recentī memoria. Homo e schola, lūdō, prōvincia recēns. Recēns ab illōrum ætāte. Cf. Novus."}
+{"id":"html:RECENSEO","headword":"RĔCĒNSĔŌ","text":"RĔCĒNSĔŌ, es, sŭi, sum et sĭtum, sere, a. Parcourir, recenser, reconnaître. Syn. Percēnseō, persequor, percurrō. Cf. Numerō."}
+{"id":"html:RECENSIO","headword":"RĔCĒNSĬŌ","text":"RĔCĒNSĬŌ, ōnis, f. Revue, dénombrement, recensement. Syn. Census, recognitio."}
+{"id":"html:RECEPTACULUM","headword":"RĔCEPTĀCŬLUM","text":"RĔCEPTĀCŬLUM, i, n. Lieu où l’on met qqche, magasin, dépôt; refuge, asile. Syn. Locus receptātor, perfugium. Usus: Templum illud fuit arx perditōrum cīvium, receptāculum sēditiōsōrum, castellum forēnsis latrōciniī. Cf. Perfugium."}
+{"id":"html:RECEPTOR","headword":"RĔCEPTOR","text":"RĔCEPTOR, ōris, m. Qui sert de refuge. Usus: Ille latrōnum occultātor et receptor locus."}
+{"id":"html:RECEPTRIX","headword":"RĔCEPTRĪX","text":"RĔCEPTRĪX, īcis, f. Celle qui reçoit, qui recèle. Usus: Messāna fūrtōrum receptrīx."}
+{"id":"html:RECEPTUM","headword":"RĔCEPTUM","text":"RĔCEPTUM, i, n. Engagement, promesse. Syn. Prōmissum. Usus: Ille indūxit ut peteret (cōnsulātum): prōmissum et receptum intervertit ad seque trānstulit, il le poussa à briguer le consulat; après le lui avoir promis et fait accepter, il s’en revêtit lui-même."}
+{"id":"html:RECEPTUS","headword":"RĔCEPTŬS","text":"RĔCEPTŬS, ūs, m. Action de se retirer; retraite, recul; refuge, asile. Syn. Perfugium, āvocātio ex pugna. Usus: Receptuī canere, signum dare. Nullum receptum nisi ad te et tuam opem habeō. Tempus jam nōn erat ad receptum pertinācis sententiæ, il n’était plus temps de revenir sur un avis obstiné."}
+{"id":"html:RECESSUS","headword":"RĔCESSŬS","text":"RĔCESSŬS, ūs, m. Action de se retirer, de s’éloigner. Syn. Dīgressus. )( Accessus. Usus: 1. Lūna accessū et recessū suō maris accessum recessumque gubernat, la lune en s’approchant et en se retirant, produit le flux et le reflux de la mer. 2. Latebra, coin, cavité, retraite. Multī in hominum animīs, latebræ, multī recessus."}
+{"id":"html:RECIDO_1","headword":"RĔCĪDO","text":"1. RĔCĪDO, is, cīdi, cīsum, ere, a. Couper, retrancher. Syn. Incidō. Usus: Recidere ōrnāmenta superflua."}
+{"id":"html:RECIDO_2","headword":"RĔCĬDO","text":"2. RĔCĬDO, is, cĭdi, cāsum, ere, n. Retomber. Syn. Convertor, cadō, redundō, incidō. Phras. In eadem scelera recidit, il est retombé dans les mêmes crimes. De integrō in eadem flāgitia revolvī, relābī, incidere; iterum in eamdem improbitātem incurrere; in eadem rūrsus flāgitia se ingurgitāre. Cf. Peccātum. Usus: Ex lætitia in lūctum; in priōrem fortūnam recidere. Ea rēs ad hunc annum recidit. Mala cōnsilia in auctōrem recidunt. Hūc tandem omnia recidere. Ad nihilum molitio tota recidit. Cf. Cadō, Veniō."}
+{"id":"html:RECINO","headword":"RĔCĬNŌ","text":"RĔCĬNŌ, is, ere, n. et a. Résonner, retentir. Syn. Resonō."}

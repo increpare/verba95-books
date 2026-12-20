@@ -1,450 +1,196 @@
-{"id":"proper-names:2894","headword":"Gnipho","text":"Gnipho, -onis (m.)"}
-{"id":"proper-names:2895","headword":"Gnosus","text":"Cnosus"}
-{"id":"proper-names:2896","headword":"Godard","text":"Godardus, -i (m.)"}
-{"id":"proper-names:2897","headword":"Godesberg","text":"Ara Ubiōrum"}
-{"id":"proper-names:2898","headword":"Godfrey","text":"Gothofredus, -i, and Godfridus, -i (m.)"}
-{"id":"proper-names:2899","headword":"Godwin","text":"Godwinus, -i (m.)"}
-{"id":"proper-names:2900","headword":"Golgi","text":"Golgī, -orum (m.)"}
-{"id":"proper-names:2901","headword":"Golgotha","text":"Golgotha, indeclinable (m.)"}
-{"id":"proper-names:2902","headword":"Golconda","text":"Golconda, -ae (f.); Dachinabades, -is (f.)"}
-{"id":"proper-names:2903","headword":"Goliath","text":"Goliath, indeclinable, and Galias, -ae (m.)"}
-{"id":"proper-names:2904","headword":"Gomorrha","text":"Gomorrha, -ae (f.); Gomorrhum, -i (n.); of or belonging to Gomorrha, Gomorrhaeus, -a, -um"}
-{"id":"proper-names:2905","headword":"Gomphi","text":"Gomphī, -orum (m.); the inhabitants of Gomphi, Gomphenises, -ium (m.)"}
-{"id":"proper-names:2906","headword":"Gonni","text":"Gonnī, -orum (m.), and Gonnus,-i (m.)"}
-{"id":"proper-names:2907","headword":"Good Hope, Cape of Good Hope","text":"Prōmontorium Bonae Speī"}
-{"id":"proper-names:2908","headword":"Gophnitica","text":"Gophnitica, -ae (f.)"}
-{"id":"proper-names:2909","headword":"Gordian","text":"Gordiānus, -i (m.)"}
-{"id":"proper-names:2910","headword":"Gordium","text":"Gordium, -ii (n.)"}
-{"id":"proper-names:2911","headword":"Gordius","text":"Gordius, -ii (m.)"}
-{"id":"proper-names:2912","headword":"Gorduni","text":"Gorduni, -orum (m.)"}
-{"id":"proper-names:2913","headword":"Gorge","text":"Gorge, -ea (f.)"}
-{"id":"proper-names:2914","headword":"Gorgias","text":"Gorgias, -ae (m.)"}
-{"id":"proper-names:2915","headword":"Gorgon","text":"a, Gorgon or Gorgō, -onis (f.); the Gorgons, Gorgonēs, -um; of or relating to the Gorgons, Gorgoneus, -a, -um"}
-{"id":"proper-names:2916","headword":"Gorgonius","text":"Gorgonius, -ii (m.)"}
-{"id":"proper-names:2917","headword":"Gorlitz","text":"Gorlitium, -ii (n.)"}
-{"id":"proper-names:2918","headword":"Gortyn","text":"Gortȳs or Gortyn, -ynis, and Gortyra, -ae (f.); Gortȳne, -es (f.); of Gortyn, Gortynian, Gortȳniacus, -a, -um, and Gortȳnius, -a, -um; pecul. feminine, Gortȳnia, -idis"}
-{"id":"proper-names:2919","headword":"Gotha","text":"Gotha, -ae (f.); of Gotha, Gothanus, -a, -um"}
-{"id":"proper-names:2920","headword":"Goths","text":"Gothī, -orum (m.); of or belonging to the Gothis, Gothic, Gothicus, -a, -um; the country of the Goths, Gothland, Gothia, -ae (f.)"}
-{"id":"proper-names:2921","headword":"Göttingen","text":"Gottinga, -ae (f.)"}
-{"id":"proper-names:2922","headword":"Gozo","text":"Gaulos, -i (f.)"}
-{"id":"proper-names:2923","headword":"Gracchus","text":"Gracchus, -i (m.); the Gracchi, Gracchī, -orum (m.); of or relating to the Gracchi, Gracchānus, -a, -um"}
-{"id":"proper-names:2924","headword":"Grace","text":"Grātia, -ae (f.); the Graces, Grātiae, -arum, and Charitēs, -um (f.)"}
-{"id":"proper-names:2925","headword":"Graecinnus","text":"Graecīnus, -i (m.)"}
-{"id":"proper-names:2926","headword":"Gramont","text":"Grandimontium, -ii (n.)"}
-{"id":"proper-names:2927","headword":"Grampian Hills","text":"Grampius, -ii (m.) Mons"}
-{"id":"proper-names:2928","headword":"Granada","text":"Grānāta, -ae (f.); of Granada, Granatēnsis, -e"}
-{"id":"proper-names:2929","headword":"Grandio","text":"Grandiō, -onis (m.)"}
-{"id":"proper-names:2930","headword":"Grane","text":"Grane, -es (f.)"}
-{"id":"proper-names:2931","headword":"Granicus","text":"Grānīcus, -i (m.)"}
-{"id":"proper-names:2932","headword":"Granius","text":"Grānius, -ii (m.)"}
-{"id":"proper-names:2933","headword":"Granta","text":"v. Cam"}
-{"id":"proper-names:2934","headword":"Gratian","text":"Grātiānus, -i (m.)"}
-{"id":"proper-names:2935","headword":"Gratianopolis","text":"Grātiānopolis, -is (f.); of or belonging to Gratianopolis, Grātiānopolītānus, -a, -um"}
-{"id":"proper-names:2936","headword":"Gratidianus","text":"Grātidiānus, -i (m.)"}
-{"id":"proper-names:2937","headword":"Gratidius","text":"Grātidius, -ii (m.)"}
-{"id":"proper-names:2938","headword":"Gratius","text":"Grātius, -ii (m.); of or relating to Gratius, Grātiānus, -a, -um"}
-{"id":"proper-names:2939","headword":"Gratus","text":"Grātus, -i (m.)"}
-{"id":"proper-names:2940","headword":"Gravesend","text":"Gravescenda, -ae (f.)"}
-{"id":"proper-names:2941","headword":"Graviscae","text":"Graviscae, -arum, and less usual, Graviscae, -ae (f.); of or belonging to Graviscae, Graviscānus, -a, -um"}
-{"id":"proper-names:2942","headword":"Greece","text":"Graecia, -ae (f.); Hellas, -adis (f.); of or belonging to Greece, Greek, Grecian, Graecus, -a, -um; later or less usual, Graecānicus, -a, um; Grāius, -a, -um; Graeciensis, -e; and Helladicus, -a, -um; the Greeks, Hellēnēs, -um, and Graecī, -orum (m.)"}
-{"id":"proper-names:2943","headword":"Greenwich","text":"Gronaicum, -i, and Grenovicum, -i (n.)"}
-{"id":"proper-names:2944","headword":"Gregorian","text":"Gregorianus, -i (m.)"}
-{"id":"proper-names:2945","headword":"Gregory","text":"Grēgorius, -ii (m.); of or relating to Gregory, Gregorian, Gregorianus, -a, -um"}
-{"id":"proper-names:2946","headword":"Greifswald","text":"Gryphiswalda, -ae (f.)"}
-{"id":"proper-names:2947","headword":"Grenoble","text":"Grātiānopolis, -is (f.)"}
-{"id":"proper-names:2948","headword":"Griffith","text":"Griffithius, -ii (m.)"}
-{"id":"proper-names:2949","headword":"Grinnes","text":"Grinnes, -ium (f.)"}
-{"id":"proper-names:2950","headword":"Gröningen","text":"Groninga, -ae (f.)"}
-{"id":"proper-names:2951","headword":"Grosphus","text":"Grosphus, -i (m.)"}
-{"id":"proper-names:2952","headword":"Grudii","text":"Grudiī, -orum (m.)"}
-{"id":"proper-names:2953","headword":"Grumentum","text":"Grumentum, -i (n.); of or belonging to Grumentum, Grumentinensis, -e"}
-{"id":"proper-names:2954","headword":"Grunium","text":"Grūnium, -ii (n.)"}
-{"id":"proper-names:2955","headword":"Gryllus","text":"Gryllus, -i (m.)"}
-{"id":"proper-names:2956","headword":"Grynia","text":"Grynia, -ae (f.); Grynium, -ii (n.); of Grynia, Grynean, Grȳnēus, -a, -um"}
-{"id":"proper-names:2957","headword":"Guadalquivir","text":"Baetis, -is (m.)"}
-{"id":"proper-names:2958","headword":"Guadalviar","text":"Dūriās, -ae, and Tūria, -ae (m.)"}
-{"id":"proper-names:2959","headword":"Gnadiana","text":"Anas, -ae (m.)"}
-{"id":"proper-names:2960","headword":"Guardafui","text":"Cape, Arōmata (n.), Prōmontorium"}
-{"id":"proper-names:2961","headword":"Gubbio","text":"Eugubium, -ii (n.)"}
-{"id":"proper-names:2962","headword":"Guienne","text":"Aquītānia, -ae (f.), q. v"}
-{"id":"proper-names:2963","headword":"Guilford","text":"Gilfordia, -ae (f.)"}
-{"id":"proper-names:2964","headword":"Guinea","text":"Guinea, -ae (f.)"}
-{"id":"proper-names:2965","headword":"Gulussa","text":"Gulussa, -ae (m.)"}
-{"id":"proper-names:2966","headword":"Gutta","text":"Gutta, -ae (m.)"}
-{"id":"proper-names:2967","headword":"Guy","text":"Guido, -onis (m.)"}
-{"id":"proper-names:2968","headword":"Gyarus","text":"Gyarus or Gyaros, -i (f.)"}
-{"id":"proper-names:2969","headword":"Gyas","text":"Gyas or Gyes, -ae (m.)"}
-{"id":"proper-names:2970","headword":"Gyges","text":"Gȳges, -ae (m.); of or relating to Gyges, Gygaeus, -a, -um"}
-{"id":"proper-names:2971","headword":"Gylippus","text":"Gylippus, -i (m.)"}
-{"id":"proper-names:2972","headword":"Gymuesiae","text":"Gymnesiae, -arum (f.). īnsulae; an inhabitant of the Gymnesia, Gymnes, -etis (m.)"}
-{"id":"proper-names:2973","headword":"Gyndes","text":"Gyndes, -ae (m.)"}
-{"id":"proper-names:2974","headword":"Gyrton","text":"Gyrton, -onis, and Gyrtōna, -ae (f.)"}
-{"id":"proper-names:2975","headword":"Gythium","text":"Gythēum or Gythium, -ii (n.); of or belonging to Gythium, Gytheates, -ae (m.)"}
-{"id":"proper-names:2976","headword":"Gythius","text":"Gythius, -ii (m.)"}
-{"id":"proper-names:2977","headword":"Haarlaem","text":"v. Harlem"}
-{"id":"proper-names:2978","headword":"Habakuk","text":"Habacūc or Abacūc, indeclinable, (m.)"}
-{"id":"proper-names:2979","headword":"Habsburg","text":"Habsburga, -ae (f.)"}
-{"id":"proper-names:2980","headword":"Haddington","text":"Hadina, -ae (f.)"}
-{"id":"proper-names:2981","headword":"Hadersleben","text":"Haderslebia, -ae (f.)"}
-{"id":"proper-names:2982","headword":"Hadria","text":"Hadria, -ae (f.); of or relating to Hadria, Hadriacus, -a, -um; Hadriānus, -a, -um; and Hadriaticus, -a, -um; the Hadriatic Sea, v. Adriatic"}
-{"id":"proper-names:2983","headword":"Hadrian","text":"Hadriānus, -i (m.); of or relating to Hadrian, Hadriānus, -a, -um, and Hadrianalis, -e"}
-{"id":"proper-names:2984","headword":"Hadrumetum","text":"v. Adrumetum"}
-{"id":"proper-names:2985","headword":"Haemon","text":"Haemon, -onis (m.)"}
-{"id":"proper-names:2986","headword":"Haemonia","text":"Haemonia, -ae (f.); of Haemonia, Haemonius, -a, -um"}
-{"id":"proper-names:2987","headword":"Haemus","text":"Haemus, -i (m.)"}
-{"id":"proper-names:2988","headword":"Hagar","text":"Hagar, -aris (f.)"}
-{"id":"proper-names:2989","headword":"Hagna","text":"Hagna, -ae (f.)"}
-{"id":"proper-names:2990","headword":"Hagnius","text":"Hagnius, -ii (m.); son of Hagnius, Hagniades, -ae (m.)"}
-{"id":"proper-names:2991","headword":"Hague","text":"Hāga Comitum"}
-{"id":"proper-names:2992","headword":"Halaesa","text":"Halaesa, -ae (f.); of Halaesa, Halaesian, Halaesinus, -a, -um"}
-{"id":"proper-names:2993","headword":"Halaesus","text":"Halaesus, -i (m.)"}
-{"id":"proper-names:2994","headword":"Halcyone","text":"v. Alcyone"}
-{"id":"proper-names:2995","headword":"Hales","text":"Hales, -etis (m.)"}
-{"id":"proper-names:2996","headword":"Haliacmon","text":"Haliacmon, -onis (m.)"}
-{"id":"proper-names:2997","headword":"Haliartus","text":"Haliartus, -i (f.); of Haliartus, Haliartius, -a, -um"}
-{"id":"proper-names:2998","headword":"Halicarnassus","text":"Halicarnassus, -i (f.); of or belonging to Halicarnassus, Halicarnasseus, -a, -um, and Halicarnassensis, -e"}
-{"id":"proper-names:2999","headword":"Halius","text":"Halius, -ii (m.)"}
-{"id":"proper-names:3000","headword":"Halle","text":"Hala, -ae (f.), or Hala Saxonum,"}
-{"id":"proper-names:3001","headword":"Halmydessus","text":"Halmydēssus, -i (f.)"}
-{"id":"proper-names:3002","headword":"Halone","text":"Halōnē, -es (f.)"}
-{"id":"proper-names:3003","headword":"Halonesus","text":"Halonesus, -i (f.)"}
-{"id":"proper-names:3004","headword":"Halus","text":"Halus or Halōs, -i (f.)"}
-{"id":"proper-names:3005","headword":"Halys","text":"Halys, -yos (m.)"}
-{"id":"proper-names:3006","headword":"Ham","text":"Hametum, -i (n.). — 2. (m.) v. Cham"}
-{"id":"proper-names:3007","headword":"Hamadan","text":"Ecbatana, -orum (n.)"}
-{"id":"proper-names:3008","headword":"Hamae","text":"Hamae, -arum (f.)"}
-{"id":"proper-names:3009","headword":"Haman","text":"Haman, indeclinable, and -anis (m.)"}
-{"id":"proper-names:3010","headword":"Hamaxobii","text":"Hamaxobiī, -orum (m.)"}
-{"id":"proper-names:3011","headword":"Hamburg","text":"Hamburgum, -i (n.); of Hamburg, Hamburgensis, -e"}
-{"id":"proper-names:3012","headword":"Hamilcar","text":"Hamilcar, -aria (m.)"}
-{"id":"proper-names:3013","headword":"Hampton","text":"Hamptonia, -ae (f.); of Hampton, Hamptoniensis, -e"}
-{"id":"proper-names:3014","headword":"Hampshire","text":"Hanonia, -ae (f.); Hamptoniensis Comitātus: New Hampshire, Nova Hanonia"}
-{"id":"proper-names:3015","headword":"Hannah","text":"Anna, -ae (f.)"}
-{"id":"proper-names:3016","headword":"Hannibal","text":"Hannibal, -alis (m.)"}
-{"id":"proper-names:3017","headword":"Hanno","text":"Hanno, -onis (m.)"}
-{"id":"proper-names:3018","headword":"Hanover","text":"Hanovera, -ae (f.); Hanoverian, Hanoveranus, -a, -um"}
-{"id":"proper-names:3019","headword":"Harfleur","text":"Harflevium, -ii (n.)"}
-{"id":"proper-names:3020","headword":"Harlem","text":"Harlemum, -i (n.)"}
-{"id":"proper-names:3021","headword":"Harman or Herman","text":"Hermannus, -i (m.)"}
-{"id":"proper-names:3022","headword":"Harmodius","text":"Harmodius, -ii (m.)"}
-{"id":"proper-names:3023","headword":"Harmonia","text":"Harmonia, -ae (f.)"}
-{"id":"proper-names:3024","headword":"Harmonius","text":"Harmonius, iī (m.)"}
-{"id":"proper-names:3025","headword":"Harold","text":"Haroldus, -i (m.)"}
-{"id":"proper-names:3026","headword":"Harpagus","text":"Harpagus, -i (m.)"}
-{"id":"proper-names:3027","headword":"Harpalus","text":"Harpalus, -i (m.)"}
-{"id":"proper-names:3028","headword":"Harpalyce","text":"Harpalycē, -es (f.)"}
-{"id":"proper-names:3029","headword":"Harpalycus","text":"Harpalycus, -i (m.)"}
-{"id":"proper-names:3030","headword":"Harpasus","text":"Harpasus, -i (m.); of the Harpasus, Harpasides, -ae (m.)"}
-{"id":"proper-names:3031","headword":"Harpax","text":"Harpax, -acis (m.)"}
-{"id":"proper-names:3032","headword":"Harpocrates","text":"Harpocratēs, -is (m.)"}
-{"id":"proper-names:3033","headword":"Harpocration","text":"Harpocration, -onis (m.)"}
-{"id":"proper-names:3034","headword":"Harpy","text":"a, Harpyia, -ae (f.); usually in plural, the Harpies, Harpyiae, -arum"}
-{"id":"proper-names:3035","headword":"Hartford","text":"Vadum Cervīnum (n.); Harfordia, -ae (f.); of or relating to Hartford, Harfordiensis, -e"}
-{"id":"proper-names:3036","headword":"Harwich","text":"Harvicum, -i (n.)"}
-{"id":"proper-names:3037","headword":"Harz Forest","text":"Hercynia Silva"}
-{"id":"proper-names:3038","headword":"Hasdrubal","text":"Hasdrubal, -alis (m.)"}
-{"id":"proper-names:3039","headword":"Hastings","text":"Hastingae, -arum (f.)"}
-{"id":"proper-names:3040","headword":"Hatford","text":"Hatfordia, -ae (f.)"}
-{"id":"proper-names:3041","headword":"Haterius","text":"Haterius, -ii (m.)"}
-{"id":"proper-names:3042","headword":"Havana","text":"Havanna, -ae (f.); Fānum St. Christophorī"}
-{"id":"proper-names:3043","headword":"Havre","text":"Havrea, -ae (f.)"}
-{"id":"proper-names:3044","headword":"Havre de Grace","text":"Grātiae Portus; Caracotinum, -i (n.)"}
-{"id":"proper-names:3045","headword":"Hebata","text":"Hebata, -ae (f.)"}
-{"id":"proper-names:3046","headword":"Hebe","text":"Hebē, -es (f.)"}
-{"id":"proper-names:3047","headword":"Hebrews","text":"Hebraeī, -orum (m.); of or relating to the Hebrews, Hebrew, Hebraeus, -a, -um, and Hebraicus, -a, -um"}
-{"id":"proper-names:3048","headword":"Hebrides","text":"Ebudes, -um, or Ebadae, -arum (f.). Īnsulae"}
-{"id":"proper-names:3049","headword":"Hebron","text":"Hebrōn, indeclinable, (m.). a man’s name; sons or descendants of Hebron, Hebronites, Hebronitae, -arum (m.). — 2. (f.). a city"}
-{"id":"proper-names:3050","headword":"Hebrus","text":"Hebrus, -i (m.)"}
-{"id":"proper-names:3051","headword":"Hecabe","text":"Hecabe, -es (f.)"}
-{"id":"proper-names:3052","headword":"Hecale","text":"Hecalē, -es (f.)"}
-{"id":"proper-names:3053","headword":"Hecataeus","text":"Hecataeus, -i (m.)"}
-{"id":"proper-names:3054","headword":"Hecate","text":"Hecatē, -es (f.); of or relating to Hecate, Hecataeus and Hecatēius, -a, -um; pecul. feminine, Hecatēis, -idis"}
-{"id":"proper-names:3055","headword":"Hecato","text":"Hecato, -onis (m.)"}
-{"id":"proper-names:3056","headword":"Hecatompylos","text":"Hecatompylos, -i (f.)"}
-{"id":"proper-names:3057","headword":"Hector","text":"Hector, -oris (m.); of or relating to Hector, Hectorian, Hectoreus, -a, -um"}
-{"id":"proper-names:3058","headword":"Hecuba","text":"Hecuba, -ae, and Hecubē, -es (f.)"}
-{"id":"proper-names:3059","headword":"Hecyra","text":"Hecyra, -ae (f.)"}
-{"id":"proper-names:3060","headword":"Hedymeles","text":"Hēdymeles, -is (m.)"}
-{"id":"proper-names:3061","headword":"Hegeas","text":"Hegeas, -ae (m.)"}
-{"id":"proper-names:3062","headword":"Hegesias","text":"Hēgēsias, -ae (m.)"}
-{"id":"proper-names:3063","headword":"Hegesilochus","text":"Hegesilochus, -i (m.)"}
-{"id":"proper-names:3064","headword":"Heidelberg","text":"Heidelberga, -ae (f.)."}
-{"id":"proper-names:3065","headword":"Helen","text":"Helena, -ae (f.)"}
-{"id":"proper-names:3066","headword":"Helena","text":"Helena, -ae (f.)"}
-{"id":"proper-names:3067","headword":"Helenius","text":"Helenius, -ii (m.)"}
-{"id":"proper-names:3068","headword":"Helenor","text":"Helenor, -oris (m.)"}
-{"id":"proper-names:3069","headword":"Helenus","text":"Helenus, -i (m.)"}
-{"id":"proper-names:3070","headword":"Helernus","text":"Helernus, -i (m.)"}
-{"id":"proper-names:3071","headword":"Helicaon","text":"Helicāon, -onis (m.); of Helicaon, Helicāonius, -a, -um"}
-{"id":"proper-names:3072","headword":"Helice","text":"Helice, -es (f.)"}
-{"id":"proper-names:3073","headword":"Helico","text":"Helico, -onis (m.)"}
-{"id":"proper-names:3074","headword":"Helicon","text":"Helicōn, -onis (m.); of or belonging to Helicon, Helicōnius, -a, -um; pecul. feminine, Helicōnis, -idis, and Helicōniās, -adis; in plural (of the Muses), Helicōnidēs and Helicōniadēs, um"}
-{"id":"proper-names:3075","headword":"Heligoland","text":"Īnsula Sancta (f.)"}
-{"id":"proper-names:3076","headword":"Helimus","text":"Helimus, -i (m.)"}
-{"id":"proper-names:3077","headword":"Heliodorus","text":"Hēliodōrus, -i (m.)"}
-{"id":"proper-names:3078","headword":"Heliogabalus","text":"Hēliogabalus, -i (m.)"}
-{"id":"proper-names:3079","headword":"Heliopolis","text":"Hēliopolis, -is (f.); of or relating to Heliopolis, Hēliopolītānus, -a, -um; pecul. masculine, adj,, Hēliopolītes, -ae; the inhabitants of Heliopolis, Hēliopolītae, -arum (m.)"}
-{"id":"proper-names:3080","headword":"Hellanice","text":"Hellānīce, -es (f.)"}
-{"id":"proper-names:3081","headword":"Hellanicus","text":"Hellānīcus, -i (m.)"}
-{"id":"proper-names:3082","headword":"Hellas","text":"Hellas, -adis (f.). v. Greece"}
-{"id":"proper-names:3083","headword":"Helle","text":"Hellē, -es (f.)"}
-{"id":"proper-names:3084","headword":"Hellen","text":"Hellēn, -enis (m.)"}
-{"id":"proper-names:3085","headword":"Hellespont","text":"Hellēspontus, -i (m.); of the Hellespont, Hellespontine, Hellespontiacus, -a, -um; Hellesponticus, -a, -um; and Hellespontius, -a, -um"}
-{"id":"proper-names:3086","headword":"Hellusii","text":"Hellusiī, -orum (m.)"}
-{"id":"proper-names:3087","headword":"Helmstadt","text":"Helmstadium, -ii (n.)"}
-{"id":"proper-names:3088","headword":"Helorus","text":"v. Elorus"}
-{"id":"proper-names:3089","headword":"Helos","text":"Helos (n.); the inhabitants of Helos, v, sq"}
-{"id":"proper-names:3090","headword":"Helots","text":"Helōtes, -um, and Helotae, -arum (m.)"}
-{"id":"proper-names:3091","headword":"Helva","text":"Helva, -ae (m.)"}
-{"id":"proper-names:3092","headword":"Helvetii","text":"Helvētiī, -orum (m.); of or relating to the Helvetii, Helvētius, -a, -um"}
-{"id":"proper-names:3093","headword":"Helvidius","text":"Helvidius, -ii (m.)"}
-{"id":"proper-names:3094","headword":"Helvii","text":"Helviī, -orum (m.); of or relating to the Helvii, Helvian, Helvicus, -a, -um"}
-{"id":"proper-names:3095","headword":"Helvius","text":"Helvius, -ii (m.); of or relating to Helvius, Helvianus, -a, -um"}
-{"id":"proper-names:3096","headword":"Hemina","text":"Hēmīna, -ae (m.)"}
-{"id":"proper-names:3097","headword":"Heneti","text":"Heneti, -orum (m.)"}
-{"id":"proper-names:3098","headword":"Heniochi","text":"Hēniochī, -orum (m.); of or relating to the Heniochi, Hēniochius, -a, -um"}
-{"id":"proper-names:3099","headword":"Henrietta","text":"Henrietta, -ae (f.)"}
-{"id":"proper-names:3100","headword":"Henry","text":"Hēnrīcus, -i (m.)"}
-{"id":"proper-names:3101","headword":"Hephaestion","text":"Hephaestion, -onis (m.)"}
-{"id":"proper-names:3102","headword":"Heraclea","text":"Heraclēa, -ae (f.); of or belonging to Heraclea, Heraclean, Heracleensis, -e; Heraclēus, -a, -um; and Hēraclēōticus, -a, -um; pecul. masculine, Hēraclēōtes, -ae (m.)"}
-{"id":"proper-names:3103","headword":"Heracleum","text":"Helacleum, -i (n.)"}
-{"id":"proper-names:3104","headword":"Heraclianus","text":"Heraclianus, -i (m.)"}
-{"id":"proper-names:3105","headword":"Heraclides","text":"Hēraclīdes, -ae (m.)"}
-{"id":"proper-names:3106","headword":"Heraclitus","text":"Hērāclītus, -i (m.); of or relating to Heraclitus, Heracliteus, -a, -um"}
-{"id":"proper-names:3107","headword":"Heraclius","text":"Hēraclius, -ii (m.)"}
-{"id":"proper-names:3108","headword":"Heraea","text":"Hēraea, -ae (f.)"}
-{"id":"proper-names:3109","headword":"Heraklitza","text":"Heraclēa (Thracia), -ae (f.)"}
-{"id":"proper-names:3110","headword":"Herbert","text":"Herbertus, -i (m.)"}
-{"id":"proper-names:3111","headword":"Herbita","text":"Herbita, -ae (f.); of or relating to Herbita, Herbitensis, -e"}
-{"id":"proper-names:3112","headword":"Hercates","text":"Hercātēs, -um (m.)"}
-{"id":"proper-names:3113","headword":"Hercolano","text":"Herculaneum, Herculānum, -i; Herculāneum, -i, or -nium, -ii (n.); of or belonging to Herculaneum, Herculanean, Herculānensis, -e; Herculāneus and -lanus, -a, -um; and late Herculeanus, -a, -um"}
-{"id":"proper-names:3114","headword":"Hercules","text":"Hercules, -is (m.); of or relating to Hercules, Herculean, Herculeus, -a, -um; Herculānus or -laneus, -a, -um; and Heraclēus, -a, -um; son or discendant of Hercules, Hēraclīdes, -ae (m.)"}
-{"id":"proper-names:3115","headword":"Hercynian","text":"Hercynius, -a, -um; the Hercynian Forest, Hercynia Silva, Hercynius, and Hercynii Saltus"}
-{"id":"proper-names:3116","headword":"Hercynna","text":"Hercynna, -ae (f.)"}
-{"id":"proper-names:3117","headword":"Herdonia","text":"Herdonia, -ae (f.); of or belonging to Herdonia, Hordoniensis, -e"}
-{"id":"proper-names:3118","headword":"Herdonius","text":"Herdonius, -ii (m.)"}
-{"id":"proper-names:3119","headword":"Hereford","text":"Herefordia, -ae (f.); Ariconium, -ii (n.); of Herford, Ariconensis, -e"}
-{"id":"proper-names:3120","headword":"Herennius","text":"Herennius, -ii (m.); of or relating to Herennius, Hērenniānus, -a, -um"}
-{"id":"proper-names:3121","headword":"Herford","text":"v. Hertford"}
-{"id":"proper-names:3122","headword":"Herillus","text":"Hērillus, -i (m.); tie followers of Herillus, Herillii, -orum (m.)"}
-{"id":"proper-names:3123","headword":"Herilus","text":"Hērilus, -i (m.)"}
-{"id":"proper-names:3124","headword":"Herius","text":"Herius, -i (m.)"}
-{"id":"proper-names:3125","headword":"Hermachas","text":"Hermachus, -i (m.)"}
-{"id":"proper-names:3126","headword":"Hermaeum","text":"Hermaeum, -i (n.)"}
-{"id":"proper-names:3127","headword":"Hermagoras","text":"Hermagoras, -ae (m.); the disciples of Hermagoras, Hermagorei, -orum (m.)"}
-{"id":"proper-names:3128","headword":"Herman","text":"Hermannus, -i, and Arminius, -ii (m.)"}
-{"id":"proper-names:3129","headword":"Hermandica","text":"Hermandica, -ae (f.)"}
-{"id":"proper-names:3130","headword":"Hermannstadt","text":"Uermannopolis, -is (f.)"}
-{"id":"proper-names:3131","headword":"Hermaphroditus","text":"Hermaphrodītus, -i (m.)"}
-{"id":"proper-names:3132","headword":"Hermas","text":"Hermās, -ae (m.)"}
-{"id":"proper-names:3133","headword":"Hermathena","text":"Hermathēna, -ae (f.)"}
-{"id":"proper-names:3134","headword":"Hermes","text":"Hermēs, -ae (m.). v. Mercury"}
-{"id":"proper-names:3135","headword":"Hermias","text":"Hermias, -ae (m.)"}
-{"id":"proper-names:3136","headword":"Herminius","text":"Herminius, -ii (m.)"}
-{"id":"proper-names:3137","headword":"Hermione","text":"Hermionē, -es (f.); of or belonging to Hermione, Hermionicus, -a, -um-, and Hermionius, -a, -um"}
-{"id":"proper-names:3138","headword":"Hermiones","text":"Hermionēs, -um (m.)"}
-{"id":"proper-names:3139","headword":"Hermippus","text":"Hermippus, -i (m.)"}
-{"id":"proper-names:3140","headword":"Hermodorus","text":"Hermodōrus, -i (m.)"}
-{"id":"proper-names:3141","headword":"Hermogenes","text":"Hermogenes, -is (m.); of or relating to Hermogenes, Hermogeniānus, -a, -um"}
-{"id":"proper-names:3142","headword":"Hermolaus","text":"Hermolāus, -i (m.)"}
-{"id":"proper-names:3143","headword":"Hermopolis","text":"Hermopolis, -is (f.); of Hermopolis, Hermopolitic, Hermopolites, -ae (m.)"}
-{"id":"proper-names:3144","headword":"Hermotinus","text":"Hermotinus, -i (m.)"}
-{"id":"proper-names:3145","headword":"Hermunduri","text":"Hermundurī, -orum (m.)"}
-{"id":"proper-names:3146","headword":"Hermus","text":"Hermus, -i (m.)"}
-{"id":"proper-names:3147","headword":"Hernici","text":"Hernicī, -orum (m.); of or relating to the Hernici, Hernican, Hernicus, -a, -um"}
-{"id":"proper-names:3148","headword":"Hero","text":"Herō, -us (f.)"}
-{"id":"proper-names:3149","headword":"Herod","text":"Hērōdes, -is (m.); of or relating to Herod, Hērōdiānus, -a, -um; the Herodians (partisans of Herod), Hērōdiānī, -orum (m.); daughter of Herod, Herodias, -adis (f.)"}
-{"id":"proper-names:3150","headword":"Herodian","text":"Hērōdiānus, -i (m.)"}
-{"id":"proper-names:3151","headword":"Herodias","text":"Herodias, -adis (f.); strictly, daughter of Herod"}
-{"id":"proper-names:3152","headword":"Herodotus","text":"Hērodotus, -i (m.)"}
-{"id":"proper-names:3153","headword":"Herophile","text":"Hērophile, -es (f.)"}
-{"id":"proper-names:3154","headword":"Herostratus","text":"Hērostratus, -i (m.)"}
-{"id":"proper-names:3155","headword":"Herse","text":"Hersē, -es (f.)"}
-{"id":"proper-names:3156","headword":"Hersilia","text":"Hersilia, -ae (f.)"}
-{"id":"proper-names:3157","headword":"Hertford","text":"Harfordia, -ae (f.); of or belonging to Hertford, Harfordiensis, -e; county of Hertford, Hertfordshire, Harfordiensis Comitātus"}
-{"id":"proper-names:3158","headword":"Herus","text":"Herus, -i (m.)"}
-{"id":"proper-names:3159","headword":"Hesiod","text":"Hēsiodus, -i (m.); of or relating to Hesiod, Hēsiodēus, -a, -um"}
-{"id":"proper-names:3160","headword":"Hesione","text":"Hēsionē, -es (f.)"}
-{"id":"proper-names:3161","headword":"Hesperia","text":"Hesperia, -ae (f.); of or relating to Hesperia, Hesperian, Hesperius, -a, -um; pecul. feminine, Hesperis, -idis"}
-{"id":"proper-names:3162","headword":"Hesperus","text":"Hesperus, -i (m.); daughter of Hesperus, Hesperis, -idis (f.); usualiy in plural, Hesperidēs, -um (f.)"}
-{"id":"proper-names:3163","headword":"Hesse","text":"Hessia or Hassia, -ae (f.)"}
-{"id":"proper-names:3164","headword":"Hester","text":"v. Esther"}
-{"id":"proper-names:3165","headword":"Hestiaeotis","text":"Hestiaeōtis, -idis (f.)"}
-{"id":"proper-names:3166","headword":"Hesychius","text":"Hēsychius, -ii (m.)"}
-{"id":"proper-names:3167","headword":"Hexham","text":"Axelodunum, -i (n.)"}
-{"id":"proper-names:3168","headword":"Hezekiah","text":"Ezechīās, -ae (m.)"}
-{"id":"proper-names:3169","headword":"Hibernia","text":"Hibernia, -ae (f.)"}
-{"id":"proper-names:3170","headword":"Hicesius","text":"Hicesius, -ii (m.)"}
-{"id":"proper-names:3171","headword":"Hicetaon","text":"Hicetāon, -onis (m.); of or relating to Hicetaon, Hicetaonius, -a, -um"}
-{"id":"proper-names:3172","headword":"Hiempsal","text":"Hiempsal, -alis (m.)"}
-{"id":"proper-names:3173","headword":"Hiempsas","text":"Hiempsas, -ae (m.)"}
-{"id":"proper-names:3174","headword":"Hiera","text":"Hiera, -ae (f.)"}
-{"id":"proper-names:3175","headword":"Hieracia","text":"Hierācia, -ae (f.)"}
-{"id":"proper-names:3176","headword":"Hieropolis","text":"Hierāpolis, -is (f); of or belonging to Hierapolis, Hierapolitanus, -a, -um; the inhabitants of Hieropolis, Hierāpolītae, -arum"}
-{"id":"proper-names:3177","headword":"Hierapytna","text":"Hierāpytna, -ae (f.)"}
-{"id":"proper-names:3178","headword":"Hieras","text":"Hierās, -ae (m.)"}
-{"id":"proper-names:3179","headword":"Hierax","text":"Hierax, -acis (m.)"}
-{"id":"proper-names:3180","headword":"Hieremias","text":"v. Jeremiah"}
-{"id":"proper-names:3181","headword":"Hieres (Iles d’)","text":"Stoechades, -um (f.). Īnsulae"}
-{"id":"proper-names:3182","headword":"Hiericho","text":"v. Jericho"}
-{"id":"proper-names:3183","headword":"Hiero","text":"Hiero, -onis (m.); of or relating to Hiero, Hierōnicus, -a, -um"}
-{"id":"proper-names:3184","headword":"Hiercaesarea","text":"Hierocaesarea, -ae (f.); of or belonging to Hierocaesarea, Hierocaesariensis, -e"}
-{"id":"proper-names:3185","headword":"Hierocles","text":"Hierocles, -is (m.)"}
-{"id":"proper-names:3186","headword":"Hieronymus","text":"v. Jerome"}
-{"id":"proper-names:3187","headword":"Hierosolyma","text":"v. Jerusalem"}
-{"id":"proper-names:3188","headword":"Hierum","text":"Hierum or Hierōn, -i (n.)"}
-{"id":"proper-names:3189","headword":"Hilaira","text":"Hilaīra, -ae (f.)"}
-{"id":"proper-names:3190","headword":"Hilario","text":"Hilariō, -onis (m.)"}
-{"id":"proper-names:3191","headword":"Hilarius, Hilary","text":"Hilarius, -ii (m.)"}
-{"id":"proper-names:3192","headword":"Hilarus","text":"Hilarus, -i (m.)"}
-{"id":"proper-names:3193","headword":"Hildesheim","text":"Ascalingium, -ii (n.); Hildesia, -ae (f.); of or belonging to Hildesheim, Hildesiensis, -e"}
-{"id":"proper-names:3194","headword":"Hillus","text":"Hillus, -i (m.)"}
-{"id":"proper-names:3195","headword":"Himella","text":"Himella, -ae (f.)"}
-{"id":"proper-names:3196","headword":"Himera","text":"Hīmera, -ae (f.), and Hīmera, -orum (n.); of or belonging to Himera, Hīmeraeus, -a, -um. — 2, (m.) a river: of the Himera, Himerensis, -e"}
-{"id":"proper-names:3197","headword":"Himerius","text":"Himerius, -ii (m.)"}
-{"id":"proper-names:3198","headword":"Himilco","text":"Himilcō, -onis (m.)"}
-{"id":"proper-names:3199","headword":"Himmalaya (Mountains)","text":"v. Emodi Montes; Imaus Mons (in part.)"}
-{"id":"proper-names:3200","headword":"Hipparchus","text":"Hipparchus, -i (m.)"}
-{"id":"proper-names:3201","headword":"Hipparinus","text":"Hipparīnus, -i (m.)"}
-{"id":"proper-names:3202","headword":"Hipparis","text":"Hipparis, -is (m.)"}
-{"id":"proper-names:3203","headword":"Hippasus","text":"Hippasus, -i (m.); son of Hippasus, Hippasides, -ae (m.)"}
-{"id":"proper-names:3204","headword":"Hippea","text":"Hippea, -ae (f.)"}
-{"id":"proper-names:3205","headword":"Hippia","text":"Hippiā, -ae (f.)"}
-{"id":"proper-names:3206","headword":"Hippias","text":"Hippias, -ae (m.)"}
-{"id":"proper-names:3207","headword":"Hippius","text":"Hippius, -ii (m.)"}
-{"id":"proper-names:3208","headword":"Hippo","text":"Hippo, -onis (m.), and Hippo Rēgius; of or belonging to Hippo, Hippōnensis, -e"}
-{"id":"proper-names:3209","headword":"Hippocoon","text":"Hippocoon, -ontis (m.)"}
-{"id":"proper-names:3210","headword":"Hippocrates","text":"Hippocrates, -is (m.); of or relating to Hippocrates, Hippocraticus, -a, -um"}
-{"id":"proper-names:3211","headword":"Hippocrene","text":"Hippocrēnē, -es (f); of Hippocrene, Hippocrensus, -a, -um; pecul. feminine, Hippocrenis, -idis; esp. in plural (of the Muses), Hippocrēnidēs, -um"}
-{"id":"proper-names:3212","headword":"Hippodamas","text":"Hippodamas, -antis (m.)"}
-{"id":"proper-names:3213","headword":"Hippodamia","text":"Hippodamīa, -ae, and Hippodome, -es (f.)"}
-{"id":"proper-names:3214","headword":"Hippodamus","text":"Hippodamus, -i (m.)"}
-{"id":"proper-names:3215","headword":"Hippelochus","text":"Hippolochus, -i (m.)"}
-{"id":"proper-names:3216","headword":"Hippolyte","text":"Hippolyte, -es (f.)"}
-{"id":"proper-names:3217","headword":"Hippolytus","text":"Hippolytus, -i (m.)"}
-{"id":"proper-names:3218","headword":"Hippomedon","text":"Hippomedon, -ontis (m.)"}
-{"id":"proper-names:3219","headword":"Hippomenes","text":"Hippomenes, -ae and -is (m.), daughter of Hippomenes, Hippomenēis, -idis (f.)"}
-{"id":"proper-names:3220","headword":"Hippona","text":"Hippona, -ae (f.)"}
-{"id":"proper-names:3221","headword":"Hipponax","text":"Hippōnax, -actis (m.); of or relating to HBipponax, Hippōnactēus, -a, -um"}
-{"id":"proper-names:3222","headword":"Hipponicus","text":"Hipponīcus, -i (m.)"}
-{"id":"proper-names:3223","headword":"Hippothoov","text":"Hippothoon, -ontis (m.)"}
-{"id":"proper-names:3224","headword":"Hippus","text":"Hippus or Hippos, -i (f.) a city — 2. (m.) a river"}
-{"id":"proper-names:3225","headword":"Hirpini","text":"Hirpīnī, -orum (m.); of or relating to the Hirpini, Hirpinus, -a, -um"}
-{"id":"proper-names:3226","headword":"Hirrus","text":"Hirrus, -i (m.)"}
-{"id":"proper-names:3227","headword":"Hirtius","text":"Hirtius, -ii (m.); of or relating to Hirtius, Hirtianus, -a, -um, and Hirtius, -a, -um"}
-{"id":"proper-names:3228","headword":"Hispalis","text":"Hispalis, -is (f.); of or relating to Hispalis, Hispalēnsis, -e, and Hispaliēnsis, -e"}
-{"id":"proper-names:3229","headword":"Hispania","text":"v. Spain"}
-{"id":"proper-names:3230","headword":"Hispaniola","text":"Hispaniōla, -ae (f.)"}
-{"id":"proper-names:3231","headword":"Hispellum","text":"Hispellum, -i (n.); of Hispellum, Hispellas, -atis, and Hispellensis, -e"}
-{"id":"proper-names:3232","headword":"Hispo","text":"Hispo, -onis (m.)"}
-{"id":"proper-names:3233","headword":"Hispulla","text":"Hispulla, -ae (f.)"}
-{"id":"proper-names:3234","headword":"Histria","text":"Histria, -ae (f.); of or belonging to Histria, Histrian, Histricus, -a, -um, and Histrus, -a, -um; the Histrians, Histrī, -orum (m.)"}
-{"id":"proper-names:3235","headword":"Hoang-Ho","text":"Bautisus, -i (m.)"}
-{"id":"proper-names:3236","headword":"Holland","text":"Batavia, -ae (f.); of Holland, Batavus, -a, -um"}
-{"id":"proper-names:3237","headword":"Holmia","text":"Holmi, Holmia, -ae (f.), and Holmoe, -orum (m.)"}
-{"id":"proper-names:3238","headword":"Holofernes","text":"Holofernes, -is (m.)"}
-{"id":"proper-names:3239","headword":"Holstein","text":"Holsatia, -m (f.)"}
-{"id":"proper-names:3240","headword":"Homeritae","text":"Homeritae, -arum (m.)"}
-{"id":"proper-names:3241","headword":"Homerus","text":"Homērus, -i (m.); of or relating to Homer, Homeric, Homēricus, -a, -um, and Homērius, -a, -um; a Homerid, Homērista, -ae (m.)"}
-{"id":"proper-names:3242","headword":"Homole","text":"Homolē, -es (f.)"}
-{"id":"proper-names:3243","headword":"Homolium","text":"Homolium, -ii (m.)"}
-{"id":"proper-names:3244","headword":"Homona","text":"Homona, -ae (f.); of or belonging to Homona, Homonensis, -e"}
-{"id":"proper-names:3245","headword":"Honoria","text":"Honoria, -ae (f.)"}
-{"id":"proper-names:3246","headword":"Honorius","text":"Honōrius, -ii (m.); of or belonging to Honorius, Honōriānus, -a, -um, son of Honorius, Honōriades, -ae (m.); daughter of Honorius, Honōrias, -adis (f.)"}
-{"id":"proper-names:3247","headword":"Horace","text":"Horātius, -ii (m.), q. v"}
-{"id":"proper-names:3248","headword":"Horatia","text":"Horātia, -ae (f.)"}
-{"id":"proper-names:3249","headword":"Horatio","text":"= Horatius"}
-{"id":"proper-names:3250","headword":"Horatius, Horace","text":"Horātius, -ii (m.); of or relating to Horatius, Horatian, Horātiānus, -a, -um, and Horātiās, -a, -um; the Horatii, Horātiī, -orum (m.)"}
-{"id":"proper-names:3251","headword":"Hormisdas","text":"Hormisdas, -ae (m.)"}
-{"id":"proper-names:3252","headword":"Hortalus","text":"Hortalus, -i (m.)"}
-{"id":"proper-names:3253","headword":"Horta, Hortanum","text":"Hortānum, -i (m.); of or belonging to Horta, Hortine, Hortīnus, -a, -um"}
-{"id":"proper-names:3254","headword":"Horus","text":"Hōrus or Hōros, -i (m.)"}
-{"id":"proper-names:3255","headword":"Hostilia","text":"Hostīlia, -ae (f.); of Hostilia, Hostiliensis, -e"}
-{"id":"proper-names:3256","headword":"Hostilius","text":"Hostīlius, -ii (m.); of or belonging to Hostilius, Hostilinus, -a, -um, and Hostīlius, -a, -um"}
-{"id":"proper-names:3257","headword":"Hostus","text":"Hostus, -i (m.)"}
-{"id":"proper-names:3258","headword":"Hubert","text":"Hubertus, -i (m.)"}
-{"id":"proper-names:3259","headword":"Hugh","text":"Hugo, -onis (m.)"}
-{"id":"proper-names:3260","headword":"Humber","text":"Abus, -i (m.)"}
-{"id":"proper-names:3261","headword":"Humphrey","text":"Humphredus, -i, and Onuphrius, -ii (m.)"}
-{"id":"proper-names:3262","headword":"Hungary","text":"Hungaria, -ae (f.)"}
-{"id":"proper-names:3263","headword":"Huns","text":"Hunnī, -orum, and Chūnnī, -orom (m.); of or relating to the Huns, Hunniseus, -a, -um"}
-{"id":"proper-names:3264","headword":"Huntingdon","text":"Huntingdonia, -ae (f.); of Huntingdon, Huntingdonensis, -e, and Huntingtoniensis, e; Huntingdonshire, Comitātus Huntingdonensis"}
-{"id":"proper-names:3265","headword":"Huy","text":"Huum, -i (n.)"}
-{"id":"proper-names:3266","headword":"Hyacinthus","text":"Hyacinthus, -i (m.); of or relating to Hyacinthus, Hyacinthius, -a, -um"}
-{"id":"proper-names:3267","headword":"Hyale","text":"Hyale, -es (f.)"}
-{"id":"proper-names:3268","headword":"Hyampolis","text":"Hyampolis, -is (f.)"}
-{"id":"proper-names:3269","headword":"Hyantes","text":"Hyantēs, -um (m.); of or relating to the Hyantes, Hyantius, -a, -um, and Hyantēus, -a, -um"}
-{"id":"proper-names:3270","headword":"Hyas","text":"Hyas, -antis (m.); sister of Hyms, Hyas, -adis (f.); especially in plural, the Hyades, Hyades, -um"}
-{"id":"proper-names:3271","headword":"Hybla","text":"Hybla, -ae (f.). a city; (m.) a mountain; of or belonging to Hybla, Hyblaean, Hyblaeus, -a, -um, and Hyblesis, -e"}
-{"id":"proper-names:3272","headword":"Hydaspes","text":"Hydaspēs, -is (m.); of or relating to the Hydaspes, Hydaspeus, -a, -um"}
-{"id":"proper-names:3273","headword":"Hyde","text":"Hyde, -es, and Hȳda, -ae (f.)"}
-{"id":"proper-names:3274","headword":"Hydraotes","text":"Hydraōtes, -ae (m.)"}
-{"id":"proper-names:3275","headword":"Hydrela","text":"Hydrēla, -ae (f.); of or belonging to Hydrela, Hydrēlātānus, -a, -um; the inhabitants of Hydrela, Hydrēlītae, -arum (m.)"}
-{"id":"proper-names:3276","headword":"Hydruntum","text":"Hydruntum, -i (n.). and Hydrus, -untis (f.); the inhabitants of Hydruntum, Hȳdrūntīnī, -orum (m.)"}
-{"id":"proper-names:3277","headword":"Hydrussa","text":"Hydrussa, -ae (f.)"}
-{"id":"proper-names:3278","headword":"Hygea","text":"Hygēa or Hygīa, -ae (f.)"}
-{"id":"proper-names:3279","headword":"Hyginus","text":"Hygīnus, -i (m.)"}
-{"id":"proper-names:3280","headword":"Hylaei","text":"Hylaeī, -orum (m.); of or belonging to the Hylaei, Hylaeus, -a, -um"}
-{"id":"proper-names:3281","headword":"Hylaeus","text":"Hylaeus, -i (m.)"}
-{"id":"proper-names:3282","headword":"Hylas","text":"Hylas, -ae (m.)"}
-{"id":"proper-names:3283","headword":"Hyle","text":"Hylē, -es (f.)"}
-{"id":"proper-names:3284","headword":"Hyles","text":"Hylēs, -ae (m.)"}
-{"id":"proper-names:3285","headword":"Hyleus","text":"Hyleus, -eos and -ei (m.)"}
-{"id":"proper-names:3286","headword":"Hyllus","text":"Hyllus, -i (m.)"}
-{"id":"proper-names:3287","headword":"Hylonome","text":"Hȳlonomē, -es (f.)"}
-{"id":"proper-names:3288","headword":"Hymen","text":"Hymēn (only in nom. and voc.) and Hymenaeus, -i (m.)"}
-{"id":"proper-names:3289","headword":"Hymettius","text":"Hymettius, -ii (m.)"}
-{"id":"proper-names:3290","headword":"Hymettus, Mount Hymettus","text":"Hymēttus, -i (m.); of or belonging to Hymettus, Hymettius, -a, -um"}
-{"id":"proper-names:3291","headword":"Hypaepa","text":"Hypaepa, -orum (m.); of or belonging to Hypaepa, Hypaepenus, -a, -um"}
-{"id":"proper-names:3292","headword":"Hypanis","text":"Hypanis, -is (m.): of or belonging to the Hypanis, Hypaneius, -a, -um"}
-{"id":"proper-names:3293","headword":"Hypasis","text":"Hypasis, -is (m.)"}
-{"id":"proper-names:3294","headword":"Hypata","text":"Hypata, -ae (f.); of or belonging to Hypata, Hypataeus, -a, -um, and Hypatinus, -a, -um"}
-{"id":"proper-names:3295","headword":"Hypatius","text":"Hypatius, -ii (m.)"}
-{"id":"proper-names:3296","headword":"Hyperbius","text":"Hyperbius, -ii (m.)"}
-{"id":"proper-names:3297","headword":"Hyperbolus","text":"Hyperbolus, -i (m.)"}
-{"id":"proper-names:3298","headword":"Hyperboreans","text":"Hyperboreī, -orum (m.)"}
-{"id":"proper-names:3299","headword":"Hyperea","text":"Hyperea or -ria, -ae (f.)"}
-{"id":"proper-names:3300","headword":"Hyperides","text":"Hyperīdes, -is (m.)"}
-{"id":"proper-names:3301","headword":"Hyperion","text":"Hyperīon, -onis (m.); daughter of Hyperion, Hyperīonis, -idis (f.); of or belonging to Hyperion, Hyperīonius, -a, -um"}
-{"id":"proper-names:3302","headword":"Hypermnestra","text":"Hypermnestra, -ae, and -nestre, -es (f.)"}
-{"id":"proper-names:3303","headword":"Hypsaea","text":"Hypsaea, -ae (f.)"}
-{"id":"proper-names:3304","headword":"Hypsaeus","text":"Hypsaeus, -i (m.)"}
-{"id":"proper-names:3305","headword":"Hypseus","text":"Hypseus, -eos and -ei (m.)"}
-{"id":"proper-names:3306","headword":"Hypsicrates","text":"Hypsicrates, -is (m.)"}
-{"id":"proper-names:3307","headword":"Hypsipyle","text":"Hypsipylē, -es (f.); of Hypsipyle, Hypsipylaeus, -a, -um"}
-{"id":"proper-names:3308","headword":"Hyrcania","text":"Hyrcānia, -ae (f.); of Hyrcania, Hyrcanian, Hyrcānius, -a, -um, and Hyrcānus, -a, um"}
-{"id":"proper-names:3309","headword":"Hyrie","text":"Hyriē, -es (f.); of Hyrie, Hyrieticus, -a, -um"}
-{"id":"proper-names:3310","headword":"Hyrieus","text":"Hyrieus, -eos or -ei (m.); of Hyrieus, Hyrieus, -a, -um"}
-{"id":"proper-names:3311","headword":"Hyrium","text":"Hyrium, -ii (n.); of or belonging to Hyrium, Hyrinus, -a, -um"}
-{"id":"proper-names:3312","headword":"Hyrmine","text":"Hyrmīnē, -es (f.)"}
-{"id":"proper-names:3313","headword":"Hyrtacus","text":"Hyrtacus, -i (m.); son of Hyrtacus, Hyrtacides, -ae (m.)"}
-{"id":"proper-names:3314","headword":"Hystaspes","text":"Hystaspes, -is (m.)"}
-{"id":"proper-names:3315","headword":"Ia","text":"Ia, -ae (f.)"}
-{"id":"proper-names:3316","headword":"Iacchus","text":"Iacchus, -i (m.)"}
-{"id":"proper-names:3317","headword":"Iacub","text":"v. Jacob"}
-{"id":"proper-names:3318","headword":"Iacobus","text":"Iācōbus, -i (m.); v. also James"}
-{"id":"proper-names:3319","headword":"Iader","text":"Iāder, -eris (m.); of or relating to the Iader, Iadertinus, -a, -um"}
-{"id":"proper-names:3320","headword":"Iaera","text":"Iaera, -ae (f.)"}
-{"id":"proper-names:3321","headword":"Ialysus","text":"Iālysus, -i (m.), a man’s name,— 2, (f.). a city: of or belonging to Ialysus, Iālysius, a, -um"}
-{"id":"proper-names:3322","headword":"Iamblichus","text":"Iamblichus, -i (m.)"}
-{"id":"proper-names:3323","headword":"Ianthe","text":"Ianthē, -es (f.)"}
-{"id":"proper-names:3324","headword":"Iapetus","text":"Īapetus, -i (m.); son of Iapetus, Īapetīonidēs, -ae (m.); Iāpetides, -ae (m.)"}
-{"id":"proper-names:3325","headword":"Iapis","text":"Iāpis, -idis (m.)"}
-{"id":"proper-names:3326","headword":"Iapydia","text":"Iapydia, -ae (f.); of Iapydia, Iapydian, Iāpis, -ydis; the Iapydians, Iāpydēs, -um (m.)"}
-{"id":"proper-names:3327","headword":"Iapygia","text":"Iāpygia, -ae (f.); of or belonging to Iapygia, Iāpygius, -a, -um; the Iapygians, Iapyges, -um (m.)"}
-{"id":"proper-names:3328","headword":"Iapyx","text":"Iāpyx, -ygis (m.)"}
-{"id":"proper-names:3329","headword":"Iarbas","text":"Iarbās, -ae (m.)"}
-{"id":"proper-names:3330","headword":"Iasion","text":"Īasion, -onis (m.) = sq"}
-{"id":"proper-names:3331","headword":"Iasius","text":"Iasius, -ii (m.); of or relating to Iasius, Iasius, -a, -um; son or descendant of Iasius, Īasides, -ae (m.); daughter or female descendant of Iasius, Īasis, -idis (f.)"}
-{"id":"proper-names:3332","headword":"Iaso","text":"Iaso, -us (f.)"}
-{"id":"proper-names:3333","headword":"Iason","text":"v. Jason"}
-{"id":"proper-names:3334","headword":"Iassus","text":"Iassus, -i (f.); of or belonging to Iassus, Iassius, -a, -um, and Iassensis, -e; the Gulf of Iassus, Iassius Sinus"}
-{"id":"proper-names:3335","headword":"Iaxartes","text":"Iaxartes, -ae (m.)"}
-{"id":"proper-names:3336","headword":"Iazyges","text":"Iazyges, -um (m.)"}
-{"id":"proper-names:3337","headword":"Iberia","text":"Ibēria, -ae (f.); of or belonging to Iberia, Iberian, Ibērus, -a, -um, and Iberiacus, -a, -um; an Iberian, Iber, -eris (m.); the Iberians, Ibēres, -um, and Ibēri, -orum (m.)"}
-{"id":"proper-names:3338","headword":"Iberus, Ebro","text":"Ibērus, -i (m.)"}
-{"id":"proper-names:3339","headword":"Ibis","text":"Ībis, -idis and -is (f.)"}
-{"id":"proper-names:3340","headword":"Ibycus","text":"Ibycus, -i (m.); of or relating to Ibycus, Ibycius, -a, -um"}
-{"id":"proper-names:3341","headword":"Icadius","text":"Īcadius, -ii (m.)"}
-{"id":"proper-names:3342","headword":"Icaria","text":"v. Icarus"}
-{"id":"proper-names:3343","headword":"Icarius","text":"Īcarius, -ii (m.); of or relating to Icarius, Īcarius, -a, -um; daushter of Icarius, Icaris, -idis, and Īcariōtis, -idis (f.)"}
+{"id":"main:10039","headword":"GARLAND","text":"corona (general term for crown, chaplet, or wreath; a garland of flowers, corona flōrea): corōlla: sertum (the sertum for decorating doors, windows, etc.; the corolla [mostly poetical] for decorating the person on festive occasions; e.g., at sacrifices, etc.): ☞ strophium (στρόφιον) was some band for the head [Verg., Cop., 32. Prudentius, Cath., 3, 26; worn especially by priests, Fest., s., v.] . An altar decorated with garlands, ara flōribus redimīta. A funeral garland, corona fūnebris or sepulcrālis: a nuptial garland, corona nuptiālis (the bride’s was corōlla de flōribus, verbēnīs, herbīsque ā se lectīs, Fest.): that has or wears a garland, corōnātus: to make a garland, coronam nectere: to put on a garland, coronam capitī impōnere: to put a garland on anybody, aliquem corōnāre; alicujus capitī coronam impōnere."}
+{"id":"main:10040","headword":"GARLIC","text":"allium: *allium satīvum (Linn.)."}
+{"id":"main:10041","headword":"GARMENT","text":"vestis (both clothes generally = vestitus, and a single article of dress): vestīmentum (a single article of dress, as a proper and necessary covering of the body): amictus: amiculum (of upper clothing for warmth or ornament; amictus, collectively; amiculum, of a single article): cultus (whatever belongs to dress; girdle, hat, ornaments, arms, etc.): ☞ habitus is whatever belongs to the exterior in general; cleanliness, mode of dressing the hair, carriage of the body, etc. To change one’s garments, vestīmenta mūtāre (☞ vestem mūtāre means to go into mourning)."}
+{"id":"main:10042","headword":"GARNER","text":"Vid: GRANARY."}
+{"id":"main:10043","headword":"GARNER","text":"Vid: To STORE."}
+{"id":"main:10044","headword":"GARNET","text":"carbunculus (a more general term, including the ruby, carbuncle, etc.). The precious or Oriental garnet, carbunculus Carchēdonius."}
+{"id":"main:10045","headword":"GARNISH","text":"v. Vid: ADORN."}
+{"id":"main:10046","headword":"GARNISH","text":"s. Vid: ORNAMENT."}
+{"id":"main:10047","headword":"GARNISHMENT, GARNITURE","text":"Vid: ORNAMENT."}
+{"id":"main:10048","headword":"GARRET","text":"cēnāculum superius. To live in a garret, sub tegulīs habitāre (Suet., Gramm., 9); in superiōre habiiare cēnāculō (to live in the upper story, which with the ancients, was under the roof, Plaut., Amph., 3, 1, 3); tribus scālīs habitāre (i. e., to live up three flights of stairs, which, with the ancients, was next to the roof, Martisalis, 1, 118, 7, speaking of himself as a poor poet)."}
+{"id":"main:10049","headword":"GARRISON","text":"s. praesidium (also = mīlitēs praesidiāriī; i. e., the soldiers forming the garrison): praesidium statīvum (the soldiers, considered as having their permanent quarters there): statīva, orum, plur. adjective (sc. castra, the place where the troops are garrisoned). To be in garrison any where, praesidiō esse alicui locō (to be placed in a town for its defence); statīva habēre aliquō locō (to be stationed there): to be in garrison at Nicomedia, in statiōne Nicomedensi esse: to remain any where in garrison, aliquō locō relinquī praesidiō: to place a garrison in a town, in oppidō praesidium pōnere, locāre, collocāre, cōnstituere; locum praesidiō firmāre, mūnīre; urbī praesidium impōnere: to have a garrison, praesidiō tenerī; praesidiō firmātum, mūnītum esse: to have a strong garrison, firmum praesidium habēre; validō praesidiō firmātum esse: to strengthen a garrison, praesidium majōribus cōpiīs firmāre: to withdraw a garrison, praesidium ex urbe dēdūcere, abdūcere (general terms); locum praesidiō nūdāre (with the accessory notion of leaving it defenceless): to leave behind one a sufficient garrison, locum tutum relinquere: a regiment in garrison, praesidium statīvum."}
+{"id":"main:10050","headword":"GARRISON","text":"v. To garrison a town [Vid: “to place a GARRISON in a town”]. To be garrisoned any where; Vid: “to be in GARRISON any where.”"}
+{"id":"main:10051","headword":"GARRULITY","text":"garrulitās: loquācitās. SYN. in GARRULOUS."}
+{"id":"main:10052","headword":"GARRULOUS","text":"garrulus: loquāx (garrulus [ = λάλος], with reference to the quality; loquax [= ἀδολέσχης], with reference to the quantity of what is uttered. The garrulus loves to hear himself talk, and tries to amuse by silly, weak conversation; the loquaxtries to instruct by prosy, dull conversation, arising from the speaker’s want of power to express himself concisely; loquacitas is especially a weakness of old age; Cic., does not use garrulus): verbōsus (wordy; of things; e.g., letters, etc.; garrulus and loquax being confined to persons, except in poetry, where garrulus is used of chattering brooks, etc., and loquax of eyes, hands, streams, etc.)."}
+{"id":"main:10053","headword":"GARTER","text":"periscelis (-idis, περισκελίς), or, pure Latin, genuale († Ov., Met., 10, 593, both general terms for knee-band). Braided garters, periscelidēs tortae (Petronius). To put on a garter, *periscelide crūra vestīre. The order of the garter, *classis turmālis periscelidis, quae dīcitur. A knight of the garter, *classī turmālī periscelidis, quae dīcitur, ascrīptus."}
+{"id":"main:10054","headword":"GAS","text":"spīritus nātūrālēs (Vitr., 9, 9, 2, Rode), or, for distinctness, *gas, quod dīcitur. Gas-lights, lūmina, quae dant spīritus nātūrālēs per tubōs circumfūsī (after Sen., Ep., 90, 25). Gas-pipe, tubus, per quem circumfunduntur spīritus nātūrālēs (after Sen., ib.)."}
+{"id":"main:10055","headword":"GASH","text":"v. secāre, etc. Vid: To CUT."}
+{"id":"main:10056","headword":"GASH","text":"s. vulnus (general term wound): cicātrīx (scar, mark of a gash): biulcum vulnus († Sid., Ep., 6, 7): hiātus (a gaping open): stigma, atis (by a razor, Martisalis)."}
+{"id":"main:10057","headword":"GASP","text":"v. anhēlāre: anhēlitum movēre (Cic.) or dūcere (Plaut.): anhēlantem spīritum ex imīs pulmōnibus dūcere (Auct., ad Her., 4, 33) :aegrē dūcere spīritum: spīritus difficilius redditur (to breathe with difficulty)."}
+{"id":"main:10058","headword":"GASP","text":"s. [Vid: GASPING.] Anybody’s last gasp, extrēmus spīritus: extrēmus exspīrantis hiātus (Quint., 6, 3, 31). To the last gasp, usque ad extrēmum spīritum; with his last gasp, extrēmo spīritū. To be at the last gasp, efflāre or edere animam (Cic., ☞ efflāre extrēmum hālitum, Cic., poet. Tusc., 2, 9, 22); agere animam; edere extrēmum vītae spīritum, or vītam (both Ciceronian). Vid: “give up the GHOST.”"}
+{"id":"main:10059","headword":"GASPING","text":"anhēlātio: anhēlitus: spīrandī or spīritus difficultās: meātus animae gravior: spīritus gravis: gravitās spīritus: angustiae spīritus: spīritus angustior (difficulty of breathing)."}
+{"id":"main:10060","headword":"GATE","text":"porta (gate of a city, camp, etc., whether with reference to the opening, or to the wooden frame or leaves): forēs portae (the wooden gates; i. e., leaves): jānua: forēs (the large door of a house [jānua = forēs in līminibus profānārum aedium, Cic., N.D., 2, 27]; janua, as entrance; fores, as the wooden leaves that close it): valvae (are the wooden leaves [fores] of stately buildings, temples, etc.). To open the gate, portam patefacere; forēs portae aperīre; portae forēs reclūdere. To shut the gate, forēs portae objicere (to put it to); portam claudere (to fasten it to): to break down a gate, portam refringere; claustra portae effringere: to cut through, hew down, etc., a gate, portās excidere (☞ not exscindere): to block up a gate, portās obstruere (e.g., with turf, cēspitibus): to enter by the gate, porta introīre: to go out by a gate, exīre per portam: to go out of a gate, pedem efferre porta: to stream out of the gate, porta effundī or se effundere: before the gate, ad portam (at it); extrā portam (on the outside of it)."}
+{"id":"main:10061","headword":"GATEWAY","text":"jānus (= trānsitiō pervia, Cic.; arched gateway, arch). Vid: GATE."}
+{"id":"main:10062","headword":"GATHER","text":"s. (in a garment), *rūga consūta, or rūga only; or plicātūra (fold)."}
+{"id":"main:10063","headword":"GATHER","text":"v. TRANS., || Collect, Vid: || To gather in harvests, etc., carpere: dēcerpere (to pluck): dēstringere alicui aliquid (to strip off, tear off; e.g., leaves and berries): dētrahere alicui aliquid (to take off; e.g., fruits): percipere (to gather or collect for use; e.g., the fruits of the earth, frūges; olives, fructum ex olea, Plin.): sublegere (to gather up; e.g., baccam, quae in terram dēcidit, Col.): dēmetere (PROP., of corn, frūmentum, segetēs; poetically, of flowers, pollice flōrem, Verg.). To gather the grapes, ūvās legere; dētrahere ūvās ex arboribus: vindēmiam colligere (of the general gathering; the vintage): vindēmiāre (post-Augustan; also, vindēmiāre ūvās, Plin.); olives, legere oleās (Cato), olīvās (Hor.), oleam stringere (to tear it off, which an old law forbade), to gather apples (garden fruits), dēmere or dētrahere pōma arboribus; legere pōma ex or ab arboribus. || To draw an inference, ex aliqua re colligere, conclūdere: hence it may be gathered, ex quō efficī cōgīque potest (anything may be established by argument). || To pucker (a dress), consuere in rūgās (rūgae, Plin. 35, 8, 34, etc.)."}
+{"id":"main:10064","headword":"GATHER","text":"INTRANS., || Assemble [Vid. ASSEMBLE, INTRANS.] . || Fester, Vid: GATHER UP, colligere (general term, also, of taking up for the purpose of shortening, colligere togam, Martisalis): sublegere (e.g., fallen fruits, etc., Col., ; anything lying on the ground, Hor.). To gather up the stones from a field, elapidare agrum: to gather (up) the hair into a knot, capillōs (in nōdum) colligere. Vid: COLLECT."}
+{"id":"main:10065","headword":"GATHERER","text":"by circumlocution. || Tax-gatherer, Vid."}
+{"id":"main:10066","headword":"GATHERING","text":"Act of collecting, collēctiō (general term, also, of collection of peccant humors, etc., Plin., Sen., Scrib. Larg.): perceptiō (of fruits, frugum fructuumque): exāctiō (of taxes, pecuniarum, etc.). || Assemblage, Vid: || Abscess; Vid: ABSCESS."}
+{"id":"main:10067","headword":"GAUDERY, GAUDINESS","text":"*cultus speciōsior, quam pretiōsior: *cultus nitor, qui nōn est citra reprehensiōnem (after Quint., 8, 5, 34): *cultus, qui nōn tam corpus exōrnat, quam dētegit mentem: *cultus ultra quam concessum est magnificus (both after Quint., 8, Praef., 20). Vid: FINERY."}
+{"id":"main:10068","headword":"GAUDILY","text":"*cultū speciōsiōre quam pretiōsiōre: cultū ultra quam concessum est magnificō. Vid: GAUDARY."}
+{"id":"main:10069","headword":"GAUDY","text":"*speciōsior quam pretiōsior (of dress): *ultra quam concessum est magnificus."}
+{"id":"main:10070","headword":"GAUGE","text":"v. To ascertain the contents of a vessel, etc., mētīrī: ēmētīrī: permētīrī (general terms for to measure): ad certam mēnsūram exāmināre (after ad certum pondus exāmināre, Caes., B.G., 5, 12, 4); or *ad pūblice probātae mēnsūrae normam redigere (to compare it with the standard measure, and bring it to agreement with it). to gauge a vessel, *explōrāre aliquid, quot sit amphorārum, congiōrum, etc."}
+{"id":"main:10071","headword":"GAUGER","text":"*mēnsūrārum ponderumque exāminātor (☞ exāminātor aequus ponderum pānis, Cassiod., Var., 6, 18, fin): with the ancients, aedīlis (cf, Juv., 10, 101)."}
+{"id":"main:10072","headword":"GAUGING","text":"*mēnsūrārum exaniinatio."}
+{"id":"main:10073","headword":"GAUGING-ROD","text":"*virgula mensūrālis (after mensūrālis linea, Sicul., Fl., p. 19, ed. Goes.)."}
+{"id":"main:10074","headword":"GAUNT","text":"macer: praegrandī maciē torridus (Cic., Agrar., 2, 34, extr.) strigōsus (lean, sinewy; with no spare flesh): *prōcērus et macer (tall and lean)."}
+{"id":"main:10075","headword":"GAUNTLET","text":"Vid: GANTLET."}
+{"id":"main:10076","headword":"GAUZE","text":"textum tenuissimum."}
+{"id":"main:10077","headword":"GAWKY","text":"Vid: AWKWARD."}
+{"id":"main:10078","headword":"GAY","text":"Cheerful, Vid: || Bright, etc. (of colors, dress, etc.), clārus (bright; e.g., color): lūcidus: splendidus (e.g., lūcida vestis, Plin.; splendida vestis, Petronius): nitidus (bright): laetus (cheerful; nitida, laeta, opposed to horrida, inculta; Cic., Or., 11): varius (having several colors; hence, by inference,” gay;” of dress, etc.)."}
+{"id":"main:10079","headword":"GAYETY, GAYLY","text":"Vid. GAIETY, GAILY."}
+{"id":"main:10080","headword":"GAZE","text":"v. To gaze at or upon anything, spectāre: aspectāre: contemplārī, intueri, contueri aliquem or aliquid [SYN. in CONTEMPLATE]. To gaze steadily, etc., at anything, obtūtum fīgere in aliqua re (Cic., N.D., 2, 24, but in poetry); dēfīxīs oculīs intueri aliquid; dēfīgere oculōs in aliqua re (e.g., in vultū regis, Curt., ; in te, Ov. In Cic., it is only figuratively, in possessiōnēs alicujus): oculōs nōn movēre or nōn dējicere ā re: oculī habitant in re: admīrārī (to g at with admiration) [Vid: CONTEMPLATE]: ☞ quam maxime intentīs oculīs contemplārī is used by Cic. with a quod aiunt; and IMPROP., totam causam cont., Flaccus, 11."}
+{"id":"main:10081","headword":"GAZE","text":"s. obtūtus, us: obtūtus oculōrum (e.g., alicujus obtūtus oculōrum in cōgitandō, Cic., De Or., 3, 5; obtūtum fīgere aliquō, N.D., 2, 24, is in poetry): conspectus (sight; mostly with reference to the presence of an object within anybody’s sphere of vision; to present itself to anybody’s gaze, dare se in conspectum alicui; to withdraw from anybody’s gaze, fugere ē cōnspectū alicujus): aspectus (sight; e.g., to direct their gaze to any object they please, aspectum quō vellent... convertere). An eager and fixed gaze, acer et dēfīxus aspectus (Auct., ad Her., 3, 15, 27). ☞ Intuitus is post-classical, and only in the sense of “respect.” In abiēs hilarior intuitū, others read in totum, Plin., 16, 10, 9. To fix one’s gaze on any object, oculōs convertere ad aliquid [Vid: To GAZE AT]. || Gazing-stock, Vid."}
+{"id":"main:10082","headword":"GAZEBO","text":"solārium (any part of a house that is exposed to the sun; as balcony, terrace, etc.): specula (as commanding a view, like a watch-tower)."}
+{"id":"main:10083","headword":"GAZEHOUND","text":"vertagus (Martisalis)."}
+{"id":"main:10084","headword":"GAZELLE","text":"*antilope Dorcas (Linn.)."}
+{"id":"main:10085","headword":"GAZETTE","text":"*diurna, quae rēs novās per orbem terrārum gestās narrant. Vid: NEWSPAPER."}
+{"id":"main:10086","headword":"GAZETTEER","text":"*diurnōrum scrīptor."}
+{"id":"main:10087","headword":"GAZING STOCK","text":"spectāculum: To be the gazing-stock of anybody, spectāculō esse alicui (Cic., Att., 10, 2, fin.)."}
+{"id":"main:10088","headword":"GEAR","text":"Vid. DRESS, HARNESS, TACKLE."}
+{"id":"main:10089","headword":"GELATINE","text":"*gelatina, quae dīcitur (as technical term)."}
+{"id":"main:10090","headword":"GELATINOUS","text":"*jūrī gelātō similis, or by adjectives in VISCOUS."}
+{"id":"main:10091","headword":"GELD","text":"Vid: To CASTRATE."}
+{"id":"main:10092","headword":"GELDING","text":"canthērius: equus castrātus."}
+{"id":"main:10093","headword":"GELID","text":"gelidus. Vid: COLD."}
+{"id":"main:10094","headword":"GELIDITY","text":"Vid: COLDNESS."}
+{"id":"main:10095","headword":"GELLY","text":"Vid: JELLY."}
+{"id":"main:10096","headword":"GEM","text":"s. Jewel (Vid :), gemma. || In Botany, gemma (Cic., Col., etc.). To put forth its gems, gemmāre: gemmascere."}
+{"id":"main:10097","headword":"GEM","text":"v. gemmāre (to set with jewels; in this sense only in passive partciple; mostly intransitive, gemmans sceptrum, etc.; and IMPROP., “gemmed with dew,” gemmans rore recenti, Lucr.): gemmīs distinguere (e.g., a golden cup, Cic.): distinguere (to relieve a surface with ornaments placed at intervals)."}
+{"id":"main:10098","headword":"GEMINATION","text":"Vid. DOUBLING, REPETITION."}
+{"id":"main:10099","headword":"GEMINOUS","text":"Vid: DOUBLE."}
+{"id":"main:10100","headword":"GENDER","text":"s. genus."}
+{"id":"main:10101","headword":"GENDER","text":"v. Vid. ENGENDER, BEGET."}
+{"id":"main:10102","headword":"GENEALOGICAL","text":"propāginum ōrdine dēscriptus or dispositus. Genealogical tables, tabulae, in quibus familiae nōbilēs ā stirpe ad hanc aetātem ēnārrantur, or propāginēs virōrum nōbilium ōrdine dēscriptae (both after Nep., Att., 18, 2, sq.). Genealogical trees, στέμματα cognātiōnum (Plin.); also, stemmata, um (Suet., Juv., Martisalis, etc.)."}
+{"id":"main:10103","headword":"GENEALOGICALLY","text":"propāginum ōrdine; ōrdine."}
+{"id":"main:10104","headword":"GENEALOGIST","text":"geneālogus (general term Cic., N.D., 3, 17, 44): *qui in nōbilium familiārum propāginibus cognōscendīs ēlabōrat; qui nōbilium familiārum orīginem sīc persequitur, ut ex eo clārōrum virōrum propāginēs possīmus cognōscere (one who has made a study of genealogy, after Nep., Att., 18, 2): qui familiās nōbilēs ā stirpe ad hanc aetātem ēnārrat or ēnārrāvit (one who is writing or has written a genealogy, after Nep., l. c.)."}
+{"id":"main:10105","headword":"GENEALOGY","text":"Of a particular family, geneālogia (Messal. Corv. de propr. August., 22): or propāginēs (the branches or offshoots of a family; Vid: Nep., Att., 18, 2): liber in quō familiae nōbilēs ā stirpe ad hanc aetātem ēnārrantur (a writing on genealogy, after Nep., l. c.); (☞ stemma [the tree] et prosapia [the kindred] do not belong here). To trace up the genealogy of families, familiārum orīginem sīc subtexere, ut ex eo clārōrum virōrum propāginēs possīmus cognōscere: to declare the genealogy of the Julian family, Jūliam familiam ā stirpe ad hanc aetātem ōrdine ēnārrāre. || The science of genealogy, geneālogia, or by circumlocution doctrīna, quae in familiārum orīgine subtextenda sīc ēlabōrat, ut ex ea nōbilium virōrum propāginēs possīmus cognōscere (after Nep., l. c.)."}
+{"id":"main:10106","headword":"GENERAL","text":"adj., generālis (relating to the whole): commūnis (common; of or belonging to all): vulgāris: trītus (in common use; usual every where). (The words are found in this connection and order.) vulgāris commūnisque: sometimes omnis (e.g., a general laugh followed, omnium cōnsecūtus est rīsus; there is a general agreement, omnes ūnō ōre cōnsentiunt). || In general; Vid: GENERALLY."}
+{"id":"main:10107","headword":"GENERAL","text":"s. dux: dux bellī or exercitus: praetor (= prae-itor, a general of people who were not Romans, especially of their land forces, στρατηφός; especially in Nep.; Vid: Commentators ad Milt., 4; but imperator is also used of foreign generals): imperātor (a general or commander-in-chief, especially a general worthy of the name, a great general; Vid: Cic., Or., 1, 48, 210). A general of cavalry, praefectus equitum (general term); magister equitum (in the Roman army): to be a general of cavalry, equitātuī praeesse: a general of infantry, cōpiārum pedestrium dux: to be a general of infantry, cōpiīs pedestribus, or simply cōpiīs, praeesse: an army that is commanded by an able general, exercitus, cui praepositus est sapiens et callidus imperātor: a good general, bonus ac fortis, or (ēgregie) fortis et bonus: the duties or labors of a general, labor imperātōrius (Cic.): in the sight or presence of the general, in cōnspectū imperātōris: to be chosen general, ducem dēligī ad bellum gerendum."}
+{"id":"main:10108","headword":"GENERALISSIMO","text":"imperātor: dux summus (general term). To make anybody generalissimo, aliquem exercituī praeficere; aliquem totī bellō imperiōque praeficere; summam bellī alicui dēferre: summam imperiī bellīque administrandī alicui permittere; aliquem bellō praepōnere: to go any where as generalissimo, cum imperiō aliquō proficīscī."}
+{"id":"main:10109","headword":"GENERALITY","text":"commūne: commūnitās (of the general or universality of a notion; ☞ Cic., Top., 6, 29; opposed to specific distinction or definition). The generality (= most of), plūrimī: pars major (the greater part of a whole): plērīque (very many, without respect to a whole)."}
+{"id":"main:10110","headword":"GENERALLY","text":"Mostly; plērumque (mostly): fere (as a general rule; generally): vulgō (commonly). (Do) not generally, nōn fere or fermē (both Cic.), in which observe that the non precedes the fere or ferme. || In general; taken generally, ūniverse: summātim: generātim, generāliter (Cic., De Invent., 1, 26, 39). (The words are found in this connection and order.) generātim atque ūniverse (opposed to singillātim or per species). But ☞ these adverbs are only used when they relate to an action; if they relate to a subject or object that is to be taken in its whole extent, we must use the adjectives summus or universus; e.g., to treat a subject generally, de re ūniversa agere: to write about the state generally, de summa rēpublicā scrībere): omnīnō ( “at large,” when a whole number is opposed to individuals; e.g., quid in Gallia negōtiī est Caesarī, aut omnīnō populō Rōmānō): prōrsus (“to speak generally” = ut paucīs complectar, after several particulars have been mentioned; Vid: Sall., Cat., 15, end): ad summam: in summa (the former when, after stating several particular reasons, one ends with the principal one of all; the latter, when no particular reasons are stated, but only the principal one of all).”Generally,” or “in general,” are also sometimes used when a general assertion is followed by the mention of a particular case to which the assertion applies with the greatest force; hence it is expressed by cum, the particular case being introduced by tum: I am an admirer of my countrymen’s good qualities generally, and especially of the energy with which they study, cum nostrōrum hominum virtūtēs soleō admīrārī, tum maxime in studiīs."}
+{"id":"main:10111","headword":"GENERALSHIP","text":"indolēs imperātōriae virtūtis (talents for a great general; Justinus, 2, 8, 15): imperātōria virtūs: virtūs imperātōris (also in plur., imperatoriae virtutes, all the excellences which form a good general)."}
+{"id":"main:10112","headword":"GENERATION","text":"hominum genus: aetās hominum: aetās (general term): saeculum (the age of a generation of men, by many fixed at 30...33 years; by the Etrurian and Roman custom, at 100 years): ☞ aevum, a natural term of life, is rather poetical. The present generation, hujus aetātis hominēs; qui nunc vīvunt: sometimes hī only (e.g., hōrum luxuria; opposed to antīquōrum dīligentia, Varr., R.R., 1, 13, 6): to the present generation, usque ad hanc aetātem: to be living in the third generation, tertiam aetātem vīvere: two good orators have scarcely existed in each generation, vix singulīs aetātibus bīni ōrātōrēs laudābilēs cōnstitēre."}
+{"id":"main:10113","headword":"GENERIC","text":"generālis (Cic.; belonging to the whole genus; opposed to specialis, or quod ad singulas partes alicujus rei pertinet, specific)."}
+{"id":"main:10114","headword":"GENEROSITY","text":"In sentiments, spirit, etc., animus ingenuus: mēns līberālis: ingenium līberāle: generōsus spīritus: ingenuitās: līberālitās. || Liberality in giving, līberālitās (gives as much as a liberal-minded man thinks suitable to his own rank or the receiver’s merits, without nice mercantile calculation): benignitās (gives largely from kindness of temper, that does not wish to enjoy anything to the exclusion of others): mūnificentia (gives rather too much than too little, from the pleasure of making people happy and causing an agreeable surprise; Döderlein): beneficentia (habit of doing good, especially by giving generously): largitās (with reference to the large amount given; hence, also, of a particular gift, largitās tui mūneris, Cic.). (The words are found in this connection and order.) līberālitās ac benignitās. Too great generosity, nimia largitās; effūsiō (toward anybody, in aliquem; also in plur., Cic., Off., 2, 16, 56). Splendid generosity, magnificentia līberālitātis (Cic.). Generosity toward anybody, līberālitās in aliquem: ☞ largitio is the spurious generosity of the largitor, who gives from the selfish motive of purchasing honors, etc."}
+{"id":"main:10115","headword":"GENEROUS","text":"Bountiful, etc., largus: līberālis (the former of interested, the latter of disinterested high-principled liberality [opposed to prodigus]; ☞ Cic., Off., 2, 16, 55): beneficus: benignus (benignus, PROP. with reference to kind feeling, but often = bountiful; ☞ Cic., Deiot., 9, 26): mūnificus (often making presents without expecting any return). (The words are found in this connection and order.) beneficus līberālisque: līberālis et beneficus: līberālis mūnificusque: mūnificus et līberālis: largus, beneficus, līberālis: pecūniae līberālis (Sall., Cat., 7): generōsus: līberālis (of persons, and their mode of thinking): generōsī spīritus (of noble sentiments, etc.): ingenuus (only of sentiments). ☞ SYN. in GENEROSITY."}
+{"id":"main:10116","headword":"GENEROUSLY","text":"generōse (in a noble, spirited manner): animō magnō (with a high soul, courage, etc.): large: līberāliter: (The words are found in this connection and order.) large līberāliterque: benigne: mūnifice. (The words are found in this connection and order.) mūnifice et large (liberally: munificently). SYN. in GENEROUS."}
+{"id":"main:10117","headword":"GENET","text":"asturcō (Asturian horse, of beautiful action)."}
+{"id":"main:10118","headword":"GENIAL","text":"geniālis (PROP., relating to birth or marriage; then, IMPROP., of persons or things that exhibit or resemble the hospitality and festivity of marriage feasts, festum, dies, etc., but mostly in poets): laetus: voluptātis or jūcunditātis plēnus (joyful): suāvis (sweet, delightful)."}
+{"id":"main:10119","headword":"GENIALLY","text":"genialiler (e.g., agere fēstum, Ov., Met., 11, 95): laete: jūcunde: cum voluptāte: hilare or hilariter: animō laetō or hilarī."}
+{"id":"main:10120","headword":"GENICULATED","text":"geniculātus (e.g., culmus, Cic.)."}
+{"id":"main:10121","headword":"GENITALS","text":"membra genitālia, or genitālia only."}
+{"id":"main:10122","headword":"GENITIVE","text":"genitīvus cāsus, or genitīvus only (Quint.)."}
+{"id":"main:10123","headword":"GENIUS","text":"(demon), genius (a tutelary spirit; ☞ never figuratively for the spirit; e.g., of a language, of a time, where we ought to say proprietās sermōnis, ingenium saeculī, etc.): daemonium: dīvīnum illud (deity, spirit, general term)."}
+{"id":"main:10124","headword":"GENIUS","text":"(talents), ingenium (both of the mental talents and of the person who possesses them): maxima indolēs et admīrābilis (Quint., ; of the mental powers): vir magnī or ēlātī ingeniī: vir ingeniō praestans: magnō ingeniō praeditus (of the person): an extraordinary and almost superhuman genius, vir singulārī et paene dīvīnō ingeniō: to be no great genius, nōn maximī esse ingeniī. A genius for anything, admīrābilis ad aliquid (e.g., ad dīcendum) nātūra. His youthful productions bear marks of great genius, puerīlia alicujus opera et maximam indolem ostendunt et admīrābilem (Quint., 10, 1, 90)."}
+{"id":"main:10125","headword":"GENS D’ARMES","text":"stīpātōrēs corporis (as body-guard): *equitēs reī pūblicae custōdēs (as police)."}
+{"id":"main:10126","headword":"GENTEEL","text":"līberālis: ingenuus (suiting the condition of one who is free-born; mostly with reference to the mind and sentiments): honestus (enjoying honor, respect; e.g. of persons, families): ☞ generosus is too strong, implying noble birth and breeding; sometimes urbānus: comis: ēlegāns."}
+{"id":"main:10127","headword":"GENTEELLY","text":"ingenue, līberāliter (e.g., to be educated, to live, etc.): honeste (e.g., vestiri, with reference to propriety, elegance, suitableness to our rank, etc., Varr., L.L., 8, 16, 111, § 31). Sometimes urbāne, belle, etc."}
+{"id":"main:10128","headword":"GENTEELNESS","text":"Vid: GENTILITY."}
+{"id":"main:10129","headword":"GENTILE","text":"gentīlis (Eccl.). Vid: HEATHEN."}
+{"id":"main:10130","headword":"GENTILISM","text":"Vid: HEATHENISM."}
+{"id":"main:10131","headword":"GENTILITY","text":"ingenuitās (the state of a free-born, mostly well-born man; ☞ Liv., 8, 28, 4): venustās; ēlegantia mōrum: dulcēdō mōrum et suāvitas (refined manners, etc.): urbānitās (politeness): ☞ gentilitas = clanship, etc."}
+{"id":"main:10132","headword":"GENTLE","text":"Of good birth, ingenuus: līberālis: honestō locō nātus: generōsus (is stronger; of high, noble birth). || Mild, meek, mītis (mild; opposed to acerbus, durus; e.g., in aliquem, toward anybody; of character, affections, etc.; also, poetically, of breezes): lēnis (gentle; opposed to vehemens, asper, of persons, character, words; also of winds, Cic.; and sleep, Hor.; toward anybody, in aliquem). (The words are found in this connection and order.) lēnis et facilis (of a person’s character): mollis (soft; of breezes, words, etc.): placidus (calm; opposed to turbidus, of persons, of sleep †, etc.). (The words are found in this connection and order.) placidus mollisque (of a person; e.g., reddere aliquem); placidus quiētusque: plācātus (toward anybody, in aliquem, especially after differences have existed between them; opposed to infestus). (The words are found in this connection and order.) quiētus et plācātus, mītis et plācātus: levis (light; of touch, tactus, Ov.): mansuētus (PROP., tame, of animals; then gentle, etc., of persons). (The words are found in this connection and order.) lēnis (or mītis) et mansuētus. The gentle Muses, Mūsae mansuētae: a gentle sleep, lēnis or placidus somnus. To make anybody as gentle as a lamb, aliquem tarn placidum, quam ovem, reddere (Cic., Caecin., 10): a gentle reproof, castīgātiō clēmēns: to administer a gentle reproof to anybody, mollī brachiō objūrgāre aliquem (so as to spare him a more severe one, Cic., Att., 2, 1) : || Gentle (of ascent, etc.), lēniter ēditus; molliter assurgēns; lēniter or placide acclīvis. Vid: GRADUAL."}
+{"id":"main:10133","headword":"GENTLEMAN","text":"With reference to birth, ingenuus: honestō locō nātus (of good birth). To be brought up as a gentleman, ingenue ēducārī. A simple gentleman, nihil ultra quam ingenuus (Liv., 8, 10). A gentleman by birth, honestīs parentibus or honestō locō nātus. || With reference to breeding and sentiment, homo ingenuus et līberāliter ēducātus: ēducātus ingenue: vir hūmānitāte polītus. ☞ The word being used vaguely, according to the speaker’s view of the gentlemanly character, must be translated with reference to the particular quality implied; vir līberālis: bonus, fortis, magnō animō praeditus (all Cic., Rep., 1, 5, of persons), probus, etc. (Anybody is) no gentleman, homo polītiōris hūmānitātis expers. A gentleman ought to, etc., est hominis ingenuī, līberāliter ēducātī, with infinitive, etc. (Cic.). The education of a gentleman, līberālēs disciplīnae (Quint., 12, 7, 8). A young gentleman, puer (adolescēns, etc.) ingenuus, or honestō locō nātus: to play the fine gentleman, valdē jam lautum esse: you are a fine gentleman forsooth, not to condescend to write to me, valdē jam lautus es, qui gravēre litterās ad me dare (Cic., Fam., 7, 14, 1)."}
+{"id":"main:10134","headword":"GENTLEMANLIKE, GENTLEMANLY","text":"ingenuus: līberālis (becoming a free-born man, as opposed to a slave): honestus et līberālis (opposed to turpis et illīberālis): hominis ingenuī et līberāliter ēducātī (becoming one who is both by birth and breeding a gentleman): dignus homine nobilī (Cic.; becoming one of noble birth): modestus ac verēcundus (modest and respectful): ēlegāns (showing taste, etc.; opposed to illiberalis, inelegans): urbānus (polite). Gentlemanlike pursuits, ingenua studia atque artēs: gentlemanlike professions, quaestus līberālēs (opposed to quaestus sordidī, Cic., Off., 1, 41). In a gentlemanlike manner, ingenue."}
+{"id":"main:10135","headword":"GENTLENESS","text":"lēnitās (opposed to asperitas). Gentleness of temper, lēnitās animī; from context, lēnitās only: gentleness of character, ingenium lene or mīte; of manners, mōrēs placidī: mānsuētūdō mōrum."}
+{"id":"main:10136","headword":"GENTLEWOMAN","text":"ingenua (opposed to libertina)."}
+{"id":"main:10137","headword":"GENTLY","text":"lente: tranquille: quiēte: sēdāte: sēdātō animō: placide (e.g., ire, progredi, forem aperīre): sēdāte placideque: placide et sēdāte (e.g., loqui, ferre dolōrem): patienter :aequō animō: modice (with due equanimity): lēniter: placide lēniterque (gently, slowly, slowly and gently; e.g., procedere): paullātim: pedetentim (gradually). Gently! moderatius, ōrō (curre, rem age! etc.; Vid: Ov., Met., 1, 510). To open the door gently, suspensa manu blande flectere cardinem (Quint., Decl., 1, 13; Vid: also, placide above). SYN. in GENTLE."}
+{"id":"main:10138","headword":"GENTRY","text":"The gentry, omnes ingenuī (all the free-born and respectable): honestō locō ortī or natī. All the gentry, from the highest to the lowest, omnis ingenuōrum multitūdō etiam tenuissimōrum (Cic., Cat., 4, 7, 16)."}
+{"id":"main:10139","headword":"GENUFLEXION","text":"*genuum flexūra, or by circumlocution, genua curvāta (☞ Ammianus, 17, 10, 3)."}
+{"id":"main:10140","headword":"GENUINE","text":"verus (true; also, of writings, tot enim sunt verī Brūtī librī, Cic., Or., 2, 55, 224): probus (e.g., argentum probum, Liv.): germānus: verus et germānus (e.g., verum et germānum Metellum, Cic.; haec germāna est īrōnīa, Cic.): bonus (good; bonī nūmī, Cic.): sincērus (unadulterated; of wine, etc.): merus (unmixed; of fluids): putus (of metals; pure; pūrus et putus is mostly ante-classical, Plaut., etc.): ☞ genuinus is “home-born” = domesticus, in Cic., Rep. 2, 15; but was applied to writings by Gell.: a genuine edition, *sincēra ēditiō: genuine virtue, vēra virtūs: a genuine Stoic, verus et sincērus Stōicus. For “think not to be genuine,” etc., Vid: “doubt its GENUINENESS.”"}
+{"id":"main:10141","headword":"GENUINELY","text":"sincēre: probe. SYN. in GENUINE."}
+{"id":"main:10142","headword":"GENUINENESS","text":"incorrupta integritās (unadulterated nature): auctōritās: fides (credibility). Also by circumlocution, as, many doubt the genuineness of this book, multī dubitant, hunc librum ab eo, ad quem refertur, cōnscrīptum esse: the genuineness of a law is disputed, *sunt qui cēnseant, lēgem esse adulterīnam. A play, the genuineness of which is doubted by some, cōmoedia, quam Plautī esse quīdam nōn putant (of course, with genitive of the author to whom it is commonly attributed)."}
+{"id":"main:10143","headword":"GENUS","text":"genus (opposed to species). The highest genus (including other “genera” as species of itself), summum genus: generum caput."}
+{"id":"main:10144","headword":"GEOGNOSY","text":"*geōgnōsia."}
+{"id":"main:10145","headword":"GEOGRAPHER","text":"geōgraphus (analogous to chorographus; Vitr., 10, 2, 5, Schneider)."}
+{"id":"main:10146","headword":"GEOGRAPHICAL","text":"geōgraphicus (γεωφραφικός, late)."}
+{"id":"main:10147","headword":"GEOGRAPHY","text":"geōgraphia (γεωγραφία); or, pure Latin, terrārum or regiōnum dēscrīptiō."}
+{"id":"main:10148","headword":"GEOMETER","text":"geōmetrēs (γεωμέτρης)."}
+{"id":"main:10149","headword":"GEOMETRICAL","text":"geōmetricus (γεωμετρικός)."}
+{"id":"main:10150","headword":"GEOMETRICALLY","text":"geōmetrice (Vitr., for which Cic. uses γεομετρικῶς, Att., 12, 5)."}
+{"id":"main:10151","headword":"GEOMETRICIAN","text":"Vid: GEOMETER."}
+{"id":"main:10152","headword":"GEOMETRY","text":"geometrta: geōmetrice: geōmetrica, orum (general term): ratiō līneāris (as a theory, Quint., 1, 10, 36). To know or understand geometry, geōmetricēn nōvisse; geōmetria or geōmetrice ērudītum esse: to learn geometry, geōmetrica discere."}
+{"id":"main:10153","headword":"GEORGICS","text":"Geōrgica (plur., Gell.), or geōrgica carmina. In the first Georgic, in prīmō Geōrgicon (Greek genitive plur., Gell., 13, 20, 4)."}
+{"id":"main:10154","headword":"GERANIUM","text":"geranion (γεράνιον, Plin.); *geranium (Linn.)."}
+{"id":"main:10155","headword":"GERFALCON","text":"*hierofalco (Cuv.)."}
+{"id":"main:10156","headword":"GERM","text":"PROPR., germen: asparagus (the asparagus-like germ of several plants; ☞ Plin., 23, 1, 17; 21, 15, 54): cȳma (young, tender germ, especially of the cabbage tribe). To destroy the germ of a plant, fētum reprimere (☞ Cic., Brut., 4, 16, Meyer). || IMPROPR., sēmen (the seed; e.g., malorum, discordiarum): igniculus, especially in plur., igniculī (the first sparks; e.g., virtutum): initium (general term for beginning of anything): ☞ germen, in this sense, is without good ancient authority, except poetically, Lucr., 4, 1079. To destroy or crush the first germ of anything, aliquid prīmō tempore opprimere et exstinguere: things apparently unimportant often contain the germ of great events, ex rēbus prīmō aspectū levibus magnārum saepe rērum mōtus oriuntur."}
+{"id":"main:10157","headword":"GERMAN","text":"Cousins german. [Vid: “first COUSINS.”] || Related (obsolete), Vid."}
+{"id":"main:10158","headword":"GERMANDER","text":"*teucrium (Linn.). Wall germander, *teucrium chamaedrys (Linn.). Germander Speedwell, *veronica chamaedrys (Linn.)."}
+{"id":"main:10159","headword":"GERMANISM","text":"*Germānae linguae proprietās."}
+{"id":"main:10160","headword":"GERMINATE","text":"germināre: pullulāre. When they first begin to germinate; as soon as they begin to germinate, statim in germinātiōne (Plin.)."}
+{"id":"main:10161","headword":"GERMINATION","text":"germinātio (Col., Plin.): germinātus, us (Plin.)."}
+{"id":"main:10162","headword":"GERUND","text":"gerundium (Diom., Prisc): gerundīvus modus (Serv., p. 788, P.)."}
+{"id":"main:10163","headword":"GESTICULATE","text":"gestum facere or agere: gestū uti: gestum componere (of scientific, artistical gesticulation, especially of the “action,” in a wide sense, of players and orators): ☞ gesticulārī, post-Augustan, Suet. To gesticulate at every word, gestū verba exprimere."}
+{"id":"main:10164","headword":"GESTICULATION","text":"gestus: ☞ gesticulātiō, Suet. Let all excess of gesticulation be avoided, omnis nōn viro dignus ornātus... in gestū (mōtūque) caveātur (after Cic., Off., 1, 36, 130). To make a gesticulation in sign of assent, grātificārī alicui gestū (Cic., Balb., 6, 14)."}
+{"id":"main:10165","headword":"GESTURE","text":"gestus (with reference to position; holding of the body, or of single parts of it; distinguishedfrom motus, the motion of the whole body; hence together, gestus mōtusque; mōtus gestusque: gestus is especially proper to actors; motus, to combatants, wrestlers, orators). To make gestures, gestum agere, facere: gestū uti: gestum componere (after the rules of art): all kinds of artistical pantomimic gestures which anybody makes at anything, gesticulātiō: to make such gestures, gesticulārī: one that makes such gestures, gesticulātor (☞ all three, post- Augustin): to be unskilful in making gestures, gestum nescīre: to make wrong gestures, peccāre in gestū: to make a gesture at every word, gestū verba exprimere."}
+{"id":"main:10166","headword":"GET","text":"v. TRANS., || To obtain (whether permanently or for a time), accipere (general term, to receive): ferre: auferre (to carry off as the produce of one’s exertions, etc., anything good or bad): nancīscī (by chance, opportunity, or any other cause, without our own co-operation): obtingit mihi aliquid (anything falls to my lot; similar to nancisci): impetrāre (to obtain by asking): adipīscī (to achieve by exertion): assequī (to obtain an object for which anybody has striven): cōnsequī (to obtain an object one has desired; with or without assistance; a more general term than assequi): acquīrere (to acquire or win what one has sought with great exertion): obtinēre (to obtain and keep possession of anything against great opposition): sortīrī: sorte nancīscī: sortem alicujus reī nancīscī (to get or obtain by lot): potīrī aliqua re or (rare) aliquid (to get into anybody’s power): compotem fierī alicujus reī (to obtain possession of; e.g., one’s wish): incidere in aliquid: corripī, tentārī aliqua re (to fall into, especially into diseases): augērī aliqua re (to be blessed with anything, as with riches, children): quaerere (obtain by seeking; e.g., victum, glōriam, grātiam ad populum): parāre: comparāre (provide; procure by one’s own means; also = to get anything ready [Vid: below], parāre convīvium, quae opus sunt ad nuptiās, bellum, etc.; comparāre convīvium, arma, bellum, exercitus, etc.): colligere (to gather, as it were, good-will, favor, etc.): parere sibi aliquid (to beget, as it were; to receive as the fruit of some exertion or step; e.g., laudem). To have got [on this idiom, Vid: note at the end of the article], habēre: not to get, nōn accipere (general term, it has not been given to me); dēfraudārī aliqua re (to be cheated out of a thing); rēs abiit ā me (at an auction; it was knocked down to somebody else): to get children [Vid: BEGET]: to have got the left shoe on the right foot, calceus sinister prō dexterō inductus est (Suet., Aug., 92): to get the day [Vid: “to GAIN the victory”]: get you gone! abī! apage te! amove te hinc! get out of my sight! abscēde procul ē cōnspectū meō! To get by heart [Vid: HEART]: to get a name from any circumstance, cognōmen trahere ex re: to get courage, accēdit mihi animus: to get booty, praedam nancīscī: to get a rich booty, opīma prasda potīrī: to get anybody’s permission to do anything, ab aliquō impetrāre, ut liceat mihi aliquid facere (Cic.): to get money, pecūniam sibi facere; great wealth and great reputation, magnās opes magnumque nomen sibi facere; great influence, magnam auctōritātem sibi cōnstituere; ill-gotten wealth, male partum or -a, [Vid: ill-gotten GAINS]. To get a cold, fever, headache, etc.; Vid: the substantives. To get anything from anybody, impetrāre, exōrāre aliquid ā aliquō (by entreaties); exprimere, extorquēre alicui aliquid (by force); expugnāre aliquid ab aliquō (by a violent struggle): ēlicere (by persuasive means). Not to be able to get a word from or out of anybody, ex aliquō verbum ēlicere nōn posse: to get one’s living by anything, victum quaeritāre aliqua re: to get a scanty living, vītam tolerāre, paupertātem sustentāre or famem prōpulsāre aliqua re or aliquid faciendō: you may always get fresh-baked bread here, semper hic recentis pānis est cōpia: what good should I get by telling you a lie? quid mihi sit bonī, sī mentiar (comedy)? easily got, parābilis: this may be got for asking, or without the slightest trouble, haec virgula dīvīna, ut aiunt, suppeditantur (Cic., Off., 1, 44, 158, proverbially): to get an answer, responsum ferre or auferre; to my letter from anybody, meis litterīs respondētur or rescrībitur ab aliquō: to get a situation, office, mūnus alicui mandātur, dēfertur: mūnerī praeficior: to get anything out of one’s head, memoriam alicujus reī ex animō ējicere (purposely). When he saw he could get nothing out of him by threatening to go to law, posteāquam vīdit nihil se ab aliquō posse lītium terrōre abrādere (Cic.): to get (a secret, etc.) out of anybody, ex aliquō percunctandō atque interrogandō or scīscitandō ēlicere: expiscārī (to fish out), aliquid alicui or ex aliquō. || Gain, Vid: || To get anybody to do anything, impetrāre (ab aliquō), ut faciat aliquid (e.g., having got them to stay, impetrātō [ablative participle] ut manērent, Liv.). [Vid: To INDUCE.] || To get anything done, aliquid faciendum cūrāre: aliquid alicui cūrandum trādere (to give it another person to manage, etc.); but, as in English, a person is often said “to do” what he really “gets done” for him by another; e.g., wishing to get a ring made, cum vellet ānnulum sibi facere (Cic., Verr., 4, 25, 66): to get anything carried to the army by ships, aliquid exercituī nāvibus supportāre (Caes., B.C., 3, 44). || To have got to do, etc. (= to have that task, etc.), by participle in dus: I have got many letters to write, multae mihi epistolae scrībendae sunt. ☞ “To have got” [ = to have] a book, etc., is objected to by Webster and other writers as a vulgarism; but it is not only thoroughly idiomatical, but may be easily justified. “To get” being “to acquire” (receive, obtain, etc.); “to have got” = “to have acquired” (received, obtained), and so “to have,” “to possess;” and it so happens that the sister word has the same peculiarity in Greek, κτάομαι, “I get” [where the radicals κτ correspond to gt, the smooth mute κ having passed, according to Grimm’s law, into the middle mute g]; κέκτημαι,” I have got” = “I have” or “possess.” Webster also objects to “I could not get him to do this” [Addison], and “I could not get the work done,” as not elegant. It is to be hoped that the time for sacrificing our old idioms to modern and sickly notions of elegance is pretty nearly gone by. For other combinations; e.g., to get anybody’s CONSENT, etc., Vid: the substantives."}
+{"id":"main:10167","headword":"GET","text":"INTRANS., Vid: To BECOME; and To GROW = become."}
+{"id":"main:10168","headword":"GET","text":"with adverbs, adjectives, etc. (A) TRANS., || To get anything or anybody AWAY [Vid: “to GET anything from anybody”]. || To get DOWN [Vid: “to REACH down”]. || To get IN: (α) To get in crops, percipere frūges or frūctus: condere, or condere et repōnere (to store them in the barn). (β) To gel in debts, etc., exigere (e.g., pecūniās). (γ) To get in a store, etc.; e.g., anything for the winter, in hiemem prōvidēre aliquid; a large supply of corn, frūmentī vim maximam comparāre. || To get anything OFF: (α) To get shoes, etc., off [Vid: “to PULL off”]. (β) To get a ship off the shoals, etc., nāvem dētrūdere (e.g., scopulō, Verg.), (γ) To get anybody’s goods, etc., off, vēndere. || To get anything ON, indūcere (to pull or draw on, e.g., a shoe, calceum sibi indūcere): induere (e.g., a coat, etc., sibi vestem or se veste). A shoe that anybody can hardly get on, calceus minor pede or pedem ūrēns (both Hor., Ep., 1, 10, 42): a coat, etc., that one can hardly get on, *vestis nimis stricta or astricta. || To get OUT: (α) To get anything from anybody [Vid: above, near the end of To GET, TRANS.] . (β) To draw out, to disengage, Vid: || To get OVER: (α) PROPR., a wall, etc. [Vid: To CLIMB, To CROSS]. (β) IMPROPR., [Vid: To SURMOUNT, CONQUER; and for that “which cannot be got over,” Vid: INSURMOUNTABLE]. (γ) To get over a sickness, ex morbō convalēscere: morbum dēpellere. || To get READY, parāre: comparāre [Vid: these words above]: every thing is got ready, omnia sunt [ad aliquid] apta et parāta: to get one’s self ready, comparāre se (Cic., Mil., 10, 28); for anything, ad aliquid or ad rem faciendam (e.g., ad iter, ad respondendum): to order breakfast to be got ready at his house, prandium apud se accūrārī jubēre: to get a vessel ready for sea [Vid: READY]. || To get TOGETHER [Vid: To COLLECT, AMASS, ASSEMBLE]. || To get UP: (α) To prepare a play, edere fābulam (of the person at whose expense it is exhibited; seldom dare; fābulam docēre, is of the author making the actors practise it, etc.; who, with reference to this kind of “getting up” = “learning it,” discunt fābulam; Vid: Krebs): apparāre (e.g., lūdōs, of preparing all that is necessary to their exhibition): comparāre (e.g., convīvium): splendidly got up, magnifice splendideque ornātus: magnifice et ornāte comparatus (both e.g., convīvium). (β) To raise (a building), ērigere: excitāre, etc. To have nearly got a house up, paene ad fastīgium pervēnisse: to get up hastily some temporary building, subitārium aedificium exstruere (Tac.). (γ) To pull up or aloft, tollere: attollere: levāre: sublevāre (to help up). (δ) To make anybody rise, excitāre aliquem (to call him, etc.); *efficere, ut ē lectō surgat aliquis (to succeed in making him get out of bed). (B) INTRANS., || To get ABROAD (of reports, etc.), exīre in turbam or in vulgus: ēmānāre (in vulgus). (The words are found in this connection and order.) exīre atque in vulgus ēmānāre: efferrī (forās or in vulgus): effluere et ad aurēs bominum permānāre: to let anything get abroad [Vid: To REPORT, To PUBLISH]: to prevent anything from getting abroad, alicujus reī fāmam comprimere or supprimere. || To get AHEAD [Vid: To ADVANCE, To PROSPER]: to get ahead of [Vid: To OUTSTRIP]. || To get ALONG [Vid: To PROCEED, To ADVANCE]. || To get AMONG, incidere in aliquōs or inter catervās (Liv., ; to fall among persons). || To get AT [Vid: To REACH]. || To get AWAY [Vid: To ESCAPE (from)]. || To get BACK, repetere retrō viam (Liv.) [Vid: To RETURN]. || To get BEFORE, praevenīre (aliquem or aliquid; by taking a shorter road, breviōre via, Liv.): antevenīre (e.g., exercitum Metellī): praecurrere aliquem (to outstrip him): post se relinquere (to leave behind). The report gets before my letter, fāma meam epistolam celeritāte superat: he cannot get before him without great carelessness on his part, ut eum praecurrat, sine magna negligentia fierī nōn potest (Quint., Cic. IMPROP.). If anybody has got before you, sī aliquis ante te fuerit (Sen., Ep., 104, of an ambitious man). || To get BEHIND: (α) To fall in the rear, ab aliquō superārī: (procul) ab aliquō relinquī: (β) To place one’s self behind, for the purpose of hiding, post aliquid latere (Verg.). || To get the BETTER of [Vid: To CONQUER, SURMOUNT]. || To get BETWEEN, medium se īnferre: inter mediōs (e.g., hostēs) irrumpere: īnsinuāre se (e.g., inter turmās, to wind one’s self in, as it were). || To get CLEAR [Vid: “to get or become FREE (from),” to DISENGAGE one’s self]. || To get DOWN [Vid: To DESCEND]. || To get FORWARD [Vid: To ADVANCE, To PROCEED]. || To get FROM [Vid: To ESCAPE from]. || To get IN: (Α) PROPR., īnsinuāre se in aliquem locum; or by the verbs under To ENTER. You must get out by the same way that you got in, eadem, qua te īnsinuāstī (īnsinuāveris, etc.) retrō via repetenda (Liv., 9, 2, 8). (β) IMPROPR., Evils, etc., get in, mala se īnsinuant. (γ) To get in with anybody, īnsinuāre se in familiāritātem or consuētūdinem alicujus: grātiam alicujus parere: in alicujus consuētūdinem se immergere (aliqua re; e.g., blanditiīs et assentātiōnibus). || To get INTO: (α) PROPR., locus capit aliquid (it can get into it): immergī in aliquid (of what one sinks into; e.g., in palūdem): dēvenīre (into something bad or wrong; e.g., in alicujus potestātem or manus; in aliēnās manus): incidere in aliquid (to fall into, especially against anybody’s will): incurrere in aliquid (to run into, especially from anybody’s own fault): dēcidere in aliquid (to sink into a bad state; e.g., to get into pecuniary difficulties, in angustiās reī familiāris): addūcī in aliquid (to be brought into danger, difficulty, etc.): (in) aliquem locum intrāre (etc., to enter): in aliquem locum se īnsinuāre (to wind one’s self in, by making one’s way through obstacles, etc.). To get into port, portum capere: in portum venīre, pervenīre: in portum ex altō recipī: in portum penetrāre (Cic.): to get into one’s carriage, īnscendere in currum (Plaut.); ascendere currum (Lucr., Suet.); cōnscendere currum (Lucr., Ov., Propertius). To get into a house, in domum or domicilium immigrāre. (β) To gel into favor with anybody [Vid: “to get in with anybody”]. || To get NEAR [Vid: To APPROACH]. || To get OFF: (α) From a horse, etc. [Vid: To DISMOUNT, To ALIGHT]. (β) To get clear from [Vid: To ESCAPE, To DISENTANGLE one’s self]. (γ) To escape from the consequences of a fault, etc., dēfungī (e.g., with a slight punishment, levī poena; by a lie, mendāciō): ēlābī ex jūdiciō (to escape punishment in a court of justice; of an accused person): to get off without any punishment, peccāta impūne dīlābuntur (Auct., ad Her., 2, 25, 39): I have got off belter than I expected, pulchrē discēdō et probe et praeter spem (Terentianus, Phorm., 5, 9, 58). [Vid: to COME OFF, β.] || To get ON: (α) To climb, to mount, Vid: (β) To advance, prosper, make progress, Vid: (γ) To get on (well) with anybody, commode versārī cum aliquō: ferre aliquem: a person with whom we can get on well, homo facilis, conimodus, tractābilis (opposed to difficilis, difficilis et morōsus, intractābilis). || To get OUT: (α) PROPR., Of a place, exīre: ēgredī, etc. You must get out by the way you got in [Vid: “get IN”]. To get out of one’s carriage, ex or de rhēda dēscendere. (β) To get out of a scrape, etc. [Vid: To EXTRICATE one’s self from]. (γ) To get out of one’s depth, [Vid: DEPTH]. || Get QUIT or RID of: (α) A person [Vid. RID, adjective]. (β) Of a thing [Vid: To DISENGAGE, To DISENTANGLE, To EXTRICATE one’s self]. || Get THROUGH: (α) PROPR., penetrāre per aliquem locum; or (to a place), ad aliquem locum, in aliquem locum usque. (β) To finish a task [Vid: FINISH]. (γ) To get to the end of a sum of money, a fortune, etc. [ Vid: To SPEND]. || Get TO [Vid: To REACH]. || To get TOGETHER [Vid: To ASSEMBLE or COLLECT, INTRANS.] . || Get UP: (α) To rise (including the rising in price), Vid: (β) [Vid: To CLIMB, To MOUNT.] || Get UPON: (α) [Vid: “get on”]. (β) To get upon one’s feet, se ērigere (e.g., of a little child trying to raise itself from the ground). (γ) To get upon a subject, in sermōnem incidere. || Get the UPPER hand [Vid. CONQUER, PREVAIL AGAINST]."}
+{"id":"main:10169","headword":"GHASTLINESS","text":"exsanguis fūnereusque color: color perpallidus."}
+{"id":"main:10170","headword":"GHASTLY","text":"cadāverōsus: lūridus: exsanguis (without any blood in the face; pale from fear, rage, etc.): cadāverōsa faciē (of a ghastly pale complexion): sine colōre (either always or at the moment, from fear, etc.; e.g. sine colōre cōnstitit). Anybody is ghastly pale, pallor aliquem facit horrendum aspectū († Hor., Sat., 1, 8, 26). || Shocking to behold, foedus (e.g., vulnus, cicatrix, both †). Vid: TERRIBLE."}
+{"id":"main:10171","headword":"GHOST","text":"spectrum (denotes the apparition of a departed spirit, as a supernatural appearance): mostellum (diminutive from monstrum, as a horrible apparition): manēs (as the apparition of a good spirit): lemurēs (as that of a hobgoblin). Anybody’s ghost walks, nōn manēs ejus conquiēscunt virī (Liv., 21, 10; ☞ Liv., 3, 58, extr.). To believe in ghosts [Vid: to BELIEVE in]. || To give up the ghost, animam agere, edere, efflāre (Cic.), ēmittere, dēpōnere (Nep.); extrēmum vītae spīritum edere (Cic.)."}
+{"id":"main:10172","headword":"GHOSTLY","text":"Vid: SPIRITUAL."}
+{"id":"main:10173","headword":"GIANT","text":"vir major quam prō hūmānō habitū: to be a giant, hūmānae magnitūdinis propemodum excessisse formam. ☞ Not gigas; but Gigantes, of the mythological “Giants.”"}
+{"id":"main:10174","headword":"GIANTESS","text":"mulier major quam prō hūmānō habitū."}
+{"id":"main:10175","headword":"GIANT-LIKE","text":"Vid: GIGANTIC."}
+{"id":"main:10176","headword":"GIBBER","text":"v. *vōce nōn explānābilī et verbōrum inefficācī susurrāre (☞ quotation under GIBBERISH)."}
+{"id":"main:10177","headword":"GIBBERISH","text":"vocēs quidem sed nōn explānābilēs et perturbātae et verbōrum inefficācēs (after Sen., De Ir., 1, 3): strīdor, nōn vōx (Plin.)."}
+{"id":"main:10178","headword":"GIBBET","text":"s. Vid: GALLOWS."}
+{"id":"main:10179","headword":"GIBBET","text":"v. The nearest Latin expression is īnfēlīcī arborī suspendere; but as this does not imply continued exhibition after death, we must use some such phrase as *īnfēlīcī arborī (or crucī) suspēnsum aliquem corvīs dīlaniandum relinquere (after cadāver... canibus dīlaniandum relinquere. Cic., Mil., 13). You shall be hanged and gibbeted, pāscēs in cruce corvōs († Hor.). To be gibbeted, pāscere in cruce corvōs (Hor.)."}
+{"id":"main:10180","headword":"GIBBOSITY","text":"gibbus (Juv.): gibber (Plin.; both = a protuberance)."}
+{"id":"main:10181","headword":"GIBBOUS","text":"gibbus (Cels., 8, 1). ☞ Gibber and gibberosus appear to be used only of men, animals, etc.; extrīnsecus gibbus is used by Cels., of the skull."}
+{"id":"main:10182","headword":"GIBE","text":"v. Vid: To JEER, To SCOFF."}
+{"id":"main:10183","headword":"GIBE","text":"s. Vid. JEER, SCIFF."}
+{"id":"main:10184","headword":"GIBER","text":"Vid. JEERER, SCOFFER."}
+{"id":"main:10185","headword":"GIBLETS","text":"*exta ānseris."}
+{"id":"main:10186","headword":"GIDDILY","text":"PROPR., by circumlocution with vertīgine correptus. || Thoughtlessly, animō levī: temere: indīligenter: negligenter: dissolūte: animō dissolūtō. Anybody behaves so giddily, tanta mōbilitāte se gerit."}
+{"id":"main:10187","headword":"GIDDINESS","text":"PROPR., Dizziness, Vid: || IMPROPR., Thoughtlessness, animus levis: levitās: mōbilitās (with or without animi, ingenii). (The words are found in this connection and order.) mōbilitās et levitās animī: animus dissolūtus: temeritas: negligentia: indīligentia. [SYN. in GIDDY]."}
+{"id":"main:10188","headword":"GIDDY","text":"Dizzy, Vid: || Causing giddiness, as in “a giddy height” [Vid: DIZZY]. || Thoughtless, levis: levitāte praeditus (wanting steadiness of character): mōbilis (changeable; opposed to constans): temerārius (rash): indīligēns: negligens (careless; opposed to diligens). Anybody is very giddy, est in aliquō magna levitās, temeritas, etc."}
+{"id":"main:10189","headword":"GIFT","text":"dōnum: mūnus (a present [Vid: a PRESENT]; both also, general term of that which has been imparted to us by God, by nature, fortune, etc., with or without quasi prefixed): stips: beneficium (a gift to a poor man; a tender, liberal gift = to beg for a gift from anyone, stipem ēmendīcāre ab aliquō, Suet., Oct., 91): dōs (that which is imparted to us by nature or by fortune; especially in plur., dotes): ingenium: facultās (natural parts or talents for anything; opposed to ars, acquired talent). Gifts of nature, nātūrae mūnera (i. e., natural parts or talents; to possess such, nātūrae mūneribus ornātum esse): gifts of nature and of fortune, nātūrae fortūnaeque dōtēs; bona, quae alicui nātūra et fortūna data sunt: natural gifts, nātūrāle quoddam bonum (Vid: Nep., Thras., 1, 3): to possess distinguished gifts of mind and heart, *ingeniī animīque dōtibus excellere: to possess in an eminent degree all the gifts of a statesman and general, omnibus bellī ac togae dōtibus ēminentissimum esse: to possess the gift of being able to make one’s self beloved by every one, ars ad conciliandōs animōs alicui est or inest (Liv., 28, 18, med.): to possess it abundantly, ingenium or ars ad prōmerendam omnium voluntātem alicui superest (Suet., Tit., 1, in.): to possess dexterity in everything as a natural gift, alicui inest ad omnia nātūrālis ingeniī dexteritās (Liv., 28, 18, med.): to possess the gift of eloquence, bene dicere."}
+{"id":"main:10190","headword":"GIFTED","text":"(with anything), praeditus: instructus: Richly gifted with anything, abunde auctus ornātusque aliqua re. Vid: ENDOWED (under ENDOW). || ABSOL., ingeniōsus: ingeniō praestans: ingeniō summō: ēlātī ingeniī: praeclārīs animī dōtibus instructus. To be highly gifted, ingeniō valēre, abundāre; longe plūrimum ingeniō valēre beātissima ingeniī ūbertāte esse."}
+{"id":"main:10191","headword":"GIG","text":"birota, ae (sc. rheda; Cod. Theod., 6, 29, 2, etc.): vehiculum birotum (general term, Non.) cisium (which was “vehiculī birotī genus,” Non., 86, 30). To drive to town very fast in a gig, cisiō celeriter ad urbem advehī (Cic.)."}
+{"id":"main:10192","headword":"GIGANTIC","text":"qui hūmānam magnitūdinem excēdit (Vid: Curt., 8, 14, 13): major quam prō hūmānō habitū (Vid: Liv., 8, 6) = colossal; Vid: Gigantic stature, magnitūdō eximia: a form of gigantic stature, forma, quae hūmānam magnitūdinem excessit; or major, quam prō hūmānō habitū: a gigantic work, molēs: a gigantic building, aedificiī molēs."}
+{"id":"main:10193","headword":"GIGGLE","text":"v. sēnsim atque summissim rīdere (Gell. 17, 8, § 7). [Vid: To LAUGH.] Perhaps *rīsum singultantium modo ējicere (after Quint., 10, 7, 10; not fūrtim cachinnāre, which Gell. gives after Lucr., 4, 1172; for the whole passage is famulae longe fugitant, fūrtimque cachinnant; so that they laughed loudly, but where they could do it secretly)."}
+{"id":"main:10194","headword":"GIGGLE","text":"s. *rīsus fūrtim ērumpēns, et singultantium modo ejectus (singultantium modo ejectus, Quint., 10, 7, 10)."}
+{"id":"main:10195","headword":"GILD","text":"v. inaurāre (general term for covering with gold; also, extrīnsecus inaurāre; e.g., statuam; also of garments, palla, vestis): aurum illinere alicui reī, or aurō illinere aliquid (to wash with gold; e.g., marmori): aurum indūcere alicui reī, or aurō indūcere aliquid (to plate with gold). Gilted, aurātus; inaurātus; extrīnsecus inaurātus (e.g., statua, Cic.; opposed to solida)."}
+{"id":"main:10196","headword":"GILDER","text":"inaurātor (late)."}
+{"id":"main:10197","headword":"GILDING","text":"aurātūra (as thing; Quint., 8, 6, 28, ed. Spald.); or by circumlocution with verbs under GILD."}
+{"id":"main:10198","headword":"GILL","text":"Measure = ¼ of a pint: the nearest Latin measure is quārtārius (= ¼ of a sextarius, or 2477 of a pint). || A plant (the ground ivy), *glechoma hederācea (Linn.)."}
+{"id":"main:10199","headword":"GILLIFLOWER","text":"Clove gilliflower, *dianthus caryophyllus (Linn.): stock gilliflower, *cheiranthus (Linn.): queen’s gilliflower, hesperīs (Plin., Linn.)."}
+{"id":"main:10200","headword":"GILLS","text":"branchiae (= τὰ βράγχια, Plin., 9, 7, 6, etc.)."}
+{"id":"main:10201","headword":"GILT-HEAD","text":"(a fish), many species of the sparus (Plin.): *sparus aurāta (Linn.)."}
+{"id":"main:10202","headword":"GIMLET","text":"terebra."}
+{"id":"main:10203","headword":"GIN","text":"Snare, laqueus: tendicula (Cic., only figuratively): pedlca [SYN. iw TRAP]. || The spirituous liquor, *vīnum ē jūniperō factum or jūniperō expressum (Plin. calls all such spirits from dates, etc., vinum, 6, 26, 32, etc.)."}
+{"id":"main:10204","headword":"GINGER","text":"zingiberi (indeclinable neuter): zingiber or zingiberis: *amocum zingiber (Linn.)."}
+{"id":"main:10205","headword":"GINGERBREAD","text":"*lībum zingibere conditum, or lībum (general term), or crustula, *rum."}
+{"id":"main:10206","headword":"GINGERLY","text":"Vid. NICELY, CAUTIOUSLY."}
+{"id":"main:10207","headword":"GINGLE","text":"v. and s., Vid: JINGLE."}
+{"id":"main:10208","headword":"GINGLING","text":"Vid: JINGLING."}
+{"id":"main:10209","headword":"GIPSY","text":"*Cingarus; f. *Cingara. The gipsy language, Cingarorum lingua."}
+{"id":"main:10210","headword":"GIRAFFE","text":"camēlopardalis (καμηλοπάρδαλις): *cervus camēlopardalis (Linn.)."}
+{"id":"main:10211","headword":"GIRD","text":"cingere (general term, zona, gladio, etc.): incingere (mostly poetical, incingī zōna, Ov.): succingere (gird up). To gird one’s self, cingī, or succingī, or accingī (e.g., with a sword, gladiō or ferrō): to gird one’s self up (i. e., prepare) for anything, accingī ad aliquid: high-girt, alte cīnctus (Hor., Sat., 2, 8, 10; for which alticinctus, Phaedrus, 2, 5, 11): altius praecinctus (Hor., Sat., 2, 5, 6; Petronius, 19, 4): GIRD on a sword, succingere aliquem gladiō (another); gladiō se cingere; gladiō accingī (one’s self)."}
+{"id":"main:10212","headword":"GIRDER","text":"(in building), trabs (principal beam). The girders, trabes perpetuae (running through the whole building)."}
+{"id":"main:10213","headword":"GIRDLE","text":"cingulum: zōna (the former as a pure Latin word; the latter borrowed from the Greek; zona includes also the finely-worked girdle of ladies): cīnctūra (cincture, very rare; Suet., Quint.: to wear a rather loose girdle, cingī flūxiōre cīnctūra, Suet.)."}
+{"id":"main:10214","headword":"GIRDLE","text":"v. Vid: To GIRD."}
+{"id":"main:10215","headword":"GIRDLER","text":"s. zōnārius (girdle-maker, Cic.)."}
+{"id":"main:10216","headword":"GIRL","text":"puella: virgō (as unmarried). A little girl, puellula; virguncula; parvula puella (Terentianus): a grown-up girl, puella adulta; virgō: a girls’ school, *īnstitūtum, quō puellae aluntur ēducanturque, or *schola puellārum. || Ma id-servant, puella: famula (serving-maid): ancilla (house-maid): cubiculāria (Inscript.; chamber-maid)."}
+{"id":"main:10217","headword":"GIRLISH","text":"puellāris: virginālis. Girlish shame or modesty, verēcundia virginālis: he has a girlish look, puerīlī in ōre est vultus virgineus (Ov., Met., 6, 631): to grow girlish, puellascere (Varr.)."}
+{"id":"main:10218","headword":"GIRLISHLY","text":"puellariter."}
+{"id":"main:10219","headword":"GIRTH","text":"s. cingulum: cingula (the former of the belt or girdle of a man; e.g., of a warrior; the latter of the girth of a horse, as Ov., Rem., 236; ☞ Serv., Verg., Aen., 9, 360): balteus (a sword-belt; τελαμών). || Compass, circumference, Vid."}
+{"id":"main:10220","headword":"GIRTH","text":"v. cingere."}
+{"id":"main:10221","headword":"GIVE","text":"dare (our “to give” in the widest acceptation of the word; hence = to grant, impart, allow, permit, present, offer, yield from itself, etc.; also as a mathematical technical term: a given line, data linea, Quint., 1, 10, 3): reddere (to give back, return; i. e., both to give up, e.g., a letter to anybody, and to give forth; e.g., a tone): trādere (to give up, give over, give into the hand): offerre (to offer to give without demand): porrigere (to stretch out, that the person receiving may take it): praebēre (to hold toward, to extend; both denote the incomplete action of giving): tribuere (as the end of the action): impertire (to cause to take part, to impart): dōnāre: dōnō dare (to present): solvere: persolvere: pendere (to pay): appōnere (lo set on the table a dish, wine, etc.): afferre (to bring in addition; e.g., ornātum ōrātiōnī): efficere (to bring forth, yield; e.g., ager efficit cum octāvō; then as a technical term of arithmetic, our “to make”): esse: fierī (as an arithmetical technical term; Vid: To “MAKE, in arithmetic,” for examples of efficere, esse, and fieri): How much have you given for it? quantī rem ēmistī? how much do you give for your board, your lodging, your tuition? quantī cēnās, habitās, docēris? to give a daughter in marriage to anybody, dare alicui aliquam uxōrem, or nuptum, or in mātrimōnium: to give to another, trādere aliquam aliī: to give forth, edere, mittere, ēmittere (e.g., a sound, scent, etc.); reddere (to return a sound, of a string which is touched); remittere (to suffer to proceed from itself; e.g., a tone, of a string; juice, etc., of fruit when pressed). It is not given to man, hominī nōn datum, nōn concessum est: a thing that is not ours to give, *rēs, quae nōn est nostrī arbitriī: give me leave to, etc., dā mihi followed by an accusative with infinitive (or, after the Greek manner, with a dative and infinitive; Vid: Schmid. Hor., Ep., 1, 16, 61): to give anything up for lost, dēspērāre de re: to give little for a thing (i. e., to value lightly), aliquid negligere, parum cūrāre: to give nothing for anything (i. e., to disregard it), aliquid contemnere, spernere, nihili putāre: what would I give! quidnam darem! to give anything for it, aliquid quantīvīs facere, aestimāre; quōvīs pretiō aliquid redimere velle: to give one’s self up [Vid: To SURRERNDER]: to give up, manus dare (to admit one’s self to be conquered, to yield; Vid: Herz, Caes., B.G., 5, 31): cēdere (to give way): to give rise to [Vid: “to be the SOURCE of”]. To give one’s self to, etc. [Vid: To DEVOTE]: to give medicine to a patient, adhibēre medicīnam aegrōtō. MISCELLANEOUS PHRASES. To give anybody a blow, plagam alicui impōnere, īnflīgere, injicere (not dare): to give anybody permission, facere alicui potestātem (not dare): to give a vote, suffrāgium ferre or inīre; sentence, an opinion, sententiam dicere or ferre: to give a party, dinner-party, facere cēnam (not dare): to give anybody a subject to work on, pōnere or prōpōnere (not dare) alicui rem tractandam: to give a person a letter (of the bearer), reddere alicui epistolam or litterās (seldom dare, which is the act of the writer giving it to the tabellarius. Even Cic., however, once uses dedit, not reddidit, of the bearer; Att., 5, 4, 1): to give a person to drink, dare alicui bibere or potuī: to give laws, legēs scrībere, cōnstituere, condere (but legēs dare is classical; e.g., legēs damus līberis populīs, Cic., Legg., 3, 2, 4): a circumstance gives anybody his name, aliquid facit nomen, cognōmen alicui (Liv.): to give rise to a suspicion, facere suspīciōnem: to give pain to anybody, facere dolōrem alicui: to give battle to anybody, proelium committere cum aliquō: to give anybody no time to breathe, aliquem respīrāre nōn sinere (IMPROP.): to give anybody trouble, negōtium alicui facessere (Cic.), facere (Quint., 5, 12, 13): to give signals by beacons, facere significātiōnem ignibus (Caes.): given (e.g., under my hand such a day or at such a place), datum or scriptum: given under my hand on the day of our march from Astura, haec scrīpsī proficiscens Astura (Cic.). To give in charge, alicui aliquid custōdiendum or servandum dare; dēpōnere aliquid apud aliquem (as a deposit). ☞ For phrases not found here, as GIVE BATTLE, PLACE, A KISS, THANKS, etc., Vid: the SUBST., ADV., or ADJ., with which “give” is used."}
+{"id":"main:10222","headword":"GIVE","text":"INTRANS., To yield to pressure, solvī (to be loosened): cēdere (to yield): The sand “give’s under the feet,” sabulum vestīgiō cēdit: not to give, resistere alicui reī (e.g., corpori; of a hard-stuffed mattress). || To yield, ground (before an enemy), pedem referre. || To become less or less intense, remittere: remittī (the proper word; of rain, fever, pain, etc.): minuere (☞ Herz., Caes., B.G., 3, 12): minuī (to lessen): dēfervēscere (to cool; of heat, passion, etc.): residere (to settle; of stormy passion, etc.): The frost is giving, glacies tepefacta mollītur."}
+{"id":"main:10223","headword":"GIVE A HEARING","text":"aurēs alicui dare or dedere (☞ not audientiam alicui praestāre). Vid: AUDIENCE."}
+{"id":"main:10223:give-in","headword":"GIVE IN","text":"[Vid: YIELD], cēdere: concēdere (to yield): manus dare (to confess one’s self conquered): alicui mōrem gerere, alicui obsequī (to yield to his will or humor). To give in to anybody’s prayers, alicujus precibus cēdere, locum dare or locum relinquere, alicui rogantī obsequī; to anybody’s wishes, alicujus voluntātī mōrem gerere, obsequī; alicui indulgēre: not to give in, in sententia sua, perstāre or persevērāre (of an opinion)."}
+{"id":"main:10224","headword":"GIVE IN ONE’S NAME","text":"nomen dare: as a candidate for an office, nomen profited: to the praetor, apud praetōrem; also, simply profitērī apud praetōrem."}
+{"id":"main:10225","headword":"GIVE OUT","text":"(α) Distribute, Vid: (β) Emit sounds, etc. [Vid: under GIVE]. (γ) To profess, to pretend, Vid:"}
+{"id":"main:10225:give-over","headword":"GIVE OVER","text":"To give anybody over, dēspērāre aliquem, or salūtem alicujus, or de salūte alicujus: anybody gives himself over, sibi ipse dēspērat: to give over a patient, *dēspērāre salūtem aegrī (salūs aegrī, Cic., N.D., 3, 38, 91; and desperaresalutem, Ov., Pont., 3, 7, 23): all the physicians give him over, omnes medicī diffīdunt: given over by his physician, a medicō relictus or dēsertus (Cels.). || INTRANS.; Vid: To CEASE, INTRANS."}
+{"id":"main:10226","headword":"GIVE UP","text":"(α) To surrender, Vid: (β) To resign, desist from, Vid: To give up all hope, spem abjicere; about anything, dēspērāre aliquid or de aliqua re; anybody’s cause, aliquem dēserere; causam alicujus dēpōnere; ā causa alicujus recēdere. (γ) To lay down an office, abdicāre mūnus or (more commonly) se mūnere; abīre (magistrāte or honōre); abscēdere mūnere (Cic., Fam., 9, 3); magistrātum dēpōnere. (δ) To give up the ghost, [Vid: GHOST.] (ε) To give one’s self up to, Vid: to DEVOTE (one’s self to)."}
+{"id":"main:10227","headword":"GIVE VENT","text":"Vid: VENT."}
+{"id":"main:10228","headword":"GIVE AWAY","text":"[Vid: To GIVE IN.] To give way to tears, lacrimīs indulgēre (Ov., Met., 9, 142)."}
+{"id":"main:10229","headword":"GIVER","text":"auctor dōnī or mūneris (☞ donator and dator are not classical). Giver and receiver, dāns et accipiens; tribuens et accipiens."}
+{"id":"main:10230","headword":"GIZZARD","text":"(avium) ventriculus."}
+{"id":"main:10231","headword":"GLACIER","text":"*molēs nivium frīgoribus conglaciāta."}
+{"id":"main:10232","headword":"GLACIS","text":"*dēclīvitas vallī exterior."}

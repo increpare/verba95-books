@@ -1,450 +1,187 @@
-{"id":"barbara:12","headword":"Absone.","text":"Absone.\nAbsurde."}
-{"id":"barbara:13","headword":"Absurditās.","text":"Absurditās.\nRēs absurda."}
-{"id":"barbara:14","headword":"Acceptāre officium.","text":"Acceptāre officium.\nSuscipere mūnus."}
-{"id":"barbara:15","headword":"Acclīnis (poet.)","text":"Acclīnis (poet.)\nInclīnātus, reclīnātus."}
-{"id":"barbara:16","headword":"Acēdia.","text":"Acēdia.\nPigritia, negligentia."}
-{"id":"barbara:17","headword":"Acervāre.","text":"Acervāre.\nCumulāre."}
-{"id":"barbara:18","headword":"Acquisītiō.","text":"Acquisītiō.\nComparātio."}
-{"id":"barbara:19","headword":"Āctīvitās.","text":"Āctīvitās.\nSōlertia, industria, vēlōcitās."}
-{"id":"barbara:20","headword":"Ad diem præfīxam.","text":"Ad diem præfīxam.\nAd diem, ad diem dictum, ad statum diem."}
-{"id":"barbara:21","headword":"Adhūc semel.","text":"Adhūc semel.\nIterum."}
-{"id":"barbara:22","headword":"Ad instar.","text":"Ad instar.\nInstar."}
-{"id":"barbara:23","headword":"Adinventio.","text":"Adinventio.\nInventio."}
-{"id":"barbara:24","headword":"Adversitās.","text":"Adversitās.\nRēs afflictæ, rēs adversæ, casus adversī, rēs turbidæ, asperæ."}
-{"id":"barbara:25","headword":"Ad vīvum exprimere.","text":"Ad vīvum exprimere.\nScite, mīrō artificiō exprimere."}
-{"id":"barbara:26","headword":"Adūnāre.","text":"Adūnāre.\nConjungere, congregāre."}
-{"id":"barbara:27","headword":"Ædificāre aliōs.","text":"Ædificāre aliōs.\nBonō esse exemplō."}
-{"id":"barbara:28","headword":"Affābiliter.","text":"Affābiliter.\nBlande, comiter."}
-{"id":"barbara:29","headword":"Affirmātīve.","text":"Affirmātīve.\nAffirmāte."}
-{"id":"barbara:30","headword":"Albēdō.","text":"Albēdō.\nCandor, albus color."}
-{"id":"barbara:31","headword":"Aliqualiter.","text":"Aliqualiter.\nAliquomodo, quōdammodo."}
-{"id":"barbara:32","headword":"A longe.","text":"A longe.\nProcul, ēminus."}
-{"id":"barbara:33","headword":"A longō tempore.","text":"A longō tempore.\nJam dūdum, prīdem."}
-{"id":"barbara:34","headword":"Alta vōce.","text":"Alta vōce.\nClāra vōce."}
-{"id":"barbara:35","headword":"Alternātim.","text":"Alternātim.\nAlternīs vicibus."}
-{"id":"barbara:36","headword":"Amantissimus frāter meus.","text":"Amantissimus frāter meus.\nCārissimus; dīcitur tamen actīve: meī amantissimus."}
-{"id":"barbara:37","headword":"Āmittere prœlium.","text":"Āmittere prœlium.\nPrœliō īnferiōrem discēdere, adversum prœlium facere; vincī."}
-{"id":"barbara:38","headword":"Āmodo.","text":"Āmodo.\nDeinceps, posthāc."}
-{"id":"barbara:39","headword":"Amphibologia.","text":"Amphibologia.\nAmphibolia."}
-{"id":"barbara:40","headword":"Angariāre.","text":"Angariāre.\nCōgere, adigere, compellere."}
-{"id":"barbara:41","headword":"Animalculum.","text":"Animalculum.\nBēstiola."}
-{"id":"barbara:42","headword":"Antecessōrēs.","text":"Antecessōrēs.\nMajōrēs."}
-{"id":"barbara:43","headword":"Ante jūdicem vocāre aliquem.","text":"Ante jūdicem vocāre aliquem.\nIn jūdicium vocāre aliquem."}
-{"id":"barbara:44","headword":"Ante omnia.","text":"Ante omnia.\nImprimis, præ cæterīs."}
-{"id":"barbara:45","headword":"Apostatāre.","text":"Apostatāre.\nNuntium remittere Religiōnī, ejūrāre Sacra, dēficere a fide Christō data."}
-{"id":"barbara:46","headword":"Appāruit in somnō.","text":"Appāruit in somnō.\nVidī secundum quiētem, spectāculum habuī in somnō, per quiētem spectandum se mihi obtulit."}
-{"id":"barbara:47","headword":"Appellit nāvis.","text":"Appellit nāvis.\nAppellitur nāvis, nauta appellit."}
-{"id":"barbara:48","headword":"Approximātiō.","text":"Approximātiō.\nAppropinquātiō, accessus."}
-{"id":"barbara:49","headword":"Aptitūdō.","text":"Aptitūdō.\nHabilitās."}
-{"id":"barbara:50","headword":"Aquāticus (poet.).","text":"Aquāticus (poet.).\nAquātilis, aquārum incola."}
-{"id":"barbara:51","headword":"Armistitium.","text":"Armistitium.\nIndūciæ."}
-{"id":"barbara:52","headword":"Attemperāre.","text":"Attemperāre.\nModerārī, adaptāre."}
-{"id":"barbara:53","headword":"Austēritās vītæ.","text":"Austēritās vītæ.\nVictus cultusque asperior."}
-{"id":"barbara:54","headword":"Auxiliātor.","text":"Auxiliātor.\nAdjūtor."}
-{"id":"barbara:55","headword":"Axiōma.","text":"Axiōma.\nPrōnuntiātum, effātum."}
-{"id":"barbara:56","headword":"Baccalaureus.","text":"Baccalaureus.\nPrima laurea donatus."}
-{"id":"barbara:57","headword":"Benedīcere populō.","text":"Benedīcere populō.\nBene precārī populō, fausta cum prece dīmittere, pācem et veniam a Superis precārī."}
-{"id":"barbara:58","headword":"Benefactor.","text":"Benefactor.\nBeneficus, mūnificus, patrōnus."}
-{"id":"barbara:59","headword":"Benēplacitum.","text":"Benēplacitum.\nArbitrātus, voluntās, nūtus, libīdō."}
-{"id":"barbara:60","headword":"Bene sit.","text":"Bene sit.\nBenigne sit."}
-{"id":"barbara:61","headword":"Bene vīvere.","text":"Bene vīvere.\nPūre casteque vītam colere; vel laute indulgenterque vīvere."}
-{"id":"barbara:62","headword":"Bēstiālis.","text":"Bēstiālis.\nBrūtus, inhūmānus, brūto conveniens."}
-{"id":"barbara:63","headword":"Bifōrmis (poet.).","text":"Bifōrmis (poet.).\nBiformātus."}
-{"id":"barbara:64","headword":"Blandītor.","text":"Blandītor.\nAdūlātor, assentātor."}
-{"id":"barbara:65","headword":"Blasphēmāre.","text":"Blasphēmāre.\nImpiās in DEUM vocēs mittere, scelesta lingua DEUM lacessere."}
-{"id":"barbara:66","headword":"Bona opera facere.","text":"Bona opera facere.\nVirtūtum officiīs fungī."}
-{"id":"barbara:67","headword":"Bonæ cōnscientiæ est.","text":"Bonæ cōnscientiæ est.\nAnimī integerrimī; mente nūllius culpæ sibi cōnscia."}
-{"id":"barbara:68","headword":"Brūtum.","text":"Brūtum.\nBēstia, animal, pecus."}
-{"id":"barbara:69","headword":"Calendārium.","text":"Calendārium.\nFāstī."}
-{"id":"barbara:70","headword":"Calumniōse.","text":"Calumniōse.\nPer calumniam, injūriam."}
-{"id":"barbara:71","headword":"Campāna.","text":"Campāna.\nÆs campānum."}
-{"id":"barbara:72","headword":"Carnālis homo.","text":"Carnālis homo.\nLibīdinī, voluptātibus dēditus."}
-{"id":"barbara:73","headword":"Cautēla.","text":"Cautēla.\nCautiō."}
-{"id":"barbara:74","headword":"Christiānitas.","text":"Christiānitas.\nRēs christiāna, Respublica christiāna, Orbis christiānus."}
-{"id":"barbara:75","headword":"Christiānus.","text":"Christiānus.\nChristī Sectātor, Christī disciplīnam professus vel nomen christiānum."}
-{"id":"barbara:76","headword":"Circumlocūtiō.","text":"Circumlocūtiō.\nCircuitiō verbōrum, circumscrīptiō."}
-{"id":"barbara:77","headword":"Circumstantia.","text":"Circumstantia.\nRēs attribūtæ, adjuncta locī temporisque ratiō."}
-{"id":"barbara:78","headword":"Circumvallatio.","text":"Circumvallatio.\nLocus aggere ambitus, līmes extimus, circuitus, mūnīmenta castrōrum."}
-{"id":"barbara:79","headword":"Claudere epistolam.","text":"Claudere epistolam.\nObsignāre."}
-{"id":"barbara:80","headword":"Coacte.","text":"Coacte.\nPer vim, vī adactus, adductus."}
-{"id":"barbara:81","headword":"Coœtaneus.","text":"Coœtaneus.\nÆquālis ejusdem temporis."}
-{"id":"barbara:82","headword":"Cœlicus.","text":"Cœlicus.\nCœlestis."}
-{"id":"barbara:83","headword":"Cœlitus.","text":"Cœlitus.\nDe cœlō, dīvīnitus."}
-{"id":"barbara:84","headword":"Commendāre DEŌ negōtium in ōrātiōne.","text":"Commendāre DEŌ negōtium in ōrātiōne.\nCōnsulere per preces DEUM."}
-{"id":"barbara:85","headword":"Commūnicāre.","text":"Commūnicāre.\nAd Sacram Synaxim, mensam, pānem cœlestem accēdere, dīvīnō Epulō pāscī."}
-{"id":"barbara:86","headword":"Commūniter prō.","text":"Commūniter prō.\nPlērumque, vulgō."}
-{"id":"barbara:87","headword":"Comparātīve.","text":"Comparātīve.\nComparāte."}
-{"id":"barbara:88","headword":"Comparēre ante aliquem.","text":"Comparēre ante aliquem.\nSistere se alicui."}
-{"id":"barbara:89","headword":"Compassiō.","text":"Compassiō.\nCommiserātiō, misericordia."}
-{"id":"barbara:90","headword":"Compatī.","text":"Compatī.\nCommovērī, capi, afficī misericordia; dolēre casum, vices alterius."}
-{"id":"barbara:91","headword":"Complexiō † pro.","text":"Complexiō † pro.\nCorporis cōnstitūtiō, humōrum temperāmentum, corporis habitūdo."}
-{"id":"barbara:92","headword":"Conceptus mentis.","text":"Conceptus mentis.\nSensa mentis, congitata mentis."}
-{"id":"barbara:93","headword":"Concīvis.","text":"Concīvis.\nCīvis, mūniceps."}
-{"id":"barbara:94","headword":"Concupīscentia.","text":"Concupīscentia.\nCupiditās, libīdō."}
-{"id":"barbara:95","headword":"Confābulātiō.","text":"Confābulātiō.\nCollocūtiō, sermōnēs."}
-{"id":"barbara:96","headword":"Cōnfīdentia † pro.","text":"Cōnfīdentia † pro.\nFīdūcia."}
-{"id":"barbara:97","headword":"Cōnfortāre.","text":"Cōnfortāre.\nCorrōborāre, cōnfirmāre."}
-{"id":"barbara:98","headword":"Confūsus.","text":"Confūsus.\nPudēfactus."}
-{"id":"barbara:99","headword":"Congrue.","text":"Congrue.\nCongruenter."}
-{"id":"barbara:100","headword":"Congruus.","text":"Congruus.\nCongruens."}
-{"id":"barbara:101","headword":"Conregnāre.","text":"Conregnāre.\nSimul rēgnāre."}
-{"id":"barbara:102","headword":"Cōnsequenter.","text":"Cōnsequenter.\nPorrō, quod ex eo cōnsequitur."}
-{"id":"barbara:103","headword":"Contemporāneus.","text":"Contemporāneus.\nEjusdem temporis, ætātis."}
-{"id":"barbara:104","headword":"Contentus est.","text":"Contentus est.\nSorte, rēbus suis contentus est."}
-{"id":"barbara:105","headword":"Contiguus (poet.).","text":"Contiguus (poet.).\nContinens, contingēns, vel proximus, vīcīnus."}
-{"id":"barbara:106","headword":"Continue.","text":"Continue.\nContinenter."}
-{"id":"barbara:107","headword":"Contrādīcere sibi.","text":"Contrādīcere sibi.\nPugnantia loquī, sēcum ipsō pugnāre."}
-{"id":"barbara:108","headword":"Controverti.","text":"Controverti.\nIn contrōversia esse; in contrōversiam venīre, dēducī, vocārī."}
-{"id":"barbara:109","headword":"Conventio.","text":"Conventio.\nConventus, vel conventum."}
-{"id":"barbara:110","headword":"Convitiari.","text":"Convitiari.\nPrōscindere convitio."}
-{"id":"barbara:111","headword":"Coopertōrium.","text":"Coopertōrium.\nTegumentum, operculum."}
-{"id":"barbara:112","headword":"Coordinare.","text":"Coordinare.\nSuō quodvīs ōrdine collocāre."}
-{"id":"barbara:113","headword":"Cor †.","text":"Cor †.\nAnimus, ratiō, mēns."}
-{"id":"barbara:114","headword":"Corporis necessitātēs.","text":"Corporis necessitātēs.\nNecessāria vītæ præsidia; rēs ad vītam vel ūsus necessāriōs requīsītæ."}
-{"id":"barbara:115","headword":"Correcte.","text":"Correcte.\nĒmendāte."}
-{"id":"barbara:116","headword":"Creātūra.","text":"Creātūra.\nRēs creāta, rēs condita ab opifice et ædificātōre mundī DEŌ."}
-{"id":"barbara:117","headword":"Crēscit malum.","text":"Crēscit malum.\nMalum in dies ingravēscit."}
-{"id":"barbara:118","headword":"Crucem facere.","text":"Crucem facere.\nSignum crucis digitō in fronte effingere, salūtārī se signō mūnīre."}
-{"id":"barbara:119","headword":"Cum tempore.","text":"Cum tempore.\nProgressū temporis, prōcēdente tempore, tempore."}
-{"id":"barbara:120","headword":"Cumulātim.","text":"Cumulātim.\nCumulāte."}
-{"id":"barbara:121","headword":"Damnāre ad mortem.","text":"Damnāre ad mortem.\nDamnāre capitis vel capite."}
-{"id":"barbara:122","headword":"Dare licentiam.","text":"Dare licentiam.\nPotestātem facere."}
-{"id":"barbara:123","headword":"Dēbitī solūtiōnem petere.","text":"Dēbitī solūtiōnem petere.\nAdmonēre dēbitōrēs, appellāre de pecūnia, nōmina exigere."}
-{"id":"barbara:124","headword":"Dēceptor.","text":"Dēceptor.\nVeterātor, circumscriptor."}
-{"id":"barbara:125","headword":"Decimus nōnus.","text":"Decimus nōnus.\nUndēvīcēsimus."}
-{"id":"barbara:126","headword":"Dēdecens.","text":"Dēdecens.\nTurpis, indecōrus."}
-{"id":"barbara:127","headword":"De die in diem.","text":"De die in diem.\nIndies; dīcitur tamen diem ex die dūcere, prōferre, prōcrāstināre."}
-{"id":"barbara:128","headword":"Dēfectus.","text":"Dēfectus.\nVitium ædium, etc."}
-{"id":"barbara:129","headword":"Deitās.","text":"Deitās.\nDīvīnitas."}
-{"id":"barbara:130","headword":"Dēlātor.","text":"Dēlātor.\nIndex, accūsātor."}
-{"id":"barbara:131","headword":"Dēlectābilis.","text":"Dēlectābilis.\nQuod habet dēlectātiōnem."}
-{"id":"barbara:132","headword":"Dēpendere ab aliquō.","text":"Dēpendere ab aliquō.\nPendere ex aliquō."}
-{"id":"barbara:133","headword":"Dēpōnere officium.","text":"Dēpōnere officium.\nDēpōnere mūnus; abīre, dēcēdere magistrātū."}
-{"id":"barbara:134","headword":"Dēprædārī.","text":"Dēprædārī.\nPrædārī, spoliāre, dīripere."}
-{"id":"barbara:135","headword":"Dēsertum.","text":"Dēsertum.\nLocus dēsertus, sōlitūdō; locus hūmānō cultū vacuus, sōlitūdine et inopia vāstus."}
-{"id":"barbara:136","headword":"Dēsuēscere.","text":"Dēsuēscere.\nConsuētūdinem dēpōnere, dēsuēfacere."}
-{"id":"barbara:137","headword":"Dētractor.","text":"Dētractor.\nObtrectātor."}
-{"id":"barbara:138","headword":"Dētractōria verba.","text":"Dētractōria verba.\nFāmæ adversantia, inimīca nōminī, honōrem lædentia, violantia."}
-{"id":"barbara:139","headword":"Dētrahere aliquid de pretiō.","text":"Dētrahere aliquid de pretiō.\nDēdūcere de summa."}
-{"id":"barbara:140","headword":"De verbō ad verbum.","text":"De verbō ad verbum.\nAd verbum, verbum de verbō, totidem verbīs."}
-{"id":"barbara:141","headword":"Dictiō † pro.","text":"Dictiō † pro.\nVocābulum."}
-{"id":"barbara:142","headword":"Discooperīre.","text":"Discooperīre.\nNōn tegere, retegere."}
-{"id":"barbara:143","headword":"Discrētiō.","text":"Discrētiō.\nPrūdentia in discrīmine faciendō, dēlēctus ac jūdicium."}
-{"id":"barbara:144","headword":"Disparēre.","text":"Disparēre.\nĒvānēscere, sublīmem abīre, oculīs subitō subdūcī."}
-{"id":"barbara:145","headword":"Disparitās.","text":"Disparitās.\nRatiō dispar, dīversa."}
-{"id":"barbara:146","headword":"Dispositiō animī.","text":"Dispositiō animī.\nAnimī comparātio, affectiō."}
-{"id":"barbara:147","headword":"Disquīrere.","text":"Disquīrere.\nExquīrere."}
-{"id":"barbara:148","headword":"Dissitus † pro.","text":"Dissitus † pro.\nDisjunctus, longinquus, remōtus; dīcitur recte prō dispersus."}
-{"id":"barbara:149","headword":"Dītēscere.","text":"Dītēscere.\nDīvitem fierī."}
-{"id":"barbara:150","headword":"Dīversimode.","text":"Dīversimode.\nVarie, aliō atque aliō modo, nōn ūnō modo."}
-{"id":"barbara:151","headword":"Dīversitas.","text":"Dīversitas.\nVarietas, dissimilitūdō."}
-{"id":"barbara:152","headword":"Dīvīsim.","text":"Dīvīsim.\nSeorsim, sēparātim."}
-{"id":"barbara:153","headword":"Diūtius sex mēnsibus.","text":"Diūtius sex mēnsibus.\nAmplius sex mēnsēs."}
-{"id":"barbara:154","headword":"Dōnō mittere rem.","text":"Dōnō mittere rem.\nDōnāre, mūnera mittere."}
-{"id":"barbara:155","headword":"Dubietās.","text":"Dubietās.\nDubium."}
-{"id":"barbara:156","headword":"Dubitō, an nōn.","text":"Dubitō, an nōn.\nDubitō an factūrus sim, haud sciō an dictūrus."}
-{"id":"barbara:157","headword":"Ēchō (poet.).","text":"Ēchō (poet.).\nSaxa et sōlitūdinēs vōcī respondentia, vōx aut sonus repercussus, vallēs clāmōribus repercussæ."}
-{"id":"barbara:158","headword":"E contrā.","text":"E contrā.\nContrā, e contrāriō, contrā ea, ex contrāria parte."}
-{"id":"barbara:159","headword":"Effōrmāre.","text":"Effōrmāre.\nEffingere, exprimere, fōrmāre."}
-{"id":"barbara:160","headword":"Ēlāpsō anno.","text":"Ēlāpsō anno.\nAnno superiōre."}
-{"id":"barbara:161","headword":"Ēlūcēscit.","text":"Ēlūcēscit.\nLūcet, lūcēscit."}
-{"id":"barbara:162","headword":"Ēnervis.","text":"Ēnervis.\nĒnervātus."}
-{"id":"barbara:163","headword":"Eremus †.","text":"Eremus †.\nInculta sōlitūdō, locus dēsertus."}
-{"id":"barbara:164","headword":"Essentia reī.","text":"Essentia reī.\nNātūra, vis, potestās reī."}
-{"id":"barbara:165","headword":"Ēvāgīnāre gladium.","text":"Ēvāgīnāre gladium.\nGladium stringere, e vāgīna ēducere."}
-{"id":"barbara:166","headword":"Exaltāre aliquem.","text":"Exaltāre aliquem.\nEfferre, prōvehere ad honōrēs."}
-{"id":"barbara:167","headword":"Exāmen cōnscientiæ facere.","text":"Exāmen cōnscientiæ facere.\nSua dicta factaque recognōscere, excutere cōnscientiam, in se inquīrere, explōrāre animī latebrās."}
-{"id":"barbara:168","headword":"Exaudīre prō.","text":"Exaudīre prō.\nVōtīs precibusque annuere, preces ratās habēre."}
-{"id":"barbara:169","headword":"Exercēre virtūtem.","text":"Exercēre virtūtem.\nDēclārāre, ostendere."}
-{"id":"barbara:170","headword":"Ex nunc.","text":"Ex nunc.\nEx hoc."}
-{"id":"barbara:171","headword":"Exoptābilis.","text":"Exoptābilis.\nOptābilis."}
-{"id":"barbara:172","headword":"Expōnere se perīculō.","text":"Expōnere se perīculō.\nOfferre se perīculīs, committere."}
-{"id":"barbara:173","headword":"Ex professō.","text":"Ex professō.\nConsultō, de vel ex industria, dēdita opera."}
-{"id":"barbara:174","headword":"Extollere se.","text":"Extollere se.\nEfferre se."}
-{"id":"barbara:175","headword":"Extollere vocem.","text":"Extollere vocem.\nIntendere vocem."}
-{"id":"barbara:176","headword":"Extrīnsece.","text":"Extrīnsece.\nExtrīnsecus."}
-{"id":"barbara:177","headword":"Extrīnsecus, a, um.","text":"Extrīnsecus, a, um.\nExternus, exterior, vel aliēnus."}
-{"id":"barbara:178","headword":"Ex tunc.","text":"Ex tunc.\nInde, jam dum."}
-{"id":"barbara:179","headword":"Faciliter.","text":"Faciliter.\nFacile, nullō negōtiō, sine negōtiō."}
-{"id":"barbara:180","headword":"Factor.","text":"Factor.\nEffector, perfector."}
-{"id":"barbara:181","headword":"Fēminīnus.","text":"Fēminīnus.\nFēmineus; dīcitur tamen fēminīnus in sēnsū grammaticō."}
-{"id":"barbara:182","headword":"Fictītius.","text":"Fictītius.\nFictus, commentitius."}
-{"id":"barbara:183","headword":"Fīdūciāliter.","text":"Fīdūciāliter.\nCum fīdūcia, fīdentī animō."}
-{"id":"barbara:184","headword":"Figmentum.","text":"Figmentum.\nCommentum, rēs ficta, commentitia."}
-{"id":"barbara:185","headword":"Fīnīre librum †.","text":"Fīnīre librum †.\nLibrī fīnem facere, cōnficere librum; absolvere."}
-{"id":"barbara:186","headword":"Fīnīre vītam, bellum.","text":"Fīnīre vītam, bellum.\nCursum vītæ cōnficere, cōnficere bellum."}
-{"id":"barbara:187","headword":"Formīdābilis.","text":"Formīdābilis.\nFormīdolōsus, terribilis."}
-{"id":"barbara:188","headword":"Fortis locus.","text":"Fortis locus.\nLocus mūnītus."}
-{"id":"barbara:189","headword":"Frāternitās.","text":"Frāternitās.\nFrātrum conjunctio, sodālitās, germānitās."}
-{"id":"barbara:190","headword":"Fraudulenter †.","text":"Fraudulenter †.\nInsidiōse, ex īnsidiīs, dolo."}
-{"id":"barbara:191","headword":"Frūctifer.","text":"Frūctifer.\nFrūgifer."}
-{"id":"barbara:192","headword":"Frustraneus.","text":"Frustraneus.\nIrritus, supervacāneus."}
-{"id":"barbara:193","headword":"Fulgidus.","text":"Fulgidus.\nFulgens."}
-{"id":"barbara:194","headword":"Fungī vīta.","text":"Fungī vīta.\nExtrēmam diem morte cōnficere, concēdere nātūræ, vīta dēcēdere, migrāre."}
-{"id":"barbara:195","headword":"Garrulitās.","text":"Garrulitās.\nInānis verbōrum prōfluentia."}
-{"id":"barbara:196","headword":"Generātiō prō.","text":"Generātiō prō.\nÆtās, sæculum."}
-{"id":"barbara:197","headword":"Glōrificāre.","text":"Glōrificāre.\nLaudāre, prædicāre, laudibus extollere."}
-{"id":"barbara:198","headword":"Grandiloquentia.","text":"Grandiloquentia.\nMagniloquentia."}
-{"id":"barbara:199","headword":"Grātitūdō.","text":"Grātitūdō.\nBeneficiī memoria, grāta voluntās, grātus animus."}
-{"id":"barbara:200","headword":"Hactenus c. prō tempore pōnitur.","text":"Hactenus c. prō tempore pōnitur.\nAdhūc."}
-{"id":"barbara:201","headword":"Honōrificāre.","text":"Honōrificāre.\nHonōrāre."}
-{"id":"barbara:202","headword":"Hūmānitās prō.","text":"Hūmānitās prō.\nNātūra hūmāna."}
-{"id":"barbara:203","headword":"Hūmiditās.","text":"Hūmiditās.\nHumor."}
-{"id":"barbara:204","headword":"Humiliāre se.","text":"Humiliāre se.\nSubmittere se, submisse se gerere."}
-{"id":"barbara:205","headword":"Humilis.","text":"Humilis.\nModestus, animī submissī homo."}
-{"id":"barbara:206","headword":"Humilitās.","text":"Humilitās.\nModestia, submissio animī."}
-{"id":"barbara:207","headword":"Humiliter.","text":"Humiliter.\nDēmisse."}
-{"id":"barbara:208","headword":"Ictū oculī.","text":"Ictū oculī.\nMōmentō vel punctō temporis."}
-{"id":"barbara:209","headword":"Ignāviter.","text":"Ignāviter.\nIgnāve."}
-{"id":"barbara:210","headword":"Ignōbiliter.","text":"Ignōbiliter.\nSordide, plēbēiō modo."}
-{"id":"barbara:211","headword":"Ignōminiōse.","text":"Ignōminiōse.\nPer ignōminiam, cum ignōminia."}
-{"id":"barbara:212","headword":"Illēgitimus.","text":"Illēgitimus.\nNōn lēgitimus, spurius."}
-{"id":"barbara:213","headword":"Illicite †.","text":"Illicite †.\nPer nefas summum, nōn sine culpa."}
-{"id":"barbara:214","headword":"Immediāte.","text":"Immediāte.\nProxime, nullō interveniente."}
-{"id":"barbara:215","headword":"Immisericordia.","text":"Immisericordia.\nInhūmānitās."}
-{"id":"barbara:216","headword":"Impassibilis.","text":"Impassibilis.\nPatī nescius, malō nullī obnoxius."}
-{"id":"barbara:217","headword":"Imperfecte.","text":"Imperfecte.\nImperfecta re, opere."}
-{"id":"barbara:218","headword":"Implēre lēgem.","text":"Implēre lēgem.\nParere lēgibus; observāre, sequī lēgem."}
-{"id":"barbara:219","headword":"Impossibile.","text":"Impossibile.\nΑδύνατον, quod fierī nōn potest."}
-{"id":"barbara:220","headword":"Imputāre.","text":"Imputāre.\nAdscrībere, culpam cōnferre in aliquem."}
-{"id":"barbara:221","headword":"Inadvertentia.","text":"Inadvertentia.\nInconsīderantia, incūria."}
-{"id":"barbara:222","headword":"Incertitudo.","text":"Incertitudo.\nIncerta bellī, fortūnæ, cāsuum."}
-{"id":"barbara:223","headword":"Incomprehēnsibilis.","text":"Incomprehēnsibilis.\nIncomprehensus."}
-{"id":"barbara:224","headword":"Incorporeus.","text":"Incorporeus.\nCorporis expers."}
-{"id":"barbara:225","headword":"Incrēdulitās.","text":"Incrēdulitās.\nObstinātus animus ad fidem habendam."}
-{"id":"barbara:226","headword":"Incrēdulus.","text":"Incrēdulus.\nObstinātus."}
-{"id":"barbara:227","headword":"Incūrābilis.","text":"Incūrābilis.\nĪnsānābilis, dēspērātus."}
-{"id":"barbara:228","headword":"Indēbite.","text":"Indēbite.\nImmerito, injūste."}
-{"id":"barbara:229","headword":"In diēbus nostrīs.","text":"In diēbus nostrīs.\nNostra memoria."}
-{"id":"barbara:230","headword":"Indigus.","text":"Indigus.\nIndigens."}
-{"id":"barbara:231","headword":"Indubitanter.","text":"Indubitanter.\nNōn dubitanter, sine dubiō, haud dubie."}
-{"id":"barbara:232","headword":"Indubitāte.","text":"Indubitāte.\nProcul dubiō."}
-{"id":"barbara:233","headword":"Indubius.","text":"Indubius.\nHaud dubius, indubitātus."}
-{"id":"barbara:234","headword":"Inexcūsābilis, e (poet.).","text":"Inexcūsābilis, e (poet.).\nExcūsātiōnem nōn habēns."}
-{"id":"barbara:235","headword":"Inexstinguibile odium.","text":"Inexstinguibile odium.\nImplācābile, vel immortāle."}
-{"id":"barbara:236","headword":"Īnfernus.","text":"Īnfernus.\nInferi, orcus."}
-{"id":"barbara:237","headword":"Infinitudo.","text":"Infinitudo.\nĪnfīnitās."}
-{"id":"barbara:238","headword":"Īnfirmārī † pro.","text":"Īnfirmārī † pro.\nÆgrōtāre, in morbum implicārī."}
-{"id":"barbara:239","headword":"Īnfirmiter.","text":"Īnfirmiter.\nInfirme."}
-{"id":"barbara:240","headword":"In genere.","text":"In genere.\nGenerātim, ūniverse."}
-{"id":"barbara:241","headword":"In grātiam alterius.","text":"In grātiam alterius.\nAlterius causa."}
-{"id":"barbara:242","headword":"Ingrātitūdō.","text":"Ingrātitūdō.\nIngrātus, immemor beneficiī animus."}
-{"id":"barbara:243","headword":"In illō tempore.","text":"In illō tempore.\nIllō tempore."}
-{"id":"barbara:244","headword":"Inopīnus.","text":"Inopīnus.\nInopīnātus."}
-{"id":"barbara:245","headword":"Inordināte.","text":"Inordināte.\nSine lege ac modo."}
-{"id":"barbara:246","headword":"In quantum.","text":"In quantum.\nQuātenus, qua ex parte."}
-{"id":"barbara:247","headword":"In quantum possum.","text":"In quantum possum.\nQuantum in me est, quantum cōnsequī poterō."}
-{"id":"barbara:248","headword":"In somniō.","text":"In somniō.\nPer quiētem."}
-{"id":"barbara:249","headword":"In speciē.","text":"In speciē.\nSpeciātim, nōminātim, sigillātim."}
-{"id":"barbara:250","headword":"Īnspīrātiō.","text":"Īnspīrātiō.\nInstinctus, afflātus dīvīnus."}
-{"id":"barbara:251","headword":"Īnstabilitās.","text":"Īnstabilitās.\nVaria commūtābilisque vītæ ratiō, aut vaga volubilisque fortūna, vicissitūdō."}
-{"id":"barbara:252","headword":"Intellēctus.","text":"Intellēctus.\nIntelligentia, ratiō."}
-{"id":"barbara:253","headword":"Intercēdere prō aliquō prō.","text":"Intercēdere prō aliquō prō.\nDēprecārī prō aliquō, supplicāre."}
-{"id":"barbara:254","headword":"Intercessiō prō.","text":"Intercessiō prō.\nDēprecātiō."}
-{"id":"barbara:255","headword":"Intercessor prō.","text":"Intercessor prō.\nDēprecātor."}
-{"id":"barbara:256","headword":"Intrīnsece.","text":"Intrīnsece.\nIntrīnsecus."}
-{"id":"barbara:257","headword":"Intrīnsecus, a, um.","text":"Intrīnsecus, a, um.\nInterior."}
-{"id":"barbara:258","headword":"Inverēcunde.","text":"Inverēcunde.\nImpudenter."}
-{"id":"barbara:259","headword":"Invīsibilis.","text":"Invīsibilis.\nQui oculōrum obtūtum vel aciem effugit."}
-{"id":"barbara:260","headword":"Involuntārius.","text":"Involuntārius.\nNōn voluntārius, invītus."}
-{"id":"barbara:261","headword":"Irate.","text":"Irate.\nĪrācunde, cum īra."}
-{"id":"barbara:262","headword":"Irratiōnābiliter.","text":"Irratiōnābiliter.\nSine ratiōne, more ratiōnis expertium."}
-{"id":"barbara:263","headword":"Irratiōnālis.","text":"Irratiōnālis.\nRatiōnis expers."}
-{"id":"barbara:264","headword":"Irreligiōsus.","text":"Irreligiōsus.\nAb omnī religiōne aliēnus, remōtus."}
-{"id":"barbara:265","headword":"Irrequiētus.","text":"Irrequiētus.\nSollicitus, labōriōsus."}
-{"id":"barbara:266","headword":"Jūs habeō.","text":"Jūs habeō.\nJūre meō possum."}
-{"id":"barbara:267","headword":"Jūstificāre.","text":"Jūstificāre.\nJūstum dēclārāre, a culpa absolvere."}
-{"id":"barbara:268","headword":"Juxtā Cicerōnem † pro.","text":"Juxtā Cicerōnem † pro.\nSecundum Cicerōnem, ex Cicerōnis sententia, vel ut est apud Cicerōnem."}
-{"id":"barbara:269","headword":"Lēnīmentum.","text":"Lēnīmentum.\nLevāmentum."}
-{"id":"barbara:270","headword":"Lētāliter.","text":"Lētāliter.\nLētifera plaga, morbō."}
-{"id":"barbara:271","headword":"Līberum arbitrium.","text":"Līberum arbitrium.\nVoluntās lībera."}
-{"id":"barbara:272","headword":"Licite.","text":"Licite.\nJuste, honeste, justīs de causīs."}
-{"id":"barbara:273","headword":"Linea prō.","text":"Linea prō.\nVersus."}
-{"id":"barbara:274","headword":"Lingua māterna.","text":"Lingua māterna.\nSermō patrius."}
-{"id":"barbara:275","headword":"Longanimis.","text":"Longanimis.\nMītis, ad īram tardus, remissior in ulcīscendō."}
-{"id":"barbara:276","headword":"Longō tempore post.","text":"Longō tempore post.\nLongō intervallō."}
-{"id":"barbara:277","headword":"Loquī prō et contrā.","text":"Loquī prō et contrā.\nIn utramque partem disceptāre."}
-{"id":"barbara:278","headword":"Lucta.","text":"Lucta.\nLuctātiō, certāmen."}
-{"id":"barbara:279","headword":"Lūdere fidibus.","text":"Lūdere fidibus.\nCanere fidibus."}
-{"id":"barbara:280","headword":"Magnanimiter.","text":"Magnanimiter.\nMagnō animō."}
-{"id":"barbara:281","headword":"Male contentus est.","text":"Male contentus est.\nAnimō est aliēnātō et offensō."}
-{"id":"barbara:282","headword":"Maledictus.","text":"Maledictus.\nExsecrābilis, dētestābilis, orcī victima."}
-{"id":"barbara:283","headword":"Male dispositus.","text":"Male dispositus.\nMale animātus ad rem."}
-{"id":"barbara:284","headword":"Malefactor.","text":"Malefactor.\nMalitiōsus, facinorōsus."}
-{"id":"barbara:285","headword":"Malus āēr.","text":"Malus āēr.\nCœlī gravitās."}
-{"id":"barbara:286","headword":"Mediāte, immediāte.","text":"Mediāte, immediāte.\nInterveniente aliquō vel nullō, remōte, proxime, per vel nōn per alium."}
-{"id":"barbara:287","headword":"Medicārī.","text":"Medicārī.\nMedērī, sānāre."}
-{"id":"barbara:288","headword":"Medium, media prō.","text":"Medium, media prō.\nSūmptus, facultātēs, subsidia, vel modus, via, ratiō, vel remedium."}
-{"id":"barbara:289","headword":"Methodus certa †.","text":"Methodus certa †.\nRatiō ac via."}
-{"id":"barbara:290","headword":"Mille alii.","text":"Mille alii.\nSexcenti."}
-{"id":"barbara:291","headword":"Minerālia.","text":"Minerālia.\nFossilia."}
-{"id":"barbara:292","headword":"Modernus.","text":"Modernus.\nHodiernus, recentior, qui nunc est; auctor nostrī temporis, novus."}
-{"id":"barbara:293","headword":"Multotiēs.","text":"Multotiēs.\nSæpenumerō, sæpe, identidem."}
-{"id":"barbara:294","headword":"Multum ante.","text":"Multum ante.\nMultō ante."}
-{"id":"barbara:295","headword":"Mundānæ rēs.","text":"Mundānæ rēs.\nCadūcæ, peritūræ, profānæ, īnfimæ, fugācēs, inānēs, mortālēs, fluxæ, fragilēs, hūmānæ rēs."}
-{"id":"barbara:296","headword":"Nec autem, vel minus autem.","text":"Nec autem, vel minus autem.\nNec vero, minus vero."}
-{"id":"barbara:297","headword":"Nigrēdō.","text":"Nigrēdō.\nNigror."}
-{"id":"barbara:298","headword":"Nocuus † (poet.).","text":"Nocuus † (poet.).\nNoxius, īnfestus."}
-{"id":"barbara:299","headword":"Nōn diū post.","text":"Nōn diū post.\nNōn ita multō post."}
-{"id":"barbara:300","headword":"Nōn vero.","text":"Nōn vero.\nNōn autem."}
-{"id":"barbara:301","headword":"Nōscere jam hominem discō.","text":"Nōscere jam hominem discō.\nPerspiciō jam hominis animum."}
-{"id":"barbara:302","headword":"Novendecim.","text":"Novendecim.\nUndēvīginti."}
-{"id":"barbara:303","headword":"Nullātenus.","text":"Nullātenus.\nNēquāquam, neutiquam, nullō pactō, mode, nulla ratiōne, minime."}
-{"id":"barbara:304","headword":"Nūllibī.","text":"Nūllibī.\nNusquam."}
-{"id":"barbara:305","headword":"Nullō labōre.","text":"Nullō labōre.\nNullō negōtiō."}
-{"id":"barbara:306","headword":"Nuntium.","text":"Nuntium.\nNuntius."}
-{"id":"barbara:307","headword":"Nuspiam.","text":"Nuspiam.\nNusquam."}
-{"id":"barbara:308","headword":"Oblīviōnī trādere †.","text":"Oblīviōnī trādere †.\nOblīviōnī dare."}
-{"id":"barbara:309","headword":"Obnixe rogāre.","text":"Obnixe rogāre.\nĒnixe rogāre, obsecrāre, omnibus precibus ōrāre, petere."}
-{"id":"barbara:310","headword":"Obsidium.","text":"Obsidium.\nObsidiō."}
-{"id":"barbara:311","headword":"Occidere se.","text":"Occidere se.\nAfferre sibi manus, mortem cōnscīscere."}
-{"id":"barbara:312","headword":"Octōdecim, octāvus decimus.","text":"Octōdecim, octāvus decimus.\nDuodēvīginti, duodēvīcēsimus."}
-{"id":"barbara:313","headword":"Omnes usque ad ūnum.","text":"Omnes usque ad ūnum.\nAd ūnum omnes."}
-{"id":"barbara:314","headword":"Omnī ex parte.","text":"Omnī ex parte.\nUsquequāque."}
-{"id":"barbara:315","headword":"Omnimode.","text":"Omnimode.\nOmnī modo, ratiōne, omnibus modīs."}
-{"id":"barbara:316","headword":"Ordinārie.","text":"Ordinārie.\nPlērumque."}
-{"id":"barbara:317","headword":"Pācāte, pācifice.","text":"Pācāte, pācifice.\nTranquille."}
-{"id":"barbara:318","headword":"Pallēscō.","text":"Pallēscō.\nPalleō, exalbēscō."}
-{"id":"barbara:319","headword":"Particulāris.","text":"Particulāris.\nSingulāris, pecūliāris."}
-{"id":"barbara:320","headword":"Parum ante.","text":"Parum ante.\nPaulō ante."}
-{"id":"barbara:321","headword":"Parvō labōre.","text":"Parvō labōre.\nNullō negōtiō."}
-{"id":"barbara:322","headword":"Parvum esse.","text":"Parvum esse.\nStatūra esse humilī."}
-{"id":"barbara:323","headword":"Parvus est in oculīs suis.","text":"Parvus est in oculīs suis.\nModestissime de se exīstimat."}
-{"id":"barbara:324","headword":"Passiōnēs.","text":"Passiōnēs.\nAnimī mōtiōnēs, perturbātiōnēs."}
-{"id":"barbara:325","headword":"Pavefacere.","text":"Pavefacere.\nPavōrem incutere, metum injicere."}
-{"id":"barbara:326","headword":"Per accidens.","text":"Per accidens.\nCāsū, temere, fortuitō."}
-{"id":"barbara:327","headword":"Persecūtor Christiānōrum.","text":"Persecūtor Christiānōrum.\nNōminis Christiānī hostis."}
-{"id":"barbara:328","headword":"Persona † pro.","text":"Persona † pro.\nHominēs, capita: prō larva, aut mūneris gerendī habilitāte, probum est."}
-{"id":"barbara:329","headword":"Pertinet ad me liber.","text":"Pertinet ad me liber.\nMeus est liber."}
-{"id":"barbara:330","headword":"Pertrānsīre.","text":"Pertrānsīre.\nPermeāre."}
-{"id":"barbara:331","headword":"Pœnitentiam agere.","text":"Pœnitentiam agere.\nResipīscere, ad frūgem redīre, dolēre de admissīs crīminibus, vitia virtūtibus ēmendāre."}
-{"id":"barbara:332","headword":"Possibilis, e.","text":"Possibilis, e.\nQuod fierī potest, si rēs facultātem habet, quantum cōnsiliō efficī potest."}
-{"id":"barbara:333","headword":"Possibilitās.","text":"Possibilitās.\nFacultās, vires."}
-{"id":"barbara:334","headword":"Prædēcessor.","text":"Prædēcessor.\nAntecessor †."}
-{"id":"barbara:335","headword":"Præ oculīs habēre.","text":"Præ oculīs habēre.\nVersātur mihi ante oculōs."}
-{"id":"barbara:336","headword":"Præsāgium.","text":"Præsāgium.\nPræsāgītio, præsēnsiō, prædictiō rērum futūrārum."}
-{"id":"barbara:337","headword":"Præsūmere † pro.","text":"Præsūmere † pro.\nMulta sibi sūmere, audēre, arrogāre sibi: nam prō prius sūmere, probum est."}
-{"id":"barbara:338","headword":"Prætextū aliquō.","text":"Prætextū aliquō.\nPer speciem, simulātiōne, sub speciē, obtentū, per causam, nōmine amōris, honōris, etc."}
-{"id":"barbara:339","headword":"Prætextus †.","text":"Prætextus †.\nSimulātiō, species, nomen, obtentus."}
-{"id":"barbara:340","headword":"Prævalēre.","text":"Prævalēre.\nVīribus superiōrem esse, superāre, vincere."}
-{"id":"barbara:341","headword":"Prīmātus.","text":"Prīmātus.\nPrincipātus."}
-{"id":"barbara:342","headword":"Prīmātēs.","text":"Prīmātēs.\nPrincipēs cīvitātis, optimātēs, prīmāriī virī."}
-{"id":"barbara:343","headword":"Prīmōgenitus.","text":"Prīmōgenitus.\nNātu maximus."}
-{"id":"barbara:344","headword":"Prīvāte.","text":"Prīvāte.\nPrīvātim."}
-{"id":"barbara:345","headword":"Procul distāre.","text":"Procul distāre.\nLonge abesse."}
-{"id":"barbara:346","headword":"Prōdūcere frūctus.","text":"Prōdūcere frūctus.\nFerre frūctus."}
-{"id":"barbara:347","headword":"Professor.","text":"Professor.\nMagister, doctor."}
-{"id":"barbara:348","headword":"Prōpōnere conditiōnēs.","text":"Prōpōnere conditiōnēs.\nFerre conditiōnēs."}
-{"id":"barbara:349","headword":"Prōpōnere aliquid in senātū.","text":"Prōpōnere aliquid in senātū.\nReferre ad senātum, ad populum."}
-{"id":"barbara:350","headword":"Prōpōnere sibi aliquid faciendum.","text":"Prōpōnere sibi aliquid faciendum.\nIndūcere animum, cōnstituere, dēcernere."}
-{"id":"barbara:351","headword":"Propriō Marte, propria manu.","text":"Propriō Marte, propria manu.\nSuō Marte, manu sua."}
-{"id":"barbara:352","headword":"Prōtēctiō.","text":"Prōtēctiō.\nDēfēnsiō, tūtēla, clientēla, præsidium, patrōcinium."}
-{"id":"barbara:353","headword":"Prōtēctor.","text":"Prōtēctor.\nDēfēnsor, patrōnus."}
-{"id":"barbara:354","headword":"Proximior.","text":"Proximior.\nPropior."}
-{"id":"barbara:355","headword":"Pūrificātiō.","text":"Pūrificātiō.\nExpiātiō."}
-{"id":"barbara:356","headword":"Pusillanimis.","text":"Pusillanimis.\nTimidus, animō fractō, humilī, abjectō."}
-{"id":"barbara:357","headword":"Pusillanimitās.","text":"Pusillanimitās.\nAnimus abjectus, angustiæ pectoris, parvus animus."}
-{"id":"barbara:358","headword":"Quadragesies.","text":"Quadragesies.\nQuadrāgies."}
-{"id":"barbara:359","headword":"Quæstiōnem prōpōnere.","text":"Quæstiōnem prōpōnere.\nQuæstiōnem pōnere."}
-{"id":"barbara:360","headword":"Quālitātēs ēgregiæ.","text":"Quālitātēs ēgregiæ.\nDōtēs animī ēgregiæ."}
-{"id":"barbara:361","headword":"Quamprīmum potest fierī.","text":"Quamprīmum potest fierī.\nPrīmō quoque tempore."}
-{"id":"barbara:362","headword":"Quantitās vinī, frūmentī.","text":"Quantitās vinī, frūmentī.\nNumerus, vis, modus ingēns frūmentī."}
-{"id":"barbara:363","headword":"Quidquid sit.","text":"Quidquid sit.\nUtcumque rēs se habeat, vel quōquō modo."}
-{"id":"barbara:364","headword":"Quoad corpus.","text":"Quoad corpus.\nSecundum corpus."}
-{"id":"barbara:365","headword":"Ratiōnālis.","text":"Ratiōnālis.\nRatiōne utens, particeps ratiōnis."}
-{"id":"barbara:366","headword":"Rebellāre †.","text":"Rebellāre †.\nDēficere a Rēpublicā, novīs rēbus studēre."}
-{"id":"barbara:367","headword":"Rebellis †.","text":"Rebellis †.\nSēditiōsus, factiōsus."}
-{"id":"barbara:368","headword":"Recenter.","text":"Recenter.\nRecēns."}
-{"id":"barbara:369","headword":"Reciproce.","text":"Reciproce.\nMūtuō, vicissim."}
-{"id":"barbara:370","headword":"Rēctitūdō.","text":"Rēctitūdō.\nRecta vel incorrupta reī ratiō."}
-{"id":"barbara:371","headword":"Reduplicare.","text":"Reduplicare.\nConduplicāre."}
-{"id":"barbara:372","headword":"Reflexiō.","text":"Reflexiō.\nAccūrāta cōnsīderātiō, dēlīberātiō."}
-{"id":"barbara:373","headword":"Refrīgerium.","text":"Refrīgerium.\nRefrīgerātiō."}
-{"id":"barbara:374","headword":"Relative.","text":"Relative.\nComparāte ad aliōs."}
-{"id":"barbara:375","headword":"Remorsus cōnscientiæ.","text":"Remorsus cōnscientiæ.\nPungentēs animī stimulī, morsus."}
-{"id":"barbara:376","headword":"Reparāre damnum.","text":"Reparāre damnum.\nSarcīre damnum."}
-{"id":"barbara:377","headword":"Repulsio.","text":"Repulsio.\nRepulsa."}
-{"id":"barbara:378","headword":"Rēs est in eo statū.","text":"Rēs est in eo statū.\nRēs in eum adducta est locum."}
-{"id":"barbara:379","headword":"Rēs est sīc.","text":"Rēs est sīc.\nRēs sīc se habet."}
-{"id":"barbara:380","headword":"Respectīve.","text":"Respectīve.\nComparāte."}
-{"id":"barbara:381","headword":"Revēlāre aliquid.","text":"Revēlāre aliquid.\nPatefacere, reī indicium facere."}
-{"id":"barbara:382","headword":"Reversus sum.","text":"Reversus sum.\nRevertī."}
-{"id":"barbara:383","headword":"Rōbuste.","text":"Rōbuste.\nNervōse."}
-{"id":"barbara:384","headword":"Rubēdō.","text":"Rubēdō.\nRubor."}
-{"id":"barbara:385","headword":"Salūtifer.","text":"Salūtifer.\nSalūtāris."}
-{"id":"barbara:386","headword":"Sānctificāre.","text":"Sānctificāre.\nCōnsecrāre, sanctum esse jubēre."}
-{"id":"barbara:387","headword":"Sanguinem effundere † pro.","text":"Sanguinem effundere † pro.\nOccidere, hostīlem sanguinem fundere."}
-{"id":"barbara:388","headword":"Scienter.","text":"Scienter.\nSciens prūdēnsque id fēcistī."}
-{"id":"barbara:389","headword":"Scopus † pro.","text":"Scopus † pro.\nFīnis, prōpositum."}
-{"id":"barbara:390","headword":"Sculptor.","text":"Sculptor.\nFictor."}
-{"id":"barbara:391","headword":"Sēcum ipsō loquī.","text":"Sēcum ipsō loquī.\nIn animō sēcum versāre."}
-{"id":"barbara:392","headword":"Secundō.","text":"Secundō.\nIterum."}
-{"id":"barbara:393","headword":"Secundum Lūcam.","text":"Secundum Lūcam.\nScrīptōre Lūca."}
-{"id":"barbara:394","headword":"Secūre.","text":"Secūre.\nTutō, sine cūra, perīculō."}
-{"id":"barbara:395","headword":"Sēdūcere.","text":"Sēdūcere.\nCorrumpere mōrēs, corruptēlam illecebrīs irrētīre."}
-{"id":"barbara:396","headword":"Semel aut bis.","text":"Semel aut bis.\nSemel iterumque."}
-{"id":"barbara:397","headword":"Sēmōte.","text":"Sēmōte.\nRemōtīs arbitrīs."}
-{"id":"barbara:398","headword":"Sēnsibilis, e.","text":"Sēnsibilis, e.\nQuod sub sēnsum cadit, sēnsū percipitur."}
-{"id":"barbara:399","headword":"Seorsim.","text":"Seorsim.\nSeorsum."}
-{"id":"barbara:400","headword":"Sēparātiō.","text":"Sēparātiō.\nDīvortium, dissidium."}
-{"id":"barbara:401","headword":"Sermōnem facere.","text":"Sermōnem facere.\nSermōnem habēre, verba facere."}
-{"id":"barbara:402","headword":"Servitūdō.","text":"Servitūdō.\nServitus."}
-{"id":"barbara:403","headword":"Sōlāmen † (poet.).","text":"Sōlāmen † (poet.).\nSōlātium."}
-{"id":"barbara:404","headword":"Solvere vestem, pānem.","text":"Solvere vestem, pānem.\nSolvere prō veste, vel pānis pretium."}
-{"id":"barbara:405","headword":"Somnolentus.","text":"Somnolentus.\nSomniculōsus."}
-{"id":"barbara:406","headword":"Sparsim.","text":"Sparsim.\nPlūribus in locīs, nōn ūnō in locō."}
-{"id":"barbara:407","headword":"Spem dare alterī.","text":"Spem dare alterī.\nSpem facere, in spem addūcere."}
-{"id":"barbara:408","headword":"Stāre a longe.","text":"Stāre a longe.\nStāre ēminus."}
-{"id":"barbara:409","headword":"Statuārius †.","text":"Statuārius †.\nQui signa fabricātur."}
-{"id":"barbara:410","headword":"Stratēgēma.","text":"Stratēgēma.\nCōnsilium vel inventum callidum Imperātōris, vel dolus, artificium mīlitāre."}
-{"id":"barbara:411","headword":"Subditī.","text":"Subditī.\nCīvēs subjectī et subditī rēgibus."}
-{"id":"barbara:412","headword":"Sub eo prætextū.","text":"Sub eo prætextū.\nEa simulātiōne, speciē, nōmine."}
-{"id":"barbara:413","headword":"Subintelligere, subaudīre.","text":"Subintelligere, subaudīre.\nIntelligere vocem nōn expressam."}
-{"id":"barbara:414","headword":"Subitāneus †.","text":"Subitāneus †.\nRepentīnus."}
-{"id":"barbara:415","headword":"Subjugāre †.","text":"Subjugāre †.\nSubigere, sub jugum mittere."}
-{"id":"barbara:416","headword":"Sublīmitās.","text":"Sublīmitās.\nExcelsitās."}
-{"id":"barbara:417","headword":"Sublīmiter.","text":"Sublīmiter.\nSublīmī locō, gradū."}
-{"id":"barbara:418","headword":"Submittere se lēgibus.","text":"Submittere se lēgibus.\nObtemperāre lēgibus."}
-{"id":"barbara:419","headword":"Substantia prō.","text":"Substantia prō.\nNātūra, aut fortūna."}
-{"id":"barbara:420","headword":"Successōrēs.","text":"Successōrēs.\nPosteri, qui succēdunt."}
-{"id":"barbara:421","headword":"Sufficienter.","text":"Sufficienter.\nSatis."}
-{"id":"barbara:422","headword":"Summitās.","text":"Summitās.\nFastīgium."}
-{"id":"barbara:423","headword":"Superbīre.","text":"Superbīre.\nEfferre se, īnflārī."}
-{"id":"barbara:424","headword":"Superficies.","text":"Superficies.\nExtrēmitās."}
-{"id":"barbara:425","headword":"Superfluus.","text":"Superfluus.\nSupervacāneus."}
-{"id":"barbara:426","headword":"Supernātūrālis.","text":"Supernātūrālis.\nSuperans nātūræ vires."}
-{"id":"barbara:427","headword":"Superscrīptiō.","text":"Superscrīptiō.\nĪnscrīptiō litterārum."}
-{"id":"barbara:428","headword":"Supplēre aliquem.","text":"Supplēre aliquem.\nPartēs alicujus sustinēre."}
-{"id":"barbara:429","headword":"Supplicātiō.","text":"Supplicātiō.\nLibellī supplicēs."}
-{"id":"barbara:430","headword":"Suppōnere.","text":"Suppōnere.\nPōnere."}
-{"id":"barbara:431","headword":"Suppositō hoc.","text":"Suppositō hoc.\nPositō hoc."}
-{"id":"barbara:432","headword":"Suprādictus.","text":"Suprādictus.\nDe quō suprā dīxī."}
-{"id":"barbara:433","headword":"Surrexit Prophēta.","text":"Surrexit Prophēta.\nVātes sacer ortus est."}
-{"id":"barbara:434","headword":"Symmetria.","text":"Symmetria.\nCongruentia æquālitāsque partium."}
-{"id":"barbara:435","headword":"Sympathīa.","text":"Sympathīa.\nCognātiō nātūræ et quasi concentus et consensus. Cic."}
-{"id":"barbara:436","headword":"Tābefacere.","text":"Tābefacere.\nCōnficere, cōnsūmere."}
-{"id":"barbara:437","headword":"Tam bene, quam poteram.","text":"Tam bene, quam poteram.\nPrō virīlī parte, prō reī cōpia."}
-{"id":"barbara:438","headword":"Tangibilis.","text":"Tangibilis.\nSub tāctum cadēns."}
-{"id":"barbara:439","headword":"Tardātiō.","text":"Tardātiō.\nTarditās, mora."}
-{"id":"barbara:440","headword":"Technice.","text":"Technice.\nArtificiōse."}
-{"id":"barbara:441","headword":"Tegmentum.","text":"Tegmentum.\nTegmen, tegumentum."}
-{"id":"barbara:442","headword":"Temperies.","text":"Temperies.\nTemperātiō."}
-{"id":"barbara:443","headword":"Temporālia bona.","text":"Temporālia bona.\nCadūca, fluxa; rēs externæ."}
-{"id":"barbara:444","headword":"Tempora gravia, vel mala.","text":"Tempora gravia, vel mala.\nTemporum inīquitās, acerbitās."}
-{"id":"barbara:445","headword":"Tenētur hoc facere.","text":"Tenētur hoc facere.\nOportet, mūnus aut partēs sunt ejus."}
-{"id":"barbara:446","headword":"Tentāmentum (poet.).","text":"Tentāmentum (poet.).\nTentātiō."}
-{"id":"barbara:447","headword":"Tepiditas.","text":"Tepiditas.\nTepor."}
-{"id":"barbara:448","headword":"Terminus † pro.","text":"Terminus † pro.\nCerta, constitūta dies."}
-{"id":"barbara:449","headword":"Terra firma.","text":"Terra firma.\nTerra continens."}
-{"id":"barbara:450","headword":"Terrefacere.","text":"Terrefacere.\nTerrōrem īnferre, terrēre."}
-{"id":"barbara:451","headword":"Terreus.","text":"Terreus.\nTerrēnus."}
-{"id":"barbara:452","headword":"Textus auctōris.","text":"Textus auctōris.\nVerba auctōris aut sententia."}
-{"id":"barbara:453","headword":"Theātrum bellī.","text":"Theātrum bellī.\nSedēs bellī."}
-{"id":"barbara:454","headword":"Theōria.","text":"Theōria.\nContemplātiō et mentis agitātiō."}
-{"id":"barbara:455","headword":"Titulī honōrum.","text":"Titulī honōrum.\nVocābula honōrum, nōmina."}
-{"id":"barbara:456","headword":"Titulum librō facere.","text":"Titulum librō facere.\nLibrum īnscrībere."}
-{"id":"barbara:457","headword":"Titulus librī.","text":"Titulus librī.\nLibrī īnscrīptiō."}
-{"id":"barbara:458","headword":"Tonus †.","text":"Tonus †.\nSonus."}
-{"id":"barbara:459","headword":"Trādūcere in latīnum.","text":"Trādūcere in latīnum.\nLatīne vertere."}
-{"id":"barbara:460","headword":"Trānsībit hoc nōn ita.","text":"Trānsībit hoc nōn ita.\nHoc sīc nōn abībit."}
-{"id":"barbara:461","headword":"Trānsmūtātiō.","text":"Trānsmūtātiō.\nImmūtātiō."}
+{"id":"html:FLAVEO","headword":"FLĀVĔŌ","text":"FLĀVĔŌ, es, ere, n. Être jaune. Syn. Aurī colōrem refero, fulgeō."}
+{"id":"html:FLAVUS","headword":"FLĀVUS","text":"FLĀVUS, a, um, Jaune. Syn. Color fulvō clārior et albior. Usus: Flāvī capillī, cheveux blonds."}
+{"id":"html:FLEBILIS","headword":"FLĒBĬLĬS","text":"FLĒBĬLĬS, e, gen. com. Déplorable, regrettable. Usus: O flēbilem speciem et miseram."}
+{"id":"html:FLEBILITER","headword":"FLĒBĬLĬTER","text":"FLĒBĬLĬTER, En pleurant, tristement. Syn. Miserabiliter. Usus: Flēbiliter lāmentātur. Cf. Lacrimæ."}
+{"id":"html:FLECTO","headword":"FLECTŌ","text":"FLECTŌ, is, xi, xum, ere, a. Courber, plier. Syn. Īnflectō, torqueō, dētorqueō, intorqueō. Usus: 1. Membra, quō vult, flectit, contorquet, porrigit, contrahit. Genu, caput leviter flectere, īnflectere. Versāre suam nātūram, et ad tempus regere, atque hūc illuc torquēre et flectere. Flectere aliquem ōrātiōne, precibus. Flectere animum a virtūte ad vitium, in ambitiōnem; mentem suam ad alicujus dignitātem. Flectēbar animō, et frangēbar. 2. Vitō, caveō, muto, se détourner. Iter, cōnsilium, sententiam flectere. Cf. Inclīnō, Moveō, Genu."}
+{"id":"html:FLEO","headword":"FLĔŌ","text":"FLĔŌ, es, flēvī, flētum, ere, n. et a. Pleurer, gémir. Syn. Lacrimor, lacrimās effundō, profundō; lacrimīs me dēdō, trādō; in muliebrēs me flētus projicio. Adv. Ūberius, misere. Usus: Omnes de morte fīliī flēbant, lāmentabantur. Cf. Lacrimor, Lūgeō, Flētus."}
+{"id":"html:FLETUS","headword":"FLĒTŬS","text":"FLĒTŬS, ūs, m. Larmes, pleurs. Syn. Ejulātus, plōrātus, plānctus, lacrimæ, lāmentātiō. Phras. 1. Ea rēs me ad flētum impulit, cette chose m’a fait verser des larmes. Flētum mōvit; lacrimās commōvit; lacrimās mihi expressit, vultum lacrimīs implēvit. 2. Hæc inter flētus dīxit, il parla ainsi en pleurant. Mānantibus lacrimīs; obortīs, profūsīs lacrimīs hæc profātus est. Hæc inter gemitus et plōrātus dīxit; loquentī ista os lacrimæ sinumque implēvēre; hæc dīcentī gemitus et lacrimæ vocem inclūsēre. Cf. Lūctus, Lacrimæ. Usus: Flētus tota urbe gemitusque fit. Nōn possum præ flētū scrībere, loquī."}
+{"id":"html:FLEXANIMUS","headword":"FLEXĂNĬMUS","text":"FLEXĂNĬMUS, a, um, Qui maîtrise les cœurs. Syn. Suādens. Usus: Flexanima, atque omnium rēgīna ōrātiō."}
+{"id":"html:FLEXIBILIS","headword":"FLEXĬBĬLIS","text":"FLEXĬBĬLIS, e, gen. com. Souple, flexible. Syn. Tener, mōbilis. Usus: Māteria omnium rērum flexibilis, commūtābilis. Tenerum, flexibile, quod facile sequātur, quōcumque ducas, quod tuō arbitriō fingās. Mollis, tenera, flexibilis ōrātiō."}
+{"id":"html:FLEXILOQUUS","headword":"FLEXĬLŎQUUS","text":"FLEXĬLŎQUUS, a, um, Ambigu, énigmatique. Usus: Ōrācula flexiloqua, et ambigua."}
+{"id":"html:FLEXIO","headword":"FLEXĬŌ","text":"FLEXĬŌ, ōnis, f. Action de courber; inflexion de la voix; détour. Syn. Flexus, anfractus, conversio. Epith. Virīlis. Usus: Flexiō vōcis, laterum. Quōs tū mæandros, dum omnes sōlitūdinēs persequeris, qui dīverticula flexiōnēsque quæsiistī?"}
+{"id":"html:FLEXUOSUS","headword":"FLEXŬŌSUS","text":"FLEXŬŌSUS, a, um, Tortueux, sinueux. Syn. Tortuōsus. )( Rectus. Usus: Flexuōsus introitus aurium."}
+{"id":"html:FLEXUS","headword":"FLEXŬS","text":"FLEXŬS, ūs, m. Détour, sinuosité. Syn. Anfractus. Epith. Multus. Usus: In hoc quasi flexū ætātis, sur le déclin de l’âge (le retour). Flexus viæ, flūminis."}
+{"id":"html:FLO","headword":"FLŌ","text":"FLŌ, as, avi, atum, are, n. Souffler. Adv. Belle. Usus: Suāvissimus Auster nōbīs ab Ēpīrō flāvit."}
+{"id":"html:FLOCCIFACIO","headword":"FLOCCĪFĂCĬO","text":"FLOCCĪFĂCĬO, is, fēcī, factum, ere, a. Ne faire aucun cas; mépriser. Syn. Contemnō, nihili faciō. )( Magnifaciō. Usus: Neque tamen floccifacio."}
+{"id":"html:FLOREO","headword":"FLŌRĔŌ","text":"FLŌRĔŌ, es, rŭī, ere, n. Fleurir, être en fleur. Syn. Vigeō, flōrēscō, ēniteō, ēmineō, excellens sum. Adv. Honestissime. Phras. Arborēs flōrent, les arbres sont en fleurs. Arborēs frondent, frondēs induunt; in flōrem se induunt; folia, gemmās agunt; gemmant, fruticantur, luxuriant. Usus: 1. Hæc arbor flōret. 2. Transl. Flōrēre omnī genere virtūtis. Ingeniī laude, acūmine ingeniī, lepore, honōribus, rērum gestārum glōria, existimātiōne innocentiæ, laudibus, amīcitiīs, grātia, auctōritāte. Tū beātum te, et flōrentem, et potentem exīstimās. Fortūna ūtor flōrentissima. Cf. Ēgregius, Vigor, Fāma."}
+{"id":"html:FLORESCO","headword":"FLŌRĒSCŌ","text":"FLŌRĒSCŌ, is, ere, n. Commencer à fleurir. Syn. Flōreō. Adv. Quotīdiē magis, nunc prīmum. Usus: Sulpitius ad summam glōriam ēloquentiæ flōrēscēns moritur, Sulpitius meurt commençant à briller de tout l’éclat de l’éloquence. Cf. Flōreō."}
+{"id":"html:FLOREUS","headword":"FLŌRĔUS","text":"FLŌRĔUS, a, um, De fleur. Usus: Corona flōrea."}
+{"id":"html:FLORIDUS","headword":"FLŌRĬDUS","text":"FLŌRĬDUS, a, um, Fleuri, brillant. Usus: Flōridior Cicerōne, at minus gravis."}
+{"id":"html:FLOS","headword":"FLŌS","text":"FLŌS, flōris, m. Fleur. Syn. Transl. Lūx, decus, honor, ōrnāmentum, beauté, éclat, lustre, puissance. Epith. Flōrēs lēctissimī. Usus: 1. Flōrēs carpere, cueillir des fleurs. Legere, dēcerpere. Flōrum omnium varietas. Suāvitātēs odōrum, quæ afflantur e flōribus. 2. Transl. Grātia nōn virtūtis speciē, sed ætātis flōre conciliāta. Flōs nōbilitātis et juventūtis. Flōs equitum, senātus, Italiæ."}
+{"id":"html:FLOSCULUS","headword":"FLŌSCŬLUS","text":"FLŌSCŬLUS, i, m. Petite fleur. Usus: Ficta omnia celeriter ut flōsculī dēcidunt. Flōsculōs in ōrātiōne aucupārī."}
+{"id":"html:FLUCTUATIO","headword":"FLŪCTŬĀTĬŌ","text":"FLŪCTŬĀTĬŌ, ōnis, f. Agitation, irrésolution. Usus: Flūctuātiō animōrum."}
+{"id":"html:FLUCTUO","headword":"FLŪCTŬŌ","text":"FLŪCTŬŌ, as, avi, atum, are, n. Être agité, flotter. Syn. Flūctibus jactor, vacillo, fluito. Usus: Tota rēs etiamnum flūctuat, tout est encore incertain. In dēcrētō nōn decet flūctuāre. Ōrātiō flūctuans ac dissolūta, eo quod sine nervīs et articulīs flūctuet hūc illuc."}
+{"id":"html:FLUCTUS","headword":"FLŪCTŬS","text":"FLŪCTŬS, ūs, m. Flot, vague. Syn. Unda, procella. Epith. Flūctus canī, magnī, maximī, præsentēs, sēdātī. Usus: Jactārī, alluī flūctibus. Fortūnam tanquam flūctus a saxō frangī oportet. Sēdātis reīpūblicæ flūctibus, et tempestāte commūnīta. Omnes tempestātēs et procellās in illō cōnciōnum fluctū subīre. Mōtus, agitātiō, fremitus flūctuum, et undārum sævientium fragor."}
+{"id":"html:FLUITO","headword":"FLŬĬTO","text":"FLŬĬTO, as, avi, atum, are, n. Couler, flotter; être flottant, irrésolu. Syn. Flūctuō. Adv. Immoderāte. Usus: Reīpūblicæ nāvis ēreptīs senātuī gubernāculīs fluitāns in altō, tempestātibusque sēditiōnum."}
+{"id":"html:FLUMEN","headword":"FLŪMEN","text":"FLŪMEN, ĭnīs, n. Cours d’eau, fleuve, rivière. Syn. Fluvius, amnis, prōfluens. Epith. Aureum, frīgidius, illustre, magnum, maximum, pūblicum, ūniversum. Phras. 1. Flūmen profundum est, le fleuve est profond. Fluvius est profundō alveō; agit undās magna vī ac mole; præaltō alveō dēfluit; vāsta altitūdine fluvius, ac navium patiens. 2. Flūmen nōn profundum, la rivière n’est pas profonde. Vadōsum. Flūmen tenuī fluens aqua; fluvius, qui vadō nonnullīs locīs trānsītur; qui pedibus trānsīrī, trānsmittī potest; haud difficilī trānsitū flūmen. Tenue flūmen, nēdum navium capāx, aut ad comportanda, quæ necessāria sunt, opportūnum. 3. Flūmen rapāx est, le courant est rapide. Citātum fertur flūmen; violentus invehitur fluvius, et magna celeritāte dēfluit. Undās agit magna vī et mole; rapide fluit, dēlābitur; cursū in mare prōfluit; vires suās concitat, rapidō impetū dēcurrit. 4. Flūmen in monte oritur, le fleuve prend sa source dans la montagne. Ex ipsīs montis rādīcibus effunditur; ex monte dēcurrit, editur, dēvolvitur; præaltō e monte dēfluit; fluvius oritur fonte ad rādīcēs montis cōnspicuō; vīsendīs ad montis pedem fontibus prōfluit, ērumpit; orīginem in monte habet; excurrit ex summō montis; fontēs vāstissimī flūminis in montis jugō sunt; mons ille flūmen nōn ūnō ōre ēmittit; flūminī duōbus fontibus iter aperit. 5. Flūmen in mare fluit, le fleuve coule dans la mer. In mare præcipitat, marī miscētur, lāpsū suō et cursū in mare prōfluit, īnfertur; multīs capitibus in Ōceanum īnfluit, se exonerat, se ēvolvit, aquās in mare dēfert, mare præceps subit, in mare cadit, in mare dēcidit, marī excipitur, accipitur, mergitur; Ōceanō exsorbētur; nōn ūnō ōstiō in mare dēvolvitur. 6. Flūmen agrōs præterfluit, la rivière coule à travers les campagnes. Propter agrōs fluit; agrōs secat, alluit; agrōs præfluit, subluit; agrōs dispescit; agrōs pervagātur, prælābitur, interfluit; circum ectos agrōs rigat; agrōs dīvidit, dirimit, distinguit, oberrat. 7. Flūmen altissimās habet rīpās, le fleuve a des rives très élevées. Fluvium præaltæ coercent ripæ; præruptīs undique rīpīs clauditur, cingitur fluvius; inter præaltās utrinque rīpās dēcurrit. 8. Flūmen inundat, le fleuve déborde. Magnīs commōtus tempestātibus fluvius, ita magnus et vehemēns factus est, nullīs ut rīpīs coercērī posset; fluvius super rīpās effūsus, sine ūllīs cœlestibus aquīs in altitūdinem īnsolitam crēvit; fluvius agrōs inundāvit cum magna strāge tectōrum, pecorumque et hominum perniciē; amnis late restāgnāvit; amnis continuīs auctus imbribus, extrā rīpās difflūxit, excurrit; alveum excessit; rīpās se superfūdit; rīpīs torrens aggerēs subruit, armenta, tecta, arborum truncōs impulit, et se super ruīnās ēvexit atque extulit. 9. Flūmen trānsīre, passer un fleuve. Superāre, trājicere, trānsīre flūmen; in adversam ripam trānsmittere; flūmen trānsgredī; mīlitēs fluvium trādūcere. Usus: 1. Flūmine secundō, en descendant le courant. Flūmine adversō, en remontant le courant. Flūmen gravissimās nāvēs perferens. Propter altitūdinem, rapiditātem, altitūdinem flūminis haustī pene aquīs. Per tortuōsī flūminis sinus flexusque dēvolvēbantur. Urbem a castrīs flūmen dirimit, une rivière sépare la ville du camp. Flūmen urbem mediam interfluit, le fleuve traverse la ville. 2. Transl. Flūmen ingeniī; flūmen ōrātiōnis."}
+{"id":"html:FLUO","headword":"FLŬŌ","text":"FLŬŌ, is, fluxi, fluxum, ere, n. Couler. Syn. Labor, mānō, excurrō, dēfluō. Adv. Incitātius, libere, longe lateque, longius ōrātiōnem, tardius numerum, æquāliter. Usus: 1. Quæ nātūra fluunt atque mānant, ut aqua. 2. Diffluō, dīlābor, s’écouler, échapper, s’évanouir. Fluit voluptās corporis. Fluunt omnia, nec diūtius ūnō eōdemque statū perdūrant. Mollitia fluere. Quæ dēlāpsa fluxērunt, severis lēgibus sunt vincienda. 3. Orior, sortir, émaner, venir de. Inde malum omne fluxit. Hæc ex eōdem fonte fluunt. 4. Fracta quædam et fluens ōrātiō. Cf. Flūmen."}
+{"id":"html:FLUVIATILIS","headword":"FLUVĬĀTĬLIS","text":"FLUVĬĀTĬLIS, e, gen. com. De fleuve. Usus: Bēstiæ aquātilēs, ut fluviātilēs testūdinēs."}
+{"id":"html:FLUVIUS","headword":"FLŬVĬUS","text":"FLŬVĬUS, ii, m. Fleuve, rivière. Syn. Flūmen, amnis, prōfluens. Epith. Atrātus, magnus, jūcundus. Usus: Fluvius sanguine fluxisse dīcitur. Cf. Flūmen."}
+{"id":"html:FLUXIO","headword":"FLUXĬO","text":"FLUXĬO, ōnis, f. Écoulement. Syn. Cursus. Usus: Fluxiōnēs aquārum."}
+{"id":"html:FLUXUS","headword":"FLUXUS","text":"FLUXUS, a, um, Qui coule, liquide; fragile; éphémère. Syn. Incertus, incōnstāns. Usus: Rēs nostræ, ut in secundīs fluxæ, ita in adversīs bonæ."}
+{"id":"html:FOCULUS","headword":"FŎCŬLUS","text":"FŎCŬLUS, i, m. Fourneau pour les sacrifices. Usus: Positō in rostrīs foculō."}
+{"id":"html:FOCUS","headword":"FŎCUS","text":"FŎCUS, i, m. Foyer, feu. Syn. Locus, ubi ignis fovētur. Epith. Focī adytī, penetrālēs, patriī, prīvātī, pūblicī. Usus: Prō aris et focis pugnāre. Ējicere aliquem domō nūdum ac focis patriīs, diīsque penātibus, sēdibus, aris exturbāre. Cf. Ignis."}
+{"id":"html:FODICO","headword":"FŎDĬCO","text":"FŎDĬCO, as, avi, are, a. Tourmenter, chagriner. Res fodicantes, quas malas arbitramur, ces choses qui inquiètent, que nous regardons comme mauvaises."}
+{"id":"html:FODIO","headword":"FŎDĬŌ","text":"FŎDĬŌ, is, ōdi, fossum, ere, a. Creuser. Syn. Effodio, perfodio. Phras. Fodere terram, retourner la terre, bêcher. Humum mōlīrī; humum alte ēgerere; vertere terram. Usus: Fodit, invenit aurī aliquantum. Pungit dolor, imofodit. Exspectā dum stimulīs fodiam? Altius fodientī silex ferrō impenetrābilis occurrit. Cf. Cunīculus."}
+{"id":"html:FŒDERATUS","headword":"FŒDĔRĀTUS","text":"FŒDĔRĀTUS, a, um, Allié. Syn. Fœdere et amīcitia conjunctus; armōrum sociī, fœdere illigātī. Usus: Fœderātī populī, cīvitātēs. Cf. Socius, Fœdus."}
+{"id":"html:FŒDISSIME","headword":"FŒDISSĬMĒ","text":"FŒDISSĬMĒ, Indignement. Syn. Turpissime."}
+{"id":"html:FŒDIFRAGES","headword":"FŒDĬFRĂGES","text":"FŒDĬFRĂGES, a, um, Qui viole les traités, infidèle, perfide. Syn. Qui fœdus frangit. Usus: Pœnī fœdifragī."}
+{"id":"html:FŒDITAS","headword":"FŒDĬTĀS","text":"FŒDĬTĀS, ātis, f. Laideur, difformité souillure. Syn. Turpitūdō, macula. Epith. Flāgitiōsa, intolerābilis. Usus: Dēprāvātio et fœditās turpificātī animī. Cf. Turpis."}
+{"id":"html:FŒDO","headword":"FŒDŌ","text":"FŒDŌ, as, avi, atum, are, a. Défigurer, souiller, salir. Syn. Maculō. Usus: Rōmam fœdāvit adventus tuus. Templa omnī turpitūdine, aliquem nefāriō scelere fœdāre. Cf. Maculō, Commaculō."}
+{"id":"html:FŒDUS_1","headword":"FŒDUS","text":"FŒDUS, a, um, Laid, difforme; honteux, infâme. Syn. Turpis, flāgitiōsus. )( Pūrus. Usus: Luxuria omnī ætātī turpis, tum senectūtī fœdissima est. Cf. Turpis."}
+{"id":"html:FŒDUS_2","headword":"FŒDUS","text":"FŒDUS, ĕris, n. Traité d’alliance, pacte, convention. Syn. Pactiō, fides, amīcitia rēgum et populōrum lege et religiōne sancita. Phras. 1. Fœdus cum aliquō facere, faire un pacte, conclure un traité avec qqn. Fœdus ferīre, icere, percutere, peragere; societāte ac fœdere se illigāre; aliquem sibi adjungere; fœdus cum aliquō jungere; fœdus sancīre, pacīscī cum aliquō; fœderibus cum hoste dēvincīre fidem; fœdus agere; fœdus cōnflāre armōrumque societātem cum alterō; fœdus ac societātem inīre; armōrum societātem data atque accepta fide cōnfirmāre; fœdere conjungī. 2. Ad fœdus accēdere, se lier avec qqn. Societātem cum aliquō coīre; in fœdus trānsīre; in amīcitiam et societātem venīre; societātem facere; fœdus pangere cum aliquō; accipī in jūs æquum; inter sociōs amīcōsque pactō fœderis adscrībī. 3. Fœdus servāre, garder, observer un traité. Fœdere stāre, in fide perstāre; ultima prō fide experīrī. Cf. Fidēlis, Fidem servō. 4. Fœdus frangere, fouler aux pieds, violer, rompre, déchirer un traité. Fœdus īnfirmāre, negligere, violāre, frangere, rumpere; contrā fœdus facere; fidem prōdere; conventiōnēs pactiōnēsque perturbāre; pacta ac conventa convellere, rescindere, irrita ac vāna facere; pactīs, conventīs nōn stāre. 5. Fœdus renovāre, renouer l’amitié, cōnfirmāre; pūblicās fœderum religiōnēs īnstaurāre. Cf. Amīcitiam renovāre. Usus: Adversus fœdus stāre. Fœdus scrībere, tabulīs incidere. Cf. Societās."}
+{"id":"html:FŒNEUS","headword":"FŒNEUS","text":"FŒNEUS, a, um, De foin. Usus: Fœnea hominum simulācra."}
+{"id":"html:FŒNUM","headword":"FŒNUM","text":"FŒNUM, i, n. Foin. Usus: Fœnum secāre, dēmetere; furcillīs versāre, colligere, cōnstruere, in striam coarctāre, in manipulōs colligere, in metās exstruere, sub tectum congerere, in tabulāta componere."}
+{"id":"html:FŒTEO","headword":"FŒTĔO","text":"FŒTĔO, es, ere, n. Sentir mauvais. Syn. Male oleō. Phras. (Fœtet ex ōre, Vulg.), il a mauvaise haleine. Anima illī fœtet, fœtente est spīritū; ne quidem animam cōnservāre pūram potuit; ōre fœtidō tēterrimam nōbīs pestem inhālat; homo contāminātō spīritū, qui omnes ab se odōris gravitāte ac fœditāte dēpellat, qui aliōrum nāribus maximam exhibeat molestiam; anima fœtida senis. Usus: Anima illī fœtet. Cf. Fœtor."}
+{"id":"html:FŒTIDUS","headword":"FŒTĬDUS","text":"FŒTĬDUS, a, um, Qui sent mauvais, fétide, infect. Usus: Os fœtidum."}
+{"id":"html:FŒTOR","headword":"FŒTOR","text":"FŒTOR, ōris, m. Mauvaise odeur, infection. Syn. Pūtidus et malus odor. Usus: Jacēbat in suō fœtōre et fimō."}
+{"id":"html:FOLIUM","headword":"FOLĬUM","text":"FOLĬUM, ii, n. Feuille. Epith. Aridum. Phras. Folia dēcidunt, les feuilles tombent. Folia dēfluunt; arbor folia dīmittit; foliīs exuuntur, nūdantur arborēs. Usus: In arboribus truncus, ramī, folia."}
+{"id":"html:FOLLICULUS","headword":"FOLLĬCŬLUS","text":"FOLLĬCŬLUS, i, m. Petit sac. Saccus, quo parricidarum caput involvebatur. Epith. Lupīnus. Usus: Os folliculō obvolūtum."}
+{"id":"html:FOLLIS","headword":"FOLLIS","text":"FOLLIS, is, m. Soufflet (pour le feu). Instrumentum ad ignem excitandum. Usus: Id sine follibus et incūdibus efficī nōn potest. Admōtīs follibus, flātū ignem accendere."}
+{"id":"html:FOMENTUM","headword":"FŌMENTUM","text":"FŌMENTUM, i, n. Topique, calmant, lénitif. Syn. Delinitio. Usus: Hæc sunt sōlātia, hæc fōmenta hūmānōrum malōrum. Fortitūdinis fōmentō mītigātur dolor. Cf. Remedium."}
+{"id":"html:FONS","headword":"FŌNS","text":"FŌNS, fontis, m. Source, fontaine. Epith. Dulcis atque plēnissimus piscium, perennis, sanctus augustusque, fontēs recentēs, reconditī. Usus: 1. Fōns ex summō montis excurrit, et magnō aquārum strepitū cadit, prendre sa source. Lūcum fōns perennī rigābat aqua, arroser. Fontis vēnās intercidere, vēnās āvertere, couper. Fontem exhaurīre, tarir. Fōns aquæ dulcis. Fontium gelidæ perennitātēs. Summa locī salūbritās et cōpia, plūribus circumjectīs fontibus perennium aquārum. 2. Principium, orīgō, caput, source, principe, origine, sujet. E fontibus potius hauriant, quam rīvulōs doctrīnæ cōnsectentur. Philosophiæ fontēs aperīre. Cōnsiliōrum, calamitātum omnium fontēs."}
+{"id":"html:FORAMEN","headword":"FŎRĀMEN","text":"FŎRĀMEN, ĭnīs, n. Trou. Phras. Forāmen in mūrō facere, percer un trou dans un mur. Parietem perfodere, perforāre, perrumpere; mūrum terebrāre, trānsverberāre, pertundere. Usus: Forāmina illa, quæ patent ad animum a corpore. Cf. Sēnsus."}
+{"id":"html:FORAS","headword":"FŎRĀS","text":"FŎRĀS, Dehors (avec mouv.). Syn. Extrā. Usus: Forās prōjicere, extrūdere. Scrīpta forās dare. Accessiō ædium forās projecta, forās ēminens."}
+{"id":"html:FORCEPS","headword":"FORCEPS","text":"FORCEPS, ĭpis, m. et f. Tenailles, pince."}
+{"id":"html:FORENSIS","headword":"FŎRĒNSIS","text":"FŎRĒNSIS, e, gen. com. De la place publique, du forum, judiciaire. Syn. Jūdiciālis, pūblicus. Usus: Ōrātiō jūdiciālis, forēnsis, concertātōria. Negōtia forēnsia, et extrānea."}
+{"id":"html:FORES","headword":"FŎRĒS","text":"FŎRĒS, ĭum, f. pl. Porte. Syn. Jānua, ōstium, aditus. Usus: 1. Forēs aperīre, claudere, effringere, pulsāre. 2. Ingressus, initium, ouverture, entrée, accès. Amīcitiæ et familiāritātis forēs alicui aperīre, patefacere."}
+{"id":"html:FORI","headword":"FŎRĪ","text":"FŎRĪ, ōrum, m. pl. Tillac. Syn. Tabulāta navium a puppī ad prōram per mediam nāvim. Usus: Alii malum scandunt, alii per forōs currunt."}
+{"id":"html:FORIS","headword":"FŎRIS","text":"FŎRIS, Dehors (sans mouv.). Syn. Extrā, extrīnsecus, in lūce atque oculīs cīvium. )( Domī, intus. Usus: Cōnsilium domī, arma foris. Foris dēlātæ merces."}
+{"id":"html:FORMA","headword":"FŌRMA","text":"FŌRMA, æ, f. Forme, beauté. Syn. Figūra, species. Epith. Certa, magna, maxime sibi cognāta, duplex, ēgregia, eximia, fōrmōsior, generōsa, magnifica, globōsa, hūmāna, ignea, impolīta, rudis, insita in mentibus nostrīs, muliebris, mūtābilis, nova, perfecta, rotunda, similis, tota, virīlis, ultima, ūna et cōnsentiens philosophiæ. Phras. 1. Forma est nōn admodum venusta, il n’est pas très beau. Figūra et līneāmentīs nōn est admodum pulchrīs; habitū formaque corporis nōn optima; corporis et līneāmentōrum cōnfōrmātiō, membrōrum compositiō in eo nōn est venustissima; aspectū ac speciē paulum horridiōre est; multum abest ab ēlegantia formæque dignitāte; nihil in illō est ad aspectum venustī ac præclārī; honesta magis, quam līberālī atque ēgregia forma est; nulla in eo oris dignitās, ac ne honestās quidem. Cf. Dēformis. 2. Forma est plēna dignitātis ac majestātis, sa beauté est pleine de grâce et de majesté. Habitus formaque virī aliquantulum amplior augustiorque hūmāna. Habitūdo corporis ea est, quæ facile indicāret, quantus animus latēret; mīra in eo oris dignitās, ac forma plane rēgia. Vir est speciē ac pulchritūdine īnsignis; eximia hominī corporis species est. Cf. Pulcher. Usus: 1. Omnium animantium formam vincit figūra hominum. Imāgō, forma, nota, simulucrum. Līberālī forma adolescēns. 2. Caracter, notiō, idée, plan, modèle. Exprimere formam reīpūblicæ hōrum temporum. Forma ædificiī. Forma et figūra dīcendī; officiī honestī forma."}
+{"id":"html:FORMICA","headword":"FORMĪCA","text":"FORMĪCA, æ, f. Fourmi. Usus: In formīca nōn modo sēnsus, sed etiam mēns, ratiō, memoria vidērī possit."}
+{"id":"html:FORMIDO_1","headword":"FORMĪDŌ","text":"FORMĪDŌ, ĭnīs, f. Crainte, frayeur. Syn. Timor, pavor. Epith. Horribilis, subita, imprōvīsa, summa, tanta. Usus: Minās jactāre, formīdinēs, fugās, terrōrēs. Formīdinem injicere, impōnere. Cf. Metus."}
+{"id":"html:FORMIDO_2","headword":"FORMĪDŌ","text":"FORMĪDŌ, as, avi, atum, are, n. et a. Avoir peur, craindre, redouter. Syn. Metuō, paveo. Usus: Formīdāre omnia. Ūnus ausus est, quod omnium fūgisset formīdāssetque audācia. Cf. Timeō."}
+{"id":"html:FORMIDOLOSE","headword":"FORMĪDŎLŌSĒ","text":"FORMĪDŎLŌSĒ, Avec timidité. Syn. Timide. Cf. Timide."}
+{"id":"html:FORMIDOLOSUS","headword":"FORMĪDŎLŌSUS","text":"FORMĪDŎLŌSUS, a, um, Effrayant, terrible. Syn. Horribilis. Usus: Dubium et formīdolōsissimum bellum. Cf. Terribilis."}
+{"id":"html:FORMO","headword":"FŌRMŌ","text":"FŌRMŌ, as, avi, atum, are, a. Donner une forme, façonner. Syn. Figūrō, fingō, effingō. )( Dēformō. Adv. Decore. Usus: Fōrmāre ōrātiōnem, eamque variāre ac distinguere. Nōs verba, ut cēram fingimus et fōrmāmus. Ut temperātus est āēr, ita puerī animantur et fōrmantur. Juventūtem præceptīs; consuētūdinem, mōrēs fōrmāre, cōnfōrmāre. Se ad alterius mōrēs fingere, fōrmāre. Cf. Fingō."}
+{"id":"html:FORMOSITAS","headword":"FŌRMŌSĬTĀS","text":"FŌRMŌSĬTĀS, ātis, f. Belles formes, beauté. Syn. Pulchritūdō, forma. Usus: Decorum positum est in tribus rēbus, fōrmōsitāte, ōrdine, ōrnātū ad actiōnem aptō. Cf. Pulchritūdō, Forma."}
+{"id":"html:FORMOSUS","headword":"FORMŌSUS","text":"FORMŌSUS, a, um, Beau. Syn. Pulcher, qui eximia faciē est, ad aspectum venustus. )( Dēformis. Usus: Fōrmōsissimæ virginēs. Cf. Pulcher."}
+{"id":"html:FORMULA","headword":"FŌRMŬLA","text":"FŌRMŬLA, æ, f. Règle, loi; formule de droit. Syn. Præscriptum, norma. Epith. Augustissima, antīquissima, certa, plēna, cōnsentānea ratiōnī. Usus: 1. Testāmentōrum, sponsiōnum, postulātiōnum, jūdiciōrum, jūriscōnsultōrum fōrmulæ. 2. Norma, rēgula, règle, loi. Fōrmula quædam cōnstituenda, quam sequentēs, ab officiō nunquam aberrēmus. Erit hæc fōrmula Stōicōrum disciplīnæ maxime cōnsentānea."}
+{"id":"html:FORNAX","headword":"FORNĀX","text":"FORNĀX, ācis, f. Four, fourneau. Usus: Ardentēs fornācēs."}
+{"id":"html:FORNICATUS","headword":"FORNĬCĀTUS","text":"FORNĬCĀTUS, a, um, Fait en voûte, cintré. Syn. Qui fornicem habet. Usus: Pariēs fornicātus, mur plein, en voûte. (Fornicor, fornicātio, fornication, vulg. sunt.) Cf. Scortor."}
+{"id":"html:FORNIX","headword":"FORNIX","text":"FORNIX, ĭcis, m. Voûte, cintre, arc. Syn. Testūdō, camera, arcus. Usus: Fornix vitium fēcit."}
+{"id":"html:FORS","headword":"FORS","text":"FORS, fortis, f. Hasard, fortune, sort. Syn. Fortūna. Usus: Fors domina campī. Ut fors tulerit, à l’aventure, au gré du hasard."}
+{"id":"html:FORSITAN","headword":"FORSITAN","text":"FORSITAN, Peut-être. Syn. Fortāssis, fortāsse. Usus: Forsitan quærātis, quid sit?"}
+{"id":"html:FORTASSE","headword":"FORTĀSSE","text":"FORTĀSSE, Peut-être. Syn. Forsitan. Usus: Puer fortāsse fatuus."}
+{"id":"html:FORTASSIS","headword":"FORTĀSSIS","text":"FORTĀSSIS, Peut-être. Syn. Fortāsse."}
+{"id":"html:FORTE","headword":"FORTE","text":"FORTE, Par hasard. Syn. Cāsū, fortūna, fortāsse, forsan. Usus: Forte ēvenit, ut Puteolōs venīrem. Cf. Casus."}
+{"id":"html:FORTIFICO","headword":"FORTĬFĬCŌ","text":"FORTĬFĬCŌ, as, are, a. Fortifier. Usus: Animum fortificāre."}
+{"id":"html:FORTIS","headword":"FORTIS","text":"FORTIS, e, gen. com. Fort, courageux; solide. Syn. Magnanimus, acer, strēnuus, constans, potens, rōbustus, valens, invictus, animōsus, multum rōboris habēns, in quō multum est rōboris et virtūtis, maximī animī; qui omnia in se esse posita dūcit, et hūmānōs casus virtūte īnferiōrēs putat. )( Ignāvus. Adv. Ēgregie, maxime, sane, vere. Phras. 1. Est vir fortis, cet homme est courageux. Vir est singulārī animī magnitūdine, qui hūmāna omnia premat, casus contemnat hūmānōs, omnia, quæ in hominem cadere possunt, subter se habeat, et dēspiciat. Est celsus et ērectus, quique ea, quæ hominī accidere possunt, omnia parva dūcat; est stabilī, firmō et magnō animō; animō præditus firmō ac constantī. Vir altus et excellens, vere fortis, īnfrā se omnia hūmāna dūcēns; rōbustō animō, et invicta constantia; cui suppetunt animī ad invidiam sustinendam; quem nullus terror unquam dējiciat; cui magnitūdō animī, ne fortūna quidem infracta; cui tantum rōboris animō, tanta animī præsentia, nihil ut eum frangere, dēbilitāre nihil possit. 2. Fortis animō vīribusque, homme au corps robuste et à l’âme intrépide. Ingēns animī viriumque, prævalidus pari vīribus animō; vīribus ingēns bellātorque prīmus; vigēbat animō corporeque, vix ut rōbur ejus viresque sustinēre vis ulla posset. Cf. Animus, Rōbustus, Expositus. Usus: Virī fortēs, quōrum opera eximia in rēbus gerendīs exstitit. Vir fortis, acris animī magnīque. Animī impetū fortissimō. Cf. Fortitūdō, Assuesco malīs."}
+{"id":"html:FORTITER","headword":"FORTĬTER","text":"FORTĬTER, Fortement, solidement; énergiquement, bravement; avec courage. Syn. Animōse, virīliter, cōnstanter, nervōse, ācriter, strēnue, magnō animō fortīque; magnō præsentīque animō. Phras. Fortiter tulit injūriam, il supporta courageusement cette injure. In atrōcī calumnia virtūs ejus nihil contremuit; magnō ēlātōque animō; nullō trepidātiōnis signō; animō strēnuō ac impavidō casum acerbissimum excēpit. Cf. Animus."}
+{"id":"html:FORTITUDO","headword":"FORTĬTŪDŌ","text":"FORTĬTŪDŌ, ĭnīs, f. Force d’âme, courage, fermeté. Syn. Magnitūdō animī, et rōbur; animī excelsī, atque invictī magnitūdō; animī excellentia; elatiō magnitūdōque animī; animī excellentis præstantia; animī præsentia, rōbur, vis, excelsitās et magnitūdō; acer animus et præsens, magna vī et incrēdibilī animus. )( Ignāvia, inertia, timiditās. Epith. Custos dignitātis, incrēdibilis, jūcunda audītū, præsens, princeps, propria virī, rabiōsa, rōbusta et stabilis. Phras. Ad omnes casus, quibus hūmāna vīta exposita est, animī fortitūdine me dēfendō, la vigueur de mon âme me protège contre les malheurs auxquels la vie de l’homme est exposée. Ad hūmāna omnia, quibus vīta hūmāna subjecta est, fortis sum; contrā fortūnam firmus, parātus, armātus, validus, firmissimīs animī præsidiīs mūnītus sum; minimum labōrō de hūmānīs cāsibus; sūsque deque rēs hūmānās faciō, contemnō, negligō, dēspiciō, āspernor; hūmānīs cāsibus animī præstantia, virtūte, fortitūdine resistō. Fortūnæ cōnātibus obviam eo, occurro; objiciō me, oppōno me fortiter atque ācriter. Spernō fortūnam fretus cōnscientia. Adversa, īnfesta, īnfēnsa, inīqua mihi est fortūna, valet tamen; seipsō nītitur, sua in seipsō præsidia pōnit; a se ipsō præsidium omne petit animus meus adversus fortūnæ vim, impetum, cōnātus, injūriam, tēla omnia. Mea me contrā fortūnam cōnscientia fortem facit, cōnfirmat, auget vīribus, validiōrem reddit; mihi animōs, virtūtem, vires, fortitūdinem, firmitātem addit. Acerbe me exagitat fortūna, tamen minimum rēs me hūmānæ commovent, afficiunt, perturbant. Usus: Fortitūdō est consīderāta perīculōrum susceptiō, labōrum perpessiō, dolōrum labōrumque contemptiō. Fortitūdinis proprium est nihil extimēscere; omnia hūmāna dēspicere; nihil quod hominī accidere potest, intolerandum putāre. Fortitūdō præcipue in mortis ac dolōris contemptiōne spectātur. Fortitūdō est scientia perferendārum rērum, vel affectiō animī in patiendō, hūmānæ legī parens sine timōre. Ejus comitēs magnitūdō animī, gravitās, patientia, rērum hūmānārum dēspicientia. Venientibus malīs obstat. Fortitūdō est rērum magnārum appetītiō, rērum humilium contemptiō, labōris cum ūtilitātis ratiōne perpessiō."}
+{"id":"html:FORTUITO","headword":"FORTŬĪTŌ","text":"FORTŬĪTŌ, Par hasard, fortuitement. Syn. Fortuitu, cāsū, temere, forte. )( Consultō. Usus: Cāsū et fortuitō factum est. Repentīna aliqua voluntāte, et fortuitō incidere in aliquid agendum. Cf. Casus."}
+{"id":"html:FORTUITU","headword":"FORTUĬTU","text":"FORTUĬTU, * Par hasard, fortuitement. Syn. Fortuitō. Usus: Id tibi nōn excidit fortuitu, sed scriptum, meditātum, cōgitatum attulistī. Temere, ac fortuitu, inconsīderāte, negligenter aliquid facere. Cāsū et fortuitu nāvis in portum dēlāta est."}
+{"id":"html:FORTUITUS","headword":"FORTŬĪTUS","text":"FORTŬĪTUS, a, um, Accidentel, fortuit. Syn. In fortūna positus, nōn prōvīsus. Usus: Fortuita bona. Fortuita atomōrum concursiō; fortuita et subita ōrātiō, discours improvisé."}
+{"id":"html:FORTUNA","headword":"FORTŪNA","text":"FORTŪNA, æ, f. Fortune, sort, destin. Syn. Sors, fors, casus, temeritas, ēventus, mora, conditio. )( Cōnsilium, ratiō. Epith. Adversa, āversa, afflicta, perdita, aliēna, amplissima, anceps, cæca, commūnis, dispar, dissimilis, diuturna, domina rērum hūmānārum, dubia, dūra, crūdēlis, ēgregia, excellens, exigua, eximia, externa, extrēma, falsa et volucris, fātālis, flōrentissima, fluxa, fortūnātior, fragilis, gravis acerbaque, inclīnāta et prope jacēns, incolumis, incrēdibilis, inferior, īnfesta, infima, īnsāna, integra, levis, magna, mala, mortālis, multa, optābilis, optima, particeps, perdita, populāris, præcipua, præstans flōrensque, pristina, propitia, prospera, æquābilis perpetuaque, singulāris, spoliāta, stabilis, summa, tanta, tuta tranquillaque, turpis, vaga volubilisque, vetus, volucris. Phras. 1. Fortūnam suam sibi quisque ipse parat, chaque homme est l’artisan de sa propre fortune. Fortūnæ quisque suæ faber est; mōrēs cuique sui fortūnam fingunt, conciliant; fortūnam sibi quisque facit; sibi quisque, nōn fortūnæ, incrēmenta sua dēbet. 2. Quæcumque fortūna fuerit, tentābō rem, quoi qu’il arrive, j’essaierai. Fortūnæ perīculum faciam; fortūnam tentābō; fortūnæ me committam; fortī rem committam; in aleam quamvīs dubiam ībō; rem in casum ēventus, quamvīs ancipitis, committam; fortūnam, quæcumque oblāta mihi fuerit, complectar; quemcumque cursum fortūna dederit; utcumque rēs cadet; quodcumque fors obtulerit; quemcumque fors casum tulerit; quōcumque fortūna rem dederit; quīcumque casus negōtium gubernārit. 3. In hoc bellō partēs sequar, quibus fortūna fāverit, dans cette guerre, je suivrai le parti que favorisera la fortune. Ad fortūnam inclīnābō; fortūnæ mea cōnsilia applicābō. Quō fortūna rem dederit, inclīnārit; quibus partibus se fors dederit, quibus affulserit fortūna; quibus aspīrārit; cum quibus ratiō ac fortūna steterit, ad eās me aggregābō. 4. Fortūna in bellō multum potest, le hasard est puissant à la guerre. Fortūna rērum quidem hūmānārum, sed maxime campī domina. Magna est vis fortūnæ in utramque partem, seu ad rēs secundās, seu adversās. Bellicīs in rēbus sæpe fortūna plūs, quam ratiō potest. 5. Fortūna modo prospera, modo adversa ūtimur, nous sommes tantôt heureux, tantôt malheureux. Fere conjunctio est secundæ, dubiæque fortūnæ. Ab excitāta fortūna ad inclīnātam fere dēscīscimus; jam flōrentissima ūtimur, jam dūriōre cōnflīctāmur. Varietāte fortūnæ jactāmur, prosperīs nunc rēbus, nunc ambiguīs. 6. Fortūna prospera moderāte ūtitur, il est modeste dans la prospérité. In rēbus secundīs, et ad voluntātem fluentibus minime ēlātus est; in secundissimīs rēbus, etiam rēs maximās fortūna suffrāgante cōnsecūtus, minime īnsolēscit; modum etiam secundīs rēbus nōvit impōnere, nec nimis crēdere serēnitātī præsentis fortūnæ. Prūdēns homo, et meritō felix, qui cum præstō habeat ubique fortūnam, eamdem tamen verētur, qua aspīrante rēs maximās gessit. Quamquam omnia illī a fortūna data, tribūta sint, nunquam tamen superbum se præbet in tanta fortūna; fortūnam etiam secundam pulcherrime ferre nōvit; ejus animum nōn magis prospera effert fortūna, quam adversa dējicit. Virtūte fortūnam adæquat, nec secunda insolens, nec adversa dejectus. 7. Fortūna ūtor adversa, je suis malheureux, la chance m’est contraire. Fortūna mihi undique adversātur; nihil usquam secundī est; tempestātēs procellæque aliæ ex aliīs mihi subeundæ sunt. Fortūnæ fulminibus ūnus petor; undique me īnfestat, oppugnat, exagitat, vexat, premit; cōnsilia mea ēvertit, discutit, prōflīgat adversa fortūna. Pertinax me fortūna urgēre, se mihi objicere nōn dēsinit. Inimīcam ubique experior fortūnam, male mihi cum fortūna convenit, percussus fortūnæ vī jaceō; jacent rēs meæ ac fortūnæ; alius ex aliō casus rērum mearum tranquillitātem perturbat; fortūna ūtor īnfesta, īnfēnsa, inīqua, dūra, acerba, aspera, difficilī; novīs semper fortūnæ tēlis ac ictibus expositus, subjectus sum; alius ex aliō casus me afflīgit, pessumdat; novum identidem vulnus a fortūna accipiō; fortūna afflicta opprimor; in novās semper difficultātēs, calamitātēs incurrō; novīs calamitātibus involvor, implicor; in maximās me difficultātēs fortūna conjicit; sempiterna nox fortūnīs meis offunditur; omnium, qui vīvunt usquam, gentium sum miserrimus. Quis me homo est miserior? Omnes fēlīcitātēs mihi adversantur; ærumnās omnes omnium superō ærumnīs meis. Cf. Miser. 8. Vīta hūmāna multīs est exposita fortūnæ injūriīs, la vie de l’homme est exposée à tous les coups du sort. Innumerīs fortūnæ tēlis patet hominum vīta; innumera fortūnæ tēla impendent, imminent vītæ nostræ; casus plūrimī, ēventus rērum variī singulis prope horīs extimēscendī. Quisquis vītam ingreditur, quisquis in hanc lūcem prōdit, quisquis spīritum e cœlō dūcit, quisquis hujus lūcis ūsūra fruitur, eum casus innumerābilēs manent; ei, et quæ velit, et quæ nōlit, exspectanda multa sunt; ejus animus ex variō rērum ēventū perpetuō flūctuet, necesse est. Omnium rērum hūmānārum vicissitūdō est, nulla nōbīs nōn timenda, nōn excitanda. Dum in terrīs sumus, dēgimus, ætātem exigimus; dum inter vīvōs agimus, est vicissitūdō, est fortūnæ inclēmentia, est fortūnæ vis in utramque partem. Quam vaga volubilisque fortūna, tam varia commūtābilisque vītæ nostræ ratiō est; in cāsū atque fortūna bona corporis, et quæ extrā corpus sita sunt et collocāta. 9. Fortūna est incōnstāns, la fortune est inconstante. Varietas est propria fortūnæ; volubilis ejus rota versātur semper; variī sunt incertīque casus; usque variat fortūna; mōmentō temporis vertitur, lūbrica est et versātilis, nec invīta tenerī potest. Crēbra fortūnæ est varietas; jactāmur invicem per lūdibria fortūnæ; nihil tam contrārium constantiæ, quam fortūna, fortūna amīca varietātī constantiam respuit; fortūna ab inconstantia sējungī nōn potest; vaga est volubilisque fortūna; nunquam eōdem diū vestīgiō stat fortūna. 10. Fortūna se vertit, la chance tourne. Fortūna retrō volvitur; hic casus vertentī nōs præbet fortūnæ, fortūna se inclīnat, cōnsiliīs obstat et adversātur; a fortūna dērelictī sumus; fortūna vertitur, variat nunc, dīlābitur fortūna, fortūna nōs dēstituit. Usus: 1. Fortūna prospera, æquābilis perpetuaque, prospérité, bonne fortune. Fortūna inclīnāta, et prope jacēns, malheur, fortune qui penche, qui déchoit. Fortūna adversa, āversa, afflicta, perdita, acerba, adversité, mauvaise fortune. Fortūna varia, commūtābilis, vaga, volubilis, fluxa, anceps, dubia, fortune capricieuse, aveugle, hasard. Fortūna utraque, la bonne et la mauvaise fortune. Fortūnam bellī tentāre, perīclitārī, tenter les hasards de la guerre. Ferre, subīre pulcherrime secundam et adversam fortūnam, supporter parfaitement la bonne et la mauvaise fortune. Fortūnæ obsequī, cēdere, céder à la fortune. Omnis spes, ratiō et cōgitātiō illī ex fortūna pendet, il abandonne tout au hasard. Fortūnæ cōnsilia sua applicāre, rechercher la fortune, régler ses desseins d’après la fortune. Cum virtūte fortūnam adæquāre, être aussi vertueux que fortuné. 2. Conditio, état, condition. Hominēs infima fortūna, hommes de la dernière classe. Num versor tecum in eadem fortūna? Cf. Felix, Fēlīcitas, Calamitās, Miser, Miseria."}
+{"id":"html:FORTUNÆ","headword":"FORTŪNÆ","text":"FORTŪNÆ, arum, f. pl. Biens, richesses, revenus, fortune. Syn. Bona, cōpiæ, opes, dīvitiæ, dōna fortūnæ, rēs, quās fortūna tribuit, bona, quæ alicui a fortūna data sunt, rēs familiāris. Phras. Fortūnīs aliquem prīvāre, priver qqn de ses biens. Fortūnās alicujus prōdere; in fortūnās invādere, fortūnīs aliquem exuere, orbāre, spoliāre, ēvertere; dēturbāre aliquem de fortūnīs. Usus: Aliquem fortūnīs augēre, cumulāre, combler de biens. Alicujus fortūnīs imminēre, menacer la fortune de qqn. Fortūnās dissipāre, dissiper ses biens. Fortūnās āmittere, perdre sa fortune. Fortūnās cum morte dīmittere, abandonner. Fortūnās suās ac dignitātem obtinēre. Fortūnīs frui. Per fortūnās! (fōrmula obtestantis). Cf. Dīvitiæ, Opes, Bona."}
+{"id":"html:FORTUNATE","headword":"FORTŪNĀTĒ","text":"FORTŪNĀTĒ, D’une manière heureuse. Syn. Fēlīciter. Usus: Fortūnāte beāteque vīvere. Cf. Fēlīciter."}
+{"id":"html:FORTUNATUS","headword":"FORTŪNĀTUS","text":"FORTŪNĀTUS, a, um, Fortuné, riche, opulent; heureux. Syn. Felix, cui ventī valdē secundī, cui fortūna ubique præstō est; incrēdibilī fortūna cumulātus, cui ad fēlīcitātem nihil deest; cui recte rēs omnes sub manus succēdunt. )( Īnfēlīx, miser. Adv. Usus: Nobilis, fortūnātus homo. Cf. Felix."}
+{"id":"html:FORTUNO","headword":"FORTŪNŌ","text":"FORTŪNŌ, as, avi, atum, are, a. Rendre heureux. Syn. Servō, augeō. Phras. DEUS te fortūnet, que DIEU vous fasse réussir. Tū quod agis, id velim DEUS approbet; DEUS inceptīs tuīs successus det prosperōs; DEUS tibi optāta ferat omnia; DEUS faxit, ut fēlīcia faustaque sint, quæ suscipis; faveat aspīretque cōnsiliō tuō; felix adsit inceptīs tuīs; bene vertat DEUS, quod agis; DEUS vōtīs tuīs optātisque cumulāte respondeat; faveant Superi tuīs cōnātibus; fortūnet DEUS, quod tibi in manibus est; dīvī te omnes adjuvent, ut bonīs avibus cœpta rēs meliōribus exeat; ut, quod Superis fortūnantibus īnstituistī, id propitiō Nūmine absolvās; ut, quod aggressus, quod auspicātus es, id succēdat optime, id fauste ac fēlīciter ēveniat, cadat; prosperum ēventum sortiātur; ad felicem exitum perdūcātur; DEUM tibi hæc cōnsilia fortūnāre cupiō. Cf. Precandī fōrmulæ. Usus: Tibi patrimōnium dii fortūnent! Honōrem tibi deōs fortūnāre volo."}
+{"id":"html:FORUM","headword":"FŎRUM","text":"FŎRUM, i, n. Forum, place publique. Epith. Celeberrimum, commūne, inīquum, maximum, medium, molestum, mūtum, plēnum, refertum mīlitibus, totum, transversum, nōn modo vacuum a bonīs, sed etiam a līberis ināne. Usus: 1. Forum boārium, olitōrium, piscārium. 2. Jūdicia pūblica, tribunal, barreau. Forum ēgit in prōvincia. Postquam forum attigistī, nihil fēcistī, nisi plēnum dignitātis. Forum colere. Forum refrīxit."}
+{"id":"html:FOSSA","headword":"FOSSA","text":"FOSSA, æ, f. Fosse, fossé. Epith. Abundans gurgitibus, lāta. Phras. 1. Fossam facere, faire une fosse. Fossam dēprimere; fossam obdūcere, dūcere. 2. Fossa mūnīre oppidum, entourer la ville d’un fossé, d’un retranchement. Oppidum fossa ac vallō circumdare, mūnīre, circummūnīre, sēpīre. Usus: Fossæ plūribus locīs objectæ iter abrūperant. Rhēnī fossa gurgitibus abundans."}
+{"id":"html:FOSSIO","headword":"FOSSĬŌ","text":"FOSSĬŌ, ōnis, f. Action de creuser. Epith. Recēns. Usus: Agrī fossiōnēs et repastinātiōnēs. Terra recentī fossiōne fūmāns."}
+{"id":"html:FOSSOR","headword":"FOSSOR","text":"FOSSOR, ōris, Cultivateur; fossoyeur. Syn. Qui fodit."}
+{"id":"html:FOVEA","headword":"FŎVĔA","text":"FŎVĔA, æ, f. Trou, trappe, fosse; piége. Syn. Fossa, scrobs. Usus: In foveam incidit."}
+{"id":"html:FOVEO","headword":"FŎVĔŌ","text":"FŎVĔŌ, es, fōvī, fōtum, ere, a. Soigner, entretenir, protéger, aimer. Syn. Tegō, alō, tueor, retineō. Usus: Inimīcum meum ita fovēbant, ita in manibus habēbant, ita ōsculabantur. Fovē amōrem, et augē, quō in me ferēbāris. Semper te fovēbō, et quibuscumque rēbus poterō, augēbō. Omnibus me rēbus semper fōvit et ōrnāvit. Hoc enimvēro est alere vitium et fovēre. Cf. Alō, Tueor, Faveō."}
+{"id":"html:FRACTUS","headword":"FRACTUS","text":"FRACTUS, a, um, Brisé; abattu. Syn. Infractus, dēbilitātus, afflictus. Usus: Qui me animō nimis fractō esse, atque afflictō, loquebantur."}
+{"id":"html:FRAGILIS","headword":"FRĂGĬLIS","text":"FRĂGĬLIS, e, gen. com. Fragile. Syn. Cadūcus. )( Firmus, stabilis. Usus: Corpus fragile, cadūcum, animus sempiternus. Quis stabile futūrum et firmum cōnfīdat, quod fragile et cadūcum sit? Cf. Īnfirmus, Hūmānus, Dēbilis."}
+{"id":"html:FRAGILITAS","headword":"FRAGĬLĬTĀS","text":"FRAGĬLĬTĀS, ātis, f. Fragilité; faiblesse. Usus: Fragilitātem nātūræ commūnis et imbēcillitātem, et casus hūmānōs et incertōs ēventus valētūdinis pertimēscō."}
+{"id":"html:FRAGMENTUM","headword":"FRAGMENTUM","text":"FRAGMENTUM, i, n. Fragment, morceau, débris. Syn. Reī fractæ pars, frustum. Usus: Fragmenta lapidum, lignōrum."}
+{"id":"html:FRAGOR","headword":"FRĂGOR","text":"FRĂGOR, ōris, m. Bruit éclatant, fracas. Syn. Reī fractæ sonitus, strepitus."}
+{"id":"html:FRAGRO","headword":"FRAGRŌ","text":"FRAGRŌ, as, are, n. Exhaler une odeur forte. Syn. Odōrem reddō, odōrem afflō."}
+{"id":"html:FRANGO","headword":"FRANGŌ","text":"FRANGŌ, is, frēgī, fractum, ere, a. Briser, détruire. Syn. Īnfringō, cōnfringō, perrumpō, comminuō, īnfirmō, contundō. Adv. Facile, vehementius. Phras. Frangere mūnīmenta oppidī, renverser les fortifications d’une ville. Convellere, laxāre, comminuere mūrōs; compāgēs operum interscindere; mœnia lacerāre, pinnās dētergēre; repāgula, valvās dēmōlīrī; valla quassāre, vellere; claustra īnfringere; dēcutere portās, exscindere. Usus: 1. Forēs frangere. Remōs frangere et dētergēre. 2. Cohibeo, coerceō, arrêter; réprimer, dompter. Animōs alicujus, spīritus, impetum, audāciam, furōrem, cupiditātēs, libīdinēs frangere, contundere. Pertināciam frangere et expugnāre. 3. Dēbilitō, īnfirmō, affaiblir, épuiser. Metū, dolōre, morbō, animō frangī; malōrum diūturnitāte frangī, et dolōrī succumbere. 4. Violō, violer. Fidem, fœdus frangere. 5. Remittō, diminuer. Frangit se calor. Cf. Dēstruō."}
+{"id":"html:FRATER","headword":"FRĀTER","text":"FRĀTER, tris, m. Frère. Syn. Germānus. Epith. Amantissimus, cārissimus, impius, levis, major, minimus, miser, optātissimus, optimus, ōrnātissimus, præditus pari pietāte et industria, suāvissimus. Frātrēs amantissimī et conjūnctissimī. Usus: Volo, mi frāter, frāterculō tuō crēdās. Concordissimī frātrēs."}
+{"id":"html:FRATERCULUS","headword":"FRĀTERCŬLUS","text":"FRĀTERCŬLUS, i, m. Petit frère. Syn. Frāter."}
+{"id":"html:FRATERNE","headword":"FRĀTERNĒ","text":"FRĀTERNĒ, Fraternellement. Syn. Germāne. Usus: Epistolæ nōn frāterne scrīptæ. Frāterne debes ignōscere."}
+{"id":"html:FRATERNUS","headword":"FRĀTERNUS","text":"FRĀTERNUS, a, um, Fraternel. Usus: Frāterna necessitūdō. Frāternum amōrem dēmōnstrāre in aliquem."}
+{"id":"html:FRATRICIDA","headword":"FRĀTRĬCĪDA","text":"FRĀTRĬCĪDA, æ, m. Fratricide. Usus: Parricīda, frātricīda."}
+{"id":"html:FRAUDATIO","headword":"FRAUDĀTĬŌ","text":"FRAUDĀTĬŌ, ōnis, f. Mauvaise foi. Syn. )( Fides. Usus: Inter bonōs bene agere oportet, et sine fraudātiōne."}
+{"id":"html:FRAUDATOR","headword":"FRAUDĀTOR","text":"FRAUDĀTOR, ōris, m. Fripon. Syn. Inficiator. Usus: Fraudātor crēditōrum, banqueroutier."}
+{"id":"html:FRAUDO","headword":"FRAUDŌ","text":"FRAUDŌ, as, avi, atum, are, a. Frauder, tromper, dépouiller. Syn. Fraudem faciō, fallō, dēstituō, lūdificō. Adv. Improbissime, palam. Usus: Fraudāre crēditōrēs. Qui socium pecūnia fraudāverit. Cf. Dēcipiō."}
+{"id":"html:FRAUDULENTUS","headword":"FRAUDŬLENTUS","text":"FRAUDŬLENTUS, a, um, Fourbe, trompeur. Syn. Fallāx, dolōsus, mendāx, malitiōsus. Phras. Fraudulentus homo est, c’est un fourbe. Ad fraudem acūtus; fallāciīs totus constat; fallāciīs ac fraudibus cōnsūtus est. Cf. Astūtus, Fallāx, Fallō."}
+{"id":"html:FRAUS","headword":"FRAUS","text":"FRAUS, fraudis, f. Mauvaise foi, ruse, fraude, perfidie. Syn. Dolus, malitia, fallācia, māchina, īnsidiæ, error, præstigiæ, circumscrīptiō. Epith. Capitālis, familiāris, impia, minima, præsens, scelerāta et nefāria, summa, valentior. Phras. 1. In fraudem hominēs impellere, tromper les hommes. In fraudem dēdūcere, agere, conjicere; fūcum, fallāciam facere; lūdificare hominēs; tenebrās iis offundere; dolīs eōs circumvenīre, circumdūcere. Cf. Dēcipiō, Fallō. 2. In fraudem inductus est, il a été pris au piége. In fraudem dēlātus, dēlapsus est; in fraudem incidit; fraude irrētītus, captus, circumventus est. Cf. Fallō. Usus: 1. Fīliō pietas ergā patrem fraudī esse nōn dēbet. Hoc mihi ne fraudī sit, aut noxæ, causer du tort, porter préjudice. 2. Fraudem admittō, commettre une mauvaise action. Fraudem suscipere, concipere, facere. Fraudem capitālem ausus. Fraudem creāre alicui. Cf. Dēcipiō."}
+{"id":"html:FREMEBUNDUS","headword":"FRĔMĔBUNDUS","text":"FRĔMĔBUNDUS, a, um, Frémissant d’indignation. Syn. Furēns, indignātiōne plēnus."}
+{"id":"html:FREMITUS","headword":"FRĔMĬTŬS","text":"FRĔMĬTŬS, ūs, m. Bruit, fracas; frémissement. Syn. Strepitus horribilis. Usus: Fremitus armōrum, cliquetis des armes."}
+{"id":"html:FREMO","headword":"FRĔMŌ","text":"FRĔMŌ, is, ŭī, ĭtum, ere, n. Retentir, résonner; frémir, murmurer (de joie ou de colère). Syn. Perstrepō. Usus: Fremuit ēreptum sibi cōnsulātum. Fremunt gaudiō ērectī. Fremant omnes, dicam, quod sentiō. Cf. Rabies."}
+{"id":"html:FRENDO","headword":"FRENDŌ","text":"FRENDŌ, is, fressum vel frēsum, ere, n. Grincer des dents. Syn. Fremō, sæviō. Usus: Leō frendēns."}
+{"id":"html:FRENO","headword":"FRĒNŌ","text":"FRĒNŌ, as, avi, atum, are, a. Retenir, modérer. Syn. Reprimō, domō, cohibeo. Usus: Furōrēs alicujus frēnāre; voluptātēs frēnāre. Cf. Cohibeo, Coerceō, Comprimo, Domō."}
+{"id":"html:FRENUM","headword":"FRĒNUM","text":"FRĒNUM, i, n.; pl. frena, ōrum, n. vel freni, ōrum, m. Frein, bride, mors. Syn. Īnstrūmentum, quō equum moderāmur. Epith. Novum. Usus: Alterī calcāria adhibenda, alterī frēni; frēnōs furentī injicere. Frēnum recipere, mordēre, ronger son frein. Frēna ubi equus recēperit."}
+{"id":"html:FREQUENS","headword":"FRĔQUĒNS","text":"FRĔQUĒNS, entis, omn. gen. Nombreux. Syn. Multus. )( Īnfrequēns, rārus. Usus: 1. Frequentēs fuimus ad ducentōs. 2. Numerōsus, peuplé. Frequēns regiō, mūnicipium. Frequēns senātus. Frequentissimum theātrum. 3. Crēber et crēbrō, souvent. Frequēns in senātum veniō. Cf. Cōpia, Sæpe."}
+{"id":"html:FREQUENTATIO","headword":"FRĔQUENTĀTĬŌ","text":"FRĔQUENTĀTĬŌ, ōnis, f. Abondance. Syn. Crēbritās, multitūdō, coacervātio. Epith. Dēnsa et continens, ūniversa. Usus: Dēnsa et continens verbōrum frequentātiō."}
+{"id":"html:FREQUENTER","headword":"FRĔQUENTER","text":"FRĔQUENTER, Souvent. Syn. Frequens, crebro. Usus: Frequenter et assiduō. Cf. Sæpe."}
+{"id":"html:FREQUENTIA","headword":"FRĔQUENTĬA","text":"FRĔQUENTĬA, æ, f. Concours, affluence; abondance. Syn. Crēbritās, multitūdō. )( Paucitās, sōlitūdō. Epith. Gravis et plēna rērum, incrēdibilis, magna, similis, solida, tanta, ūsitāta. Usus: Maxima frequentia domum dēdūcēbar. Summa hominum, assidua amīcōrum frequentia me celebrat et ōrnat. Cf. Celebritās, Multī."}
+{"id":"html:FREQUENTO","headword":"FRĔQUENTŌ","text":"FRĔQUENTŌ, as, avi atum, are, a. Fréquenter, être assidu auprès; célébrer. Syn. Celebrō, sæpe adeo. )( Dēsero. Adv. Acervātim, summe. Phras. 1. Maritima loca libenter frequentō, volontiers je vais sur le bord de la mer. Ūtor frequenter, nec sine voluptāte maritima regiōne; maritimæ regiōnis aspectū libenter ac frequenter pāscor; frequēns ad maritimās regiōnēs veniō, accēdō, quod eōrum locōrum aspectus mīrifice me capiat, teneat, oblectet; frequenter et jūcunde versor in locīs maritimīs; ut nihil jūcundius est oculīs meis maritimæ regiōnis aspectū, ita nusquam frequentior sum, quam in locīs maritimīs. Frequēns sum in ora maritima, quod ex ejus aspectū mīram hauriam voluptātem. Cf. Adeo. 2. Jam in tertium annum frequentat scholam, c’est la troisième année qu’il fréquente l’école. Jam in tertium annum magistrō operam dat; in scholam itat; scholam terit; ea in schola versātur; in lūdum commeat; scholam obit; magistrum audit. Usus: Maritima loca cum voluptāte frequentō, fréquenter. Vocem aliquam frequentāre, répéter, redire souvent, in ōre habēre. Regiōnem aliquam colōniīs, populīs frequentāre, peupler."}
+{"id":"html:FRETUM","headword":"FRĔTUM","text":"FRĔTUM, i, n. Détroit. Syn. Locus angustus in marī, maris æstus. Epith. Horrisonum, medium. Usus: Fretō ad Messānam trānsit. Quid de fretīs, aut maritimīs æstibus plūra dicam?"}
+{"id":"html:FRETUS","headword":"FRĒTUS","text":"FRĒTUS, a, um, Appuyé sur, confiant en. Syn. Cōnfīsus, nīxus, fultus. Usus: Partim innocentia fretus, partim grātia potentum nīxus, partim amīcitiīs fultus."}
+{"id":"html:FRICO","headword":"FRĬCŌ","text":"FRĬCŌ, as, cui, ctum, are, a. Frotter. Dentes fricare."}
+{"id":"html:FRIGEO","headword":"FRĪGĔŌ","text":"FRĪGĔŌ, es, ere, n. Avoir froid. Syn. Algeō, conglacio. )( Caleō. Adv. Plane, valdē. Usus: Sine Bacchō et Cerere Venus friget. Studia populī, jūdicia frigent. Cf. Frīgus."}
+{"id":"html:FRIGESCO","headword":"FRĪGESCO","text":"FRĪGESCO, is, ere, n. Se refroidir. Usus: Nōs hic frīgore frīgēscimus."}
+{"id":"html:FRIGIDUS","headword":"FRĪGĬDUS","text":"FRĪGĬDUS, a, um, Froid, glacé. Syn. Gelidus, algidus. Usus: Acūmen frīgidum; jejūnia et frīgida calumnia; lentus in dīcendō ac prope frīgidus ōrātor. Cf. Languidus."}
+{"id":"html:FRIGUS","headword":"FRĪGUS","text":"FRĪGUS, ŏris, n. Froid, froidure. Syn. Vis frīgorum. )( Calor. Epith. Gelidum, intolerābile, maximum, tantum, tremulum. Phras. Ingēns est regiōnis ejus frīgus, ce pays est très froid. Regiō est propinquitāte Alpium prægelida; īnfāmēs frīgoribus Alpes; incolārum corpora rigentia gelu torpent; torpentibus frīgore nervīs vix artus possunt flectere. Nunquam nōn humus illic gelu riget. Frīgoris vis imbrēs concrētō gelu adstringit; ācrior ubique vis frīgoris afflat e montibus; ācrior ibi vis est frīgoris; magnitūdō frīgorum tanta, ut corpora incolārum quamvīs patientia algōris, obrigēscant; artus sæpe vī frīgoris ambūrantur. Usus: Frīgus impendēbat intolerābile. Vix in tectīs ipsīs frīgus dēclīnātur. Frīgore obriguimus. Vis frīgoris dēpellitur. Frīgus se remittit."}
+{"id":"html:FRIVOLUS","headword":"FRĪVŎLUS","text":"FRĪVŎLUS, a, um, Frivole, futile, léger. Syn. Nūgātōrius. Usus: Frīvolus sermō, et illīberālis. Cf. Ineptus."}
+{"id":"html:FRONDES","headword":"FRONDĒS","text":"FRONDĒS, ĭum, f. pl. Feuilles, feuillage. Syn. Arborum folia. Usus: Via dēserta, et frondibus et virgultīs interclūsa."}
+{"id":"html:FRONDESCO","headword":"FRONDĒSCŌ","text":"FRONDĒSCŌ, is, ere, n. Se couvrir de feuilles. Syn. Frondēs ēmittō. Usus: Arborēs vernō tempore tepefactæ frondēscunt."}
+{"id":"html:FRONDOSUS","headword":"FRONDŌSUS","text":"FRONDŌSUS, a, um, Touffu, abondant en feuillage. Syn. Frondibus abundans. Usus: Montēs frondōsī."}
+{"id":"html:FRONS","headword":"FRŌNS","text":"FRŌNS, frontis, f. Front. Syn. Pars illa vultus ab oculīs ad capillōs. Epith. Bella, familiāris, pristina, vērissima. Usus: Frōns est animī jānua. Frontis contractiō gravitātis indicium. Tūne ausus es, ista fronte te ostendere? Fronte et ōrātiōne magis, quam ipsō beneficiō capiuntur hominēs. Frontem contrahere, plisser, rider le front. Frontem corrūgāre, caperāre, obdūcere. Frontem ferīre, se frapper le front (en signe de dépit ou d’indignation). Frontem explicāre, porrigere, exporrigere, se dérider. Cf. Vultus."}
+{"id":"html:FRONTO","headword":"FRONTŌ","text":"FRONTŌ, ōnis, m. Qui a un large front. Syn. Tumida magnaque fronte præditus."}
+{"id":"html:FRUCTUARIUS","headword":"FRŪCTŬĀRĬUS","text":"FRŪCTŬĀRĬUS, a, um, De fruit, à fruit. Usus: Agrī frūctuāriī, vectīgālēs, champs affermés (qui paient une taxe)."}
+{"id":"html:FRUCTUOSUS","headword":"FRŪCTŬŌSUS","text":"FRŪCTŬŌSUS, a, um, Qui rapporte, fécond, fertile. Syn. Frūgifer, ūtilis. Usus: Ager fertilis nātūra, cultū frūctuōsus. Rēs rustica bene culta et frūctuōsa. Beneficia iis, a quibus proficiscuntur, frūctuōsa. Cf. Fertilis, Ūtilis."}
+{"id":"html:FRUCTUS","headword":"FRŪCTŬS","text":"FRŪCTŬS, ūs, m. Fruit; produit, rapport. Syn. Frūges, fētus, partus, ūtilitās, commodum; voluptās, dēlectātiō. Epith. Amplissimī, annuī, dēspērātī, extrēmī, integrī, lætī, ūberēs, mīrificī, novi, præsentēs. Phras. Magnum inde fructum habuī, j’ai tiré de là un grand profit. Lætōs et ūberēs cōnsiliī, labōris, et vigiliārum mearum frūctus cēpī, percēpī, messuī; frūctus mihi amplissimōs id cōnsilium tulit, reddidit, genuit. Hoc cōnsilium maximō mihi frūctuī fuit; cōnsiliī frūctus nec ūnus, nec vulgāris erat. Cōnsiliī ac labōris hoc præmium, hunc fructum abstulī, qui longe omnium pulcherrimus. Ūsus ex cōnsiliō nihilo minor, quam ex labōre capiēbātur. Cf. Ūtilitās. Usus: Līberālitās pecūniæ frūctus est pulcherrimus. Arbor frūctus reddit annuōs. Magnum glōriæ fructum e rēbus gestīs percēpī. Honestissimæ voluptātis frūctus in virtūte inest."}
+{"id":"html:FRUGALIS","headword":"FRŪGĀLIS","text":"FRŪGĀLIS, e, gen. com. Sobre, frugal, modéré. Syn. Frūgi. )( Nēquam. Phras. Frūgālis sum, je suis sobre. Ventrem afferō parābilī victū contentum, exquīsītās dēliciās nōn appetentem; inimīcus sum luxuriōsīs epulis; vinī cibīque parcissimus; singulārī sum frūgālitāte; cibo ūtor, victūque honestō magis, quam splendidō. Usus: Optimus colōnus, parcissimus, frūgālissimus. Frūgālis homo et moderātus. Cf. Parcus, Abstineō."}
+{"id":"html:FRUGALITAS","headword":"FRŪGĀLĬTĀS","text":"FRŪGĀLĬTĀS, ātis, f. Frugalité, modération, sobriété. )( Nēquitia, intemperantia. Epith. Singulāris et admīranda. Usus: Singulārī vir, et admīranda frūgālitāte. Frūgālitās, ut opīnor, a frūge. Cf. Abstinentia."}
+{"id":"html:FRUGALITER","headword":"FRŪGĀLĬTER","text":"FRŪGĀLĬTER, D’une manière frugale, sobrement. Syn. Modeste, moderāte. )( Nēquiter."}
+{"id":"html:FRUGES","headword":"FRŪGES","text":"FRŪGES, frugum, f. pl. Productions de la terre (blé, légumes, fruits, etc.). Syn. Frūctus terræ. Epith. Certæ, inimīcissimæ, minūtæ, ūberiōrēs. Phras. Magna fuit frūgum ūbertās, les récoltes furent abondantes. Expedīta fuit rēs frūmentāria; ēgregia frūmentātiō fuit. Ingentēs frūmentī acervōs sustulērunt colōnī. Dēmessīs segetibus summa annōnæ vīlitās exstitit. Cf. Annōna. Usus: 1. Terra fēta frūgibus. Frūgum ūbertās, cōpia, perceptiō, conservātio. Frūges et alimenta custōdienda sunt claustrīs. Terra frūges fundit; nātūra frūges ad spīcam prōdūcit. 2. Melior vītæ ratiō, vertu, honnêteté. Ad bonam frūgem se recipere, rentrer dans la bonne voie. Cf. Frūctus."}
+{"id":"html:FRUGI","headword":"FRŪGI","text":"FRŪGI, indecl. Économe, sobre, frugal; rangé, sage, chaste. Syn. Moderātus, modestus, temperans, abstinens, innocēns, )( Nēquam. Usus: Frūgi homo. Vīta frūgi, honesta, sōbria, serēna. Cf. Probus, Bonus."}
+{"id":"html:FRUGIFER","headword":"FRŪGĬFER","text":"FRŪGĬFER, a, um, Qui porte des fruits productif, fertile. Usus: Tota Philosophia frūgifera et frūctuōsa est, la philosophie est féconde en résultats. Cf. Fertilis."}
+{"id":"html:FRUMENTARIUS_1","headword":"FRŪMENTĀRĬUS","text":"1. FRŪMENTĀRĬUS, ii, m. Marchand de blé. Usus: Mercātōrēs frūmentāriī."}
+{"id":"html:FRUMENTARIUS_2","headword":"FRŪMENTĀRĬUS","text":"2. FRŪMENTĀRĬUS, a, um, Qui concerne les blés, les vivres. Usus: Lēx frūmentāria. Lucrum frūmentārium. Rēs frūmentāria, approvisionnements."}
+{"id":"html:FRUMENTATIO","headword":"FRŪMENTĀTĬŌ","text":"FRŪMENTĀTĬŌ, ōnis, f. Action de fourrager. Syn. Frūmentī collēctiō. Usus: Omnes nostras pābulātiōnēs frūmentātiōnēsque observābat."}
+{"id":"html:FRUMENTATOR","headword":"FRŪMENTĀTOR","text":"FRŪMENTĀTOR, ōris, m. * Fourrageur. Usus: Imprōvīsō impetū cum frūmentātōribus est circumventus."}
+{"id":"html:FRUMENTOR","headword":"FRŪMENTOR","text":"FRŪMENTOR, aris, atus sum, ari, d. Fourrager. Syn. Frūmentum colligō. Usus: Mīlitēs frūmentātum missī."}
+{"id":"html:FRUMENTUM","headword":"FRŪMENTUM","text":"FRŪMENTUM, i, n. Blé, vivres. Syn. Trīticum. Epith. Cōpiōsum, decumānum, multum, prīvātum et pūblicum, ūnum et idem. Usus: 1. Frūmentum serere, metere. Frūmentum pulcherrime prōvenit, mātūrat. Frūmentum supportāre, importāre, in loca tuta comportāre, convehere, importation de blé. Frūmentum imperāre dēditītiīs, imposer aux peuples vaincus un tribut de blé. Frūmentum condere, comprimere, cacher le blé, l’enfermer sous terre dans les silos. Frūmentum corrumpere, hostī interclūdere."}
+{"id":"html:FRUOR","headword":"FRŬOR","text":"FRŬOR, ĕris, frŭĭtus sum, frŭi, d. Jouir. Syn. Potior; fructum voluptātemque percipiō. Phras. Fruere rēbus meis, jouissez, servez-vous de ce qui m’appartient. Utere rēbus meis; quōs ex me capere potes frūctus, tibi patent; mea omnia ūtenda tibi et possidenda dedī. Rēbus meis ut tuīs lætāre et perfruere. Qui frūctus, quæque ūtilitātēs e rēbus meis percipiuntur, tuās exīstimā. Quem ex rēbus meis ūsum habēre potes fīdenter dēcerpe. Patent tibi fontēs meī, unde hauriās prō arbitrātū. Usus: Tuō beneficiō, incrēdibilī fruor lætitiæ voluptāte. Summō bonō, pace, grātia, opibus, lībertāte frui. Ūtātur suis bonīs et fruātur oportet, qui beātus est. Cf. Ūtor, Possideō."}
+{"id":"html:FRUSTRA","headword":"FRŪSTRĀ","text":"FRŪSTRĀ, En vain. Syn. Sine causa, necquidquam. Phras. 1. Frūstrā tantōs labōrēs suscēpī, c’est en vain qui j’ai entrepris ces travaux si difficiles. Tantam operam profūdī plane ac perdidī; omnia agendō, nihil dēmum ēgī, nihil profēcī; oleum et opera perdita est; quam nāvāvī operam, plane periit; actum ēgī; necquidquam, incassum tantum tempus contrīvī. Irritus vānusque est omnis labor meus; frūstrā operam contrīvī; nūgas ēgī; operam lusī; omnis labor incassum occidit; opera abūsus sum. Frūstrā operam īnsūmpsī; inānem sūmpsī operam; operam male posuī, locāvī; tanta cūra ac labōre mōmentī necquidquam factum est; tantō labōre nullum operæ pretium factum est; actum et labōrātum strēnue, sed dēstitūta exspectātiō est. 2. Frūstrā rogāvī, j’ai prié en vain. Incassum missæ preces; surdās aurēs pulsāvī; mortuō verba facta sunt? surdō fābulam cecinī. In dōlium pertūsum dicta ingessimus; e pūmice aquam postulāvimus. 3. Vidē ne frūstrā tantum gestiās, prenez garde de trop vous réjouir. Vidē ne lætitia hæc luxuriet tibi ac vāna ēvādat; ne spem tuam fractam abjectamque sero lūgeās; ne fortūna spes tam lætās dēstituat. Cf. Labor inānis, Irritus. Usus: Frūstrā et sine causa DEUS nihil agit."}
+{"id":"html:FRUSTRATIO","headword":"FRŪSTRĀTĬŌ","text":"FRŪSTRĀTĬŌ, ōnis, f. Déception, désappointement. Syn. Vānus cōnātus, labor inānis, error. Usus: Frūstrātiō mihi majōrem dolōrem intulit."}
+{"id":"html:FRUSTROR","headword":"FRŪSTROR","text":"FRŪSTROR, aris, atus sum, ari, d. Tromper, abuser, frustrer. Usus: Prōvinciæ et honōris spes eum frustrāta est. Amīcus, vidē ne frūstrētur. Cf. Labor inānis, Irritus, Frūstrā."}
+{"id":"html:FRUSTUM","headword":"FRUSTUM","text":"FRUSTUM, i, n. Morceau, bouchée. Syn. Fragmentum. Usus: Frusta ēsculenta."}
+{"id":"html:FRUTICOR","headword":"FRŬTĬCOR","text":"FRŬTĬCOR, aris, atus sum, ari, d. Pousser des rejetons. Syn. Surculōs ēmittō, revirēscō. Usus: Excīsa est arbor, nōn ēvulsa, quam fruticārī vidēs."}
+{"id":"html:FUCATUS","headword":"FŪCĀTUS","text":"FŪCĀTUS, a, um, Teint; faux, fardé. Syn. Fallāx, fūcōsus, ērudītus artificiō simulātiōnis. )( Nātūrālis. Usus: Nātūrālis nitor inerat, nōn fūcātus. Cf. Fictus."}
+{"id":"html:FUCO","headword":"FŪCŌ","text":"FŪCŌ, as, avi, atum, are, a. Teindre, farder. Syn. Colōrō. Usus: Fōrmāre, fūcāre, colōrāre, animāre nōn possunt."}
+{"id":"html:FUCOSUS","headword":"FŪCŌSUS","text":"FŪCŌSUS, a, um, Fardé. Syn. Fūcātus. Usus: Amīcitiæ ambitiōsæ et fūcōsæ, amitiés fardées, feintes, fausses. Merces fallācēs, fūcōsæ, marchandises parées."}
+{"id":"html:FUCUS","headword":"FŪCUS","text":"FŪCUS, i, m. Fard, déguisement, dehors trompeur. Syn. Pīgmentum, ornātus peregrīnus et arcessītus; fallācia, fraus, simulātiō. Epith. Puerīlis. Usus: In hīs inest quīdam sine fūcō vēritātis color. Fūcum facere alicui, fraudemque comparāre. Sine pīgmentīs fūcōque puerīlī. Color sanguine diffūsus, nōn fūcō illitus. Vitia corporis fūcō occulere. Cf. Fallācia, Simulātiō."}
+{"id":"html:FUGA","headword":"FŬGA","text":"FŬGA, æ, f. Fuite. Syn. Āversio, omissiō. Epith. Acerbissima, commūnis, dēspērāta, flāgitiōsa, calamitōsa, nōbīs glōriōsa, patriæ calamitōsa, incerta et perīculōsa, misera, mœsta, nefāria, miserābilis, miserrima, molesta, nefāria, remōtissima, repentīna, scelerāta, tota, turpissima. Usus: Fuga litterārum, labōris, dolōris. Fugam parāre, se préparer à fuir. Fugam adōrnāre, ōrnāre, quærere, cōnscīscere, mōlīrī, comparāre. In fugam se cōnferre, s’enfuir. In fugam se dare, se conjicere; fugæ se mandāre, dare, committere; fugam petere, capessere. Hostem in fugam dare, mettre les ennemis en fuite. In fugam vertere, fugam facere hostium. Fugam reprimere, arrêter la déroute. Suōs a fuga revocāre, redūcere. Ex fuga aliquō se recipere, chercher un refuge dans la fuite. Ex fuga ad cōnflīctum redīre, revenir au combat. Fugam in impressiōnem ācerrimam mūtāre; e fuga pugnam redintegrāre, īnstaurāre. Hostibus fugam interclūdere, intercipere, excipere ex fuga hostem, couper la retraite aux ennemis. Cf. Fugiō, Fugō."}
+{"id":"html:FUGAX","headword":"FŬGĀX","text":"FŬGĀX, ācis, omn. gen. Fuyard. Syn. Fluxus, ignāvus, timidus, qui libenter fugit. Usus: Pedes fugācēs. Bona brevia, fugācia, cadūca, biens passagers. Cf. Timidus, Cadūcus."}
+{"id":"html:FUGIO","headword":"FŬGĬŌ","text":"FŬGĬŌ, is, fūgī, fŭgĭtum, ere, n. Fuir, s’enfuir. Syn. Vitō, dēclīnō, abhorreō, āspernor. )( Sequor. Adv. Consultō multitūdinem, libentissime, magnopere conspectum, superbiam; dicācitātem perverse, valdē urbem, maxime, vehementer. Phras. 1. Mala nātūra fugimus, naturellement nous évitons ce qui nous nuit. Temporum et fortūnæ procellās summa cautiōne dēvītāmus, dēclīnāmus. Nātūrālis nōbīs est dēclīnātiō et vītātio malōrum. Nātūra dēfugimus rēs adversās. 2. Mīles noster fœde fugit, nos soldats ont pris honteusement la fuite. Mīles noster terga vertit, effūse loca tuta petiit; fugam capessīvit, quæ sistī nōn poterat; mīlitem fuga abstulit; qua cuique proximum fuit, in fugam effundēbantur mīlitēs nostrī; velut apium agmina ad prīmum missilium crepitum āvolāvēre. Effūse ac sine respectū fugæ se dedere; fuga salūtem petiēre; in fuga sibi præsidium posuēre. Metū præcipitēs, qua cuique via patēbat, ērūpēre; in pedes se conjēcēre; in fugam conversī sunt; in fugam se dedērunt, conjēcerunt; fugam arripuēre; fuga salūtem petiēre; fuga sibi consuluēre; fugæ se mandārunt, commīsērunt. Fuga distractī, dispersī, disjectī, dissipātī sunt; in fugam dēclīnārunt, se contulērunt; fuga se ēripuēre; terga hostibus dedere; clam se subdūxēre ex aciē; a signīs discessēre; præsidium sibi fuga cēpēre; in fuga sibi subsidium posuēre; in fuga spem salūtis collocāvēre; fugæ se commendāvēre; terga hostī præbuēre; fugam effūsīs habēnīs capessīvēre; ne conspectum quidem hostis sustinuēre. 3. Hostēs quaquaversus fūgerunt, les ennemis s’enfuirent de tous les côtés. Distrāxit hostēs fuga, dissipāvit, disjēcit; dīversī dissipātīque in omnes partēs fūgerunt; perterritī hūc illuc feruntur; dispersī ac dissipātī discessērunt; spatium ingēns fuga ēmēnsī sunt; dīlāpsī, quōcumque aut error, aut fortuitus animī impetus tulit; per viās inviaque, qua quemque aut cōnsilium, aut terror tulit; quācumque via ad fugam patēbat, dissipātō cursū ērūpēre, se effūdēre, fuga se abripuēre; ubi fuga, aut turba fugientium actī ac ablātī sunt; retrōcēdere in montēs, petere rūpēs saltusque montium occultōs, proxima quæque perfugia occupāre cōnsilium fuit. 4. Fugientēs sistere, arrêter les fuyards. Fugam reprimere; recessum fugientibus nōn dare; cēdentibus circumfundī; spem omnem fugæ tollere; fugam impedīre, interclūdere. 5. Fugientibus īnstitit, il poursuivit les fuyards. Āversōs prōtrīvit; fugientēs concidit; in tergis fugientium hæsit; imminēbat fugientium tergis; fugientēs persecūtus est; āversīs īnstitit; terga cecidit; quantum vires ad persequendum, dexteræque ad cædendum valuēre, tantum cædis fuit; fūsīs fugātisque nulla a victōre requiēs fuit; fugientēs perīculum mūtārunt, nōn ēvītārunt, victōria vestīgia premente. Fuga explicārī sine magna cæde nōn potuit. 6. Fugit clam ex urbe, il s’enfuit secrètement de la ville. Dīlāpsus per intermissa mūnīmenta neglectāsque custōdiās ex urbe est; fugam ex urbe cōnscīvit, comparāvit; forās se ejēcit; fugam ex urbe molitus est; clam se ex urbe ejēcit, subdūxit; ex urbe clam se prōripuit; fuga ex urbe ēlāpsus est. Usus: 1. Vitium longa animī prōvīsiōne fugiendum est. Inertia vituperātiōnem fugere. 2. Lateō, échapper à. Nulla rēs est, quæ hujus virī scientiam fugiat. Nōn fugit Catōnem. Nisi forte illa me fugiunt 3. Vīnum fugiens, vin qui se gâte, éventé. Cf. Vitō, Dēclīnō, Fuga."}
+{"id":"html:FUGITIVUS","headword":"FŬGĬTĪVUS","text":"FŬGĬTĪVUS, a, um, Fugitif. Syn. Servus, qui a dominō fugit. Usus: Athēnio princeps fugitīvōrum."}
+{"id":"html:FUGITO","headword":"FŬGĬTŌ","text":"FŬGĬTŌ, as, avi, are, n. Fuir, prendre la fuite; éviter, redouter. Usus: Qui quæstiōnem fugitant."}
+{"id":"html:FUGO","headword":"FŬGŌ","text":"FŬGŌ, as, avi, atum, are, a. Mettre en fuite. Syn. Fugam faciō, pellō, repellō. Phras. Fugāvit hostēs, il mit en fuite les ennemis. Hostium fugam fēcit; hostēs in fugam vertit; hostibus fugam ac terrōrem injēcit; in fugam hostēs conjēcit, dedit, āvertit; in fugam compulit; terrōrem fugamque fēcit hostium; in fugam hostēs impulit; in fugam ēgit; fūdit hostēs, prōflīgāvit, in fugam dedit. Usus: Armīs, lapidibus et ferrō fugāre hostem. Fūsī fugātīque hostēs, ennemis en déroute."}
+{"id":"html:FULCIO","headword":"FULCĬŌ","text":"FULCĬŌ, is, fulsi, fultum, ire, a. Soutenir, protéger, fortifier. Syn. Sustineō, sustentō. Adv. Undique. Usus: Rempūblicam cōnsiliīs; amīcōs litterīs fulcīre. Lābentem et cadentem corruere nōn sinit, fulcit, sustinet re, fortūna, fide. Labefactam rempūblicam, cōnsulum ruīnās humeris fulciō. Cf. Tueor, Sustineō, Faveō."}
+{"id":"html:FULCRUM","headword":"FULCRUM","text":"FULCRUM, i, n. Support de lit. Usus: Lectī fulcrum aureum."}
+{"id":"html:FULGEO","headword":"FULGĔŌ","text":"FULGĔŌ, es, fulsi, ere, n. Éclairer, briller. Syn. Splendeō, fulgurō. Adv. Late. Usus: Si fulserit, si tonuerit, si tāctum fuerit de cœlō. Jūpiter tonans et fulgens. Tecta aurō et ebore fulgentia."}
+{"id":"html:FULGOR","headword":"FULGOR","text":"FULGOR, ōris, m. Lueur, éclat. Syn. Splendor. Epith. Eximius, micans, prosper et salūtāris generī hominum, rutilus horribilisque, dexter. Usus: Aurī fulgōre facile oculī perstringuntur."}
+{"id":"html:FULGUR","headword":"FULGUR","text":"FULGUR, ūris, n. Éclair. Syn. Fulgor. Usus: Fulgura interpretārī."}
+{"id":"html:FULGURALIS","headword":"FULGŬRĀLIS","text":"FULGŬRĀLIS, e, gen. com. Fulgural, de la foudre. Usus: Etrūscōrum fulgurālēs librī."}
+{"id":"html:FULGURATOR","headword":"FULGŬRĀTOR","text":"FULGŬRĀTOR, ōris, m. Interprète de la foudre. Syn. Fulgurum interpres."}
+{"id":"html:FULGURITUS","headword":"FULGŬRĪTUS","text":"FULGŬRĪTUS, a, um, * Foudroyé. Syn. Fulmine aut pestiferō sidere ictī."}
+{"id":"html:FULGURO","headword":"FULGŬRŌ","text":"FULGŬRŌ, as, are, n. et FULGURAT, imp. Lancer des éclairs. Syn. Coruscō. Phras. Fulgurat, il éclaire. Cœlum discēdit; fulgura ab omnī parte ēmicant. Usus: Jove tonante et fulgurante."}
+{"id":"html:FULIGO","headword":"FŪLĪGŌ","text":"FŪLĪGŌ, ĭnīs, f. Suie. Syn. Fūmī nigra māteries. Usus: Fūlīgine os alicui sublinere."}
+{"id":"html:FULIX","headword":"FŬLIX","text":"FŬLIX, ĭcis, f. Foulque. Avis aquatilis."}
+{"id":"html:FULMEN","headword":"FULMEN","text":"FULMEN, ĭnīs, n. Foudre. Syn. Æris ārdor, fulgur. Epith. Igneum, sinistrum, terribile, crispisulcans. Phras. 1. Fulmine periit, il périt foudroyé. Fulmine ictus concidit; tāctus de cœlō est; afflātus fulmine est, nūbium cōnflīctū expressus ārdor hominem exanimāvit; cœlestī igne exanimātus est; de cœlō percussus, ex cœlō ictus est; ictū fulminis dēflagrāvit. 2. Fulmina aliquot cecidērunt, la foudre est tombée plusieurs fois. Domōs aliquot fulminibus tempestās dēfōrmāvit; ædēs aliquot de cœlō tāctæ sunt; fulmine ictæ, discussæ sunt; cœlestī igne dēflāgrārunt; fulmine ictæ conflagrārunt. Usus: Ictū fulminis dēflagrāre. Jūpiter fulmen jacit, ēmittit; fulmine icit, percutit. Scīpiōnēs bellī fulmina. Dolōris et fortūnæ fulmina contemnere."}
+{"id":"html:FULMINO","headword":"FULMĬNŌ","text":"FULMĬNŌ, as, are, n. et FULMĬNAT, imp. Lancer la foudre. Syn. Fulmen ēmittō, fulmine percutiō, fulmine afflō."}
+{"id":"html:FULVUS","headword":"FULVUS","text":"FULVUS, a, um, Fauve, roux, brun. Syn. Aureus."}
+{"id":"html:FUMO","headword":"FŪMŌ","text":"FŪMŌ, as, atum, are, Fumer, jeter de la fumée. Syn. Fūmum ēmittō, ārdeō. Usus: Ita domus fūmābat, ut multa ejus sermōnis indicia redolērent, la maison fumait (sentait les apprêts d’un festin)."}
+{"id":"html:FUMOSUS","headword":"FŪMŌSUS","text":"FŪMŌSUS, a, um, Enfumé. Usus: Fūmōsæ imāginēs, portraits noircis par le temps."}
+{"id":"html:FUMUS","headword":"FŪMUS","text":"FŪMUS, i, m. Fumée. Usus: Fūmō aliquem excruciāre. In illō grāneārum nīdōre et fūmō. Fūmus ingēns velut quādam nūbe cœlum absconderat, une fumée intense avait obscurci le ciel comme un nuage."}
+{"id":"html:FUNALE","headword":"FŪNĀLE","text":"FŪNĀLE, is, n. Torche. Syn. Fax."}
+{"id":"html:FUNCTIO","headword":"FŪNCTĬŌ","text":"FŪNCTĬŌ, ōnis, f. Travail, exercice. Syn. Actiō. Epith. Jūcundior. Usus: Labor est fūnctiō quædam vel animī, vel corporis. Graviōris operis et mūneris fūnctiō."}
+{"id":"html:FUNDA","headword":"FUNDA","text":"FUNDA, æ, f. Fronde. Usus: Baleārica funda."}

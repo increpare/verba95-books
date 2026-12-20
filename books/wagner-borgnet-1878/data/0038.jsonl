@@ -1,450 +1,153 @@
-{"id":"gallico:3905","headword":"FOULE","text":"FOULE, Multitūdō, vulgus, turba, cœtus, caterva."}
-{"id":"gallico:3906","headword":"La foule se pressait chez lui","text":"La foule se pressait chez lui, Concursus fīēbant magnī ad illum."}
-{"id":"gallico:3907","headword":"De la foule","text":"De la foule, Gregārius."}
-{"id":"gallico:3908","headword":"FOULER AUX PIEDS","text":"FOULER AUX PIEDS, Calcō, conculcō, prōterō."}
-{"id":"gallico:3909","headword":"FOURBERIE","text":"FOURBERIE, Fallācia, fraus, præstigiæ, dolus, simulātiō, māchinæ."}
-{"id":"gallico:3910","headword":"Fourbe","text":"Fourbe, Fraudulentus, fallāx, dolōsus, mendāx, malitiōsus."}
-{"id":"gallico:3911","headword":"Avec fourberie","text":"Avec fourberie, Fallāciter, dolōse, malitiōse, ficte, insidiōse, simulāte."}
-{"id":"gallico:3912","headword":"FOURCHE","text":"FOURCHE, Furca."}
-{"id":"gallico:3913","headword":"FOURMI","text":"FOURMI, Formīca."}
-{"id":"gallico:3914","headword":"FOURNEAU","text":"FOURNEAU, Camīnus, fornāx."}
-{"id":"gallico:3915","headword":"FOURNIR","text":"FOURNIR, Præbeō, impertio, do, præstō, exhibeō, commodo, grātificor."}
-{"id":"gallico:3916","headword":"Fournisseur","text":"Fournisseur, Præbitor."}
-{"id":"gallico:3917","headword":"FOURRAGER","text":"FOURRAGER, Frūmentor, frūmentum colligō."}
-{"id":"gallico:3918","headword":"Fourrageur","text":"Fourrageur, Pābulātor."}
-{"id":"gallico:3919","headword":"FOURREAU","text":"FOURREAU, Vāgīna."}
-{"id":"gallico:3920","headword":"FOURVOYER (se)","text":"FOURVOYER (se), Deerrō, aberrō."}
-{"id":"gallico:3921","headword":"FOYER","text":"FOYER, Lares, penātes, focus, ædēs."}
-{"id":"gallico:3922","headword":"Rentrer dāns ses foyers","text":"Rentrer dans ses foyers, In tecta discēdō."}
-{"id":"gallico:3923","headword":"FRACAS","text":"FRACAS, Sonitus, sonus, fragor."}
-{"id":"gallico:3924","headword":"Fracasser","text":"Fracasser, Dīrumpō, dirimō, rumpō."}
-{"id":"gallico:3925","headword":"FRAGILITÉ","text":"FRAGILITÉ, Fragilitās."}
-{"id":"gallico:3926","headword":"Fragile","text":"Fragile, Fragilis."}
-{"id":"gallico:3927","headword":"FRAGMENT","text":"FRAGMENT, Particula, fragmentum, appendicula."}
-{"id":"gallico:3928","headword":"FRAIS","text":"FRAIS, Gelidus."}
-{"id":"gallico:3929","headword":"FRAIS","text":"FRAIS, Sūmptus, impensa, impendium."}
-{"id":"gallico:3930","headword":"Faire dēs frais","text":"Faire des frais, Sūmptus afferō alicui."}
-{"id":"gallico:3931","headword":"Il fut enterré aux frais du trésor public","text":"Il fut enterré aux frais du trésor public, De pūblicō est ēlātus."}
-{"id":"gallico:3932","headword":"Estimer lēs frais d’un procè̄s","text":"Estimer les frais d’un procès, Litis æstimātiōnem faciō."}
-{"id":"gallico:3933","headword":"FRANC","text":"FRANC, Incallidus, simplex, incautus."}
-{"id":"gallico:3934","headword":"Franchement","text":"Franchement, Candide, sincēre, pūre, benigne, ingenue."}
-{"id":"gallico:3935","headword":"FRANCHIR","text":"FRANCHIR, Trājiciō, trānseō, trādūco, superō, superscandō."}
-{"id":"gallico:3936","headword":"Franchissable","text":"Franchissable, Superābilis."}
-{"id":"gallico:3937","headword":"FRANGE","text":"FRANGE, Fimbriæ."}
-{"id":"gallico:3938","headword":"FRAPPER","text":"FRAPPER, Icō, feriō, ictum do, verberō, frangō, conterō, percutiō, cædō."}
-{"id":"gallico:3939","headword":"Frapper contre","text":"Frapper contre, Impingō, jaciō, impellō, obtundō."}
-{"id":"gallico:3940","headword":"Frapper (se) de ses propres armēs","text":"Frapper (se) de ses propres armes, Meō gladiō me jugulō."}
-{"id":"gallico:3941","headword":"FRAUDE","text":"FRAUDE, Fraus, dolus, malitia, fallācia, captiō."}
-{"id":"gallico:3942","headword":"Frauder","text":"Frauder, Fraudō, fraudem faciō, fallō, lūdificō."}
-{"id":"gallico:3943","headword":"Fraudeur","text":"Fraudeur, Captātor."}
-{"id":"gallico:3944","headword":"FRAYEUR","text":"FRAYEUR, Timor, metus, formidō, pavor."}
-{"id":"gallico:3945","headword":"Frayeur mortelle","text":"Frayeur mortelle, Maximus terror."}
-{"id":"gallico:3946","headword":"FREIN","text":"FREIN, Frēnum."}
-{"id":"gallico:3947","headword":"Mettre lē frein","text":"Mettre le frein, Īnfrēnō."}
-{"id":"gallico:3948","headword":"Qui n’a plūs de frein","text":"Qui n’a plus de frein, Effrēnus."}
-{"id":"gallico:3949","headword":"FRÉMISSEMENT","text":"FRÉMISSEMENT, Fremitus, strepitus."}
-{"id":"gallico:3950","headword":"Frémir","text":"Frémir, Fremō, perstrepō."}
-{"id":"gallico:3951","headword":"Frémissant d’indignation","text":"Frémissant d’indignation, Fremebundus."}
-{"id":"gallico:3952","headword":"FRÉQUENCE","text":"FRÉQUENCE, Crēbritās, frequentia."}
-{"id":"gallico:3953","headword":"Fréquenter","text":"Fréquenter, Frequentō, sæpe adeo."}
-{"id":"gallico:3954","headword":"Fréquent","text":"Fréquent, Crēber, frequēns, dēnsus."}
-{"id":"gallico:3955","headword":"Devenir trè̄s fréquent","text":"Devenir très fréquent, Percrēbrēscō."}
-{"id":"gallico:3956","headword":"Fréquemment","text":"Fréquemment, Crēbrō, frequenter."}
-{"id":"gallico:3957","headword":"FRATERNITÉ","text":"FRATERNITÉ, Germānitās, commūniō sanguinis."}
-{"id":"gallico:3958","headword":"Fraternel","text":"Fraternel, Germānus."}
-{"id":"gallico:3959","headword":"Fraternellement","text":"Fraternellement, Germāne, frāterne."}
-{"id":"gallico:3960","headword":"Fratricide","text":"Fratricide, Frātricīda."}
-{"id":"gallico:3961","headword":"FRÈRE","text":"FRÈRE, Frāter, germānus."}
-{"id":"gallico:3962","headword":"Fréquenter","text":"Fréquenter, Frequentō, celebrō."}
-{"id":"gallico:3963","headword":"FRIANDISES","text":"FRIANDISES, Bellāria."}
-{"id":"gallico:3964","headword":"FRIMAS","text":"FRIMAS, Pruīna."}
-{"id":"gallico:3965","headword":"FRIPON","text":"FRIPON, Fraudātor, inficiator."}
-{"id":"gallico:3966","headword":"FRISER (se) lēs chevaux","text":"FRISER (se) les chevaux, Capillum calamistrīs inruō."}
-{"id":"gallico:3967","headword":"Frisé","text":"Frisé, Calamistrātus."}
-{"id":"gallico:3968","headword":"Fer à friser","text":"Fer à friser, Calamister."}
-{"id":"gallico:3969","headword":"FRISSON","text":"FRISSON, Horror."}
-{"id":"gallico:3970","headword":"Frissonner","text":"Frissonner, Exhorrēscō, horrōre perfundor."}
-{"id":"gallico:3971","headword":"FRĪVOLE","text":"FRIVOLE, Frīvolus, nūgātōrius."}
-{"id":"gallico:3972","headword":"D’ūne façon frīvole","text":"D’une façon frivole, Nūgātōrie, ināniter, inepte."}
-{"id":"gallico:3973","headword":"FROID","text":"FROID, Frīgus, vis frīgorum."}
-{"id":"gallico:3974","headword":"Froid pénétrant","text":"Froid pénétrant, Penetrābile frīgus."}
-{"id":"gallico:3975","headword":"Froid (avoir)","text":"Froid (avoir), Frīgeō, algeō, conglacio."}
-{"id":"gallico:3976","headword":"Froid (adj.)","text":"Froid (adj.), Frīgidus, gelidus, algidus."}
-{"id":"gallico:3977","headword":"Pays froid","text":"Pays froid, Regiō in qua frīgus impendet intolerābile."}
-{"id":"gallico:3978","headword":"Froidement","text":"Froidement, Gelide."}
-{"id":"gallico:3979","headword":"FROMAGE","text":"FROMAGE, Cāseus."}
-{"id":"gallico:3980","headword":"FROMENT","text":"FROMENT, Triticus."}
-{"id":"gallico:3981","headword":"FRONDE","text":"FRONDE, Funda."}
-{"id":"gallico:3982","headword":"Frondeur","text":"Frondeur, Funditor."}
-{"id":"gallico:3983","headword":"FRONT","text":"FRONT, Frōns."}
-{"id":"gallico:3984","headword":"Front sévè̄re","text":"Front sévère, Nūbēcula."}
-{"id":"gallico:3985","headword":"Rider lē front","text":"Rider le front, Frontem contrahō."}
-{"id":"gallico:3986","headword":"Se frapper lē front","text":"Se frapper le front, Frontem feriō."}
-{"id":"gallico:3987","headword":"Dérider lē front","text":"Dérider le front, Frontem explicō."}
-{"id":"gallico:3988","headword":"FRONTIÈRE","text":"FRONTIÈRE, Līmes, fīnis, terminus."}
-{"id":"gallico:3989","headword":"FROTTER","text":"FROTTER, Dēfricō, fricō."}
-{"id":"gallico:3990","headword":"FRUGALITÉ","text":"FRUGALITÉ, Frūgālitās."}
-{"id":"gallico:3991","headword":"Frugal","text":"Frugal, Frūgālis, frūgi."}
-{"id":"gallico:3992","headword":"D’ūne façon frūgāle","text":"D’une façon frugale, Frūgāliter, moderāte."}
-{"id":"gallico:3993","headword":"FRUIT","text":"FRUIT, Frūctus, frūges, pōmum."}
-{"id":"gallico:3994","headword":"Qui rapporte dēs fruits","text":"Qui rapporte des fruits, Frūctuōsus, frūgifer."}
-{"id":"gallico:3995","headword":"Qui porte dēs fruits","text":"Qui porte des fruits, Frūgifer."}
-{"id":"gallico:3996","headword":"FRŪSTRER","text":"FRUSTRER, Intervertō, frūstror."}
-{"id":"gallico:3997","headword":"FUITE","text":"FUITE, Fuga, effugium, vītātio."}
-{"id":"gallico:3998","headword":"Mettre en fuite","text":"Mettre en fuite, In fugam do."}
-{"id":"gallico:3999","headword":"Prendre la fuite","text":"Prendre la fuite, Terga vertō, in fugam me conjicio."}
-{"id":"gallico:4000","headword":"Fuir","text":"Fuir, Fugiō, fugitō, perfugiō, transfugiō, refugiō, recūsō, vitō, dēvītō."}
-{"id":"gallico:4001","headword":"Fuyard","text":"Fuyard, Fugāx, ignāvus, timidus."}
-{"id":"gallico:4002","headword":"Arrêter lēs fuyards","text":"Arrêter les fuyards, Recessum fugientibus nōn do."}
-{"id":"gallico:4003","headword":"Poursuivre lēs fuyards","text":"Poursuivre les fuyards, In tergis fugientium hæreō."}
-{"id":"gallico:4004","headword":"Fugitif","text":"Fugitif, Fugitīvus, profugus."}
-{"id":"gallico:4005","headword":"FŪMÉE","text":"FUMÉE, Fūmus."}
-{"id":"gallico:4006","headword":"Fūmer","text":"Fumer, Fūmō, fūmum ēmittō."}
-{"id":"gallico:4007","headword":"FUMIER","text":"FUMIER, Stercus, sterquilīnium."}
-{"id":"gallico:4008","headword":"Fūmer la ferre","text":"Fumer la ferre, Stercorō, fimum agrīs adhibeō, stercus agrīs ingerō."}
-{"id":"gallico:4009","headword":"FUNÉRAILLES","text":"FUNÉRAILLES, Exsequiæ, fūnus."}
-{"id":"gallico:4010","headword":"Faire lēs funérailles","text":"Faire les funérailles, Fūnus faciō, exsequiās faciō, fūnerō, sepeliō."}
-{"id":"gallico:4011","headword":"Prīver dēs funérailles","text":"Priver des funérailles, Exsequiīs prīvō."}
-{"id":"gallico:4012","headword":"Être prīvé dēs funérailles","text":"Être privé des funérailles, Exsequiārum honōre careō."}
-{"id":"gallico:4013","headword":"Fūnèbre","text":"Funèbre, Fūnebris, lūgubris, fūnestus, lūctuōsus, nefāstus, īnfēlīx."}
-{"id":"gallico:4014","headword":"FŪNESTE","text":"FUNESTE, Exitiābilis, exitiālis, exitiōsus, perniciōsus, calamitōsus, mortifer, noxius."}
-{"id":"gallico:4015","headword":"FUREUR","text":"FUREUR, Rabies, furor, īnsānia."}
-{"id":"gallico:4016","headword":"Apaiser la fureur populaire","text":"Apaiser la fureur populaire, Tumultus comprimo."}
-{"id":"gallico:4017","headword":"Furieux","text":"Furieux, Furēns, furibundus, furiālis, rabidus, violentus, rabiōsus, nōn sui compos."}
-{"id":"gallico:4018","headword":"Furieusement","text":"Furieusement, Furenter, furiōse, rabide."}
-{"id":"gallico:4019","headword":"Fūrie","text":"Furie, Furia."}
-{"id":"gallico:4020","headword":"Furibond","text":"Furibond, Furibundus."}
-{"id":"gallico:4021","headword":"FURTIVEMENT","text":"FURTIVEMENT, Fūrtim, clam, obscūre."}
-{"id":"gallico:4022","headword":"Se glisser furtivement","text":"Se glisser furtivement, Obrēpō, irrēpō."}
-{"id":"gallico:4023","headword":"FUSION","text":"FUSION, Fūsiō."}
-{"id":"gallico:4024","headword":"Fondre (se)","text":"Fondre (se), Liquefīo, liquēscō, fluō."}
-{"id":"gallico:4025","headword":"FUTILITÉ","text":"FUTILITÉ, Inānitās, vānitās, ināne, fūtilitās."}
-{"id":"gallico:4026","headword":"Poursuivre dēs futilités","text":"Poursuivre des futilités, Inānia sector."}
-{"id":"gallico:4027","headword":"Fūtile","text":"Futile, Vānus, inānis, fūtilis, levis, nūgātōrius, ineptus."}
-{"id":"gallico:4028","headword":"FUTUR","text":"FUTUR, Futūrus, ēventūrus."}
-{"id":"gallico:4029","headword":"GAGE","text":"GAGE, Pignus, hypothēca."}
-{"id":"gallico:4030","headword":"Donner en gage","text":"Donner en gage, Prō pignore trādō, do pignorī."}
-{"id":"gallico:4031","headword":"Recevoir en gage","text":"Recevoir en gage, Pignus accipiō."}
-{"id":"gallico:4032","headword":"GAIETÉ","text":"GAIETÉ, Festīvitas, hilaritās, jūcunditās, lepor."}
-{"id":"gallico:4033","headword":"Gāī","text":"Gai, Festīvus, lepidus, facētus, suāvis, amœnus, hilaris, hilarus."}
-{"id":"gallico:4034","headword":"Gaiement","text":"Gaiement, Festīve, belle, apte, hilare, hilariter."}
-{"id":"gallico:4035","headword":"GAIN","text":"GAIN, Quæstus, lucrum, ēmolumentum, merces, frūctus, feneratio."}
-{"id":"gallico:4036","headword":"Obtenir gain de cause","text":"Obtenir gain de cause, Jūs meum adipīscor."}
-{"id":"gallico:4037","headword":"Gagner","text":"Gagner, Lucrifaciō, lucror."}
-{"id":"gallico:4038","headword":"Gagner plūs d’argent","text":"Gagner plus d’argent, Plūrimum lucror."}
-{"id":"gallico:4039","headword":"Attirer qqn pār l’appât du gain","text":"Attirer qqn par l’appât du gain, Illiciō, allectō."}
-{"id":"gallico:4040","headword":"Gagner pār dēs services","text":"Gagner par des services, Demeror."}
-{"id":"gallico:4041","headword":"GALERIE","text":"GALERIE, Ambulācrum."}
-{"id":"gallico:4042","headword":"GARANTIE (de signātūre)","text":"GARANTIE (de signature), Chīrographī cautiō."}
-{"id":"gallico:4043","headword":"Garant","text":"Garant, Adstipulātor, cōnfirmātor, dēfēnsor, intercessor."}
-{"id":"gallico:4044","headword":"GARDE","text":"GARDE, Tūtēla, patrōcinium."}
-{"id":"gallico:4045","headword":"Garder","text":"Garder, Custōdiō, asservō, tueor; custōdia asservō, servō."}
-{"id":"gallico:4046","headword":"Gardien","text":"Gardien, Custos, cōnservātor, vindex, dēfēnsor."}
-{"id":"gallico:4047","headword":"Gardien (du temple)","text":"Gardien (du temple), Ædituus, sacræ ædis custos."}
-{"id":"gallico:4048","headword":"Garde (d’ūne épé̄e)","text":"Garde (d’une épée), Capulus, manubrium gladiī."}
-{"id":"gallico:4049","headword":"Garde (prendre)","text":"Garde (prendre), Caveō, dēclīnō, vitō."}
-{"id":"gallico:4050","headword":"Garder (se) de","text":"Garder (se) de, Caveō."}
-{"id":"gallico:4051","headword":"Garde (faction)","text":"Garde (faction), Excubiæ."}
-{"id":"gallico:4052","headword":"Monter la garde","text":"Monter la garde, Excubō, excubiās agō."}
-{"id":"gallico:4053","headword":"Qui est de garde","text":"Qui est de garde, Vigil."}
-{"id":"gallico:4054","headword":"GARNISON","text":"GARNISON, Præsidium."}
-{"id":"gallico:4055","headword":"GASPILLER","text":"GASPILLER, Dissipo, dispergō, diffundō, cōnsūmō."}
-{"id":"gallico:4056","headword":"GÂTEAU","text":"GÂTEAU, Offa."}
-{"id":"gallico:4057","headword":"GÂTER","text":"GÂTER, Corrumpō, vitiō."}
-{"id":"gallico:4058","headword":"Gâter ūne affaire","text":"Gâter une affaire, Rem dēteriōrem efficiō."}
-{"id":"gallico:4059","headword":"Gâté","text":"Gâté, Putridus, rancidus."}
-{"id":"gallico:4060","headword":"GAUCHE","text":"GAUCHE, Lævus, sinister."}
-{"id":"gallico:4061","headword":"A gauche","text":"A gauche, Sinistra."}
-{"id":"gallico:4062","headword":"Tourné vers la gauche","text":"Tourné vers la gauche, Sinistrōrsus."}
-{"id":"gallico:4063","headword":"GAULOIS","text":"GAULOIS, Gallus."}
-{"id":"gallico:4064","headword":"GAZON","text":"GAZON, Grāmen, herba."}
-{"id":"gallico:4065","headword":"De gazon","text":"De gazon, Grāmineus."}
-{"id":"gallico:4066","headword":"GAZOUILLEMENT","text":"GAZOUILLEMENT, Susurrus."}
-{"id":"gallico:4067","headword":"GÉANTS","text":"GÉANTS, Gigantes."}
-{"id":"gallico:4068","headword":"GELÉE (blanche)","text":"GELÉE (blanche), Pruīna."}
-{"id":"gallico:4069","headword":"Geler","text":"Geler, Congelō, conglacio, dūrēscō in glaciem."}
-{"id":"gallico:4070","headword":"Il gèle","text":"Il gèle, Aquæ gelu dūrantur."}
-{"id":"gallico:4071","headword":"Gelé","text":"Gelé, Rigidus."}
-{"id":"gallico:4072","headword":"GÉMISSEMENT","text":"GÉMISSEMENT, Plangor, plōrātus, uluatus, gemitus, suspīrium."}
-{"id":"gallico:4073","headword":"Gémir","text":"Gémir, Gemō, gemitum faciō, ingemō, ingemīscō, fleō, suspīrō."}
-{"id":"gallico:4074","headword":"Gémissant","text":"Gémissant, Queribundus."}
-{"id":"gallico:4075","headword":"GÉNÉALOGIE (faire ūne)","text":"GÉNÉALOGIE (faire une), Generis seriem dēscrībō."}
-{"id":"gallico:4076","headword":"Arbre généālogīque","text":"Arbre généalogique, Genealogica arbor."}
-{"id":"gallico:4077","headword":"Généalogiste","text":"Généalogiste, Geneālogus."}
-{"id":"gallico:4078","headword":"GENDRE","text":"GENDRE, Gener, marītus fīliæ."}
-{"id":"gallico:4079","headword":"GÊNE financière","text":"GÊNE financière, Summa difficultās nummāria."}
-{"id":"gallico:4080","headword":"GÊNER (dāns vos affaires)","text":"GÊNER (dans vos affaires), Negōtia tua disturbō, interrumpō, impediō."}
-{"id":"gallico:4081","headword":"GÉNÉRALAT","text":"GÉNÉRALAT, Imperium."}
-{"id":"gallico:4082","headword":"GÉNÉRAL","text":"GÉNÉRAL, Imperātor, dux, bellō præfectus."}
-{"id":"gallico:4083","headword":"GÉNÉRAL (D’ordre religieux)","text":"— (D’ordre religieux), Summus religiōsæ familiæ præfectus."}
-{"id":"gallico:4084","headword":"Générālissime","text":"Généralissime, Exercitus imperātor summus."}
-{"id":"gallico:4085","headword":"GÉNÉRAL","text":"GÉNÉRAL, Generālis, commūnis, ūniversus, confūsus."}
-{"id":"gallico:4086","headword":"En général","text":"En général, Ūniverse."}
-{"id":"gallico:4087","headword":"Généralement","text":"Généralement, Vulgō, plērumque, generāliter, commūniter, ūna comprehensiōne."}
-{"id":"gallico:4088","headword":"GÉNÉROSITÉ","text":"GÉNÉROSITÉ, Magnanimitās, magnitūdō animī."}
-{"id":"gallico:4089","headword":"Généreux","text":"Généreux, Generōsus, magnanimīs, magnificus, līberālis, largus, mūnificus, beneficus, prōlixus."}
-{"id":"gallico:4090","headword":"Généreusement","text":"Généreusement, Mūnifice, līberāliter, large, prōlixe."}
-{"id":"gallico:4091","headword":"GÉNIE","text":"GÉNIE, Ingenium, vis ingeniī; genium, dæmōn."}
-{"id":"gallico:4092","headword":"GENOU","text":"GENOU, Genu."}
-{"id":"gallico:4093","headword":"Se jeter aux genoux","text":"Se jeter aux genoux, Me ad pedes projicio, ad genua jaceō."}
-{"id":"gallico:4094","headword":"Fléchir lēs genoux","text":"Fléchir les genoux, In genua prōcumbō."}
-{"id":"gallico:4095","headword":"A genoux","text":"A genoux, Genu flexō."}
-{"id":"gallico:4096","headword":"GÉOGRAPHIE","text":"GÉOGRAPHIE, Geōgraphia."}
-{"id":"gallico:4097","headword":"GÉOMÉTRIE","text":"GÉOMÉTRIE, Geōmetria."}
-{"id":"gallico:4098","headword":"Géométrique","text":"Géométrique, Geōmetricus."}
-{"id":"gallico:4099","headword":"Géōmètrē","text":"Géomètre, Geōmetrā."}
-{"id":"gallico:4100","headword":"GERBE","text":"GERBE, Manipulus."}
-{"id":"gallico:4101","headword":"GESTE","text":"GESTE, Gestus, mōtus corporis."}
-{"id":"gallico:4102","headword":"GESTION","text":"GESTION, Gestiō, tractātiō."}
-{"id":"gallico:4103","headword":"GIBET","text":"GIBET, Patibulum."}
-{"id":"gallico:4104","headword":"GLACE","text":"GLACE, Gelu, glacies."}
-{"id":"gallico:4105","headword":"Glacé","text":"Glacé, Gelidus, frīgidus."}
-{"id":"gallico:4106","headword":"GLADIATEUR","text":"GLADIATEUR, Gladiātor, lanista, bēstiārius, mirmillō."}
-{"id":"gallico:4107","headword":"De gladiateur","text":"De gladiateur, Gladiātōrius."}
-{"id":"gallico:4108","headword":"GLAIVE","text":"GLAIVE, Gladius, sīca, pugiō, ēnsis."}
-{"id":"gallico:4109","headword":"Tirer lē glaive du fourreau","text":"Tirer le glaive du fourreau, Gladium ēvāgīno, gladium nūdō."}
-{"id":"gallico:4110","headword":"Remettre lē glaive dāns lē fourreau","text":"Remettre le glaive dans le fourreau, Gladium in vāgīnam recondō, vāgīnæ reddō."}
-{"id":"gallico:4111","headword":"Se percer de son glaive","text":"Se percer de son glaive, In gladium incumbō."}
-{"id":"gallico:4112","headword":"Périr pār lē glaive","text":"Périr par le glaive, Gladiō cōnficior."}
-{"id":"gallico:4113","headword":"GLANAGE","text":"GLANAGE, Spīcilegium."}
-{"id":"gallico:4114","headword":"GLAND","text":"GLAND, Glāns."}
-{"id":"gallico:4115","headword":"Qui porte dēs glands","text":"Qui porte des glands, Glandifer."}
-{"id":"gallico:4116","headword":"GLÈBE","text":"GLÈBE, Glēba."}
-{"id":"gallico:4117","headword":"GLISSER (se)","text":"GLISSER (se), Corrēpō, irrēpō."}
-{"id":"gallico:4118","headword":"GLISSER (se) vers","text":"GLISSER (se) vers, Allābor, accēdō, accido, adhæreō."}
-{"id":"gallico:4119","headword":"GLISSER (se) en rampant","text":"GLISSER (se) en rampant, Subrēpō."}
-{"id":"gallico:4120","headword":"Glissant","text":"Glissant, Lūbricus, præceps, perīculōsus, in proclīve lābēns."}
-{"id":"gallico:4121","headword":"Globe","text":"Globe, Globus."}
-{"id":"gallico:4122","headword":"GLOIRE","text":"GLOIRE, Glōria, clāritās, splendor, amplitūdō, lūx, honor."}
-{"id":"gallico:4123","headword":"Se couvrir de gloire","text":"Se couvrir de gloire, Glōriam acquīrō."}
-{"id":"gallico:4124","headword":"Augmenter sa gloire","text":"Augmenter sa gloire, Glōriam amplificō."}
-{"id":"gallico:4125","headword":"Détourner du désir de la","text":"Détourner du désir de la, A glōriæ studiō refrēnō."}
-{"id":"gallico:4126","headword":"Rechercher la gloire","text":"Rechercher la gloire, Laudem petō."}
-{"id":"gallico:4127","headword":"S’attribuer la gloire","text":"S’attribuer la gloire, Laudem vindicō mihi."}
-{"id":"gallico:4128","headword":"Mépriser la gloire","text":"Mépriser la gloire, Glōriam abjicio."}
-{"id":"gallico:4129","headword":"N’avoir en vue que la gloire de DIEU","text":"N’avoir en vue que la gloire de DIEU, Ad DEĪ glōriam omnia refero."}
-{"id":"gallico:4130","headword":"Se glorifier","text":"Se glorifier, Præ me ferō, profiteor, glōrior."}
-{"id":"gallico:4131","headword":"Glorieux","text":"Glorieux, Glōriōsus."}
-{"id":"gallico:4132","headword":"Glorieusement","text":"Glorieusement, Glōriōse, magnifice, elate."}
-{"id":"gallico:4133","headword":"GLOUTONNERIE","text":"GLOUTONNERIE, Helluātiō."}
-{"id":"gallico:4134","headword":"Glouton","text":"Glouton, Helluō, commessator, ventrī dēditus, vorāx."}
-{"id":"gallico:4135","headword":"Manger en glouton","text":"Manger en glouton, Helluor, commessor."}
-{"id":"gallico:4136","headword":"GLU","text":"GLU, Viscum."}
-{"id":"gallico:4137","headword":"Gluant","text":"Gluant, Viscōsus."}
-{"id":"gallico:4138","headword":"GOND","text":"GOND, Cardō."}
-{"id":"gallico:4139","headword":"GONFLER (se)","text":"GONFLER (se), Turgeō, tumeō, inflātus sum."}
-{"id":"gallico:4140","headword":"GONFLÉ","text":"GONFLÉ, Turgidus, inflātus, tumidus."}
-{"id":"gallico:4141","headword":"GORGĒ","text":"GORGE, Jugulum, jugulus, collum, guttur."}
-{"id":"gallico:4142","headword":"Prendre à la gorge","text":"Prendre à la gorge, Jugulum alicujus petō."}
-{"id":"gallico:4143","headword":"Pris à la gorge","text":"Pris à la gorge, Obtortus."}
-{"id":"gallico:4144","headword":"GOSIER","text":"GOSIER, Fauces."}
-{"id":"gallico:4145","headword":"GOUFFRE","text":"GOUFFRE, Baratrum, locus præceps, vorāgō, gurges, charybdis."}
-{"id":"gallico:4146","headword":"GOUJAT","text":"GOUJAT, Cacula, calō."}
-{"id":"gallico:4147","headword":"GOURMANDISE","text":"GOURMANDISE, Helluātiō, vorācitās, ingluvies, gula, edācitās."}
-{"id":"gallico:4148","headword":"Satisfaire sa gourmandise","text":"Satisfaire sa gourmandise, Gulæ indulgeō."}
-{"id":"gallico:4149","headword":"Gourmand","text":"Gourmand, Vorāx, helluō, lurcō."}
-{"id":"gallico:4150","headword":"GOÛT","text":"GOÛT, Gustus, gustātus."}
-{"id":"gallico:4151","headword":"Goûter","text":"Goûter, Dēgustō, dēlībō, agnōscō."}
-{"id":"gallico:4152","headword":"GOÛT (inclination pour)","text":"GOÛT (inclination pour), Studium, cupiditās."}
-{"id":"gallico:4153","headword":"Qui a du goût pour","text":"Qui a du goût pour, Studiōsus, cupidus, amans, observans."}
-{"id":"gallico:4154","headword":"Goûter (jouir)","text":"Goûter (jouir), Perfruor, fruor, ūtor, potior."}
-{"id":"gallico:4155","headword":"Sans goût","text":"Sans goût, Inēleganter, inconcinne, impolīte."}
-{"id":"gallico:4156","headword":"GOUTTE","text":"GOUTTE, Stīlla, gutta."}
-{"id":"gallico:4157","headword":"Eau de gouttière","text":"Eau de gouttière, Stīllicidium."}
-{"id":"gallico:4158","headword":"Tomber goutte à goutte","text":"Tomber goutte à goutte, Stīllō."}
-{"id":"gallico:4159","headword":"GOUTTE (maladie)","text":"GOUTTE (maladie), Podagra."}
-{"id":"gallico:4160","headword":"Goutteux","text":"Goutteux, Arthrīticus."}
-{"id":"gallico:4161","headword":"GOUVERNAIL","text":"GOUVERNAIL, Gubernāculum, clāvis."}
-{"id":"gallico:4162","headword":"GOUVERNEMENT","text":"GOUVERNEMENT, Administrātiō, gubernātiō, cūrātiō, regimen."}
-{"id":"gallico:4163","headword":"Avoir lē gouvernement de la prōvince","text":"Avoir le gouvernement de la province, Prōvinciam summō cum imperiō obtineō."}
-{"id":"gallico:4164","headword":"Être chargé du gouvernement de la république","text":"Être chargé du gouvernement de la république, Ad gubernācula reīpūblicæ admoveor."}
-{"id":"gallico:4165","headword":"Acceptez lē gouvernement de l’État","text":"Acceptez le gouvernement de l’État, Complectere rempūblicam tuīs curis."}
-{"id":"gallico:4166","headword":"Gouverner","text":"Gouverner, Gubernō, administrō, regō, gero, moderor, clāvem teneō, ad gubernācula sedeō."}
-{"id":"gallico:4167","headword":"Gouverneur","text":"Gouverneur, Gubernātor, rēctor."}
-{"id":"gallico:4168","headword":"Gouverneur de prōvince","text":"Gouverneur de province, Prōvinciæ præsum."}
-{"id":"gallico:4169","headword":"GRABAT","text":"GRABAT, Grabātus."}
-{"id":"gallico:4170","headword":"GRÂCE","text":"GRÂCE, Grātia, grātes, beneficium, venia, facultās."}
-{"id":"gallico:4171","headword":"Dēmander grâce","text":"Demander grâce, Grātiam repetō."}
-{"id":"gallico:4172","headword":"Gracier (faire grâce)","text":"Gracier (faire grâce), Condōnō, in grātiam recipiō."}
-{"id":"gallico:4173","headword":"Trouver grâce devant qqn","text":"Trouver grâce devant qqn, Ineō grātiam ab aliquō."}
-{"id":"gallico:4174","headword":"De grâce!","text":"De grâce! Sōdes! amātō."}
-{"id":"gallico:4175","headword":"A titre de grâce","text":"A titre de grâce, Præcario."}
-{"id":"gallico:4176","headword":"GRÂCE","text":"GRÂCE, Lepor, festīvitas, jūcunditās, venustās, hilaritās, hūmānitās, urbānitās."}
-{"id":"gallico:4177","headword":"Action de grâces","text":"Action de grâces, Grātes, grātiæ."}
-{"id":"gallico:4178","headword":"Je vous rends grâces","text":"Je vous rends grâces, Grātiās tibi agō."}
-{"id":"gallico:4179","headword":"Rechercher lēs bonnes grâces","text":"Rechercher les bonnes grâces, Grātiam alicujus aucupō."}
-{"id":"gallico:4180","headword":"Être dāns lēs bonnes grâces","text":"Être dans les bonnes grâces, Summa apud aliquem grātia valeō."}
-{"id":"gallico:4181","headword":"Perdre lēs bonnes grâces","text":"Perdre les bonnes grâces, Collectam grātiam effundō."}
-{"id":"gallico:4182","headword":"Gracieux","text":"Gracieux, Venustus, festīvus, lepidus."}
-{"id":"gallico:4183","headword":"Peu gracieux","text":"Peu gracieux, Illepidus, īnfacētus, invenustus."}
-{"id":"gallico:4184","headword":"Gracieusement","text":"Gracieusement, Urbāne, facēte, ēleganter, scite, ornāte, polīte."}
-{"id":"gallico:4185","headword":"Avec grâce","text":"Avec grâce, Nāviter."}
-{"id":"gallico:4186","headword":"Faire avec grâce","text":"Faire avec grâce, Nāvō, præstō, exhibeō."}
-{"id":"gallico:4187","headword":"Sans grâce","text":"Sans grâce, Illepide, īnfacēte."}
-{"id":"gallico:4188","headword":"GRADATION","text":"GRADATION, Gradātiō."}
-{"id":"gallico:4189","headword":"Graduellement","text":"Graduellement, Gradātim, gradibus, per gradus, sēnsim."}
-{"id":"gallico:4190","headword":"GRAIN","text":"GRAIN, Grānum."}
-{"id":"gallico:4191","headword":"Grāine","text":"Graine, Sēmen."}
-{"id":"gallico:4192","headword":"GRAISSE","text":"GRAISSE, Adeps."}
-{"id":"gallico:4193","headword":"Gras","text":"Gras, Opīmus, corporātus, pinguis, amplus, adipālis."}
-{"id":"gallico:4194","headword":"Grammairien","text":"Grammairien, Grammaticus."}
-{"id":"gallico:4195","headword":"GRANDEUR","text":"GRANDEUR, Magnitūdō, amplitūdō, molēs, granditās."}
-{"id":"gallico:4196","headword":"GRANDEUR (Éclat)","text":"— (Éclat), Amplitūdō, glōria, dignitās, splendor, auctōritās, gravitās, præstantia."}
-{"id":"gallico:4197","headword":"Grandeur (d’âme)","text":"Grandeur (d’âme), Excelsitās, celsitas, altitūdō, magnanimitās."}
-{"id":"gallico:4198","headword":"Grandir","text":"Grandir, Crēscō, adolesco."}
-{"id":"gallico:4199","headword":"Grand","text":"Grand, Grandis, altus, immānis, magnus, ingēns, excelsus."}
-{"id":"gallico:4200","headword":"Aussi grand","text":"Aussi grand, Tantus, mediocris, aliquantus."}
-{"id":"gallico:4201","headword":"Grandī","text":"Grandi, Adultus, grandior, prōgressa ætās, magis confirmāta, major."}
-{"id":"gallico:4202","headword":"Grandement","text":"Grandement, Longe, multum, magnopere, oppidō."}
-{"id":"gallico:4203","headword":"Avec grandeur","text":"Avec grandeur, Magnifice."}
-{"id":"gallico:4204","headword":"Grands","text":"Grands, Optimātēs."}
-{"id":"gallico:4205","headword":"Grand-maître de l’artillerie","text":"Grand-maître de l’artillerie, Generālis armōrum præfectus."}
-{"id":"gallico:4206","headword":"GRATIFICATION","text":"GRATIFICATION, Corōllārium, appendix, accersiō, dōnum."}
-{"id":"gallico:4207","headword":"Gratifier (de)","text":"Gratifier (de), Dōnō, largior, mūnere afficiō, mūnus, dōnum afferō."}
-{"id":"gallico:4208","headword":"GRATTER","text":"GRATTER, Scabo."}
-{"id":"gallico:4209","headword":"GRATUIT","text":"GRATUIT, Grātuītus, sine præmiō et mercēde."}
-{"id":"gallico:4210","headword":"Gratuitement","text":"Gratuitement, Grātīs, grātuītō, sine mercēde, sine præmiō."}
-{"id":"gallico:4211","headword":"GRAVITÉ","text":"GRAVITÉ, Gravitās, auctōritās."}
-{"id":"gallico:4212","headword":"Être plein de gravité","text":"Être plein de gravité, Maximæ gravitātis sum."}
-{"id":"gallico:4213","headword":"Grave","text":"Grave, Gravis."}
-{"id":"gallico:4214","headword":"GRAVEUR","text":"GRAVEUR, Cælātor."}
-{"id":"gallico:4215","headword":"Graver","text":"Graver, Īnsculpō, imprimō, īnscrībō."}
-{"id":"gallico:4216","headword":"Graver dāns","text":"Graver dans, Ingenerō."}
-{"id":"gallico:4217","headword":"GRAVIER","text":"GRAVIER, Gravea, arēna."}
-{"id":"gallico:4218","headword":"GRAVIR","text":"GRAVIR, Scando, ascendō, cōnscendō."}
-{"id":"gallico:4219","headword":"GRÉ (de son plein)","text":"GRÉ (de son plein), Sponte, vī sua, sua voluntāte."}
-{"id":"gallico:4220","headword":"GREC","text":"GREC, Græcus."}
-{"id":"gallico:4221","headword":"Parler lē grec","text":"Parler le grec, Græce loquor."}
-{"id":"gallico:4222","headword":"A la grecque","text":"A la grecque, Græce."}
-{"id":"gallico:4223","headword":"GREFFER (action de)","text":"GREFFER (action de), Insitiō, cōnsitiō."}
-{"id":"gallico:4224","headword":"Greffé","text":"Greffé, Insitīvus, nōn nātīvus."}
-{"id":"gallico:4225","headword":"GREFFIER","text":"GREFFIER, Scrība, scrīptor."}
-{"id":"gallico:4226","headword":"GRÊLE","text":"GRÊLE, Grandō."}
-{"id":"gallico:4227","headword":"Il grêle","text":"Il grêle, Grandō cecidit."}
-{"id":"gallico:4228","headword":"GRÊLE","text":"GRÊLE, Tenuis."}
-{"id":"gallico:4229","headword":"GRENIER","text":"GRENIER, Grānārium, horreum."}
-{"id":"gallico:4230","headword":"GRENOUILLE","text":"GRENOUILLE, Rāna."}
-{"id":"gallico:4231","headword":"GRIEF","text":"GRIEF, Querēla, querimōnia, questus, conquestiō."}
-{"id":"gallico:4232","headword":"GRĪFFE","text":"GRIFFE, Ungula."}
-{"id":"gallico:4233","headword":"GRILLE","text":"GRILLE, Clāthrī."}
-{"id":"gallico:4234","headword":"Grillage","text":"Grillage, Cancellī forēnsēs."}
-{"id":"gallico:4235","headword":"GRILLER (de)","text":"GRILLER (de), Prūriō."}
-{"id":"gallico:4236","headword":"GRIMPER (à)","text":"GRIMPER (à), Scando."}
-{"id":"gallico:4237","headword":"GRINCEMENT","text":"GRINCEMENT, Strīdor, strepitus."}
-{"id":"gallico:4238","headword":"Grincer","text":"Grincer, Strīdeō, ringor."}
-{"id":"gallico:4239","headword":"GRIS-VERT","text":"GRIS-VERT, Cæsius."}
-{"id":"gallico:4240","headword":"Grisonner","text":"Grisonner, Cānēscō, senēscō, inveterāscō."}
-{"id":"gallico:4241","headword":"GROGNER","text":"GROGNER, Ganniō."}
-{"id":"gallico:4242","headword":"GRONDER","text":"GRONDER, Increpō, redarguō, accūsō."}
-{"id":"gallico:4243","headword":"GROSSIER","text":"GROSSIER, Impolītus, rudis, inēlegāns, inconcinnus, īnfacētus, horridus, incultus, asper, dīrus, ferus, barbarus, immānis, immānsuētus; rūsticus, rūsticānus, agrestis, inurbānus, illepidus."}
-{"id":"gallico:4244","headword":"Grossièrement","text":"Grossièrement, Asperē, rustice, crasse, barbare."}
-{"id":"gallico:4245","headword":"GROUPER","text":"GROUPER, Condēnsō, cōgō."}
-{"id":"gallico:4246","headword":"GRUE","text":"GRUE, Grūs."}
-{"id":"gallico:4247","headword":"GUÉ","text":"GUÉ, Vadum."}
-{"id":"gallico:4248","headword":"Guéable","text":"Guéable, Vadōsus."}
-{"id":"gallico:4249","headword":"GUÈPE","text":"GUÈPE, Vespa."}
-{"id":"gallico:4250","headword":"GUÉRISON","text":"GUÉRISON, Sānātiō, sānitās, salūs."}
-{"id":"gallico:4251","headword":"Guérir","text":"Guérir, Cūro, cūrātiōnem adhibeō, valētūdinī restituō, sānō."}
-{"id":"gallico:4252","headword":"Lē temps guérit tous lēs maux","text":"Le temps guérit tous les maux, Tempus, omnem adversæ fortūnæ recordātiōnem ex animō expellit."}
-{"id":"gallico:4253","headword":"Guérissable","text":"Guérissable, Sānābilis."}
-{"id":"gallico:4254","headword":"GUERRE","text":"GUERRE, Bellum, tempus bellī, mars."}
-{"id":"gallico:4255","headword":"Guerre cīvīle","text":"Guerre civile, Bellum intestīnum."}
-{"id":"gallico:4256","headword":"Guerre d’extermination","text":"Guerre d’extermination, Bellum interneciōnum."}
-{"id":"gallico:4257","headword":"La guerre est imminente","text":"La guerre est imminente, Bellum imminet."}
-{"id":"gallico:4258","headword":"Faire lēs préparatifs de la guerre","text":"Faire les préparatifs de la guerre, Bellum paro."}
-{"id":"gallico:4259","headword":"Faire la guerre","text":"Faire la guerre, Bellō, belligerō, bellum gero."}
-{"id":"gallico:4260","headword":"Traîner la guerre en longueur","text":"Traîner la guerre en longueur, Bellum prōtrahō."}
-{"id":"gallico:4261","headword":"La guerre est sur lē point de finir","text":"La guerre est sur le point de finir, Bellum remittit."}
-{"id":"gallico:4262","headword":"Terminer ūne guerre","text":"Terminer une guerre, Bellum absolvō."}
-{"id":"gallico:4263","headword":"Guerrier","text":"Guerrier, Bellātor, pugnāx."}
-{"id":"gallico:4264","headword":"GUET (faire lē)","text":"GUET (faire le), Speculor, in specula sum."}
-{"id":"gallico:4265","headword":"GUÊTRE","text":"GUÊTRE, Ocrea."}
-{"id":"gallico:4266","headword":"Qui a dēs guêtres","text":"Qui a des guêtres, Ocreātus."}
-{"id":"gallico:4267","headword":"GUIDE","text":"GUIDE, Rēctor, gubernātor."}
-{"id":"gallico:4268","headword":"Guider","text":"Guider, Præmōnstrō, prænuntiō, mōnstrō."}
-{"id":"gallico:4269","headword":"GUIRLANDE","text":"GUIRLANDE, Serta, corona, corōlla."}
-{"id":"gallico:4270","headword":"GUISE (faire à sa)","text":"GUISE (faire à sa), Meō ūtor cōnsiliō, me ipsum adhibeō in cōnsilium."}
-{"id":"gallico:4271","headword":"GYMNASE","text":"GYMNASE, Gymnasium."}
-{"id":"gallico:4272","headword":"Gymnasiarque","text":"Gymnasiarque, Gymnasiarchus."}
-{"id":"gallico:4273","headword":"HABILETÉ","text":"HABILETÉ, Habilitās, agilitās, prūdentia, sapientia, cōnsilium, ratiō."}
-{"id":"gallico:4274","headword":"Habile","text":"Habile, Sōlers, sagāx, perspicāx, peritus, gnārus, ingeniōsus, habilis, aptus."}
-{"id":"gallico:4275","headword":"Habilement","text":"Habilement, Callide, astūte, caute, perite, prōvide, argūte, scienter, apte."}
-{"id":"gallico:4276","headword":"HABILLEMENT","text":"HABILLEMENT, Vestis, vestītus, vestīmentum."}
-{"id":"gallico:4277","headword":"HABITATION","text":"HABITATION, Habitātiō."}
-{"id":"gallico:4278","headword":"Habiter","text":"Habiter, Habitō, colō, incolō, domicilium habeō, sum."}
-{"id":"gallico:4279","headword":"Habiter (près de)","text":"Habiter (près de), Accolō, juxtā colō, habitō."}
-{"id":"gallico:4280","headword":"Habitable","text":"Habitable, Habitābilis."}
-{"id":"gallico:4281","headword":"Habitant","text":"Habitant, Habitātor, incola."}
-{"id":"gallico:4282","headword":"HABITUDE","text":"HABITUDE, Habitus, cōnsuētūdō, assuētūdo, mōs, modus, īnstitūtum."}
-{"id":"gallico:4283","headword":"Il garde ses habitudes","text":"Il garde ses habitudes, Institūtō suō ūtitur."}
-{"id":"gallico:4284","headword":"Qui n’a pas l’habitude de","text":"Qui n’a pas l’habitude de, Insolens, īnsolitus, imperītus."}
-{"id":"gallico:4285","headword":"Perdre l’habitude de","text":"Perdre l’habitude de, Dēsuēfaciō, consuētūdinem tollō."}
-{"id":"gallico:4286","headword":"Reprendre ses anciennes habitudes","text":"Reprendre ses anciennes habitudes, In eamdem vītæ consuētūdinem revolvor."}
-{"id":"gallico:4287","headword":"Habituer à (s’)","text":"Habituer à (s’), Suēscō, assuesco, cōnsuēscō."}
-{"id":"gallico:4288","headword":"Habitué (être)","text":"Habitué (être), Soleō."}
-{"id":"gallico:4289","headword":"HACHE","text":"HACHE, Secūris."}
-{"id":"gallico:4290","headword":"HAIE","text":"HAIE, Septum."}
-{"id":"gallico:4291","headword":"HAILLONS","text":"HAILLONS, Pannus."}
-{"id":"gallico:4292","headword":"Vêtu de haillons","text":"Vêtu de haillons, Pannōsus, pannīs obsitus, male vestītus, sordidātus."}
-{"id":"gallico:4293","headword":"HAĪNE","text":"HAINE, Odium."}
-{"id":"gallico:4294","headword":"Être animé d’ūne grande haīne","text":"Être animé d’une grande haine, Flagrō odio."}
-{"id":"gallico:4295","headword":"Concevoir de la haīne","text":"Concevoir de la haine, Ad inimīcitiās vocō."}
-{"id":"gallico:4296","headword":"Exciter la haīne contre qqn","text":"Exciter la haine contre qqn, Odium in aliquem concitō."}
-{"id":"gallico:4297","headword":"Apaiser la haīne","text":"Apaiser la haine, Odia mītigō."}
-{"id":"gallico:4298","headword":"Assouvir sa haīne","text":"Assouvir sa haine, Expleō odium ac saturō."}
-{"id":"gallico:4299","headword":"Haïr","text":"Haïr, Odi, odio habeō."}
-{"id":"gallico:4300","headword":"Qui hait","text":"Qui hait, Exōsus, qui odio habet."}
-{"id":"gallico:4301","headword":"Haï̄","text":"Haï, Invīsus, odiōsus."}
-{"id":"gallico:4302","headword":"Pār haīne","text":"Par haine, Invidiōse, odiōse."}
-{"id":"gallico:4303","headword":"HALETANT","text":"HALETANT, Anhēlus."}
-{"id":"gallico:4304","headword":"HAMEÇON","text":"HAMEÇON, Hāmus."}
-{"id":"gallico:4305","headword":"HAMPE","text":"HAMPE, Hastīle."}
-{"id":"gallico:4306","headword":"HARANGUE","text":"HARANGUE, Ōrātiō ad populum, concio, sermō."}
-{"id":"gallico:4307","headword":"Haranguer","text":"Haranguer, Concionor, cōnciōnem habeō."}
-{"id":"gallico:4308","headword":"HARASSÉ","text":"HARASSÉ, Fatīgātus, dēfessus, languens."}
-{"id":"gallico:4309","headword":"HARCELER","text":"HARCELER, Lacessō, irritō, īnsector."}
-{"id":"gallico:4310","headword":"HARDIESSE","text":"HARDIESSE, Cōnfīdentia, impudentia, temeritas, audācia."}
-{"id":"gallico:4311","headword":"Hardiment","text":"Hardiment, Libenter, audācter, fīdenter, proterve, cōnfīdenter, animōse."}
-{"id":"gallico:4312","headword":"HARMONIE","text":"HARMONIE, Harmonia, concentus."}
-{"id":"gallico:4313","headword":"HARMONIE (Accord entre lēs gēns)","text":"— (Accord entre les gens), Harmonia, ūnanimitas."}
-{"id":"gallico:4314","headword":"Harmonieusement","text":"Harmonieusement, Numerōse."}
-{"id":"gallico:4315","headword":"HASARD","text":"HASARD, Casus, fortūna, sors, alea."}
-{"id":"gallico:4316","headword":"Lē hasard est puissant","text":"Le hasard est puissant, Fortūna multum potest."}
-{"id":"gallico:4317","headword":"Tenter lē hasard","text":"Tenter le hasard, Fortūnam tentō."}
-{"id":"gallico:4318","headword":"A tout hasard","text":"A tout hasard, In omnem ēventum."}
-{"id":"gallico:4319","headword":"Au gré du hasard","text":"Au gré du hasard, Ut fors tulerit."}
-{"id":"gallico:4320","headword":"Pār hasard","text":"Par hasard, Fortuitō, cāsū."}
-{"id":"gallico:4321","headword":"Il arrīve pār hasard","text":"Il arrive par hasard, Cāsū ēvenit."}
-{"id":"gallico:4322","headword":"HÂTE","text":"HÂTE, Properantia, properātiō, festīnātiō."}
-{"id":"gallico:4323","headword":"A la hâte","text":"A la hâte, Sine mora, cito."}
-{"id":"gallico:4324","headword":"Hâter (se)","text":"Hâter (se), Accelerō, mātūrō, properō, festīnō, premō, urgeo."}
-{"id":"gallico:4325","headword":"Qui se hâte","text":"Qui se hâte, Festīnus, properans."}
-{"id":"gallico:4326","headword":"Avec hâte","text":"Avec hâte, Festīnanter, equis velīsque, propere."}
-{"id":"gallico:4327","headword":"Hâtif","text":"Hâtif, Præcox."}
-{"id":"gallico:4328","headword":"HAUTEUR","text":"HAUTEUR, Altitūdō, celsitas."}
-{"id":"gallico:4329","headword":"HAUT (du toit)","text":"HAUT (du toit), Fastīgium domus."}
-{"id":"gallico:4330","headword":"Haut","text":"Haut, Altus, sublīmis, excelsus, ēditus, excitātus humō."}
-{"id":"gallico:4331","headword":"Reprendre la chose de plūs haut","text":"Reprendre la chose de plus haut, Exōrdium longius petō."}
-{"id":"gallico:4332","headword":"Haut (en)","text":"Haut (en), Alte, sublīme, sūrsum."}
-{"id":"gallico:4333","headword":"Hautain","text":"Hautain, Imperiōsus, superbus, ferōx."}
-{"id":"gallico:4334","headword":"HÉLAS!","text":"HÉLAS! Heu, eheu, væ."}
-{"id":"gallico:4335","headword":"HENNISSEMENT","text":"HENNISSEMENT, Hinnītus."}
-{"id":"gallico:4336","headword":"Hennir","text":"Hennir, Hinniō."}
-{"id":"gallico:4337","headword":"HÉRAUT","text":"HÉRAUT, Præcō, cādūceātor."}
-{"id":"gallico:4338","headword":"HERBE","text":"HERBE, Herba."}
-{"id":"gallico:4339","headword":"Pousser de l’herbe","text":"Pousser de l’herbe, Herbēscō."}
-{"id":"gallico:4340","headword":"De couleur d’herbe","text":"De couleur d’herbe, Herbeus."}
-{"id":"gallico:4341","headword":"HERCULE (pār)!","text":"HERCULE (par)! Hercle, hercule."}
-{"id":"gallico:4342","headword":"HÉRÉSIE","text":"HÉRÉSIE, Hēresis, secta, opīniō a vēra doctrīna aberrāns."}
-{"id":"gallico:4343","headword":"L’hérésie se propāge","text":"L’hérésie se propage, Serpit hæresis."}
-{"id":"gallico:4344","headword":"Hérésiarque","text":"Hérésiarque, Hæreticus."}
-{"id":"gallico:4345","headword":"Devenir hérétique","text":"Devenir hérétique, Sincēræ religiōnī castra dēsero."}
-{"id":"gallico:4346","headword":"HÉRISSÉ","text":"HÉRISSÉ, Hirsūtus, asper, horridus."}
-{"id":"gallico:4347","headword":"HÉRITAGE","text":"HÉRITAGE, Hærēditas, patrimōnium."}
-{"id":"gallico:4348","headword":"Enlever un héritage","text":"Enlever un héritage, Hērēditātem aliō āverto."}
-{"id":"gallico:4349","headword":"Cōnserver son héritage","text":"Conserver son héritage, Rem a parente trāditam servō."}
-{"id":"gallico:4350","headword":"Faire participer à un héritage","text":"Faire participer à un héritage, In partem hærēditātis aliquem vocō."}
-{"id":"gallico:4351","headword":"Hériter","text":"Hériter, Hærēditātem teneō."}
-{"id":"gallico:4352","headword":"Héritier","text":"Héritier, Hæres."}
-{"id":"gallico:4353","headword":"Il a īnstitué son héritier","text":"Il a institué son héritier, Hærēdem īnstituit."}
-{"id":"gallico:4354","headword":"Héritier de plusieurs","text":"Héritier de plusieurs, Multōrum relictus est hæres."}
+{"id":"html:MODICE","headword":"MŎDĬCĒ","text":"MŎDĬCĒ, Dans la mesure convenable, discrètement; médiocrement. Syn. Moderāte, mediocriter, modeste. Usus: Modice et scienter honōre ūsus est. Modice illum laudābō, aut etiam intrā modum."}
+{"id":"html:MODICUS","headword":"MŎDĬCUS","text":"MŎDĬCUS, a, um, Médiocre, modique. Syn. Mediocris, paucus. Adv. Valdē. Usus: 1. Pecūnia mea est ad vulgī opīniōnem mediocris, ad meam modica. 2. Mediocris, temperātus, moyen, tempéré. Genus dīcendī modicum. Esca modica uti. Cf. Paucus."}
+{"id":"html:MODIFICATUS","headword":"MŎDĬFĬCĀTUS","text":"MŎDĬFĬCĀTUS, a, um, Mesuré, modifié. Syn. Ad certum modum trāductus. Usus: Verba ab ōrātōre modificāta et inflexa quōdammodo, mots dont le sens a été modifié et en qq sorte détourné par l’orateur."}
+{"id":"html:MODIUS","headword":"MŎDĬUS","text":"MŎDĬUS, ii, m. Mesure pour le blé; boisseau contenant 16 setiers ou la sixième partie d’un médimne grec. Syn. Sexta pars medimnī. Epith. Multī, plēnī."}
+{"id":"html:MODO","headword":"MŎDO","text":"MŎDO, Récemment, tout à l’heure, naguère. Syn. Paulō ante, memoria nostra, nunc, solum. Usus: 1. Modo ūnō tempore tot virī clarī interiēre. 2. Saltem, au moins, du moins. Qui hæc mediocriter modo cōnsīderārit. 3. Nunc, maintenant. A studiīs ante sōlātium, modo salūtem petimus. 4. Tantummodo, seulement, exactement. Hæc omnibus, si ea mediocriter modo cōnsīderentur, pertractāta esse possunt."}
+{"id":"html:MODULATE","headword":"MŎDŬLĀTĒ","text":"MŎDŬLĀTĒ, D’une manière mesurée, cadencée. Syn. Concinne, numerōse, composite. Usus: Fidibus modulāte canere."}
+{"id":"html:MODULOR","headword":"MŎDŬLOR","text":"MŎDŬLOR, aris, atus sum, ari, d. Mesurer, diriger, régler. Syn. Mētior, moderor. Usus: Hominum auribus vocem nātūra modulātur ipsa. Ipsa nātūra quasi modulātur hominum ōrātiōnem. Cf. Canō."}
+{"id":"html:MODULUS","headword":"MŎDŬLUS","text":"MŎDŬLUS, i, m. Petite mesure. Syn. Parvus modus. Usus: Mētīrī se quemque suō modulō ac pede verum est, il est vrai que chacun se mesure à sa taille et se chausse à son pied (Prov.)."}
+{"id":"html:MODUS","headword":"MŎDUS","text":"MŎDUS, i, m. Mesure; manière. Syn. Mēnsūra. Epith. Amabilissimus, antīquus, aptus, austērus, bonus, certissimus, florentior, gravis, hūmānus, magnus, bonus, nātūrālis, novus, simplex, varius. Hostīlis, incrēdibilis, major, mīrandus, miserandus, saliāris, servīlis; multī, pressī, flēbilēs, tardiōrēs, totī. Phras. 1. Perge, quō cœpistī modo, continuez à agir de la même façon. Quam eātenus viam, quam ratiōnem rērum gerendārum secūtus es, persequere; quam viam, quam ratiōnem rērum tuārum inīvistī, īnstituistī, ingressus es, tene; quō tenore rēs tuæ fluere cœpere, eōdem ut dēcurrant, vidē. Quæ tibi ratiō viaque principiō tentāta est in rēbus tuīs, eadem prōcēdant reliqua. Perge tenere viam, quam īnstituistī. 2. Nunc prīmum intelligo, quō modo ad honōrēs sit contendendum, je comprends maintenant comment on peut parvenir aux honneurs. Qua ratiōne via mūnienda sit ad honōrēs; qua via grassandum ad honōrēs; quō artificiō, quibus artibus aditus ad honōrēs reclūdendus. Nunc tandem viās teneō, nōscō, quibus ad honōrēs pervenītur. 3. Modus omnibus in rēbus servandus est, en toutes choses, il faut garder la mesure convenable. Omnibus in rēbus tenendus, servandus modus est; modum ūnīcuique reī statuere, cōnstituere, fīnīre, dēfīnīre, termināre, necesse est; ōrdō in rēbus omnibus adhibendus est, et modus. Omnibus in rēbus modum retineās; līneam teneās, necesse est. 4. Cave modum excēdās, prenez garde de dépasser les bornes. Cave, līneam trānseās; fīnēs trānseās; modum trānsgrediāris; modum trānseās, excēdās; extrā modum prōdeās. Cf. Trānseō. Usus: 1. Id more et modo fēcit. Trīstitiæ modum rēs ipsæ terminābunt. Magnum agrī modum possidet. Extrā, præter, suprā modum sūmptū prōdīre. Homo mīrum in modum, mīrandum, admīrābilem in modum, servīlem in modum patiens. Modum fīnīre. Modum trānsīre. 2. Fīnis, terme, bornes, fin. Modum tandem ōrātiōnis faciāmus. Quārē faciam modum lūgendī. 3. Conditio, condition, genre. Hominēs cujusquemodi. Ejusdemmodi labor. Jūs prætōrum ūniusmodi et simplex. 4. In mūsicīs, les modes en musique. In mūsicīs numerī et vocēs et modī."}
+{"id":"html:MŒCHUS","headword":"MŒCHUS","text":"MŒCHUS, i, m. Adultère, débauché. Syn. Adulter. Cf. Adulterium."}
+{"id":"html:MŒNIA","headword":"MŒNĬA","text":"MŒNĬA, ōrum, n. pl. Murs de défense, remparts. Syn. Murī urbis. Epith. Extrēma. Usus: Urbēs mœnibus sēpīre, circumdare, cingere, vallāre. Mœnia quatere."}
+{"id":"html:MŒREO","headword":"MŒRĔŌ","text":"MŒRĔŌ, es, ere, n. et a. Être triste, affligé; déplorer. Syn. Doleō, lūgeō, gemō, in mœstitia sum, in mœrore jaceō, vōce et querēlīs dolōrem indicō, significō. Usus: Fīliī mortem, de fīliī morte graviter mœrēbat. Cf. Lūgeō, Mœror, Trīstis, Gemō."}
+{"id":"html:MŒROR","headword":"MŒROR","text":"MŒROR, ōris, m. Tristesse, deuil, gémissement. Syn. Mœstitia, trīstitia, lūctus, squālor, ægritūdō. Epith. Assiduus, commūnis, dignus, domesticus, incrēdibilis, īnfīnītus, lūctuōsus, magnus, novus, major, patrius, quotīdiānus, summus, tantus. Phras. In magnō mœrore sum, je suis accablé de tristesse. In maximō mœrore jaceō, versor; mœrori me dedī; mœrore laceror, urgeor, cōnficior, afflīgor; in mœstitia sum; in squālōre et lūctū sum; sordibus et squālōre obsitus sum. Cf. Lūctus, Trīstitia, Lacrimæ. Usus: Mœrorem suscipere, ressentir du chagrin. Mœrorem minuere, dēpōnere, mettre un terme à sa douleur. A mœrore recreārī, être soulagé, ranimé."}
+{"id":"html:MŒSTE","headword":"MŒSTĒ","text":"MŒSTĒ, Tristement. Syn. Cum mœrore."}
+{"id":"html:MŒSTITIA","headword":"MŒSTĬTĬA","text":"MŒSTĬTĬA, æ, f. Tristesse, chagrin, affliction. Syn. Mœror, trīstitia. )( Hilaritās. Epith. Præsens, tanta. Sevēritās et quasi mœstitia ōrātiōnis. Gravēs modī mœstitiam īnferunt. In mœstitia esse. Mœstitiæ resistere. Cf. Mœror."}
+{"id":"html:MŒSTUS","headword":"MŒSTUS","text":"MŒSTUS, a, um, Triste, affligé. Syn. Trīstis, mœrens, sordidātus, incultus, horridus, capillātus, squālidus. )( Hilaris. Usus: Vultū mœstō, conturbātō. Mœstum senem excitāvī, in spem ērēxī. Cf. Trīstis."}
+{"id":"html:MOLA","headword":"MŎLA","text":"MŎLA, æ, f. Farine sacrée, c. à d., grains de blé torréfié, mêlé de sel, qu’on répandait sur la tête des victimes. Syn. Far tostum et sale respersum, lībātiō. Usus: 1. Extis molam simul et vīnum īnspergunt. 2. Lapis quō frūmentum frangitur, meule, moulin. Rhodī molis potius, quam Molōnī operam dedit."}
+{"id":"html:MOLES","headword":"MŌLĒS","text":"MŌLĒS, is, f. Masse informe, grande, lourde. Epith. Tanta, major, īnsāna, mīrifica. Usus: Molēs oppositæ flūctibus. Ad utrumque portus cornu molēs jēcimus. Mōlem injūriæ vix sustineō. Mōlem malī a cervīcibus reipubl. dēpellere. Quās arās ille cæsīs lūcis, substructiōnum īnsānīs mōlibus oppresserat. Molēs superba, magnifica."}
+{"id":"html:MOLESTE","headword":"MŎLESTĒ","text":"MŎLESTĒ, Avec peine, à regret. Syn. Graviter. Phras. Moleste ferō nonnullōrum stultitiam, je supporte difficilement la sottise de quelques personnes. Ægrē sustineō; haud satis æquō animō ferō; addūcī nōn possum, impetrāre a me nōn possum, dēmentiam nonnullōrum ut animō nōn inīquō feram. Cf. Ægrē. Usus: Rem moleste tulit."}
+{"id":"html:MOLESTIA","headword":"MŎLESTĬA","text":"MŎLESTĬA, æ, f. Peine, ennui, chagrin. Syn. Cūra, sollicitūdō, angor, ægritūdō, negōtium. Epith. Consequens, honestissima, incrēdibilis, ingēns, jūdiciālis, magna, minor, pār, propria, prōvinciālis, vetus. Undique confūsæ, diūturniōrēs, maximæ, inultæ, magnæ, variæ, tantæ. Phras. 1. Nōlō te molestia afficere, je ne veux point vous causer de désagrément. Nōlō molestiam tibi afferre, exhibēre, aspergere; molestiæ causam dare; molestia afficere; plūribus molestiīs implicāre; nōlō tibi negōtium facessere, exhibēre; nōlō tibi ægrē facere; litterīs aut querēlīs aurēs tuās obtundere; nōlō importūnīs hīs querēlīs sæpius tibi obstrepere. 2. Magnam molestiam capiō ex perfidia amīcōrum, la perfidie de mes amis m’accable de chagrin. Magnam molestiam trahō, contrahō, suscipiō, habeō ex perfidia amīcōrum; in magna molestia sum; magnīs molestiīs cōnflīctor, vehementer angor, discrucior ex tanta amīcōrum perfidia. Cf. Angō. 3. Epistola tua omnem mihi adēmit molestiam, votre lettre m’a enlevé tout mon chagrin. Omnem mihi dēlēvit molestiam; omnī me molestia expedīvit, līberāvit; omnem molestiam laxāvit, dīluit, dīmōvit, dēpulit, dēmpsit, levāvit; omnī a molestia me vindicāvit; animum ab omnī molestia abdūxit; omnem aculeum, qui me adhūc pupugit, ēvellit. Cf. Levō, Adimō. 4. Molestia ista me tandem līberāvī, enfin je me suis débarrassé de ce souci. Exspuī tandem hanc animō molestiam; molestiam omnem dēposuī; a molestiīs tandem aberrāre cœpī; aberrātiōnem a molestiīs tandem reperī. Usus: Hoc molestiæ ea rēs aspersit. Molestiās omnes dēvorāvī; a molestiīs absum; vacuus sum molestiīs. Ea rēs mihi renovat, refricat, auget molestiam. Molestiīs maximīs perfūnctus sum. Cf. Molestus."}
+{"id":"html:MOLESTUS","headword":"MŎLESTUS","text":"MŎLESTUS, a, um, Qui est à charge, embarrassant, incommode, fâcheux. Syn. Gravis, intempestīvus, odiōsus, labōriōsus, negōtiōsus. Adv. Omnīnō, valdē, magnopere, sane, diuturne. Phras. 1. Molestum mihi illud est, cela m’est à charge. Illud me pungit; mordet me illud; illud grave mihi est; onerī mihi illud est; odio mihi illud est, et fastīdiō; negōtium illud facessit, cōnflat, exhibet; ūrit me illud gravissime. 2. Nōn ero tibi molestus litterārum crēbritāte, je ne vous ennuierai point par mes lettres fréquentes. Nōn obtundam sæpius aurēs tuās crēbritāte litterārum; nōn erunt tam frequentēs epistolæ, ut pertimēscās; litterārum frequentia multum molestiæ tibi nōn aspergam; nōn obstrepam multīs epistolīs; nōn obtundam te plūribus epistolīs. 3. Nōn ero molestus plūribus querēlīs, je ne vous incommoderai point en me plaignant davantage. Nōn obturbābō, nec aurēs crēbritāte querēlārum violābō; nōn offendam aurēs; nōn gravis ero auribus tuīs; nōn onerābō aurēs tuās plūribus querēlīs; nōn pergam aurēs tundere querēlīs odiōsīs; nōn obtundam ea de re sæpius; nōn committam, ut importūnitātem meam accūsāre possīs. Cf. Interpellō. Usus: Nihil negotiosius aut molestius hāc prōvincia. Amīcitia nunquam molesta est. Cf. Odiōsus."}
+{"id":"html:MOLIMEN","headword":"MŌLĪMEN","text":"MŌLĪMEN, ĭnīs, n. Effort pour atteindre un but; grandeur, importance. Syn. Molitio. Usus: Rēs suō ipsa mōlīmine gravis."}
+{"id":"html:MOLIOR","headword":"MŌLĬOR","text":"MŌLĬOR, īris, itus sum, iri, d. Mettre qqchose en mouvement, préparer, disposer. Syn. Agō, struō, cōnor, māchinor, paro, comparō. Adv. Aliquando, amplius, maxime, nefārie, occulte, obscūre, palam. Phras. Molitur magnum aliquid, il entreprend qqchose de grand. Nihil medium, sed immēnsa omnia volvit animō; rem suscipit, aggreditur, sibi sūmit plēnam perīculī et labōris. Cf. Magnus. Usus: Mōlīrī alicui calamitātem, bellum, perīculum, īnsidiās, pestem, corruptēlam jūdiciī. Mōlīrī semper aliquid et agere. Mōlīrī e terra nāvēs. Cf. Cōnor, Contendō."}
+{"id":"html:MOLITIO","headword":"MŌLĪTĬO","text":"MŌLĪTĬO, ōnis, f. Travail difficile, entreprise pénible; moyens d’action. Syn. Māchinātiō, fabricātiō. Epith. Nova, tanta. Usus: En parl. de la création du monde: Quæ molitio, quæ ferrāmenta, qui vectēs, quæ māchinæ, qui ministrī tantī mūneris fuerunt? Quels puissants moyens d’action, etc. (a dû employer l’Architecte du monde)."}
+{"id":"html:MOLITOR","headword":"MŌLĪTOR","text":"MŌLĪTOR, ōris, m. Celui qui disposé, constructeur. Syn. Māchinātor, fabricātor, architectus. Usus: Effector mundī et molitor DEUS, DIEU créateur et architecte de l’univers."}
+{"id":"html:MOLLIO","headword":"MOLLĬŌ","text":"MOLLĬŌ, is, īvī et ĭi, itum, ire, a. Rendre mou, amollir, assouplir. Syn. Mītigō, mulceō. )( Dūrum faciō. Usus: Poētæ molliunt animōs et effēminant."}
+{"id":"html:MOLLIS","headword":"MOLLIS","text":"MOLLIS, e, gen. com. Mou, flexible; efféminé. Syn. Tener, tractābilis, flexibilis, effēminātus. )( Dūrus. Adv. Nimis. Phras. Homo est nimium mollis et effēminātus, cet homme est trop mou, trop efféminé. Homo est mollitia liquēscēns et fluens; unguentis oblitus; vīnō luxūque languidus; coma calamistrāta, quique omnia ad voluptātem corporis referat; qui unguentis niteat; cui capillī comptī, madentēs cincinnōrum fimbriæ, fluentēs, cērussātæque buccæ; cujus domus cantū et cymbalīs semper personat; bomo cōgitātiōnibus mollissimīs effēminātus; ēnervātō animō ac muliebrī; mollis nātūra, cultū mollissimō; cujus animus umbrīs, dēliciīs, ōtiō, languōre, dēsidia dūdum īnfectus. Cf. Voluptās. Usus: Philosophus mollis, ēnervātus, languidus. Infima auricula mollior. Ōrātiō mollior. Modestior et ad præcepta capienda mollior adolescēns."}
+{"id":"html:MOLLITER","headword":"MOLLĬTER","text":"MOLLĬTER, Mollement; de bonne grâce. Syn. Cum luxū. )( Dūriter. Usus: 1. Molliter ac dēlicāte vīvere. Molliter recubāre. 2. Quod ferendum est molliter sapientī, ce que le sage doit supporter de bonne grâce."}
+{"id":"html:MOLLITIA","headword":"MOLLĬTĬA","text":"MOLLĬTĬA, æ, et MOLLĬTĬES, ēi, f. Sensibilité, délicatesse, défaut d’énergie, mollesse. Syn. Mollitūdō, teneritās. )( Dūritia. Usus: Cīvitātis mōrēs lapsī ad mollitiem. Quæ ista animī est mollities. Ējicienda enim vero hæc mollities animī. Liquēscimus fluimusque mollitia. Cf. Mollis."}
+{"id":"html:MOLLITUDO","headword":"MOLLĬTŪDŌ","text":"MOLLĬTŪDŌ, ĭnīs, f. Souplesse, flexibilité. Epith. Spongiæ similis. Usus: Mollitūdō corporis, vōcis, pulmōnum."}
+{"id":"html:MOMENTUM","headword":"MŌMENTUM","text":"MŌMENTUM, i, n. Moment; poids, importance. Syn. Punctum temporis, pondus, vis. Epith. Magnum, parvum, pār, perleve. Phras. 1. Mōmentō ēvānuit, il disparut en un clin d’œil. Ad punctum temporis; mōmentō temporis; punctō temporis; e vestīgiō temporis ēvānuit. 2. Rēs est magnī mōmentī, l’affaire est très importante. Rēs est, in qua exīstimātiō agitur; multum in ea re mōmentī est; magnum habet ea rēs mōmentum; agitur salūs multōrum, aguntur vectīgālia, etc., ea in re; agitur, geritur negōtium anceps et perīculōsæ plēnum aleæ. Cf. Gravis, Magnus. Usus: 1. Minimīs mōmentīs maximæ fīunt temporis inclīnātiōnēs, les plus petites causes amènent les plus grandes variations. Observāre omnia temporis mōmenta. 2. Pondus, valeur, prix, cas, importance. Rēs æstimāre, suisque mōmentīs ponderāre. Si quid habet mōmentī commendātiō mea. Magnō mōmentō est ad beāte vīvendum. Nihil in hīs est mōmentī. Reī alicui mōmentum facere, faire grand cas de qqchose. Hujus testimōnium propter turpitūdinem vītæ nūllius mōmentī putātur, son témoignage est considéré comme de nulle valeur, n’a aucune autorité."}
+{"id":"html:MONACHUS","headword":"MŎNĂCHUS","text":"MŎNĂCHUS, i, m. Moine, solitaire. Phras. Monachus factus est, il se fit moine. Rēbus hūmānīs et cadūcīs, vītæ hujus commodīs ac voluptātibus nuntium remīsit; omnia vītæ hujus blandīmenta abjēcit, dēseruit, dēspexit, conculcāvit; rēbus mortālibus valēre jussis, DEŌ se in sacra familia dēvōvit; in sacram ac religiōsam se familiam dicāvit; sacræ familiæ institūta professus est; ad religiōsōrum virōrum ōrdinem animum appulit; christiānæ mīlitiæ sub vexillō ac nōmine Sanctī N. nomen dedit; religiōsa castra secūtus est; in ōrdinem, sacram familiam S. N. adscītus, adscrīptus, cooptātus est. Religiōsæ familiæ se addīxit, sacrāmentō se obligāvit, auctōrātus est. In familiam sacram, in cœnobium se contulit religiōnis causa; in Religiōsōrum domicilium se inclūsit; in cœnobium se conclūsit: ad Christī vēxilla cōnfugit, convolāvit; religiōsæ mīlitiæ sacrāmentō se obligāvit, Christō duce stīpendia meritūrus. In familiam se sacram abdidit; inter sacrī ōrdinis hominēs nomen professus est; in familiam DEŌ dicātam aggregātus est."}
+{"id":"html:MONEDULA","headword":"MŎNĒDŬLA","text":"MŎNĒDŬLA, æ, f. Choucas, oiseau. Avis monetæ cupida, et sic dicta, quod aurum furetur. Usus: Nōn plūs aurum tibi, quam monēdulæ committēbant."}
+{"id":"html:MONEO","headword":"MŎNĔŌ","text":"MŎNĔŌ, es, ŭī, ĭtum, ere, a. Faire penser à, avertir; exhorter, engager; instruire. Syn. Admoneō, suādeō, hortor, præcipiō, prædicō, auctor sum vel fīō. Adv. Ācrius, accūrātissimē, amīce, dīligenter, identidem, magnopere, prūdenter, recte, sapienter, sero, temere, varie. Phras. 1. Monēre nōn dēsistam, je ne cesserai de vous avertir. Monitīs, cōnsiliīs perurgēbō; officiī te commonēre, commonefacere nōn dēsistam; auctor hortātorque tibi ubique aderō; īnstābō monitīs, cōnsiliīs, hortātibus; nōn deerō, monēbō, prædicābō, dēnūntiābō, testābor DEUM ac hominēs. 2. Monuit me amīcus de vīsendō patruō, mon ami m’a engagé à aller voir mon oncle. Amīcus in eam mentem me impulit, eam mentem dedit, mentem injēcit, ut patruum invīserem; amīcus auctor mihi fuit, ut patruum salūtārem. Amicī admonitū et invītātū patruum accessī. Usus: Accūrātissimē me de re monuit. Cf. Hortor, Impellō, Incitō, Excitō."}
+{"id":"html:MONETA","headword":"MŎNĒTA","text":"MŎNĒTA, æ, f. Surnom de Junon, dont le temple à Rome était le lieu où on fabriquait la monnaie; inde metaph. Hôtel des monnaies; monnaie. Usus: Jūno moneta."}
+{"id":"html:MONETALIS","headword":"MŎNĒTĀLIS","text":"MŎNĒTĀLIS, e, gen. com. Relatif à la monnaie, monétaire. Syn. Qui monētam cūdit. Usus: Triumvirī monētālēs, triumvirs monétaires, directeurs de la monnaie."}
+{"id":"html:MONIALIS","headword":"Mŏnĭālis","text":"Mŏnĭālis, is, f. Religieuse. Phras. Virgō Christō cōnsecrāta; virgō DEŌ sacra vel dicāta; quæ virginitātis sponsiōne DEŌ sēsē obligāvit; virginitātem suam in perpetuum DEŌ cōnsecrāvit; quæ se in sacrārum virginum collegium abdidit; quæ se a profānārum rērum strepitū, amōre abstractam ūnī DEŌ sacrās inter virginēs dēvōvit; quæ virginitātem suam ūnī DEŌ cōnsecrātam religiōsōs inter parietēs conclūsit. Cf. Monachus."}
+{"id":"html:MONILE","headword":"MŎNĪLE","text":"MŎNĪLE, is, m. Collier, ornement. Usus: Monīle ex aurō et gemmīs."}
+{"id":"html:MONIMENTUM","headword":"MŎNĬMENTUM et MŎNŬMENTUM","text":"MŎNĬMENTUM et MŎNŬMENTUM, i, n. Monument, souvenir, tout ce qui rappelle le souvenir d’une personne ou d’une chose. Syn. Memoria, litteræ, commentāriī, molēs, opus pūblicum, tropæum. Epith. Æternum, amplissimum, celeberrimum, clarum, glōriōsum, grātum, illūstrissimum, immortāle, amplissimum, marmoreum, atticum, certum, gravissimum, perenne, ære perennius. Pauca, plēna, præclāra, pūblica, pulcherrima, religiōsa, sempiterna, summa, tecta, vetera. Usus: 1. Cupiō, rēs meās monimentīs litterārum commendārī, mandārī. Amplissimīs monimentīs cōnsecrāre memoriam nōminis. Monimentīs prōditum testātumque reperimus. Pūblicīs monimentīs rērum gestārum, annālium monimentīs celebrāre. Monimentum statuere, pōnere, relinquere, præbēre; in animīs condere et collocāre. Testimōnium ac monimentum virtūtis, honōris, glōriæ, rērum gestārum. 2. Sepulcrum, tombeau. Sepulcrōrum monimenta et ēlogia. Aditus monimentōrum suōrum carminibus exōrnāre."}
+{"id":"html:MONITIO","headword":"MŎNĬTĬŌ","text":"MŎNĬTĬŌ, ōnis, f. Avertissement, avis, exhortation. Syn. Admonitiō, monitum. Usus: Monitiō acerbitāte, objurgātio contumēlia vacāre dēbet."}
+{"id":"html:MONITOR","headword":"MŎNĬTOR","text":"MŎNĬTOR, ōris, m. Celui qui avertit, qui fait souvenir. Syn. Admonitor. Epith. Fatuus. Usus: Cæsar auctor et monitor hujus sententiæ."}
+{"id":"html:MONITUM","headword":"MŎNĬTUM","text":"MŎNĬTUM, i, n. Avis; conseil. Syn. Præceptum, monitiō. Phras. Monitīs tuīs paruī, j’ai obéi à vos conseils. Meæ aurēs tuīs monitīs semper patuēre; præcepta nēquāquam surdīs auribus cecinistī; tuīs monitīs ac præceptīs dūcendum me præbuī; tuīs monitīs auscultāvī. Cf. Obēdiō. Usus: Tuīs monitīs et cōnsiliīs nītar. Cf. Cōnsilium."}
+{"id":"html:MONITUS","headword":"MŎNĬTŬS","text":"MŎNĬTŬS, ūs, m. Avertissement. Syn. Monitiō. Usus: Dīvīnō monitū."}
+{"id":"html:MONS","headword":"MŌNS","text":"MŌNS, tis, m. Montagne. Syn. Alpes. Epith. Commūnis, altus, aprīcus, sacer; altissimī, impendentēs, patriī, silvestrēs, vestītī. Phras. 1. Regiō tota undique montēs habet, tout le pays est couvert de montagnes. Perpetuīs montibus continētur; perpetuō jugō montis asperī et præruptī inclūditur; regiō cīncta, circumvallāta montibus; regiō circumjectīs montibus tanquam vallō sēpta. 2. Mons altus, montagne élevée. Mons ēditī in altitūdinem ingentem cacūminis; jugum montis cœlō junctum; mons in ingentem altitūdinem exsurgēns, surgēns. 3. Mons in acūtum cacūmen dēsinēns, montagne finissant en une cime aiguë. Mons in angustum dorsum cuneātus; mons, cujus jugum in acūtum cacūmen exsurgit. 4. Mons rūpibus horridus, mont couvert de rochers. Mons præruptus, saxīsque et cōtibus impedītus, mons vāstus ab nātūra et hūmānō cultū. Usus: Īnfimæ rādīcēs montis, le pied d’une montagne. Jugum montium cēpit, quōrum perpetuum jugum in Persidem excurrit. Ēdita montium occupat. Qua se montium jugum paulātim dēmittit. Dorsum ejus montis æquum satis, sed angustum. Dānubius mollī et clēmenter editō montis jugō effūsus."}
+{"id":"html:MONS_CALVARIÆ","headword":"Mons Calvāriæ","text":"Mons Calvāriæ, Le Calvaire. Phras. Mons morientis in cruce Servātōris nostrī memoriæ cōnsecrātus. Mons obitū acerbissima Christī morte ad memoriam īnsignis."}
+{"id":"html:MONSTRO","headword":"MŌNSTRŌ","text":"MŌNSTRŌ, as, avi, atum, are, a. Montrer, indiquer, désigner. Syn. Dēmōnstrō, commōnstrō, ostendō, doceō, patefaciō, digitum ad rem, in aliquem intendō. Adv. Benigne, comiter, nōn gravāte. Usus: Viam errantī comiter mōnstrāre. Mōnstrābis, quæ nōn intelligo. Cf. Ostendō."}
+{"id":"html:MONSTROSE","headword":"MONSTRŌSĒ vel MONSTRŬŌSĒ","text":"MONSTRŌSĒ vel MONSTRŬŌSĒ, Monstrueusement, contre nature. Usus: Nihil tam incondite, tam præpostere, tam monstrōse cōgitārī potest, quod nōn possīmus somniāre."}
+{"id":"html:MONSTROSUS","headword":"MŌNSTRŌSUS vel MŌNSTRŬŌSUS","text":"MŌNSTRŌSUS vel MŌNSTRŬŌSUS, a, um, Prodigieux, monstrueux. Syn. Portentōsus. Usus: Mōnstrōsus partus. Vīta scriptīsque mōnstrōsus."}
+{"id":"html:MONSTRUM","headword":"MŌNSTRUM","text":"MŌNSTRUM, i, n. Présage divin; prodige, monstre. Syn. Portentum, ostentum, prōdigium, errantis in aliēnōs fētus nātūræ partus. Usus: Fœdissimum mōnstrum, nātūræque lūdibrium."}
+{"id":"html:MONTANUS","headword":"MONTĀNUS","text":"MONTĀNUS, a, um, De montagne. Usus: Ligurēs montānī, duri et agrestēs, les Ligures, peuple de montagnards."}
+{"id":"html:MONTOSUS","headword":"MONTŌSUS vel MONTŬŌSUS","text":"MONTŌSUS vel MONTŬŌSUS, a, um, Montueux, montagneux. )( Planus. Phras. Montōsa regiō, région montagneuse. Regiō præaltīs montibus intersecta, distincta, intersepta; impendentibus ubique montium jugis, interjectīs montibus coarctāta. Usus: Aspera et montuōsa regiō."}
+{"id":"html:MORA","headword":"MŎRA","text":"MŎRA, æ, Délai, retard. Syn. Cūnctātiō, dīlātiō, prōlātiō, prōcrāstinātiō, tergiversātio, retardātiō, tarditās. )( Celeritās. Epith. Justa, longa, minima, multa, parva, ūtilior, procabilis. Phras. 1. Moram nōn faciam, je ne retarderai pas. Nēminem morābor, remorābor; moram nōn injiciam; moram nōn interpōnam; nōn retardābō, nōn extraham vestra cōnsilia; cunctātiōnem nōn injiciam; tempus longius nōn dūcam; moram nōn prōdūcam; nōn distinēbō longius; moram nōn afferam; nōn dēmorābor vos diūtius. 2. Rēs moram nōn patitur, l’affaire ne souffre point de retard. Rēs dīlātiōnem nōn recipit; cunctātiōnem nōn recipit; dīlātiōnem nōn patitur. 3. Moram rēs postulat, la chose demande un délai. Rēs ipsa locum tempusque darī sibi aptum postulat; rēs ipsa quōdammodo manum injicit, et paulisper cōnsistere cōgit; rēs ipsa moram et cunctātiōnem injicit; rēs ipsa ut aliquid esset moræ, interpellat; intervallī aliquid sibi darī postulat, moram cōnsiliīs creat. 4. Ego ipse nōn ero in mora, pour moi, je ne serai pas en retard. Mora in me nulla erit; morās nōn traham; nihil erit in me moræ; sine mora, abjecta omnī cunctātiōne aderō; nōn cūnctābor. Usus: Ista lēgātiō moram bellō afferet. Nōn modo nōn effugium, sed ne moram quidem mortis assequī potuit."}
+{"id":"html:MORALIS","headword":"MŌRĀLIS","text":"MŌRĀLIS, e, gen. com. Moral. Usus: Decet augentem Latīnam linguam, philosophiam mōrālem appellāre, quæ de virtūtibus et vitiīs, omnīnōque de bonīs et malīs quærit, mais en enrichissant la langue latine d’un mot nouveau, il convient de l’appeler morale, cette philosophie qui, etc."}
+{"id":"html:MORATOR","headword":"MORĀTOR","text":"MORĀTOR, ōris, m. Celui qui retarde, qui empêche. Usus: Adversus ūnum morātōrem pūblicī commodī, etc., contre un seul qui faisait obstacle au bien de l’État, etc."}
+{"id":"html:MORATUS","headword":"MŌRĀTUS","text":"MŌRĀTUS, a, um, Qui a telles ou telles mœurs; constitué, bien réglé. Syn. Mōribus præditus, perpolītus, constitūtus, īnstitūtus. Adv. Bene, mīrābiliter. Usus: Bene morāta cīvitas. Īnstitūtus, ac bene morātus adolescēns. Cf. Mōrēs bonī."}
+{"id":"html:MORBIDUS","headword":"MORBĬDUS","text":"MORBĬDUS, a, um, Malade, indisposé. Syn. Morbōsus. Usus: Morbidum corpus, pecus. Cf. Dēbilis, Morbōsus."}
+{"id":"html:MORBOSUS","headword":"MORBŌSUS","text":"MORBŌSUS, a, um, Malade, maladif. Syn. Morbīs obnoxius. Usus: Majōrēs nostrī īrācundōs solōs morbōsōs nōminārunt."}
+{"id":"html:MORBUS","headword":"MORBUS","text":"MORBUS, i, m. Maladie. Syn. Invalētūdō, malum corporis, ægrōtātiō. Epith. Difficillimus, gravis, perniciōsus, diuturnus, ingravēscēns, miser, mortifer, novus, perpetuus, relevātus, senēscēns, tantus, vetus. Aliēnī, īnsānābilēs, odiōsī, opīnābilēs, voluntāriī. Phras. 1. In morbum incidit, il est tombé malade. In morbum cecidit, dēlapsus est; morbō oppressus, correptus; implicitus est; valētūdinis quōdam genere tentātus est; in morbum injectus est; eum ingēns vis morbī adorta est; in morbum implicitus est; morbum nactus est; morbō īnfestārī cœpit. 2. Ex morbō dēcumbō, la maladie m’oblige à garder le lit. Morbō urgeor, impedior, implicor, teneor, afficior, afflīgor, opprimor; morbō intābēscō; in morbō cubo; ex gravī diuturnōque morbō īnfirmus sum; graviter æger sum; morbō exerceor; incommoda mihi valētūdō est; morbō cōnflīctor. 3. Morbus augētur, le mal s’aggrave, empire. Crēscit morbus et ingravēscit in dies; ad morbī vehementiam nova in dies fit accessiō. 4. Morbus dēcrēscit, la maladie diminue. Laxātur vis morbī; senēscit vis morbī, et remittit; morbī fit inclīnātiō ad sānitātem. 5. Ex morbō nondum plēne convaluī, je ne suis pas encore complètement rétabli. Etsī contrā vim gravitātemque morbī contendam, redeunt tamen commōtiunculæ aliquæ, ut malō me līberātum, aut omnīnō confirmātum dicere nōn possim; levārī morbō me sentiō, nondum ex illa virium dēbilitāte recreārī. 6. Ex morbō convaluī, je suis guéri de ma maladie. Morbō dēfunctus sum; morbum medicāmentīs dēpulī, remōvī; e morbō ēvāsī; recreor ex gravissimī morbī longinquitāte. 7. Morbī latius serpunt, la contagion gagne au loin. Vulgantur contāctū in hominēs morbī; cœlestis īra urbēs morbīs populātur; morbī in agrestēs irruunt; ingruunt morbī, et vis malī lātissime vagātur. Usus: Senēscentis morbī remissiō prōfuit. Vī morbī cōnsūmptus est; morbō exstinctus est, il est mort de maladie."}
+{"id":"html:MORDAX","headword":"MORDĀX","text":"MORDĀX, ācis, omn. gen. Qui mord facilement; piquant; amer. Syn. Aculeātus, dentātus. Usus: Mordāx sollicitūdō; homo mordāx."}
+{"id":"html:MORDEO","headword":"MORDĔŌ","text":"MORDĔŌ, es, mŏmordī, morsum, ere, a. Mordre; chagriner, tourmenter. Syn. Morsū, dente petō, appeto; perstringō, carpō. Usus: Transl. Valdē me momordit epistola tua. Si ignōminia pupugit, pār pari referam, nec decrit, quod te mordeat."}
+{"id":"html:MORDICUS","headword":"MORDĬCUS","text":"MORDĬCUS, adv. 1. En mordant. 2. Au fig. tenir à, persister dans. Syn. Arcte, tenāciter. Usus: Auriculam mordicus abstulit. Perspicuitās, quam mordicus tenere dēbēmus, la clarté, à laquelle nous devons nous attacher."}
+{"id":"html:MORIBUNDUS","headword":"MŎRĬBUNDUS","text":"MŎRĬBUNDUS, a, um, Mourant, moribond. Syn. In exigua spē trahēns animam, moriens. Usus: Moribundum vīdistis illum. Cf. Assisto."}
+{"id":"html:MORIGEROR","headword":"MŌRĬGĔROR","text":"MŌRĬGĔROR, aris, atus sum, ari, d. Condescendre à, être complaisant. Syn. Mōrem gero, obsequor, satisfacio, obsecundō. Usus: Voluptātī aurium mōrigerārī dēbet ōrātiō, le style doit flatter l’oreille. Cf. Obēdiō."}
+{"id":"html:MORIOR","headword":"MŎRĬOR","text":"MŎRĬOR, ĕris, mortuus sum, mori, d. Mourir. Syn. Ēmorior, occido, intereō, dēcēdō, animam agō, mortem obeō, mortem oppetō, de vīta dēcēdō; e vīta discēdō, recēdō, migrō, ēmigrō, dēmigrō, excēdō; vītam cum morte commūtō; vītam āmittō; extrēmum vītæ spīritum edo; vītam dēsero; ab hominibus dēmigrō; agō suprēmum vītæ diem; extrēmum vītæ diem morte cōnficiō; morte occumbō; diem obeō; de vīta exeō; nātūræ concēdō, satisfacio; e corpore excēdō, ēmigrō; morte occumbō; fīnem vītæ faciō; animam efflō; vītæ cursum, vītæ curriculum cōnficiō; morte dēleor; animam, vītam edo; vīta fungor; nātūræ cedo; e vīta cedo; fātō concēdō; mortālitātem, suprēmum diem expleō; fātō perfungor; ex cōnspectū hominum morte dēcēdō; rēbus hūmānīs ēripior; ad DEUM excēdō; de mediō excēdō; vītam pōno; mortem cum vīta commūtō; vītam reddō; spīritum reddō; e vīta tanquam ex theātrō exeō; e vīta, e mediō abeō; ex hīs tenebrīs ad sempiternam lūcem excēdō; mortī occumbō; occido et exstinguor; istis corporis custōdiīs līberor; animās corporis se vinculīs relaxat; vīta me dēserit; anima me relinquit; letum oppetō; morte dēfungor; nātūræ dēbitum reddō; mors me occupat; mors me aufert. Phras. 1. Ex morbō mortuus est, il est mort de maladie. Morbō absūmptus est; vis morbī hominem cōnsūmpsit; vītam hominī adēmit; vītam abstulit: vī morbī oppressus vītam āmīsit; morbō exstinctus est; morbō nātūræ dēbitum reddidit. 2. Ex vulnere mortuus est, sa blessure l’a fait mourir. Prōlapsus in vulnus, moribundus cecidit; multīs vulneribus cōnfectum anima, ultimus spīritus dēfēcit, receptō altius ferrō exspīrāns corruit; vītam in vulnere posuit; sauciātum tēlō, spīritus pariter ac sanguis līquit; acceptō vulnere animam dēposuit; linquente spīritū pariter ac sanguine moribundus in arma prōcubuit. Vulnus vītæ fīnem attulit; sub oculīs hostium vītam profūdit; vītam fīnīvit. 3. Mortuus est senex admodum, il est mort dans un âge très avancé. Nātūræ modum explēvit; nātūræ cessit, concessit; nātūræ satisfēcit; nātūræ dēbitum reddidit; nātūra ipsa hominem cōnsūmpsit; corpus senectus solverat; nātūræ dissolūtiōne exstinctus est; diem suum nōn immātūra morte obiit; mortālitātem explēvit; vīvendī curriculum a nātūra concessum cōnfēcit. 4. Pie sancteque mortuus est, il est mort en bienheureux. Plēnus recte factōrum glōria ad DEUM excessit; ex vītæ hujus tenebrīs ad sempiternam lūcem excessit; de vītæ statiōne discessit; in cœlum migrāvit; in vīvis, inter vīvōs esse dēsiit; ad beātam immortālitātem dēmigrāvit; e custōdia corporis ēvolāvit; ēreptus, exemptus rēbus hūmānīs in cœlum abiit; amōrem hujus lūcis immortālium spē bonōrum lætus projēcit, et ad dīvīnum illud animōrum concilium plēnus meritīs migrāvit; diem suprēmum, omnibus morientium præsidiīs comparatus ad vītæ exitum, sacris mystēriīs rīte prōcūrātus et expiātus, rīte mūnītus et confirmātus, pie religiōseque cōnfēcit. 5. Repente mortuus est, il est mort tout à coup. Mora hominem repente occupāvit, abstulit, subita morte correptus est; suprēmus eum dies ante occupāvit, quam īnstāre crēderet; morte repentīna oppressus, ēreptus est; nihil cōgitantem vīta dēseruit, anima relīquit; vis repentīna mortis sustulit. 6. Si morī fors ante contingeret, s’il m’arrivait de mourir auparavant. Si quid me fieret; si quid hūmānitus accideret; si me fātum præriperet. Si quid mihi accideret; si mors ante obrēperet. 7. Libenter prō patria moriar, volontiers je donnerai ma vie pour mon pays. Libenter prō patria vītam profundam, vītam reddam; spīritum, quem nātūræ dēbeo, patriæ reddam; prō patria mortī occumbam; libenter prō patria fātum excipiam; patriæ sanguinem meum largiar; impendam libenter meum patriæ spīritum; prō patria ingentī animō letum oppetam. 8. Cupiō morī, je désire mourir. Cupiō e vinculīs corporis ēlābī, ēvolāre; cupiō relictīs rēbus mortālibus ad exoptātam immortālitātem discēdere; cupiō ad vītæ metās pertingere, ex hoc carcere ēmittī; e vītæ hujus ærumnīs ac calamitātibus morte abdūcī; de vīta exīre; lūcis hujus ūsūram reddere; ab hoc exiliō ad illam bonīs omnibus affluentem regiōnem trānsīre. 9. Omnibus moriendum est, tous les hommes doivent mourir. Mors omnibus impendet; omnia hāc lege creāta sunt ut morte dēleantur, exstinguantur; mortem nēmo effugiet; omnibus ad mortem irrevocābilī dēcrētō dēcurrendum est; suprēma necessitās omnibus est subeunda. Usus: Sapientissimus quisque æquissimō animō moritur."}
+{"id":"html:MOROR","headword":"MŎROR","text":"MŎROR, aris, atus sum, ari, d., n. et a. S’arrêter, séjourner; tarder. Syn. Cūnctor, in mora sum; maneō, commoror. Adv. Diūtius, parum, valdē. Phras. 1. Nesciō, quamdiu Venetiīs morātūrus sim, je ne sais combien de temps je resterai à Venise. Nesciō quantum temporis positūrus sim, quot mēnsium mea Venetiīs commorātiō futūra sit; quantam moram Venetiīs factūrus sim; quantō tempore Venetiīs dētinendus sim. 2. Alia ex aliīs me morantur, mille choses m’arrêtent, me retiennent. Moram injiciunt; distinent me alia ex aliīs; alia ex aliīs me tenent, remorantur. Cf. Mora. Usus: 1. Brūtus valdē morātur, nōn tergiversans sed exspectāns. 2. Impediō, retardō, moram afferō, arrêter, retarder. Nōn morābor te quīn mox cōnscendās. Cf. Differō."}
+{"id":"html:MOROSE","headword":"MŌRŌSĒ","text":"MŌRŌSĒ, Avec une humeur chagrine, morose. Syn. Fastīdiōse, importūne. Usus: Pisō īrācundius respuēbat ineptiās hominum, sive morōse, sive ingenuō līberōque fastīdiō."}
+{"id":"html:MOROSITAS","headword":"MŌRŌSĬTĀS","text":"MŌRŌSĬTĀS, ātis, f. Humeur chagrine, difficile. Syn. Difficultās. )( Comitās, hūmānitās. Epith. Inūtilis, odiōsa. Usus: Ne īrāscāmur importūne petentibus, ne in morōsitātem inūtilem et odiōsam incidāmus, ne témoignons pas notre mauvaise humeur contre les solliciteurs importuns, de peur de nous faire des ennemis sans nécessité."}
+{"id":"html:MOROSUS","headword":"MŌRŌSUS","text":"MŌRŌSUS, a, um, Capricieux, chagrin, fantasque. Syn. Difficilis, inhūmānus, importūnus. )( Facilis, comis. Usus: Senēs anxiī sunt, morōsī, īrācundī, difficilēs. Mulier stomachōsa et submōrōsa. Cf. Dūrus, Asper, Inhūmānus."}
+{"id":"html:MORS","headword":"MORS","text":"MORS, mortis, f. Mort. Syn. Interitus, occāsus, fātum, letum, exitus, discessus, suprēmus alicujus dies, excessus e vīta, dissolūtiō nātūræ. Epith. Acerba, atrōcior, beāta, bellica, peregrīna, bona, certa, commūnis, cōnsentānea vītæ, crūdēlis, miserābilis, dīvīnior, dubia, extrēma, fātālis, fœda, glōriōsa, fortūnāta, frāterna, mātūra, honesta, indigna, immātūra, levior, media, melior, misera, nefāria, paterna, perniciōsa, propinqua, repentīna, tēterrima, stabilis, subita, turpis, voluntāria, vulgāris. Usus: Mortem alicui minitārī, menacer de mort. Mortem alicui afferre, offerre, morte afficere, mulctāre, donner la mort. Ad mortem mittere, dare aliquem, envoyer à la mort. Mortem sibi accelerāre, mortem sibi cōnscīscere, se suicider. Mortem oppetere, obīre, cum vīta commūtāre, morte dēlērī, mourir. Cf. Morior."}
+{"id":"html:MORSUS","headword":"MORSŬS","text":"MORSŬS, ūs, m. Action de mordre, morsure. Epith. Acer, immānis, vīperīnus, ulcerātus. Usus: Acer morsus dolōris."}
+{"id":"html:MORTALE_PECCATUM","headword":"Mortāle peccātum","text":"(Mortāle peccātum, Vulg.) Péché mortel. Crimen mortiferum, letiferum, capitale; letalis noxa, letalis noxæ piaculum, pestifera animi macula. Cf. Pecco."}
+{"id":"html:MORTALIS","headword":"MORTĀLIS","text":"MORTĀLIS, e, gen. com. Mortel, sujet à la mort. Syn. Mortī obnoxius, dissolūbilis. )( Immortālis. Usus: Mēns solūta et lībera, sēgregāta ab omnī concrētiōne mortālī. Prō mortālī conditiōne vītæ immortālitātem estis cōnsecūtī. Sciēbam me genuisse mortālem. Cf. Homo."}
+{"id":"html:MORTALITAS","headword":"MORTĀLĬTĀS","text":"MORTĀLĬTĀS, ātis, f. Mortalité. Syn. Mortālis vītæ conditio, nātūræ commūnis fragilitās. Usus: Omne, quod ortum est, mortālitās cōnsequitur. Multa illī suprā mortālitātem sunt attribūta."}
+{"id":"html:MORTARIUM","headword":"MORTĀRĬUM","text":"MORTĀRĬUM, ĭi, n. Mortier. Usus: Contundere in mortāriō."}
+{"id":"html:MORTIFER","headword":"MORTĬFER","text":"MORTĬFER, ĕra, ĕrum, Mortel, qui cause la mort. Syn. Pestifer, perniciōsus, lētālis, mortem afferēns. )( Salūtāris. Usus: Morbus, plaga, vulnus mortiferum."}
+{"id":"html:MORTIFICATIO","headword":"Mortĭfĭcātĭō","text":"Mortĭfĭcātĭō, ōnis, f. Mortification. Corporis afflictatio, asperitas vitæ voluntaria."}
+{"id":"html:MORTIFICO","headword":"Mortĭfĭcō","text":"Mortĭfĭcō, as, are, Mortifier. Corpori ægre facio, acriter mihi impero; arcte et contente me habeo; noxias frango cupiditates; duriter ac inclementer me tracto; genium defraudo. Cf. Domo, Edomo, Disciplina."}
+{"id":"html:MORTUUS","headword":"MORTŬUS","text":"MORTŬUS, a, um, Mort, décédé, défunt. Syn. Morte dēlētus, cōnsūmptus; fātō perfūnctus; sēnsū ac vīta carens. Adv. Brevī, intestātō, omnīnō, proxime, repentīnō, acerbe. Usus: A mortuīs excitāre. Īnfrā mortuōs āmandāre."}
+{"id":"html:MORES","headword":"MŌRĒS","text":"MŌRĒS, rum, m. pl. Mœurs, caractère. Phras. 1. Est optimīs mōribus adolescēns, ce jeune homme a un caractère excellent, des mœurs irréprochables. Mōribus est grātissimīs et hūmānissimīs; nātūra sanctīs et religiōsīs; modestīs, et ad capienda præcepta molliōribus; summa facilitāte et comitāte; mīra facilitāte et jūcunditāte nātūræ. Mītis ingeniī juvenis est, mōribus placidīs, līberālibus, summa suāvitāte temperātis vel conditis; ingenuī, placidī et comiter facilis multa documenta sunt; singulārī est morum ēlegantia; cultissimīs est mōribus et omnī hūmānitāte perpolītis. 2. Mōribus est malīs, il a des mœurs dépravées. Prāvīs est mōribus et protervīs; barbarīs et immānibus; corruptīs et perditis; violentō est ingeniō, et indomitō; summa est ingeniī asperitāte; homo est effūse petulāns, nēquam et improbus; protervus, petulāns, ignāvus; homo sēmissis, homme sans valeur, qui ne vaut pas deux sous. 3. Ad mōrēs suōs cito rediit, il est vite revenu à ses mauvaises habitudes. Cito rediit ad ingenium; recēpit se ad ingenium suum; in eamdem vītam revolūtus est; ad pristinam vītæ consuētūdinem revertit, se rētulit, revocāvit. 4. Mōrēs dēficiunt, les bonnes mœurs s’en vont, la corruption s’accroît. Dēsident mōrēs, lābuntur; ire cœperunt præcipitēs; disciplīna morum paulātim fluere ac inclīnārī cœpit. Cf. Disciplīna. Usus: Aliquem in suōs mōrēs fōrmāre, former quelqu’un à son image."}
+{"id":"html:MOS","headword":"MŌS","text":"MŌS, mōris, m. Conduite, usage, coutume. Syn. Cōnsuētūdō, īnstitūtum, rītus, disciplīna, ūsus, modus. Epith. Accūsātōrius, antīquus, austērus, cīvīlis, commūnis, cōnscius, perversus, ūsitātus, verus, novus, patrius, domesticus, rēgius, rhētoricus. Amābilēs, bonī, modestī, commodī, corruptī, disparēs, extrēmī, facilēs, ferī, grātī, immanēs, improbī, imperītī, barbari, jūstī, integrī, religiōsī, timidī, malī, molestī, perditī, rūsticī, suāvēs, sevērī, temperātī, ferī. Phras. 1. Moris est, il est d’usage, c’est l’usage. In more est; in more positum est; more comparatum, confirmātum est; cōnsuētūdō fert; consuētūdinis hoc est; cōnsuētūdō est, mōs est; mōs obtinuit; mōs fert; more receptum est; jam inde a majōribus cōnsuētūdō tenet, obtinet, ita fert; vetus hoc est, ut, etc. 2. Mōrem suum servat, il garde ses habitudes. Institūtō suō ūtitur; īnstitūtum suum tenet, servat; sōlemne suum servat; mōrem suum obtinet, tenet, retinet; prōpositum suum tenet; īnstitūtum suum sequitur; antīquum obtinet. Usus: Hoc factum est more et modo. In more majōrum id nōn fuit. Meō more agam. More barbarōrum fungī, agir en barbare. Abhorret id a more nostrō, cela est contraire à nos usages. Dēcēdere de more et institūtō, abandonner les anciennes coutumes. Revocāre veterem mōrem, ramener une vieille coutume. Mōrem indūcere, in mōrem aliquid indūcere, trānsferre, perdūcere, faire passer qqchose en coutume. Mōrem eum posteri accēpērunt, leurs descendants ont adopté ces usages. Tenuēs reliquiæ pristinī moris hærent, il ne reste plus que des vestiges des anciennes coutumes. Mōs ille ac cōnsuētūdō inveterāvit, cette habitude s’est enracinée. Nōn recēdam a more et consuētūdine, je n’abandonnerai pas mes coutumes et mes habitudes. Mōrem alicui gerere, faire les volontés de qqn. Cf. Cōnsuētūdō."}
+{"id":"html:MOTIO","headword":"MŌTĬŌ","text":"MŌTĬŌ, ōnis, f. Mouvement, impulsion. Syn. Mōtus, commōtiō. Epith. Continuāta, perennis, transversa, dispar, suāvis. Usus: 1. Orbium cœlestium mōtiō. 2. Affectus, mōtiōnēs animī, les mouvements, les passions de l’âme."}
+{"id":"html:MOTUS","headword":"MŌTŬS","text":"MŌTŬS, ūs, m. Mouvement, agitation. Syn. Mōtiō, agitātiō, impulsus. )( Status. Epith. Ācerrimus, aliēnus, asper, celer, certus, necessārius, constans, dēformis, dīvīnus, dulcis, externus, igneus, inānis, incertus, incrēdibilis, interior, jūcundus, magnificus, minimus, nātūrālis, novus, opīnābilis, ōrātōrius, prōnus, oblīquus, supīnus, repentīnus, sempiternus, solūtus, temerārius, turbidus, venustus, voluntārius. Accommodātī, admīrābilēs, āversī, ūberēs, acūtī, constantēs et ratī, disparēs, dissimilēs, fīnītī, æquābilēs, inimīcī, nōn temperantēs, līberi, magnī, odiōsī, palæstricī, mediocrēs, solūtī, vagī, turbulentī, volucrēs. Usus: 1. DEUS mōtum dedit cœlō. Animālia mōtū cientur interiōrī. In maximīs mōtibus et mūtātiōnibus cœlī. 2. Affectus, perturbātiō, commōtiō, mouvements de l’âme, pensée, idée, passion. Magnōs animōrum mōtus efficere. Mōtus animī ratiōnī obtemperantēs. Mōtus cōgitātiōnis celeriter agitātus. Nunquam animus agitātiōne mōtūque vacuus est. 3. Concursus, turba, tumultus, mouvement politique, émeute, révolution. In quō mōtū temporum, quanta conversiōne rērum versāmur! Catilīnæ īnsānōs mōtus cohibuit, compressit. Mōtum concitāre, mōlīrī. Mōtus Reīpūblicæ afferre. Magnō rēs in mōtū est. (Mōtū propriō, Vulg.), de son propre mouvement. Latīne: sua sponte."}
+{"id":"html:MOVEO","headword":"MŎVĔŌ","text":"MŎVĔŌ, es, mōvī, mōtum, ere, a. et n. Mouvoir, mettre en mouvement; exciter, causer, produire; n. Se mouvoir. Syn. Cieō, agitō, impellō, pellō, versō, agō; efficiō, excitō; alliciō, pelliciō, indūcō. Adv. Conjuncte, leviter, longius, magnopere, mīrābiliter, necessāriō, permultum, valdē, vehementius, acūte, cōnstanter, dulciter, facile, fortuitō, immoderāte, ināniter, jūcunde, libere, mediocriter, nōn ita placide, solūte, peracūte, tardius, vehementer, vēlōciter, vere. Phras. 1. Mōvit ōrātiōne sua hominum animōs, son discours a remué les auditeurs. Animōs flexit; animōs incendit, accendit; mōtum animīs attulit; mentēs hominum allexit, voluntātēs impulit, quō volēbat. Valēbat ejus ōrātiō ad fingendās hominum voluntātēs, et quō vellet, dūcendās; valēbat ad mōtus īnflammandōs. Mōtus animōrum ita miscuit, sēnsus mentēsque hominum ita pertractāvit, nēmo ut resisteret; flexit mentēs hominum frēgitque ejus ōrātiō; ūnō sermōne animōs omnium, quō vellet, perdūxit. Perculit animōs ejus ōrātiō, et in audientium animīs aculeum dēfīxit, relīquit. Ad stimulandōs hominum animōs aculeum habuit ejus ōrātiō; ita percussit ac quatefecit hominum animōs, tanquam in ejus manu omnium voluntātēs essent; ad sententiam suam populī animōs dēdūxit; in suam sententiam omnium mentēs ōrātiōne convertit. 2. Mōtus sum ejus precibus, ses prières m’ont touché. Adductus precibus, impulsus lacrimīs, invītātus, inductus precibus cessī. Usus: 1. Ursēre illī, ut nōs locō movērent. 2. Abdūcō, ébranler. Movēre aliquem de sententia. Senātū movēre. 3. Muto, changer qqche. Tot annōrum possessiōnēs movēre intūtum. 4. Discēdō, s’éloigner, quitter. Ne te Rōma moveris. 5. Sollicitō, exciter. Multa me movent in discessū. 6. Alliciō, invītō, hortor, inviter. Illa me causa movet. 7. Efficiō, excitō, produire, causer. Clāmōrēs, rīsus, lacrimās, hominum studia, suspīciōnem movēre. Cf. Persuadeo."}
+{"id":"html:MOX","headword":"MOX","text":"MOX, Bientôt. Syn. Quam mox, ōcius, statim. Usus: Mox revertor. Cf. Statim."}
+{"id":"html:MUCRO","headword":"MŪCRŌ","text":"MŪCRŌ, ōnis, m. Pointe aiguë; pointe de l’épée. Epith. Cruentus, tribūnitius. Usus: Hic est mūcrō dēfensiōnis meæ. Cēnsōriī stilī mūcrō. Mūcrōnēs jam in cīvium jugulīs fixōs rejēcimus."}
+{"id":"html:MUGINOR","headword":"MŪGĬNOR","text":"MŪGĬNOR, aris, atus sum, ari, d. Perdre le temps, lambiner. Syn. Cūnctor, moror, dissimulō, verbum antīquum."}
+{"id":"html:MUGIO","headword":"MŪGĬO","text":"MŪGĬO, is, ĭi vel īvī, itum, ire, n. Mugir, beugler. Syn. Boō."}
+{"id":"html:MUGITUS","headword":"MŪGĪTŬS","text":"MŪGĪTŬS, ūs, m. Mugissement, beuglement; bruit, grondement. Usus: Terræ mūgītus et fremitus. Mūgītus ciēre, edere. Mūgītibus implēre vīcīniam."}
+{"id":"html:MULA","headword":"MŪLA","text":"MŪLA, æ, f. Mule. Usus: Mūlæ partus mīrābilis, quia rārus."}
+{"id":"html:MULCEO","headword":"MULCEŌ","text":"MULCEŌ, es, mulsi, mulsum, ere, a. Caresser; adoucir, apaiser. Syn. Permulceō, lēniō. Usus: Carmina mulcent mentēs. Cervīx mulcētur dextera. Cantū cervī mulcentur."}
+{"id":"html:MULCTA","headword":"MULCTA et MULTA","text":"MULCTA et MULTA, æ, f. Peine. Syn. Pœna. Usus: Mulctam alicui dicere, irrogāre, ab aliquō petere, infliger une amende. Mulctam remittere, condōnāre, mulcta grātiam facere, remettre une peine. Cf. Pœna."}
+{"id":"html:MULCTATIO","headword":"MULCTĀTĬO","text":"MULCTĀTĬO, ōnis, f. Punition. Syn. Dīreptiō. Usus: Misera mulctatio bonōrum, exilium cīvium."}
+{"id":"html:MULCTATICIUS","headword":"MULCTĀTĬCĬUS","text":"MULCTĀTĬCĬUS, a, um, D’amende. Usus: Mulctatitia pecūnia."}
+{"id":"html:MULCTO","headword":"MULCTŌ et MULTŌ","text":"MULCTŌ et MULTŌ, as, avi, atum, are, a. Punir par une amende, infliger une peine. Syn. Mulcta afficiō, pūnio, mulctam irrogō. Adv. Crūdēlissime, male. Usus: 1. Morte mulctāre reōs, exiliō. 2. Male accipiō, male tractō, maltraiter. Discessit ab oppugnātiōne male mulctātus. Mulctātus virgīs, fūstibus. Cf. Pūnio."}
+{"id":"html:MULGEO","headword":"MULGĔŌ","text":"MULGĔŌ, es, si, sum, ere, a. Traire. Syn. Lac e mammīs exprimō. Usus: Mulgere ovēs. Mulgere hircōs; de re palam absurda, traire les boucs, c. à d., tenter une chose impossible (Prov.)."}
+{"id":"html:MULIEBRIS","headword":"MŬLĬEBRIS","text":"MŬLĬEBRIS, e, gen. com. De femme; mou, efféminé. Syn. Fēmineus, mollis, effēminātus. Usus: Mundus muliebris. Forma muliebris. Sententia muliebris et ēnervāta."}
+{"id":"html:MULIEBRITER","headword":"MŬLĬEBRĬTER","text":"MŬLĬEBRĬTER, A la manière des femmes, comme une femme. Syn. Effēmināte. Usus: Lāmentīs se et lacrimīs muliebriter dedere. Nēquid muliebriter et servīliter faciāmus."}
+{"id":"html:MULIER","headword":"MŬLĬER","text":"MŬLĬER, ĕris, f. Femme. Syn. Femina. Epith. Ægra, ærumnōsa, aliēna, āmēns, avāra, audāx, beāta, nobilis; cōnsulāris, cōpiōsa, locuples, crūdēlis, importūna, dēterrima, digna, dīves, felix, furiōsa, gravida, ignōta, immoderāta, imperita, ingeniōsa, īnsāna, lībera, libīdinōsa, misella, misera, molesta, nefāria, nobilis, nota, optima, pecūniōsa, propinqua, proterva, sēditiōsa, suāvis, temerāria, procāx, īrāta, timida Beātissimæ, castiōrēs, miseræ, formosæ, inōrnātæ. Phras. 1. Mulier importūna est, cette femme est insupportable. Mulier abundat audācia, cōnsiliō et ratiōne dēficitur; mulier est proterva, sēditiōsa, parvīs rēbus sæpe mōbilis; mulier est ex eārum numerō, quæ impotentī nātūræ frēnōs dant, nullumque licentiæ modum faciunt, quæ indomitæ et animī impotēs feruntur. 2. Mulier est præstans, cette femme est remarquable. Fēminārum præstantissima, spectātissima, prīmāria, lēctissima; virīlis animī femina; matrona gravis et spectāta. Usus: Mulierum fāmam ut multōrum oculīs lūx clāra custōdiat, dīligenter sanciendum est. Mulierēs omnes propter īnfirmitātem cōnsiliī, majōrēs in tutōrum potestāte esse voluere."}
+{"id":"html:MULIERARIUS","headword":"MŬLĬĔRĀRĬUS","text":"MŬLĬĔRĀRĬUS, a, um, De femme. Usus: Manus mulierāria, troupe de femmes."}
+{"id":"html:MULIERCULA","headword":"MŬLĬERCŬLA","text":"MŬLĬERCŬLA, æ, f. Faible femme, femmelette; femme du commun. Epith. Impūra, dēterrima, pūblica. Usus: Bellum cum mulierculīs gestum. Ista quidem puerīs et mulierculīs grāta sunt."}
+{"id":"html:MULIO","headword":"MŪLĬO","text":"MŪLĬO, ōnis, m. Muletier. Syn. Qui mūlōs agit, agāsō. Usus: Mūliōnem agere."}
+{"id":"html:MULIONIUS","headword":"MŪLĬŌNĬUS","text":"MŪLĬŌNĬUS, a, um, De muletier. Usus: Pēnula mūliōnia."}
+{"id":"html:MULLUS","headword":"MŪLLUS","text":"MŪLLUS, i, m. Rouget, mulet. Genus piscis. Usus: Mūllī barbātī in piscīnīs sunt."}
+{"id":"html:MULSUM","headword":"MULSUM","text":"MULSUM, i, n. Vin mêlé avec du miel. Syn. Potiō e melle vīnōque cōnfecta. Usus: Calicem mulsī ei impingāmus, ut plōrāre dēsinat."}
+{"id":"html:MULTIFARIAM","headword":"MULTĬFĀRĬAM","text":"MULTĬFĀRĬAM, Dans beaucoup d’endroits. Syn. Multīs locīs. Usus: Aurum multifāriam dēfossum, or enfoui en différents endroits."}
+{"id":"html:MULTIFORMIS","headword":"MULTĬFŌRMIS","text":"MULTĬFŌRMIS, e, gen. com. Qui a plusieurs formes, varié. Syn. Varius, dīversus. Usus: Principis quālitātēs sunt variæ, et quasi multifōrmēs."}
+{"id":"html:MULTIJUGUS","headword":"MULTĬJŬGUS","text":"MULTĬJŬGUS, a, um, et MULTĬJŬGĪS, e, gen. com. Attelé avec plusieurs, multiple, nombreux. Syn. Multus et varius, multiplex. Usus: Multijugās epistolās simul accēpī, j’ai reçu plusieurs lettres ensemble."}
+{"id":"html:MULTIMODIS","headword":"MULTĬMŎDĪS","text":"MULTĬMŎDĪS, De beaucoup de manières. Syn. Multīs modīs. Usus: Multimodīs sum circumventus."}
+{"id":"html:MULTIMODUS","headword":"MULTĬMODUS","text":"MULTĬMODUS, a, um, Varié, divers. Usus: Multimoda ars."}
+{"id":"html:MULTIPLEX","headword":"MULTĬPLEX","text":"MULTĬPLEX, ĭcis, omn. gen. Multiple, varié; nombreux; considérable. Syn. Multus, varius, cōpiōsus. Usus: Varia multiplexque nātūra. Genus ōrātiōnis vagum et multiplex. Anceps et multiplex verbī potestās. Multiplex et tortuōsum ingenium."}
+{"id":"html:MULTIPLICABILIS","headword":"MULTĬPLĬCĀBĬLIS","text":"MULTĬPLĬCĀBĬLIS, e, gen. com. Multiplié, nombreux. Syn. Multiplex."}
+{"id":"html:MULTIPLICO","headword":"MULTĬPLĬCŌ","text":"MULTĬPLĬCŌ, as, avi, atum, are, a. Multiplier, augmenter. Syn. Augeō. Usus: Auctō exercitū multiplicātis auxiliīs, multiplicāta cum glōria rediī."}
+{"id":"html:MULTITUDO","headword":"MULTĬTŪDŌ","text":"MULTĬTŪDŌ, ĭnīs, f. Multitude, foule. Syn. Frequentia, celebritās, turba, cœtus, caterva, populus, vulgus, corona, manus, chorus, colluvies. Epith. Armāta, concitāta, congregāta, domestica, egens, imperita, incrēdibilis, indocta, infima, īnfīnīta, innumerābilis, magna, mīranda, repentīna, splendidior, tanta, turpis, urbāna, ūniversa. Usus: Hominum multitūdinem congregāre, cōgere. Quanta multitūdō, quanta vis hominum! Multitūdō beneficiōrum. Cf. Cōpia, Numerus."}
+{"id":"html:MULTO","headword":"MULTŌ","text":"MULTŌ, Bien, beaucoup, de beaucoup. Syn. Longe, multīs vel omnibus partibus, nōn paulō, haud paulō, impendiō, longō intervallō. Usus: Multō doctior. Meō jūdiciō multō stāre malō, quam aliōrum."}
+{"id":"html:MULTUM","headword":"MULTUM","text":"MULTUM, Beaucoup, souvent, longtemps. Syn. Valdē, sane, nōn parum, sane quam; nesciō, quid. )( Parum. Usus: Rēs diū multumque agitāta. Multum ad salūtem alicujus cōnferre."}
+{"id":"html:MULTUS","headword":"MULTUS","text":"MULTUS, a, um, Nombreux, en grand nombre. Syn. Multiplex, frequēns, nōn pauci. Adv. Ita, ut, nōn ita, nōn parum, quam minime, nimis, fortāsse, valdē, minus. Phras. 1. Multī affuēre, ils vinrent en grand nombre. Frequentēs, confertī aderant; magnus numerus erat eōrum, qui præsentēs interfuēre; multitūdō hominum forum inundāverat, implēverat. 2. Multa et varia erant cōnsilia, les avis étaient nombreux et différents. Mille indies nova cōnsilia; sexcenta erant de re cōnsilia. Longum sit explicāre quot in sententiās abierint senātōrēs; plūra, quam prō numerō senātōrum, erant cōnsilia; quot capita, tot erant sententiæ; plūra pene cōnsilia, quam capita numerābantur. Usus: 1. Multæ et magnæ rēs. 2. Præclārus, grand, illustre. Tuum nomen multum est in hīs locīs. 3. Prōlixus, longus, nimius, long, diffus. Multus est in laudandō. Multus sermō, ad multum diem extractus. Ne in re tenuī multus ac insolens sim, pour n’être pas trop long."}
+{"id":"html:MULUS","headword":"MŪLUS","text":"MŪLUS, i, m. Mulet. Usus; Mūlus clītellārius. Mutuum mūlī scabunt (Prov.), ce sont deux mulets qui se grattent, en parl. de deux personnes qui se louent mutuellement."}
+{"id":"html:MUNDANUS","headword":"MUNDĀNUS","text":"MUNDĀNUS, a, um, Du monde, de l’univers. Syn. Mundī cīvis et incola. Phras. 1. (Rēs mundānæ, Vulg.), choses de la terre. Rēs cadūcæ, peritūræ, fugācēs, profānæ, inānēs, īnfimæ, mortālēs, hūmānæ, fluxæ rēs et fragilēs. 2. (Homo mundānus, Vulg.), mondain. Homo rērum fluxārum blandīmentīs implicitus; hūmānæ vītæ dēliciīs ac commodīs impense dēditus; illecebrīs vānārum oblectātiōnum captus, et irrētītus; qui rēs fugācēs et cadūcās ardentī studiō persequitur; omnibus hūmānæ vītæ voluptātibus obsequitur. Usus: Sōcrates rogātus, cujas esset? mundānum se dīxit, nempe mundī cīvem et incolam. Cf. Mundus."}
+{"id":"html:MUNDITIA","headword":"MUNDĬTĬA","text":"MUNDĬTĬA, æ, f. Propreté. Syn. Ēlegantia, lautitia. Epith. Nōn odiōsa. Usus: Adhibenda est munditia, nōn odiōsa, nec exquīsīta nimis, il faut avoir une propreté, une élégance qui ne dégénère pas en insupportable recherche."}
+{"id":"html:MUNDUS_1","headword":"MUNDUS","text":"1. MUNDUS, a, um, Propre, élégant. Syn. Ēlegāns, lautus. )( Sordidus. Usus: Vir mundus et ēlegāns."}
+{"id":"html:MUNDUS_2","headword":"MUNDUS","text":"2. MUNDUS, i, m. Monde, univers. Syn. Orbis terrārum, orbis ūniversus, rērum ūniversitas; pulcherrimum nātūræ rēgnum; orbis theātrum; ūniversitas rērum, qua omnia continentur; nātūra ūniversa; mundī molēs; cīvitas commūnis mortālium atque immortālium. Epith. Æternus, āmēns, sapiens, aptus, beātus, bonus, pulcher, salūtāris, ornātus aspectū, constans, commūnis, disertus quidem, et mathēmaticus et mūsicus, omnium doctrīnārum ērudītus, postrēmō philosophus; expers cōnsiliī, globōsus, immēnsus, immundus, parum mundus, levis undique, æquābilis et a mediō ad summum pār, perfectus et absolūtus, litterratus, melior, mortālis, sempiternus, præditus animō et sēnsibus, rotundus, ardens, pulcher, quiētus, similis, singulāris, unigenus, omnium rērum, quæ nātūræ administrantur, sēminātor et parens et ēducātor atque auctor, ūniversus, stabilis, volubilis. Phras. 1. (Sīc agitur in mundō, Vulg.), ainsi on se conduit dans le monde. Sīc est vīta hominum; sīc vīvitur; sīc nātūra comparatum est; ita fert hominum cōnsuētūdō; sīc sunt hominēs. 2. Quamdiu mundus stetit, depuis la création du monde. Post nātōs hominēs; post hominum memoriam; post nātum hominum genus. 3. Quamdiu mundus stābit, jusqu’à la fin du monde. Dum genus hominum erit. 4. Quidquid in mundō est, tout ce qu’il y a dans le monde, sous le soleil. Quidquid cœlum suō ambitū complectitur; quidquid in se continet orbis terrārum; quidquid in orbe terrārum est. 5. (Ēgregie se accommodāre nōvit mundō, Vulg.), il sait se faire tout à tous. Mōrēs ex hominum mōribus fēlīciter effingit; vītæ ratiōnem ad commūnem vīvendī modum belle exigit; vītam ex ūsū hominum agit; ex commūnī lege metitur, ad commūnem vīvendī mōrem mōrēs fingit suōs. Cf. Sæculum. Usus: Nātūram mundī, et pulchritūdinem contemplārī. Dēmocritus ait innumerābilēs esse mundōs. Mundī ætātēs, partēs."}
+{"id":"html:MUNERO","headword":"MŪNĔRŌ","text":"MŪNĔRŌ, as, avi, atum, are, a. et."}
+{"id":"html:MUNEROR","headword":"MŪNĔROR","text":"MŪNĔROR, aris, atus sum, ari, d. Donner en présent, gratifier de. Syn. Largior. Adv. Opipare. Usus: Opipare me mūnerātus est. Cf. Remūneror."}
+{"id":"html:MUNIA","headword":"MŪNĬA","text":"MŪNĬA, ōrum, n. pl. Affaires, devoirs, offices; charges publiques, magistrature. Syn. Mūnera, onera. Usus: Suis cervīcibus pūblica mūnia sustinēre. Obīre mūnia. Cf. Officium, Mūnus, Magistrātus."}
+{"id":"html:MUNICEPS","headword":"MŪNĬCEPS","text":"MŪNĬCEPS, ĭpis, m. Citoyen d’un municipe, d’une ville libre. Syn. Cīvis, populāris, qui e mūnicipiō est. Epith. Honestissimus, ōrnātissimus. Usus: Mūnicipēs sunt cīvēs Rōmānī suō jūre et lēgibus suis utentēs, mūneris tantum cum populō Rōmānō honōrāriī participēs, a quō mūnere capessendō appellārī videntur."}
+{"id":"html:MUNICIPALIS","headword":"MŪNĬCĬPĀLIS","text":"MŪNĬCĬPĀLIS, e, gen. com. De municipe, municipal. Syn. Ex mūnicipiō. Usus: Hominēs mūnicipālēs et rūsticānī."}
+{"id":"html:MUNICIPIUM","headword":"MŪNĬCĬPĬUM","text":"MŪNĬCĬPĬUM, ĭi, n. Ville municipale, municipe. Syn. Conventus, colōnia. Epith. Antīquissimum et fidēlissimum, frequentissimum, frequēns mœstumque, grātum, grave, firmum, honestum, illustre, immūne, integerrimum, rūsticānum, totum. Reliqua, rūsticāna, vetera. Usus: Scīs cujus mūnicipiī sim."}
+{"id":"html:MUNIFICE","headword":"MŪNĬFĬCĒ","text":"MŪNĬFĬCĒ, Généreusement. Syn. Līberāliter, large, prōlixe. Usus: Mūnifice et large dare aliquid."}
+{"id":"html:MUNIFICUS","headword":"MŪNĬFĬCUS","text":"MŪNĬFĬCUS, a, um, Généreux, libéral. Syn. Līberālis, largus. Cf. Līberālis."}
+{"id":"html:MUNIMEN","headword":"MŪNĪMEN","text":"MŪNĪMEN, ĭnīs, et MŪNĪMENTUM, ti, n. Rempart, fortification. Usus: Illa quoque fossa haud parvum urbis mūnīmentum."}
+{"id":"html:MUNIO","headword":"MŪNĬO","text":"MŪNĬO, is, īvī vel ĭi, itum, ire, a. Entourer un lieu d’une muraille, fortifier. Syn. Firmō, cōnfirmō, obvallō, sēpio, obsepio; paro, adōrnō. Adv. Præclāre. Phras. 1. Urbem mūnīre, fortifier une ville. Firmissimīs præsidiīs mūnīmentīsque firmāre; vallō fossaque cingere; quasi sepimento aliquō vallāre; fossam et alia mūnīmenta urbī circumjicere; aditus omnes fossīs aggeribusque præsepire; novō mūnīmentī genere impedīre, sēpīre. 2. Castra ēgregie mūnīta habēmus, notre camp est parfaitement fortifié. Castra ita firmāvimus, ut nihil tam clausum ad exitus, tam septum undique, tam tutum ad custōdiam nec fierī, aut cōgitārī possit; castra ex omnī parte præmūnīta, præsidiīs mīlitum tecta, probe obvallāta; mūnītiōnibus valida habēmus; castra vallō, vallum congestīs arboribus septum habēmus, ne qua intrāre in mūnīmenta hostis possit. Cf. Mūnītus. Usus: 1. Mūnīte commūnem arcem bonōrum, obstruite perfugia improbōrum. 2. Sternō, faciō, frayer le chemin. Mūnīre viam sibi ad honōrēs. 3. Reparō, reficiō, défendre, protéger. Mūnīre alveum, ripam, aditum. 4. Transl. Viam et aditum ad aliquem sibi mūnīre. Tueri et mūnīre se adversus incumbentia discrīmina; benevolentia multōrum se mūnīre, se faire un rempart de l’affection publique."}
+{"id":"html:MUNITIO","headword":"MŪNĪTĬŌ","text":"MŪNĪTĬŌ, ōnis, f. Fortifications, ouvrages de défense, murs, remparts. Usus: Operibus et mūnītiōnibus sēpīre urbem. Operis mūnītiōne, et concursū mīlitum, et tēlōrum repulsū submōtus hostis."}
+{"id":"html:MUNITOR","headword":"MŪNĪTŎR","text":"MŪNĪTŎR, ōris, m. Celui qui fortifie, ingénieur militaire."}
+{"id":"html:MUNITUS","headword":"MŪNĪTUS","text":"MŪNĪTUS, a, um, Muni, fortifié, défendu. Syn. Sēptus, vallātus; armātus, stīpātus. Phras. 1. Locus nātūra mūnītus, lieu fortifié par la nature. Oppidum positū mūnītum; locus ipsō satis positū dēfēnsus; oppidum locī nātūra tutum a perīculō; dēfendit se ipse locus; ipsa locī nātūra facile repellit perīculum, in ipsō locō satis est ad firmitātem præsidiī; oppidum ingeniō situs, locīque nātūra, firmum. 2. Locus arte mūnītus, lieu fortifié par l’art. Mūnītum manu oppidum. Mūnītus opere locus. Locus mūnītiōnibus obseptus; objectīs aggeribus a perīculō tūtus. Cf. Munio. Usus: 1. Mūnītus firmissima hominum benevolentia. Urbs nātūra ac locō mūnīta, succincta portubus, armāta mūris. Rēgulus virtūtum præsidiō mūnītus. Mūnītus ad vītæ custōdiam. 2. Transl. Sapientia mūnītum pectus gerere."}
+{"id":"html:MUNUS","headword":"MŪNUS","text":"MŪNUS, ĕris, n. Don, présent; service, office, devoirs, fonctions. Syn. Dōnum, beneficium, largītiō; officium, prōvincia. Epith. Ædīlītium, amplum, grātum, annuum, candidātōrium, cōnsulāre, dignum, explētum, dīvīnum, exiguum, extraōrdinārium, lātum, magnificum, mediocre; perfectum, præclārum, prōvinciāle, proprium, pūblicum, servīle, sordidum, pristinum, senātōrium, certum. Phras. 1. Mūneribus corrumpī se sinit, il se laisse corrompre par les présents. Mūneribus facile dēlēnītur; pretiō sollicitārī atque etiam labefactārī fides ejus solet; pretiō addictam fidem gerit; est, quem pecūnia nōn oppugnēs modo, sed expugnēs; vēnālem habet pretiō fidem; quæstuī omnia in illō sunt vēnālia, fides, jusjūrandum, æquitās. 2. Mūnus alicui impōnere, imposer une charge à qqn. Mūnerī aliquem præficere, præpōnere; mūnus alicui assignāre; partēs jūdicis, quæstōris, etc. dare, impōnere; impōnere alicui personam jūdicis, etc. Prōvinciam alicui dēcernere, dare, trādere; prōvinciæ, prōcūrātiōnī præficere; prōcūrātiōnem committere. 3. Mūnus aliquod gerere, remplir une fonction. Mūnus sustinēre, obīre, exsequī; mūnerī præesse; mūnere fungī; prōvinciam habēre, sustinēre, obīre, administrāre; līberāliter dextereque mūnia obīre; prōcūrātiōnem habēre; personam jūdicis, etc. sustinēre, gerere, tenere, tueri; partēs jūdicis agere. 4. Mūnus mihi obtigit, on m’a confié une charge. Mūnus mihi obvenit; mihi mandātum est; ad prōcūrātiōnem ejus mūneris vocātus sum; prōvincia mihi obvenit; obtigit; prōvinciam cēpī, accēpī. 5. Mūnere hoc orbātus est, il a été privé de cette charge. Mūnus illī ēreptum est; a prōcūrātiōne āmōtus; prōcūrātiōne prīvātus; mūnere exūtus est; ea prōvincia illī abrogāta est; ejus mūneris partēs illī ēreptæ sunt. 6. Mūnerī suō satisfēcit, il a satisfait aux devoirs de sa charge. Mūnere ēgregie perfūnctus est; mūnus prō sua et reīpūblicæ dignitāte gessit; partēs eās ēgregie sustinuit, ēgit, tuitus est; nihil in eo mūnere gerendō officiī, nihil dīligentiæ dēsīderārī passus est; summam ex eo mūnere laudem collēgit, tulit, rētulit, sibi peperit, comparāvit; officium integrē cumulāteque præstitit. 7. Hoc tui mūneris est, c’est votre office, cela vous regarde. Hoc partēs tuæ sunt; id tuum est; tui officiī est; tuum id mūnus est, tuārum id partium est; ad te, ad tuum officium pertinet, tuæ cūrātiōnis rēs ista est; tua ista cūrātiō est. Usus: Mūnera dare, largīrī, mittere, afferre. Mūnera sua apud aliquem bene collocāre. Mūnus concinnāre. Mūnus verbīs ōrnāre. Mūneribus populum dēlīnīre. 2. Officium, prōvincia, dignité, emploi public. Ad mūnus aliquem īnstruere. Mūnerī præficere aliquem. Mūnus, partēs, personam Cōnsulis suscipere. Mūnerī succēdere. Mūnus dēfugere. Mūnerum immūnitātem alicui dare. Cf. Dōnum, Officium, Magistrātus."}
+{"id":"html:MUNUSCULUM","headword":"MŪNUSCŬLUM","text":"MŪNUSCŬLUM, i, n. Petit présent, léger don. Syn. Dōnum exiguum, tenue mūnus. Epith. Tenue. Usus: Mūnuscula nōn ingrāta mīsit."}
+{"id":"html:MURALIS","headword":"MŪRĀLIS","text":"MŪRĀLIS, e, gen. com. De mur, mural. Usus: Tormentum mūrāle, machine de guerre pour ébranler les murailles, bélier. Mūrālis corona, couronne murale."}
+{"id":"html:MURIA","headword":"MŬRĬA","text":"MŬRĬA, æ, f. Saumure, eau salée. Syn. Aqua multō sale condita. Usus: Carō muria condita. Piscis muriæ incoctus."}
+{"id":"html:MURMUR","headword":"MURMUR","text":"MURMUR, ūris, n. Murmure, bruit sourd; bruit, son. Syn. Fremitus, mūgītus, strepitus. Usus: Murmur ortum aliōrum cum assēnsū, aliōrum assentientēs increpantium."}
+{"id":"html:MURMURO","headword":"MURMŬRŌ","text":"MURMŬRŌ, as, avi, atum, are, n. Murmurer, faire entendre des murmures; gronder. Usus: Fremitus murmurantis maris, frémissements de la mer qui murmure."}
+{"id":"html:MURUS","headword":"MŪRUS","text":"MŪRUS, i, m. Mur; rempart, le plus souv. au pluriel. Syn. Mœnia, pariēs. Epith. Firmissimus. Phras. 1. Murī pars tormentīs dejecta est, les machines ont abattu une partie des murailles. Pars murī tormentīs labefactāta est; mūrōrum pinnæ frequentibus tormentōrum ictibus dētersæ sunt; pars mœnium tormentīs prōstrāta, dīruta, dēturbāta, aditum hostī patefēcit; verberāta crēbrīs tormentōrum ictibus mœnia ruīnam trāxēre; disjecta tormentīs mœnia; pars ūna murī tormentīs dīruta continentibus ruīnīs urbem nūdāvit; mūrus cum ingentī fragōre prōcidit; oppidum ruīnīs mœnium est patefactum; tormentōrum tot ictibus secūta mūrōrum strāgēs; mūrōrum hiātus; mœnium ruīna; quassātī murī labēs; imposita mūris plaga ruīnam impulit. Quassāta pars murī ruīnam dedit, ruīna collāpsa est, ruīnam fēcit; crēbrī tormentōrum ictus murī ruīnam, strāgem ēdidēre. Convulsa tormentōrum ictibus mœnia et disjecta sunt. 2. Mūrōs tormentīs ferīre, ouvrir une brèche à coups de canon. Mūrōs tormentīs quatere, labefactāre; mūnīmentōrum ruīna aditum in urbem mōlīrī; crēbrīs tormentōrum ictibus mœnia verberāre; in mūrōs impressiōnem facere. 3. Mūrōrum hiātum reparāre, réparer une brèche. Quassātam murī partem objectīs saxīs reficere; mœnium ruīnam īnstaurāre; murī labem obducta raptim lōrīca dēfendere; pinnās lōrīcāsque ex cratibus attexere; pluteōs vallō addere; dēsidentem mūrōrum labem pluteīs cratibusque reficere, sarcīre. 4. Hostēs ex mūrōrum ruīna dēpellere, chasser les ennemis des murailles en ruines. Ad prōstrātī murī ruīnās; ad ruīnōsam murī labem; ad quassātum murī hiātum; ad labefactum murī partem hostēs irruptiōnem mōlientēs arcēre; hostem impressiōnem in mūnīmentōrum ruīnās facientem dēpellere; ex ipsīs mœnium ruīnīs hostem submovēre. Usus: Legēs prōpugnācula et murī sunt tranquillitātis et ōtiī. Mūrō urbem sēpīre, cingere; circumdare. Mūrum ingentis altitūdinis dūximus. Facile subruitur ex imo mūrus quod cæmenta nōn calce dūrāta sunt, sed interlita lutō, strūctūræ antīquæ genere. Mūrus humilior, et scālīs facile superābilis."}
+{"id":"html:MUS","headword":"MŪS","text":"MŪS, mūris, m. Souris, rat. Usus: Platōnis Polītīam nūper mūrēs apud me corrōserunt. Clypeī a mūribus dērōsī."}
+{"id":"html:MUSA","headword":"MŪSA","text":"MŪSA, æ, f. Muse, chant. MŪSÆ, arum, f. pl. Les muses; sciences, études. Epith. Agrestiores, mansuētiōrēs, proximæ, pulchellæ, superiōrēs. Usus: Cum omnibus Mūsīs ratiōnem habēre cōgitō. Quis tam āversus a Mūsīs? Qui est si ennemi des études? Quis cum mūsīs, id est, cum hūmānitāte ac doctrīna, nōn habet commercium? Cum mūsīs commercium habet ūnice. Mansuētiōrēs mūsæ. Cum mūsīs se dēlectare. Cf. Litteræ."}
+{"id":"html:MUSCA","headword":"MUSCA","text":"MUSCA, æ, f. Mouche. Usus: Puer, abige muscās. Dēpellere muscās. Ne musca quidem."}
+{"id":"html:MUSCOSUS","headword":"MŪSCŌSUS","text":"MŪSCŌSUS, a, um, Couvert de mousse. Usus: Nihil alsius, nihil muscosius."}
+{"id":"html:MUSCUS","headword":"MUSCUS","text":"MUSCUS, i, m. Mousse. Usus: Saxum sæpius volūtum nōn obdūcitur muscō, pierre qui roule n’amasse pas mousse. (Prov.)."}
+{"id":"html:MUSICA","headword":"MŪSĬCA","text":"MŪSĬCA, æ, et MŪSĬCE, es, f. Art musical, musique. Syn. Cantus, symphōnia. Phras. 1. Mūsica valdē dēlector, j’aime beaucoup la musique. Mūsicæ studiō teneor; studiō sonōrum capior; nervōrum vōcumque cantibus dēlector; fidibus, tībiīs modulāte canentibus; fidiculīs numerōse sonantibus, varietāte sonōrum; mollissimīs et dēlicātissimīs in cantū flexiōnibus mīrifice dēlector; pulsīs scienter fidium nervīs, vōcum gravitāte ac varietāte concitārī animum vehementer sentiō. 2. (Ille textum fēcit, ego mūsicam, Vulg.), il a fait les paroles et moi la musique. Ille māteriam subjēcit, ego modulāte illam dēscrīpsī; ille verba, modōs ego ac numerōs adinvenī; vocēs ille subjēcit, ego modīs mūsicīs illigāvī. 3. (Intereā mūsica īnstrūmentālis fuit, Vulg.), pendant ce temps il y eut un concert instrumental. Intereā tībiīs fidibusque modulāte canēbātur; sub hæc cantus nervōrum et tībiārum personābat; cantātum intereā tībiīs fidibusque; intereā symphōnia, pulsīs scienter fidium nervīs canēbat. Usus: Legēs mūsicæ. Mūsicam Dāmon et Aristoxenus tractāverunt. Cf. Canō."}
+{"id":"html:MUSICUS","headword":"MŪSĬCUS","text":"MŪSĬCUS, i, m. Musicien. Syn. Mūsicīs ērudītus, symphōniacus, qui vōce, fidibus, etc. canit. Usus: Mūsicī, qui erant quondam iīdem Poētæ."}
+{"id":"html:MUSTACEUM","headword":"MUSTĀCĔUM","text":"MUSTĀCĔUM, i, n. Sorte de gâteau où il entrait du vin doux et que l’on faisait cuire sur des feuilles de laurier. Cibi genus. Usus: Laureolam in mustāceō quærere, chercher une couronne de laurier dans un gâteau au laurier, c. à d., se faire valoir par des bagatelles (Prov.)."}
+{"id":"html:MUSTELA","headword":"MŪSTĒLA","text":"MŪSTĒLA, æ, f., Belette, fouine. Usus: Mūstēla catulōs suōs quotīdiē trānsfert."}
+{"id":"html:MUSTUM","headword":"MUSTUM","text":"MUSTUM, i, n. Moût, vin doux. Epith. Novum, dulce. Usus: Nova ista quasi de mustō et lacū fervida ōrātiō."}
+{"id":"html:MUTABILIS","headword":"MŪTĀBĬLIS","text":"MŪTĀBĬLIS, e, gen. com. Changeant, variable, inconstant. Syn. Quod habet mūtātiōnem. Phras. (Valdē mūtābilis homo est, Vulg.), cet homme est très inconstant. Animum ex levibus fortūnæ mōmentīs suspēnsum gerit; parum constat. Cf. Varius, Incōnstāns. Usus: Omne corpus mūtābile. Mūtābile vulgus. Polypō mutabilior. Sīdera mūtābilī ratiōne lābuntur. Cf. Varius, Incōnstāns."}
+{"id":"html:MUTABILITAS","headword":"MŪTĀBĬLĬTĀS","text":"MŪTĀBĬLĬTĀS, ātis, f. Mobilité, mutabilité. Usus: Inconstantia et mūtābilitās mentis."}

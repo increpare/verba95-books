@@ -4,7 +4,7 @@
 
 Choose a book below to browse by headword. Each reading page links to its editable data and to the preceding and following pages. [Download the whole library](https://github.com/increpare/verba95-books/archive/refs/heads/main.zip).
 
-Compare **light** in [Smith–Hall](smith-hall/read/0164.md#light) and [Riddle–Arnold](books/riddle-arnold/read/0031.md#light), or look up [mare in Whitaker’s WORDS](books/whitaker-words/read/0057.md#mare).
+Compare **light** in [Smith–Hall](smith-hall/read/0164.md#light) and [Riddle–Arnold](books/riddle-arnold/read/0080.md#light), or look up [mare in Whitaker’s WORDS](books/whitaker-words/read/0057.md#mare).
 
 ## Smith–Hall
 

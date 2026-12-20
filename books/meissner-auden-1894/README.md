@@ -16,5 +16,9 @@ Stephen Lavelle prepared these searchable readings for Verba95 on 20 December 20
 
 | Read by headword | Entries | Data |
 | --- | ---: | --- |
-| [Title and publication details – XIV. The State / 2. Civil Rights—Rank](read/0001.md) | 143 | [JSONL](data/0001.jsonl) |
-| [XIV. The State / 3. Dignity—Position—Honours—Pre-Emin… – APPENDIX](read/0002.md) | 42 | [JSONL](data/0002.jsonl) |
+| [Title and publication details – V. Human Life; its various Relations and Conditions /…](read/0001.md) | 31 | [JSONL](data/0001.jsonl) |
+| [V. Human Life; its various Relations and Conditions /… – VI. The Mind; its Functions / 12. Theory—Practice—Exp…](read/0002.md) | 34 | [JSONL](data/0002.jsonl) |
+| [VII. The Arts and Sciences / 1. Scientific Knowledge … – VIII. Speech and Writing / 7. Language—Use of Languag…](read/0003.md) | 24 | [JSONL](data/0003.jsonl) |
+| [VIII. Speech and Writing / 8. Sentence—Period—Words—P… – XI. Religion / 6. Oracle—Prodigies—Auspices—Presage](read/0004.md) | 32 | [JSONL](data/0004.jsonl) |
+| [XII. Domestic Life / 1. The House and its different P… – XIV. The State / 13. Magistracies / (a) Candidature—E…](read/0005.md) | 33 | [JSONL](data/0005.jsonl) |
+| [XIV. The State / 13. Magistracies / (b) Particular Ma… – APPENDIX](read/0006.md) | 31 | [JSONL](data/0006.jsonl) |

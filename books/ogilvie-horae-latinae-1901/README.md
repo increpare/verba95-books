@@ -14,6 +14,16 @@ Stephen Lavelle prepared these searchable readings for Verba95 on 20 December 20
 
 | Read by headword | Entries | Data |
 | --- | ---: | --- |
-| [A or AN – HEART](read/0001.md) | 185 | [JSONL](data/0001.jsonl) |
-| [HIGH – SECOND](read/0002.md) | 194 | [JSONL](data/0002.jsonl) |
-| [SECRETLY – YOUNGER](read/0003.md) | 107 | [JSONL](data/0003.jsonl) |
+| [A or AN – ARMY](read/0001.md) | 36 | [JSONL](data/0001.jsonl) |
+| [AS – BURN](read/0002.md) | 36 | [JSONL](data/0002.jsonl) |
+| [BUT – TWO DAYS](read/0003.md) | 36 | [JSONL](data/0003.jsonl) |
+| [THE DEAD – EXPENSE](read/0004.md) | 42 | [JSONL](data/0004.jsonl) |
+| [EXPRESS – HUNGER](read/0005.md) | 48 | [JSONL](data/0005.jsonl) |
+| [IF – MUCH LESS](read/0006.md) | 36 | [JSONL](data/0006.jsonl) |
+| [LETTER – NAMELY](read/0007.md) | 45 | [JSONL](data/0007.jsonl) |
+| [NATION – OR](read/0008.md) | 33 | [JSONL](data/0008.jsonl) |
+| [OR NOT – RETURN](read/0009.md) | 49 | [JSONL](data/0009.jsonl) |
+| [REWARD – SUITABLE](read/0010.md) | 53 | [JSONL](data/0010.jsonl) |
+| [SUSTAIN – WATER](read/0011.md) | 39 | [JSONL](data/0011.jsonl) |
+| [WAY – WRETCH](read/0012.md) | 27 | [JSONL](data/0012.jsonl) |
+| [A YEAR AFTER – YOUNGER](read/0013.md) | 6 | [JSONL](data/0013.jsonl) |

@@ -16,8 +16,13 @@ Stephen Lavelle prepared these searchable readings for Verba95 on 20 December 20
 
 | Read by headword | Entries | Data |
 | --- | ---: | --- |
-| [Transcriber’s notes and navigation – Dēlictum; Peccātum; Malefactum; Maleficium; Facinus; …](read/0001.md) | 450 | [JSONL](data/0001.jsonl) |
-| [Dēligere; Ēligere – Inquināre](read/0002.md) | 450 | [JSONL](data/0002.jsonl) |
-| [Īnsānus – Pernegāre](read/0003.md) | 450 | [JSONL](data/0003.jsonl) |
-| [Pernicies – Termes](read/0004.md) | 450 | [JSONL](data/0004.jsonl) |
-| [Termināre, Terminus – Errors, inconsistencies and endnote](read/0005.md) | 165 | [JSONL](data/0005.jsonl) |
+| [Transcriber’s notes and navigation – Astūtus; Callidus; Vafer; Versūtus](read/0001.md) | 166 | [JSONL](data/0001.jsonl) |
+| [Āter; Niger; Pullus – Crinis; Capillus; Coma; Cæsaries; Pilus; Cirrus; Cinc…](read/0002.md) | 230 | [JSONL](data/0002.jsonl) |
+| [Cruciātus; Tormentum – Fāma](read/0003.md) | 230 | [JSONL](data/0003.jsonl) |
+| [Famēs; Ēsuries; Inedia – Incendere](read/0004.md) | 230 | [JSONL](data/0004.jsonl) |
+| [Incestus – Margō; Ora](read/0005.md) | 230 | [JSONL](data/0005.jsonl) |
+| [Marīta – Pecūliāris](read/0006.md) | 230 | [JSONL](data/0006.jsonl) |
+| [Pecūnia; Nummus; Moneta – Repandus](read/0007.md) | 230 | [JSONL](data/0007.jsonl) |
+| [Repente; Subitō; Extemplō; E vestīgiō; Illico; Statim… – Taberna](read/0008.md) | 230 | [JSONL](data/0008.jsonl) |
+| [Tabulæ – Vultus](read/0009.md) | 186 | [JSONL](data/0009.jsonl) |
+| [Index of Greek words – Errors, inconsistencies and endnote](read/0010.md) | 3 | [JSONL](data/0010.jsonl) |

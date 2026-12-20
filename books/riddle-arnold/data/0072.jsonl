@@ -1,450 +1,164 @@
-{"id":"proper-names:7847","headword":"Tyndareus","text":"Tyndareus, -i (m.); of or relating to Tyndareus, Tyndareus, -a, -um; a daughter of Tyndareus, Tyndaris, -idis (f.); a son or descendant of Tyndareus, Tyndarides, -ae (m.)"}
-{"id":"proper-names:7848","headword":"Typhoeus","text":"Typhōeus, -ei or -eos (m.); of or belonging to Typhoeus, Typhōeus, -a, -um"}
-{"id":"proper-names:7849","headword":"Typhon","text":"Tȳphon, -onis (m.); of or belonging to Typhon, Tȳphōneus, -a, -um"}
-{"id":"proper-names:7850","headword":"Tyrannio","text":"Tyrannio, -onis (m.)"}
-{"id":"proper-names:7851","headword":"Tyre","text":"Tyrus, -i (f.); Sarra, -ae (f.); Old Tyre, Palaetyrus, -i (f.); v. Tyrus"}
-{"id":"proper-names:7852","headword":"Tyro","text":"Tyro, -us (f.)"}
-{"id":"proper-names:7853","headword":"Tyrrheni","text":"Tyrrhēnī, -orum (m. plural)"}
-{"id":"proper-names:7854","headword":"Tyrrhenia","text":"Tyrrhēnia, -ae (f.); of or belonging to Tyrrhenia, Tyrrhēnus, -a, -um; Tyrrhēnicus, -a, -um"}
-{"id":"proper-names:7855","headword":"Tyrrheus","text":"Tyrrheus, -ei or -eos (m.); the sons of Tyrrheus, Tyrrhidae, -arum (m.)"}
-{"id":"proper-names:7856","headword":"Tyrtaeus","text":"Tyrtaeus, -i (m.)"}
-{"id":"proper-names:7857","headword":"Tyrus","text":"Tyrus, -i (f.); v. Tyre; Tyrian, Tyrius, -a, -um; Sarrānus, -a, -um"}
-{"id":"proper-names:7858","headword":"Tzernitz","text":"Zervae, -arum (f.)"}
-{"id":"proper-names:7859","headword":"Ubii","text":"Ubiī, -orum (m.)"}
-{"id":"proper-names:7860","headword":"Ubisci","text":"Ubisci, -orum (m.)"}
-{"id":"proper-names:7861","headword":"Ucalegon","text":"Ūcalegōn, -ontis (m.)"}
-{"id":"proper-names:7862","headword":"Uceni","text":"Ucēnī, -orum (m.)"}
-{"id":"proper-names:7863","headword":"Ucubis","text":"Ucubis, -is (f.)"}
-{"id":"proper-names:7864","headword":"Udini","text":"Udīnī, -orum (m.)"}
-{"id":"proper-names:7865","headword":"Uduba","text":"Uduba, -ae (m.)"}
-{"id":"proper-names:7866","headword":"Ufente, Ufens","text":"Ūfens, -entis (m.); of or relating to the Ufens, Ufentinus, -a, -um"}
-{"id":"proper-names:7867","headword":"Uffugum","text":"Uffugum, -i (n.)"}
-{"id":"proper-names:7868","headword":"Ukraine","text":"Ukrania, -ae (f.)"}
-{"id":"proper-names:7869","headword":"Uliarus","text":"Uliārus, -i (f.); v. Oleron"}
-{"id":"proper-names:7870","headword":"Ulia","text":"Ulia, -ae (f.); of or belonging to Ulia, Uliensis, -e"}
-{"id":"proper-names:7871","headword":"Ulixes","text":"v. Ulysses"}
-{"id":"proper-names:7872","headword":"Ulm","text":"Ulma, -ae (f.); Alcimoennis, -is (f.)"}
-{"id":"proper-names:7873","headword":"Ulmi","text":"Ulmī, -orum (m.)"}
-{"id":"proper-names:7874","headword":"Ulphilas","text":"Ulphilās, -ae (m.)"}
-{"id":"proper-names:7875","headword":"Ulpia","text":"Ulpia, -ae (f.)"}
-{"id":"proper-names:7876","headword":"Ulpian","text":"Ulpiānus, -i (m.)"}
-{"id":"proper-names:7877","headword":"Ulpius","text":"Ulpius, -ii (m.); of or relating to Ulpius, Ulpian, Ulpius, -a, -um, and Ulpiānus, -a, -um"}
-{"id":"proper-names:7878","headword":"Ulster","text":"Ultōnia, -ae (f.)"}
-{"id":"proper-names:7879","headword":"Ulubrae","text":"Ulubrae, -arum (f.); of or belonging to Ulubrae, Ulubrānus, -a, -um, and Ulubrensis, -e"}
-{"id":"proper-names:7880","headword":"Ulysses","text":"Ulysses, -is and -i (m.); of or relating to Ulysses, Ulysseus, -a, -um"}
-{"id":"proper-names:7881","headword":"Umbrenus","text":"Umbrēnus, -i (m.)"}
-{"id":"proper-names:7882","headword":"Umbria","text":"Umbria, -ae (f.); the Umbri, Umbrī, -orum (m.); of or belonging to Umbria, Umbrian, Umber, -bra, -brum; Umbricus, -a, -um"}
-{"id":"proper-names:7883","headword":"Umbricius","text":"Umbricius, -ii (m.)"}
-{"id":"proper-names:7884","headword":"Umbrius","text":"Umbrius, -ii (m.)"}
-{"id":"proper-names:7885","headword":"Umbro","text":"Umbrō, -onis (m.)"}
-{"id":"proper-names:7886","headword":"Ummidia","text":"Ummidia, -ae (f.)"}
-{"id":"proper-names:7887","headword":"Ummidius","text":"Ummidius, -ii (m.)"}
-{"id":"proper-names:7888","headword":"Una","text":"Ūna, -ae (f.)"}
-{"id":"proper-names:7889","headword":"Unelli","text":"Unellī, -orum (m.)"}
-{"id":"proper-names:7890","headword":"Unimanus","text":"Ūnimanus, -i (m.)"}
-{"id":"proper-names:7891","headword":"Unsingis","text":"Unsingis, -is (m.)."}
-{"id":"proper-names:7892","headword":"Upis","text":"Upis, -is (m.)"}
-{"id":"proper-names:7893","headword":"Upsal","text":"Upsala, -ae (f.)"}
-{"id":"proper-names:7894","headword":"Urania","text":"Ūrania, -ae, and Ūraniē, -es (f.)"}
-{"id":"proper-names:7895","headword":"Uranopolis","text":"Ūranopolis, -is (f.)"}
-{"id":"proper-names:7896","headword":"Uranus","text":"Ūranus, -i (m.)"}
-{"id":"proper-names:7897","headword":"Urba","text":"Urba, -ae (f.)"}
-{"id":"proper-names:7898","headword":"Urban","text":"Urbānus, -i (m.)"}
-{"id":"proper-names:7899","headword":"Urbi","text":"Urbī, -orum (m.)"}
-{"id":"proper-names:7900","headword":"Urbicius","text":"Urbicius, -ii (m.)"}
-{"id":"proper-names:7901","headword":"Urbicua","text":"Urbicua, -ae (f.)"}
-{"id":"proper-names:7902","headword":"Urbicus","text":"Urbicus, -i (m.)"}
-{"id":"proper-names:7903","headword":"Urbinia","text":"Urbinia, -ae (f.)"}
-{"id":"proper-names:7904","headword":"Urbinius","text":"Urbinius, -ii (m.); of or relating to Urbinius, Urbinianus, -a, -um"}
-{"id":"proper-names:7905","headword":"Urbinum","text":"Urbīnum, -i (n.); an inhabitant of Urbinum, Urbinas, -atis (m.)"}
-{"id":"proper-names:7906","headword":"Ure","text":"Ūrus, -i (m.)"}
-{"id":"proper-names:7907","headword":"Urgao","text":"Urgaō, -onis (f.); of or belonging to Urgao, Urgaonensis, -e"}
-{"id":"proper-names:7908","headword":"Urgi","text":"Urgi, indeclinable, (n.); of or belonging to Urgi, Urgitanus, -a, -um"}
-{"id":"proper-names:7909","headword":"Urgia","text":"Urgia, -ae (f.)"}
-{"id":"proper-names:7910","headword":"Urgo","text":"Urgō, -onis (f.)"}
-{"id":"proper-names:7911","headword":"Urgulania","text":"Urgulania, -ae (f.)"}
-{"id":"proper-names:7912","headword":"Uri","text":"Urī, -orum (m.)"}
-{"id":"proper-names:7913","headword":"Uria","text":"Uria, -ae (f.); of or belonging to Uria, Uriās, -atis (m.), and Uritanus, -a, -um"}
-{"id":"proper-names:7914","headword":"Uriah","text":"Uriās, -ae (m.)"}
-{"id":"proper-names:7915","headword":"Urites","text":"Urites, -um (m.)"}
-{"id":"proper-names:7916","headword":"Urius","text":"Urius, -ii (m.)"}
-{"id":"proper-names:7917","headword":"Ursanius","text":"Ursānius, -ii (m.)"}
-{"id":"proper-names:7918","headword":"Ursicinus","text":"Ursicinus, -i (m.)"}
-{"id":"proper-names:7919","headword":"Ursidius","text":"Ursidius, -ii (m.)"}
-{"id":"proper-names:7920","headword":"Ursinian","text":"Ursinianus, -i (m.)"}
-{"id":"proper-names:7921","headword":"Ursinus","text":"Ursīnus, -i (m.)"}
-{"id":"proper-names:7922","headword":"Urso","text":"Ursō (or Ursao), -onis (f.); of or belonging to Urso, Ursonensis or Ursaonensis, -e"}
-{"id":"proper-names:7923","headword":"Ursolis","text":"Ursolis, -is (f.)"}
-{"id":"proper-names:7924","headword":"Ursula","text":"Ursula, -ae (f.)"}
-{"id":"proper-names:7925","headword":"Ursulus","text":"Ursulus, -i (m.)"}
-{"id":"proper-names:7926","headword":"Uruncis","text":"Uruncis, -is (f.)"}
-{"id":"proper-names:7927","headword":"Usalla","text":"Usalla, -ae (f.); of or belonging to Usalla, Usallitanus, -a, -um"}
-{"id":"proper-names:7928","headword":"Usar","text":"Usar, -aris (m.)"}
-{"id":"proper-names:7929","headword":"Uscana","text":"Uscāna, -ae (f.); of or belonging to Uscana, Uscanensis, -e"}
-{"id":"proper-names:7930","headword":"Ushant","text":"= Ouessant"}
-{"id":"proper-names:7931","headword":"Usidicani","text":"Usidicani, -orum (m.)"}
-{"id":"proper-names:7932","headword":"Usipetes","text":"Usipetēs, -um (m.)"}
-{"id":"proper-names:7933","headword":"Usipii","text":"Usipii, -orum (m.)"}
-{"id":"proper-names:7934","headword":"Uspe","text":"Uspē, -es (f.); of or belonging to Uspe, Uspensis, -e"}
-{"id":"proper-names:7935","headword":"Ussubium","text":"Ussubium, -ii (n.)"}
-{"id":"proper-names:7936","headword":"Ustica","text":"Ustīca, -ae (f.)"}
-{"id":"proper-names:7937","headword":"Utende","text":"Siatutanda, -orum (n.)"}
-{"id":"proper-names:7938","headword":"Utens","text":"Utens, -ntis (m.)"}
-{"id":"proper-names:7939","headword":"Uthina","text":"Uthīna, -ae (f.); of or belonging to Uthina, Uthinensis, -e"}
-{"id":"proper-names:7940","headword":"Utica","text":"Utica, -ae (f.); of or belonging to Utica, Uticensis, -e"}
-{"id":"proper-names:7941","headword":"Utrecht","text":"Trajectum, -i (n.), ad Rhēnum"}
-{"id":"proper-names:7942","headword":"Uxama","text":"Uxama, -ae (f.); of or belonging to Uxama, Uxamensis, -e"}
-{"id":"proper-names:7943","headword":"Uxantis","text":"Uxantis, -is (f.)"}
-{"id":"proper-names:7944","headword":"Uxellodunum","text":"Uxellodūnum, -i (n.)"}
-{"id":"proper-names:7945","headword":"Uxentum","text":"Uxentum, -i (n.); of or belonging to Uxentum, Uxentinus, -a, -um"}
-{"id":"proper-names:7946","headword":"Uzalis","text":"Uzalis, -is (f.); of or belonging to Uzalis, Uzalensis, -e"}
-{"id":"proper-names:7947","headword":"Uzes","text":"Ucetia, -ae (f.)"}
-{"id":"proper-names:7948","headword":"Uzia","text":"Uzia, -ae (f.)"}
-{"id":"proper-names:7949","headword":"Uzila","text":"Uzila, -ae (f.); of or belonging to Uzila, Uzilensis, -e"}
-{"id":"proper-names:7950","headword":"Uzziah","text":"Uzzias, -ae (m.)"}
-{"id":"proper-names:7951","headword":"Vabar","text":"Vabar, -aris (m.)"}
-{"id":"proper-names:7952","headword":"Vacca","text":"Vacca, -ae (f.); of or belonging to Vacca, Vaccensis, -e, and Vaccaeus, -a, -um"}
-{"id":"proper-names:7953","headword":"Vaccius","text":"Vaccius, -ii (m.)"}
-{"id":"proper-names:7954","headword":"Vaccus","text":"Vaccus, -i (m.)"}
-{"id":"proper-names:7955","headword":"Vacerra","text":"Vacerra, -ae (m.)"}
-{"id":"proper-names:7956","headword":"Vacuna","text":"Vacūna, -ae (f.); of or relating to Vacuna, Vacunalis, -e"}
-{"id":"proper-names:7957","headword":"Vada","text":"Vada, -ae (f.). — 2, Vada, -orum (n.)"}
-{"id":"proper-names:7958","headword":"Vadimonis, Lake Vadimonis","text":"Vadimonis Lacus (m.)"}
-{"id":"proper-names:7959","headword":"Vadomarius","text":"Vadomarius, -ii (m.)"}
-{"id":"proper-names:7960","headword":"Vaga","text":"Vaga, -ae (f.), another form of Vacca, q. v.; adj., Vagensis, -e"}
-{"id":"proper-names:7961","headword":"Vagellius","text":"Vagellius, -ii (m.)"}
-{"id":"proper-names:7962","headword":"Vahalts","text":"Vahalis or Vachalis, -is (m.)"}
-{"id":"proper-names:7963","headword":"Vaison","text":"Vasiō, -onis (f.)"}
-{"id":"proper-names:7964","headword":"Vala","text":"Vala, -ae (m.)"}
-{"id":"proper-names:7965","headword":"Valence","text":"Valentia, -ae (f.), q. v"}
-{"id":"proper-names:7966","headword":"Valencia","text":"Valencia or Valentia, -ae (f.)"}
-{"id":"proper-names:7967","headword":"Valenciennes","text":"Valentiānae, -arum (f.)"}
-{"id":"proper-names:7968","headword":"Valens","text":"Valens, -entis (m.)"}
-{"id":"proper-names:7969","headword":"Valentia","text":"Valentia, -ae (f.); of or belonging to Valentia, Valentīnus, -a, -um"}
-{"id":"proper-names:7970","headword":"Valentina","text":"Valentīna, -ae (f.)"}
-{"id":"proper-names:7971","headword":"Valentine","text":"Valentīnus, -i (m.); of or relating to Valentine, Valentīniānus, -a, -um"}
-{"id":"proper-names:7972","headword":"Valentinian","text":"Valentīniānus, -i (m.)"}
-{"id":"proper-names:7973","headword":"Valentius","text":"Valentius, -ii (m.)"}
-{"id":"proper-names:7974","headword":"Valenza","text":"Valentīnum, -i (n.)"}
-{"id":"proper-names:7975","headword":"Valeria","text":"Valeria, -ae (f.), a woman, — 2. a city; of or belonging to Valeria, Valeriensis, -e"}
-{"id":"proper-names:7976","headword":"Valerian","text":"Valeriānus, -i (m.)"}
-{"id":"proper-names:7977","headword":"Valerius","text":"Valerius, -ii (m.); of or belonging to Valerius, Valerian, Valerius, -a, -um, and Valeriānus, -a, -um"}
-{"id":"proper-names:7978","headword":"Valerus","text":"Valerus, -i (m.)"}
-{"id":"proper-names:7979","headword":"Valetium","text":"Valetium, -ii (n.)"}
-{"id":"proper-names:7980","headword":"Valgius","text":"Valgius, -ii (m.)"}
-{"id":"proper-names:7981","headword":"Valgus","text":"Valgus, -i (m.)"}
-{"id":"proper-names:7982","headword":"Valladolid","text":"Pintia, -ae (f.); Vallisoletum, -i (n.)"}
-{"id":"proper-names:7983","headword":"Vallaei","text":"Vallaei, -orum (m.)"}
-{"id":"proper-names:7984","headword":"Vallebana","text":"Vallebana, -ae (f.)"}
-{"id":"proper-names:7985","headword":"Valli","text":"Vallī, -orum (m.)"}
-{"id":"proper-names:7986","headword":"Valteline","text":"Vallis Tellina (f.)"}
-{"id":"proper-names:7987","headword":"Vandals","text":"Vandalī, -orum (m.); of or belonging to the Vandals, Vandal, Vandalicus, -a, -um"}
-{"id":"proper-names:7988","headword":"Van Diemen’s Land","text":"Diemeni Īnsula (f.)"}
-{"id":"proper-names:7989","headword":"Vangio","text":"Vangio, -onis (m.)"}
-{"id":"proper-names:7990","headword":"Vangiones","text":"Vangionēs, -um (m.)"}
-{"id":"proper-names:7991","headword":"Vannes","text":"Cīvitas Venetōrum; Venetia, -ae (f.)"}
-{"id":"proper-names:7992","headword":"Vannius","text":"Vannius, -ii (m.); of or belonging to Vannius, Vanniānus, -a, -um"}
-{"id":"proper-names:7993","headword":"Vapincum","text":"Vapincum, -i (n.); of or belonging to Vapincum, Vapincensis, -e"}
-{"id":"proper-names:7994","headword":"Var","text":"Varus, -i (m.)"}
-{"id":"proper-names:7995","headword":"Vardaei","text":"Vardaeī, -orum (m.)"}
-{"id":"proper-names:7996","headword":"Vardanes","text":"Vardanēs, -ae or -is (m.)"}
-{"id":"proper-names:7997","headword":"Vardar","text":"Axius, -ii (m.)"}
-{"id":"proper-names:7998","headword":"Varduli","text":"Vardulī, -orum (m.)"}
-{"id":"proper-names:7999","headword":"Varenus","text":"Varēnus, -i (m.)"}
-{"id":"proper-names:8000","headword":"Vargula","text":"Vargula, -ae (m.)"}
-{"id":"proper-names:8001","headword":"Vargunteius","text":"Vargunteius and Vargonteius, -ii (m.)"}
-{"id":"proper-names:8002","headword":"Varia","text":"Varia, -ae (f.), a city, — 2. a woman’s name"}
-{"id":"proper-names:8003","headword":"Varilla","text":"Varilla, -ae (f.)"}
-{"id":"proper-names:8004","headword":"Varillus","text":"Varillus, -i (m.)"}
-{"id":"proper-names:8005","headword":"Varini","text":"Varīnī, -orum (m.)"}
-{"id":"proper-names:8006","headword":"Varinus","text":"Varinus, -i (m.)"}
-{"id":"proper-names:8007","headword":"Variola","text":"Variola, -ae (f.)"}
-{"id":"proper-names:8008","headword":"Varisidius","text":"Varisidius, -ii (m.)"}
-{"id":"proper-names:8009","headword":"Varius","text":"Varius, -ii (m.)"}
-{"id":"proper-names:8010","headword":"Varro","text":"Varrō, -onis (m.); of or belonging to Varro, Varronian, Varrōniānus, -a, -um"}
-{"id":"proper-names:8011","headword":"Varronianus","text":"Varrōniānus, -i (m.)"}
-{"id":"proper-names:8012","headword":"Varus","text":"Varus, -i (m.); of or relating to Varus, Variānus, -a, -um"}
-{"id":"proper-names:8013","headword":"Vasaces","text":"Vasaces, -is (m.)"}
-{"id":"proper-names:8014","headword":"Vasates","text":"Vasātēs, -um or -ium, and Vasatae, -arum (m.); of or belonging to the Vasates, Vasaticus, -a, -um"}
-{"id":"proper-names:8015","headword":"Vascones","text":"Vascones, -um (m.); of or belonging to the Vascones, Vasconian, Vasconicus, -a, -um; the country of the Vascones, Vasconia, -ae (f.)"}
-{"id":"proper-names:8016","headword":"Vatia","text":"Vatia, -ae (m.)"}
-{"id":"proper-names:8017","headword":"Vatican, Mount Vatican","text":"Vāticānus, -i (m.) Mons or Collis; of or belonging to the Vatican, Vatican, Vāticānus, -a, -um"}
-{"id":"proper-names:8018","headword":"Vatienus","text":"Vatiēnus, -i (m.)"}
-{"id":"proper-names:8019","headword":"Vatinius","text":"Vatīnius, -ii (m.); of or relating to Vatinius, Vatinian, Vatīniānus, -a, -um"}
-{"id":"proper-names:8020","headword":"Vatusium","text":"Vatusium, -ii (n.); of or belonging to Vatusium, Vatusicus, -a, -um"}
-{"id":"proper-names:8021","headword":"Vecilius","text":"Vecilius, -ii (m.)"}
-{"id":"proper-names:8022","headword":"Vectenus","text":"Vectenus, -i (m.)"}
-{"id":"proper-names:8023","headword":"Vectidius","text":"Vectidius, -ii (m.)"}
-{"id":"proper-names:8024","headword":"Vectis","text":"Vectis, -is (f.)"}
-{"id":"proper-names:8025","headword":"Vectius","text":"Vectius, -ii (m.)"}
-{"id":"proper-names:8026","headword":"Vecturius","text":"Vecturius, -ii (m.)"}
-{"id":"proper-names:8027","headword":"Vedius","text":"Vēdius, -ii (m.)"}
-{"id":"proper-names:8028","headword":"Vegetius","text":"Vegetius, -ii (m.)"}
-{"id":"proper-names:8029","headword":"Veia","text":"Veia, -ae (f.)"}
-{"id":"proper-names:8030","headword":"Veianius","text":"Vēiānius, -ii (m.)"}
-{"id":"proper-names:8031","headword":"Veianus","text":"Veianus, -i (m.)"}
-{"id":"proper-names:8032","headword":"Vriento","text":"Veiento, -onis (m.)"}
-{"id":"proper-names:8033","headword":"Veii","text":"Veiī, -orum (m.) : of or belonging to Veii, Veian, Veiens, -entis (adj.), and Vēientānus, -a, -um"}
-{"id":"proper-names:8034","headword":"Vejovis","text":"Vejovis, -is (m.)"}
-{"id":"proper-names:8035","headword":"Velabrum","text":"Vēlābrum, -i, and Vēlābra, -oruin (n.); of or belonging to Velabrum, Vēlābrensis, -e"}
-{"id":"proper-names:8036","headword":"Velauni","text":"Velaunī, -orum (m.)"}
-{"id":"proper-names:8037","headword":"Velia","text":"Velia, -ae (f.); of or belonging to Velia, Veliensis, -e, and Velīnus, -a, -um"}
-{"id":"proper-names:8038","headword":"Velitrae","text":"Velitrae, -arum (f.); of or belonging to Velitrae, Velīternus, -a, -um, and Velīternīnus, -a, -um"}
-{"id":"proper-names:8039","headword":"Velius","text":"Vēlius, -ii (m.)"}
-{"id":"proper-names:8040","headword":"Vellavi","text":"Vellavi, -orum (m.); of or belonging to the Vellavi, Vellavus, -a, -um"}
-{"id":"proper-names:8041","headword":"Velleda","text":"Velleda, -ae (f.)"}
-{"id":"proper-names:8042","headword":"Velleius","text":"Velleius, -ii (m.); of or relating to Velleius, Vellēiānus, -a, -um"}
-{"id":"proper-names:8043","headword":"Velletri","text":"Velitrae, -arum (f.). q. v"}
-{"id":"proper-names:8044","headword":"Vellica","text":"Vellica, -ae (f.)"}
-{"id":"proper-names:8045","headword":"Vellocatus","text":"Vellocatus, -i (m.)"}
-{"id":"proper-names:8046","headword":"Vellodunum","text":"Vellodunum, -i (n.)"}
-{"id":"proper-names:8047","headword":"Vellutus","text":"Vellutus, -i (m.)"}
-{"id":"proper-names:8048","headword":"Velocasses","text":"Velocasses, -ium (m.)"}
-{"id":"proper-names:8049","headword":"Velocius","text":"Vēlōcius, -ii (m.)"}
-{"id":"proper-names:8050","headword":"Velox","text":"Vēlōx, -ocis (m.)"}
-{"id":"proper-names:8051","headword":"Venafrum","text":"Venāfrum, -i (n.); of or belonging to Venafrum, Venāfrānus, -a, -um"}
-{"id":"proper-names:8052","headword":"Vendome","text":"Castrum Vindonicum, -i (n.)"}
-{"id":"proper-names:8053","headword":"Venedi","text":"Venedī, -orum (m.)"}
-{"id":"proper-names:8054","headword":"Veneti","text":"Venetī, -orum (m.); of or belonging to the Veneti, Venetian, Veneticns, -a, -um, and Venetus, -a, -um; the country of the Veneti, Venetia, -ae (f.)"}
-{"id":"proper-names:8055","headword":"Venice","text":"Venetiae, -arum (f.); Venetian, Venetus, -a, -um"}
-{"id":"proper-names:8056","headword":"Venilia","text":"Venīlia, -ae (f.)"}
-{"id":"proper-names:8057","headword":"Venno","text":"Vennō, -onis (m.)"}
-{"id":"proper-names:8058","headword":"Vennonius","text":"Vennōnius, -ii (m.)"}
-{"id":"proper-names:8059","headword":"Venosa","text":"Venusia, -ae (f.). q. v"}
-{"id":"proper-names:8060","headword":"Venta","text":"Venta, -ae (f.)"}
-{"id":"proper-names:8061","headword":"Ventidius","text":"Ventidius, -ii (m.); of or relating to Ventidius, Ventidiānus, -a, -um"}
-{"id":"proper-names:8062","headword":"Venuleia","text":"Venuleia, -ae (f.)"}
-{"id":"proper-names:8063","headword":"Venuleius","text":"Venuleius, -ii (m.)"}
-{"id":"proper-names:8064","headword":"Venulus","text":"Venulus, -i (m.)"}
-{"id":"proper-names:8065","headword":"Venus","text":"Venus, -eris (f.); of or relating to Venus, Venereus or Venerius, -a, -um"}
-{"id":"proper-names:8066","headword":"Venusia","text":"Venusia, -ae (f.), and Venusium, -ii (n.); of or belonging to Venusia, Venusīnus, -a, -um"}
-{"id":"proper-names:8067","headword":"Venustus","text":"Venustus, -i (m.)"}
-{"id":"proper-names:8068","headword":"Venzone","text":"Vannia, -ae (f.)"}
-{"id":"proper-names:8069","headword":"Vera Cruz","text":"Vēra Crux, -ucis (f.)"}
-{"id":"proper-names:8070","headword":"Veragri the","text":"Veragrī, -orum (m.)"}
-{"id":"proper-names:8071","headword":"Verannia","text":"Verannia, -ae (f.)"}
-{"id":"proper-names:8072","headword":"Verannius","text":"Verannius, -ii (m.)"}
-{"id":"proper-names:8073","headword":"Verax","text":"Vērāx, -acis (m.)"}
-{"id":"proper-names:8074","headword":"Verbanus, Lake Verbanus","text":"Verbānus, -i (m.) Lacus"}
-{"id":"proper-names:8075","headword":"Verbinum","text":"Vervins, Verbīnum, -i (n.)"}
-{"id":"proper-names:8076","headword":"Vercellae","text":"Vercelli, Vercellae, -arum (f.); of or belonging to Vercellae, Vercellensis, -e, and Vercellīnus, -a, -um"}
-{"id":"proper-names:8077","headword":"Vercellius","text":"Vercellius, -ii (m.)"}
-{"id":"proper-names:8078","headword":"Vercingetorix","text":"Vercingetorix, -igis (m.)"}
-{"id":"proper-names:8079","headword":"Verconnius","text":"Verconnius, -ii (m.)"}
-{"id":"proper-names:8080","headword":"Verdun","text":"Verodunum, -i (n.); of or belonging to Verdun, Verodunensis, -e"}
-{"id":"proper-names:8081","headword":"Veretum","text":"Verētum, -i (n.); of or belonging to Veretum, Veretinus, -a, -um"}
-{"id":"proper-names:8082","headword":"Vergae","text":"Vergae, -arum (f.)"}
-{"id":"proper-names:8083","headword":"Vergellus","text":"Vergellus, -i (m.)"}
-{"id":"proper-names:8084","headword":"Vergentum","text":"Vergentum, -i (n.)"}
-{"id":"proper-names:8085","headword":"Vergilius","text":"v. Virgilius"}
-{"id":"proper-names:8086","headword":"Vergium","text":"Vergium, -ii (n.); of or belonging to Vergium, Vergestanus, -a, -um"}
-{"id":"proper-names:8087","headword":"Vergunni","text":"Vergunnī, -orum (m.)"}
-{"id":"proper-names:8088","headword":"Veria","text":"Veria, -ae (f.)"}
-{"id":"proper-names:8089","headword":"Verina","text":"Verina, -ae (f.)"}
-{"id":"proper-names:8090","headword":"Vermina","text":"Vermina, -ae (m.)"}
-{"id":"proper-names:8091","headword":"Vernon","text":"Vellaunodūnum, -ii (n.)"}
-{"id":"proper-names:8092","headword":"Verolamium","text":"Verolamium, -ii, or Verolamum, -i (n.)"}
-{"id":"proper-names:8093","headword":"Veromandui","text":"Veromanduī, -orum (m.)"}
-{"id":"proper-names:8094","headword":"Verona","text":"Vērōna, -ae (f.); of or belonging to Verona, Vērōnēnsis, -e"}
-{"id":"proper-names:8095","headword":"Verres","text":"Verrēs, -is (m.); of or belonging to Verres, Verreus, -a, -um, and Verrīnus, -a, -um"}
-{"id":"proper-names:8096","headword":"Verritus","text":"Verritus, -i (m.)"}
-{"id":"proper-names:8097","headword":"Verrius","text":"Verrius, -ii (m.)"}
-{"id":"proper-names:8098","headword":"Verrugo","text":"Verrugo, -inis (f.)"}
-{"id":"proper-names:8099","headword":"Verrutius","text":"Verrutius, -ii (m.)"}
-{"id":"proper-names:8100","headword":"Versailles","text":"Versāliae, -arum (f.)"}
-{"id":"proper-names:8101","headword":"Vertumnus","text":"Vertumnus, -i (m.)"}
-{"id":"proper-names:8102","headword":"Verulamium","text":"v. Verolamium."}
-{"id":"proper-names:8103","headword":"Verulae","text":"Verulae, -arum (f.); of or belonging to Verulae, Verulānus, -a, -um"}
-{"id":"proper-names:8104","headword":"Verus","text":"Verus, -i (m.); of or relating to Verus, Veranus, -a, -um, and Verianus, -a, -um"}
-{"id":"proper-names:8105","headword":"Vervins","text":"Verbīnum, -i (n.)"}
-{"id":"proper-names:8106","headword":"Vesagus","text":"Vesagus, -i (m.)"}
-{"id":"proper-names:8107","headword":"Vescelia","text":"Vescelia, -ae (f.)"}
-{"id":"proper-names:8108","headword":"Vescia","text":"Vescia, -ae (f.); of or belonging to Vescia, Vescīnus, -a, -um"}
-{"id":"proper-names:8109","headword":"Vescularius","text":"Vesculārius, -ii (m.)"}
-{"id":"proper-names:8110","headword":"Vescris","text":"Veseris, -is (m.)"}
-{"id":"proper-names:8111","headword":"Vesontio","text":"Vesontio, -onis (f.); of or belonging to Vesontio, Vesontiensis, -e"}
-{"id":"proper-names:8112","headword":"Vespa","text":"Vespa, -ae (m.)"}
-{"id":"proper-names:8113","headword":"Vespasia","text":"Vespasia, -ae (f.)"}
-{"id":"proper-names:8114","headword":"Vespasian","text":"Vespasiānus, -i (m.)"}
-{"id":"proper-names:8115","headword":"Vespasius","text":"Vespasius, -ii (m.)"}
-{"id":"proper-names:8116","headword":"Vespillo","text":"Vespillō, -onis (m.)"}
-{"id":"proper-names:8117","headword":"Vespronius","text":"Vesprōnius, -ii (m.)"}
-{"id":"proper-names:8118","headword":"Vesta","text":"Vesta, -ae (f.); of or relating to Vesta, Vestālis, -e"}
-{"id":"proper-names:8119","headword":"Vestia","text":"Vestia, -ae (f.)"}
-{"id":"proper-names:8120","headword":"Vestienus","text":"Vestienus, -i (m.)"}
-{"id":"proper-names:8121","headword":"Vestilia","text":"Vestilia, -ae (f.)"}
-{"id":"proper-names:8122","headword":"Vestilius","text":"Vestilius, -ii (m.)"}
-{"id":"proper-names:8123","headword":"Vestini","text":"Vestīnī, -orum (m.); of or belonging to the Vestini, Vestīnus, -a, -um"}
-{"id":"proper-names:8124","headword":"Vestinus","text":"Vestīnus, -i (m.)"}
-{"id":"proper-names:8125","headword":"Vestorius","text":"Vestoriuis, -ii (m.); of or belonging to Vestorius, Vestoriānus, -a, -um"}
-{"id":"proper-names:8126","headword":"Vestritius","text":"Vestritius, -ii (m.)"}
-{"id":"proper-names:8127","headword":"Vesulus, Mount Vesulus","text":"Vesulus, -i (m.) Mons"}
-{"id":"proper-names:8128","headword":"Vesuni","text":"Vesunī, -orum (m.)"}
-{"id":"proper-names:8129","headword":"Vesunna","text":"Vesunna, -ae (f.); of or belonging to Vesunna, Vesunnicus, -a, -um"}
-{"id":"proper-names:8130","headword":"Vesuvius Mount Vesuvius","text":"Vesuvius, -ii (m.) and Vesēvus, -i (m.); of or belonging to Vesevius, Vesuvian, Vesuvius, -a, -um; Vesēvus, -a, -um; and (late) Vesvius, -a, -um"}
-{"id":"proper-names:8131","headword":"Veteranio","text":"Veteranio, -onis (m.)"}
-{"id":"proper-names:8132","headword":"Vetilius","text":"Vetīlius, -ii (m.)"}
-{"id":"proper-names:8133","headword":"Vetrasinus","text":"Vetrasinus, -i (m.)"}
-{"id":"proper-names:8134","headword":"Vetronius","text":"Vetronius, -ii (m.)"}
-{"id":"proper-names:8135","headword":"Vettius","text":"Vettius, -ii (m.)"}
-{"id":"proper-names:8136","headword":"Vettona","text":"Vettōna, -ae (f.); of or belonging to Vettona, Vettonensis, -e"}
-{"id":"proper-names:8137","headword":"Vettones","text":"Vettōnes or Vectōnēs, -um (m.); country of the Vettones, Vettonia, -ae (f.)"}
-{"id":"proper-names:8138","headword":"Vettonianus","text":"Vettonianus, -i (m.)"}
-{"id":"proper-names:8139","headword":"Vetulonia","text":"Vetulōnia, -ae (f.); of or belonging to Vetulonia, Vetuloniensis, -e"}
-{"id":"proper-names:8140","headword":"Veturia","text":"Veturia, -ae (f.)"}
-{"id":"proper-names:8141","headword":"Veturius","text":"Veturius, -ii (m.); of or relating to Veturius, Veturius, -a, -um"}
-{"id":"proper-names:8142","headword":"Vetusius","text":"Vetusius, -ii (m.)"}
-{"id":"proper-names:8143","headword":"Vevay","text":"Viviscum or Vibiscum, -i (n.)"}
-{"id":"proper-names:8144","headword":"Vibelli","text":"Vibelli, -orum (m.)"}
-{"id":"proper-names:8145","headword":"Vibenna","text":"Vibenna, -ae (f.)"}
-{"id":"proper-names:8146","headword":"Vibennius","text":"Vibennius, -ii (m.)"}
-{"id":"proper-names:8147","headword":"Vibidia","text":"Vibidia, -ae (f.)"}
-{"id":"proper-names:8148","headword":"Vibidius","text":"Vibidins, -ii (m.)"}
-{"id":"proper-names:8149","headword":"Vibienus","text":"Vibienus, -i (m.)"}
-{"id":"proper-names:8150","headword":"Vibilius","text":"Vibilius, -ii (m.)"}
-{"id":"proper-names:8151","headword":"Vibius","text":"Vibius, -ii (m.); of or relating to Vibius, Vibius, -a, -um"}
-{"id":"proper-names:8152","headword":"Vibo","text":"Vibo, -onis (f.); of or belonging to Vibo, Vibonensis, -e"}
-{"id":"proper-names:8153","headword":"Vibulanus","text":"Vibulanua, -i (m.)"}
-{"id":"proper-names:8154","headword":"Vibulenus","text":"Vībulēnus, -i (m.)"}
-{"id":"proper-names:8155","headword":"Vibullius","text":"Vībullius, -ii (m.)"}
-{"id":"proper-names:8156","headword":"Vicentia","text":"Vicenza, Vīcentia, -ae (f.); of or belonging to Vicentia, Vīcentīnus, -a, -um"}
-{"id":"proper-names:8157","headword":"Vicetia","text":"Vīcētia, -ae, or Vīcentia, -ae (f.); of or belonging to Vicetia, Vīcētīnus, -a, -um = foregoing"}
-{"id":"proper-names:8158","headword":"Vichy","text":"Aquae Calidae, -arum (f.)"}
-{"id":"proper-names:8159","headword":"Victor","text":"Victor, -oris (m.)"}
-{"id":"proper-names:8160","headword":"Victoria","text":"Victōria, -ae (f.); of or belonging to Victoria, Victoriensis, -e"}
-{"id":"proper-names:8161","headword":"Victorian","text":"Victorianus, -i (m.)"}
-{"id":"proper-names:8162","headword":"Victoriatus","text":"Victōriātus, -i (m.)"}
-{"id":"proper-names:8163","headword":"Viaorinus","text":"Victorinus, -i (m.)"}
-{"id":"proper-names:8164","headword":"Victorius","text":"Victorius, -ii (m.)"}
-{"id":"proper-names:8165","headword":"Victumviae","text":"Victumviae, -arum (f.)"}
-{"id":"proper-names:8166","headword":"Vidius","text":"Vidius, -ii (m.)"}
-{"id":"proper-names:8167","headword":"Vienna","text":"Vindobona, -ae (f.); of or belonging to Vienna, Viennese, Vindobonensis, -e"}
-{"id":"proper-names:8168","headword":"Vienne","text":"Vienna, -ae (f.); of or belonging to Vienne, Viennēnsis, -e"}
-{"id":"proper-names:8169","headword":"Vigellius","text":"Vigellius, -ii (m.)"}
-{"id":"proper-names:8170","headword":"Vigilius","text":"Vigilius, -ii (m.)"}
-{"id":"proper-names:8171","headword":"Villius","text":"Villius, -ii (m.)"}
-{"id":"proper-names:8172","headword":"Viminal, Mount Viminal","text":"Viminālis, -is (m.) Mons, Collis; of the Viminal, Viminal, Viminālis, -e"}
-{"id":"proper-names:8173","headword":"Vinecennes","text":"Vincentia, -ae (f.)"}
-{"id":"proper-names:8174","headword":"Vincent","text":"Vincentius, -ii (m.)"}
-{"id":"proper-names:8175","headword":"Vincentia","text":"Vincentia, -ae (f.)"}
-{"id":"proper-names:8176","headword":"Vincentius","text":"v. Vincent"}
-{"id":"proper-names:8177","headword":"Vincium","text":"Vincium, -ii (n.); of or belonging to Vincium, Vinciensis, -e"}
-{"id":"proper-names:8178","headword":"Vincius","text":"Vincius, -ii (m.)"}
-{"id":"proper-names:8179","headword":"Vindalium","text":"Vindalium, -ii (n.)"}
-{"id":"proper-names:8180","headword":"Vindelicia","text":"Vindelicia, -ae (f.); the Vindelici, Vindelicī, -orum (m.); Vindelician, Vindelicus, -a, -um"}
-{"id":"proper-names:8181","headword":"Vindex","text":"Vindex, -icis (m.)"}
-{"id":"proper-names:8182","headword":"Vindia","text":"Vindia, -ae (f.)"}
-{"id":"proper-names:8183","headword":"Vindicius","text":"Vindicius, -ii (m.)"}
-{"id":"proper-names:8184","headword":"Vindilis","text":"Vindilis, -is (f.)"}
-{"id":"proper-names:8185","headword":"Vindobona","text":"v. Vienna"}
-{"id":"proper-names:8186","headword":"Vindonissa","text":"Vindonissa, -ae (f.); of or belonging to Vindonissa, Vindonissensis, -e"}
-{"id":"proper-names:8187","headword":"Vindullus","text":"Vindullus, -i (m.)"}
-{"id":"proper-names:8188","headword":"Vinicius","text":"Vīnicius, -ii (m.); of or relating to Vinicius, Vinicianus, -a, -um"}
-{"id":"proper-names:8189","headword":"Vinidius","text":"Vinidius, -ii (m.)"}
-{"id":"proper-names:8190","headword":"Vinius","text":"Vinius, -ii (m.)"}
-{"id":"proper-names:8191","headword":"Vinovia","text":"Vinovia, -ae (f.)"}
-{"id":"proper-names:8192","headword":"Vintimiglia","text":"Albium Intemelium, -ii (n.)"}
-{"id":"proper-names:8193","headword":"Viola","text":"Viola, -ae (f.)"}
-{"id":"proper-names:8194","headword":"Violens","text":"Violens, -entis (m.)"}
-{"id":"proper-names:8195","headword":"Vipsania","text":"Vipsania, -ae (f.)"}
-{"id":"proper-names:8196","headword":"Vipsanius","text":"Vipsānius, -ii (m.)"}
-{"id":"proper-names:8197","headword":"Vipstana","text":"Vipstana, -ae (f.)"}
-{"id":"proper-names:8198","headword":"Vipstanus","text":"Vipstinus, -i (m.)"}
-{"id":"proper-names:8199","headword":"Virbius","text":"Virbius, -ii (m.)"}
-{"id":"proper-names:8200","headword":"Virdius","text":"Virdius, -ii (m.)"}
-{"id":"proper-names:8201","headword":"Virdomarus","text":"Virdomarus, -i, or Virdumarus, -i (m.)"}
-{"id":"proper-names:8202","headword":"Virgilianus","text":"Virgiliānus, -i (m.)"}
-{"id":"proper-names:8203","headword":"Virgil","text":"Virgilius, -ii (m.); of or relating to Virgil, Virgiliānus, -a, -um"}
-{"id":"proper-names:8204","headword":"Virginia","text":"Virginia, -ae (f.); of or relating to Virginia, Virginiensis, -e"}
-{"id":"proper-names:8205","headword":"Virginius","text":"Virginius, -ii (m.)"}
-{"id":"proper-names:8206","headword":"Viriathus","text":"Viriāthus or Viriātus, -i (m.); of or relating to Viriathus, Viriathinus, -a, -um"}
-{"id":"proper-names:8207","headword":"Viridasius","text":"Viridasius, -ii (m.)"}
-{"id":"proper-names:8208","headword":"Virrius","text":"Virrius, -ii (m.)"}
-{"id":"proper-names:8209","headword":"Virro","text":"Virro, -onis (m.)"}
-{"id":"proper-names:8210","headword":"Virtus","text":"Virtūs, -utis (f.)"}
-{"id":"proper-names:8211","headword":"Virunum","text":"Virūnum, -i (n.); of or belonging to Virunum, Virunensis, -e"}
-{"id":"proper-names:8212","headword":"Viscellinus","text":"Viscellīnus, -i (m.)"}
-{"id":"proper-names:8213","headword":"Viscus","text":"Viscus, -i (m.)"}
-{"id":"proper-names:8214","headword":"Viseius","text":"Viseius, -ii (m.)"}
-{"id":"proper-names:8215","headword":"Visellia","text":"Visellia, -ae (f.)"}
-{"id":"proper-names:8216","headword":"Visellius","text":"Visellius, -ii (m.); of or relating to Visellius, Visellian, Visellius, -a, -um"}
-{"id":"proper-names:8217","headword":"Visigoths","text":"Visigothae, -arum; Visigothī, -orum (m.)"}
-{"id":"proper-names:8218","headword":"Viso, Mount Viso","text":"Vesulus, -i (m.) Mons"}
-{"id":"proper-names:8219","headword":"Vistilia","text":"Vistilia, -ae (f.)"}
-{"id":"proper-names:8220","headword":"Vistula","text":"Vistula, -ae, and Vistillus, -i (m.)"}
-{"id":"proper-names:8221","headword":"Visurgis","text":"Visurgis, -is (m.)"}
-{"id":"proper-names:8222","headword":"Vitalian","text":"Vitalianus, -i (m.)"}
-{"id":"proper-names:8223","headword":"Vitalius","text":"Vitalius, -ii (m.)"}
-{"id":"proper-names:8224","headword":"Vitellia","text":"Vitellia, -ae (f.)"}
-{"id":"proper-names:8225","headword":"Vitellinus","text":"Vitellīnus, -i (m.)"}
-{"id":"proper-names:8226","headword":"Vitellius","text":"Vitellius, -ii (m.); of or relating to Vitellius, Vitellianns, -a, -um"}
-{"id":"proper-names:8227","headword":"Viterbo","text":"Viterbium, -ii (n.)"}
-{"id":"proper-names:8228","headword":"Vitia","text":"Vitia, -ae (f.)"}
-{"id":"proper-names:8229","headword":"Vitrasia","text":"Vitrasia, -ae (f.)"}
-{"id":"proper-names:8230","headword":"Vitrasius","text":"Vitrasins, -ii (m.); of or belonging to Vitrasius, Vitrasianus, -a, -um"}
-{"id":"proper-names:8231","headword":"Vitruvius","text":"Vitrūvius, -ii (m.)"}
-{"id":"proper-names:8232","headword":"Vittoria","text":"Victōria, -ae (f.)"}
-{"id":"proper-names:8233","headword":"Viturgia","text":"Viturgia, -ae (f.)"}
-{"id":"proper-names:8234","headword":"Vivarium","text":"v. Viviers"}
-{"id":"proper-names:8235","headword":"Vivian","text":"Vivianus, -i (m.)"}
-{"id":"proper-names:8236","headword":"Viviers","text":"Vīvārium, -ii (n.); of or belonging to Viviers, Vivariensis, -e"}
-{"id":"proper-names:8237","headword":"Vivisci","text":"Vivisci, -orum (m.); of or belonging to the Vivisci, Viviscus, -a, -um"}
-{"id":"proper-names:8238","headword":"Vlicha","text":"Olpae, -arum (f.)"}
-{"id":"proper-names:8239","headword":"Vlie","text":"Fossa Corbulōnis (f.)"}
-{"id":"proper-names:8240","headword":"Vlieland","text":"Flevolandia, -ae (f.)"}
-{"id":"proper-names:8241","headword":"Vliesingen","text":"Flesinga, -ae (f.)"}
-{"id":"proper-names:8242","headword":"Vacates","text":"Vocātes, -um or -ium (m.)"}
-{"id":"proper-names:8243","headword":"Vocetius, Mount Vocetius","text":"Vocetius, -ii (m.) Mons"}
-{"id":"proper-names:8244","headword":"Vocio","text":"Vocio, -onis (m.)"}
-{"id":"proper-names:8245","headword":"Voconius","text":"Vocōnius, -ii (m.); of or relating to Voconius, Vocōnius, -a, -um, and Voconianus, -a, -um"}
-{"id":"proper-names:8246","headword":"Vocontii","text":"Vocontiī, -orum (m.); of or belonging to the Vocontii, Vocontius, -a, -um"}
-{"id":"proper-names:8247","headword":"Voculo","text":"Vōcula, -ae (m.)"}
-{"id":"proper-names:8248","headword":"Vogesus","text":"v. Vosegus"}
-{"id":"proper-names:8249","headword":"Volae","text":"Volae, -arum (f.); of or belonging to Volae, Volanus, -a, -um"}
-{"id":"proper-names:8250","headword":"Volaginius","text":"Volaginius, -ii (m.)"}
-{"id":"proper-names:8251","headword":"Volana","text":"Volana, -ae (f.)"}
-{"id":"proper-names:8252","headword":"Volandum","text":"Volandum, -i (n.)"}
-{"id":"proper-names:8253","headword":"Volanerius","text":"Volanerius, -ii (m.)"}
-{"id":"proper-names:8254","headword":"Volaterrae","text":"Volāterrae, -arum (f.); of or belonging to Volaterrae, Volāterrānus, -a, -um"}
-{"id":"proper-names:8255","headword":"Volcae","text":"Volcae, -arum (m.)"}
-{"id":"proper-names:8256","headword":"Volero","text":"Volerō, -onis (m.)"}
-{"id":"proper-names:8257","headword":"Volesus","text":"Volesus and Volusus, -i (m.); v. Volusus"}
-{"id":"proper-names:8258","headword":"Volga","text":"Rha, indeclinable, (m.)"}
-{"id":"proper-names:8259","headword":"Vologesus","text":"Vologēsus, -i, and Vologēses, -is (m.)"}
-{"id":"proper-names:8260","headword":"Volscens","text":"Volscens, -entis (m.)"}
-{"id":"proper-names:8261","headword":"Volsci","text":"Volscī, -orum (m.); of or belonging to the Volsci, Volscian, Volscus, -a, -um"}
-{"id":"proper-names:8262","headword":"Volsciani","text":"Volsciani, -orum (m.)"}
-{"id":"proper-names:8263","headword":"Volscius","text":"Volscius, -ii (m.)"}
-{"id":"proper-names:8264","headword":"Volsinii","text":"Volsiniī or Vulsiniī, -orum (m.); of or belonging to Volsinii, Vulsiniensis, -e, and Volacinus or Volsinius, -a, -um"}
-{"id":"proper-names:8265","headword":"Volterra","text":"Volāterrae, -arum (f.). q. v"}
-{"id":"proper-names:8266","headword":"Volturno","text":"Vulturnus, -i (m.)"}
-{"id":"proper-names:8267","headword":"Volumnia","text":"Volumnia, -ae (f.)"}
-{"id":"proper-names:8268","headword":"Volumnius","text":"Volumnius, -ii (m.); of or relating to Volumnius, Volumniānus, -a, -um"}
-{"id":"proper-names:8269","headword":"Volumnus","text":"Volumnus, -i (m.)"}
-{"id":"proper-names:8270","headword":"Volupia","text":"Volupia, -ae (f.)"}
-{"id":"proper-names:8271","headword":"Volusenus","text":"Volusēnus, -i (m.)"}
-{"id":"proper-names:8272","headword":"Volusian","text":"Volusiānus, -i (m.)"}
-{"id":"proper-names:8273","headword":"Volusius","text":"Volusius, -ii (m.)"}
-{"id":"proper-names:8274","headword":"Volusus","text":"Volusus, -i (m.); of or relating to Volusus, Volusian, Voluainus, -a, -um"}
-{"id":"proper-names:8275","headword":"Volventius","text":"Volventius, -ii (m.)"}
-{"id":"proper-names:8276","headword":"Vonones","text":"Vonōnes, -is (m.)"}
-{"id":"proper-names:8277","headword":"Vopiscus","text":"Vopiscus, -i (m.)"}
-{"id":"proper-names:8278","headword":"Voranus","text":"Voranus, -i (m.)"}
-{"id":"proper-names:8279","headword":"Vosges, Les Vosges, Mount Vosges","text":"Vosegus or Vogesus, -i (m.), Mons"}
-{"id":"proper-names:8280","headword":"Vostizza","text":"Aegium, -ii (n.). q. v"}
-{"id":"proper-names:8281","headword":"Votienus","text":"Vōtiēnus, -i (m.)"}
-{"id":"proper-names:8282","headword":"Vulcan","text":"Vulcānus, -i (m.); Greek and poet., Hephaestus, -i (m.); of or relating to Vulcan, Volcanian,Vulcanius,-a,-um, and Vulcanalis, -e"}
-{"id":"proper-names:8283","headword":"Vulcatius","text":"Vulcātius, -ii (m.)"}
-{"id":"proper-names:8284","headword":"Vulpenius","text":"Vulpenius, -ii (m.)"}
-{"id":"proper-names:8285","headword":"Vulsinii","text":"v. Volsinii"}
-{"id":"proper-names:8286","headword":"Vulso","text":"Vulso, -onis (m.)"}
-{"id":"proper-names:8287","headword":"Vulteius","text":"Vulteius, -ii (m.)"}
-{"id":"proper-names:8288","headword":"Vulturcius","text":"Vulturcius, -ii (m.)"}
-{"id":"proper-names:8289","headword":"Vultur, Mount Vultur","text":"Vultur, -uris (m.) Mons"}
-{"id":"proper-names:8290","headword":"Vulturnum","text":"Vulturnum, -i (n.)"}
-{"id":"proper-names:8291","headword":"Vulturnus","text":"the,Vulturnus, -i (m.); of or relating to the Vulturnus, Vulturnālis, -e"}
-{"id":"proper-names:8292","headword":"Waag","text":"Vagus, -i (m.)"}
-{"id":"proper-names:8293","headword":"Waal","text":"Vahalis, -is (m.)"}
-{"id":"proper-names:8294","headword":"Wadi el Arisch","text":"Aegyptī fluvius"}
-{"id":"proper-names:8295","headword":"Wadi el Berber","text":"Tusca, -ae (m.)"}
-{"id":"proper-names:8296","headword":"Wadi Quaham","text":"Cīnyps, -ypis (m.)"}
+{"id":"main:11956","headword":"IMPLICITLY","text":"Opposed to explicitly [Vid: “by IMPLICATION. “] || Unconditionally, Vid: To believe, trust, etc., implicitly; Vid: “put IMPLICIT faith in.”"}
+{"id":"main:11957","headword":"IMPLORE","text":"implōrāre aliquem or aliquid (to pray for help with tears and supplication): supplicāre alicui: se alicui supplicem abjicere (to implore passionately; falling, as it were, at his knees, wringing one’s hands, etc., humbly before anyone, with the consciousness of his great dignity and power, and of one’s own great need): obsecrāre aliquem (to implore anybody urgently; beseeching him in the name of God, by everything that is sacred): obtestārī aliquem (to implore anybody suppliantly, calling upon God as witness; to implore by everything that is dear to him). To implore anybody for anything, vōce supplicī postulāre aliquid; ōrāre multīs et supplicibus verbīs ut, etc.: exposcere aliquid ab aliquō (of earnest, vehement appeals): to implore help from anybody, aliquem ad or in auxilium implōrāre; auxilium implōrāre ab aliquō: to implore the gods for victory, exposcere ab diīs victōriam: to implore an end of the pestilence, fīnem pestilentiae exposcere: to implore the mercy of the gods, exposcere pācem deōrum (Justinus, 18, 6): to implore gods and men, deum atque hominum fidem implōrāre: to implore assistance from a judge, opem petere ā jūdice: humbly to implore anybody, submisse supplicāre alicui: to prostrate one’s self at anybody’s feet, and implore him in the humblest terms, prōsternere se, et fractō atque humilī animō supplicāre alicui: the gods were implored, precibus ā diīs petītum est."}
+{"id":"main:11958","headword":"IMPLORING","text":"implōrātiō: obsecrātiō: obtestātiō. [Vid: the verbs under To IMPLORE.] ☞ Supplicatio = a day appointed for solemn prayer to the gods."}
+{"id":"main:11959","headword":"IMPLY","text":"Anything implies anything, or anything is implied by anything, aliquid subest alicui reī, or aliquid subest velut latens (☞ Quint., 3, 5, 9); subest alicujus reī tacita vis (ib.): in aliqua re inest aliquid. He maintains that a general report mostly implies some foundation of truth, negat fāmam temere nāscī solēre, quīn subsit aliquid (Cic., Auct., ad Her.). Superstition, which implies a groundless fear of the gods, suspicio, in qua inest inānis timor deōrum (Cic.). Every special question implies a general one that precedes it, in omnī speciālī [quaestiōne] inest generālis, ut quae sit prior. What is really, but not obviously implied, quod in aliqua re implicite et abscondite continētur (Cic.). What is necessarily implied by a statement, quod ex verbīs intelligī potest (opposed to verba, that which the words actually express). To discuss whether one should obey what the laws imply., or merely what they express, tractāre, verbīs lēgum standum sit an voluntāte (Quint.): the “decorum” necessarily implies the “honestum,” quidquid est, quod deceat, id tum apparet, cum antegressa est honestās."}
+{"id":"main:11960","headword":"IMPOLITE","text":"inurbānus: rūsticus (clownish). To be impolite, ab hūmānitāte abhorrēre."}
+{"id":"main:11961","headword":"IMPOLITELY","text":"inurbāne: rustice."}
+{"id":"main:11962","headword":"IMPOLITENESS","text":"inurbanitas: rūsticitās (clownish, rough behavior)."}
+{"id":"main:11963","headword":"IMPOLITIC","text":"*aliēnus or abhorrēns ā prūdentia cīvīlī (opposed to political wisdom): nōn callidus (not skilful, able, etc.)."}
+{"id":"main:11964","headword":"IMPOLITICLY","text":"*prūdentiae cīvīlī nōn convenienter: nōn callide: nōn callida sed dēmentī ratiōne."}
+{"id":"main:11965","headword":"IMPORT","text":"v. To bring goods into a country, invehere: importāre (whether by waggons or ships). || Mean, Vid: || It imports, what imports it? interest: refert: Vid: under IMPORTANCE."}
+{"id":"main:11966","headword":"IMPORT","text":"s. Meaning, Vid: || Importance, Vid: || Imports (opposed to exports), merces importātae: merces importātīciae (e.g., frūmentum importātīcium, Hirt., B. Afr., 20): merces adventīciae (foreign; opposed to domesticae): merces marī suppeditātae (if imported from over seas)."}
+{"id":"main:11967","headword":"IMPORTANCE","text":"gravitās (litterally, weight; then importance, e.g., cīvitātis): auctōritās (authority and influence in a state): mōmentum: discrīmen (the point, circumstance, etc., on which all hinges; that makes all the difference). A person of importance, vir gravis (from weight of character); vir potens (from power). An affair of importance, rēs gravissima, summa, or maxima (general terms); rēs magnī mōmentī or discrīminis (of great importance to the success of anything). To be of great importance, magnī mōmentī esse; magnī referre: to be of importance, auctōritāte valēre or posse (of persons who have influence, power, etc.); vim habēre or exercēre (to exercise influence; of persons and things): to be a person of importance, esse aliquem or aliquid (to be somebody). To make anything of great importance, alicui reī vim tribuere; alicui reī pondus afferre (to add weight to it): to represent anything as of great importance, verbīs or ōrātiōne exaggerāre aliquid (of giving it undue importance): anything makes the question one of more importance in my eyes, aliquid mihi auget quaestiōnem: this is the point of most importance, hoc caput, or maximum, or prīmum est: he considered this of more importance, hoc ei antīquius fuit: he thought nothing of more importance than to, etc., nihil [or neque quicquam] habuit antīquius, quam ut, etc. (Cic., Velleius): thinking it a point of the utmost importance to etc., longe antīquissimum ratus, etc., with infinitive (Liv., 1, 32): he thought the difficulty of sufficient importance to demand the appointment of a dictator, rēs digna vīsa est, propter quam dictātor creārētur. It is of importance to anybody, that, etc., aliquid alicujus interest or refert; but mea, tua, sua, instead of genitive of personal pronoun. ☞ (1) interest, with genitive of person, denotes more the interest a person has in anything; refert, the advantage he actually expects from it, the importance he attaches to it. In the Golden Age, refert is found with the ablatives mea, etc., but not with the genitive of a substantive; both verbs, however, occur absolutely, with the mention of the degree of importance. (2) The thing that is of importance cannot be expressed, as in English, by a substantive, but must be introduced by accusative and infinitive; or, if no new subject is mentioned, by infinitive only, or by a clause with ut, ne, or an interrogative pronoun or particle. (3) The degree of importance is described by adverbs [magnopere, magis, maxime, minime, multum, permultum, plūrimum, nihil, etc.] , or by a genitive of price (as magnī, permagnī, parvī, plūris, tantī, quantī, etc.); thus, it is of the utmost importance to me that you should be with me, maxime nostra interest, te esse nōbiscum; he was perpetually thinking of what importance his death would be to P. Clodius, semper, quantum interesset P. Clōdiī se perire, cōgitābat; it is of great importance to me that I should see you, illud mea magnī interest, te ut videam; of what importance is that to you? quid tua id refert? [Ans., magnī.] "}
+{"id":"main:11968","headword":"IMPORTANT","text":"(a) Of persons, gravis (from weight of character, and consequent authority, influence, etc.: also of witnesses, testēs): potens: pollens: qui multum potest (powerful). An important person, vir magnus, gravis, or auctōritāte gravis, auctōritāte or dignitāte praeditus, opibus or grātia flōrens (influential). To think himself an important personage, sēsē aliquem or aliquid esse crēdere. (b) Of things, gravis (opposed to levis, trifling, unimportant): magnī or maximī mōmentī (having important consequences): magnus: gravis: lūculentus (great, considerable). In comparative and superlative also by antīquior, antīquissimus (what should from its importance, be taken earlier or first into consideration; e.g., he considered this more important, id ei antīquius fuit; the most important point or object, antīquissima cūra). An important city, urbs magna, opulenta, flōrens: an important state, cīvitas ampla et flōrens or gravis et opulenta (opposed to civitas exigua et infirma): to play an important part, gravem personam sustinēre. The most important point is, hoc caput est; hoc maximum or prīmum est. For other phrases, Vid: IMPORTANCE (“of great importance,” etc.)."}
+{"id":"main:11969","headword":"IMPORTATION","text":"invectio (Cic.; opposed to exportatio). Often by circumlocution with importare. To forbid the importation of wine, vīnum omnīnō ad se importārī nōn sinere: to forbid the importation of provisions from Amanda, commeātus Amantia importārī in oppidum prohibēre (Caes.)."}
+{"id":"main:11970","headword":"IMPORTED","text":"(of goods, etc.), importātus (e.g., sere ūtuntur importātō, Caes.): invectus: adventīcius (o#p. domesticus): marī suppeditātus (Cic., if from over seas)."}
+{"id":"main:11971","headword":"IMPORTER","text":"qui (merces, etc.) invehit or importat."}
+{"id":"main:11972","headword":"IMPORTUNATE","text":"molestus (troublesome, e.g., in demanding anything): assiduus et acer (constant and eager in demanding anything; e.g., flagitator, Cic.): importūnus (e.g., “importunate passions,” importunae libidines, Cic.: ☞ not applied to requests, etc.): in rogandō molestus."}
+{"id":"main:11973","headword":"IMPORTUNE","text":"impense petere aliquid ab aliquō, or followed by ut (to pray earnestly): flāgitāre, or efflāgitāre ab aliquō, or aliquem aliquid (to demand). To importune anybody constantly, alicujus aurēs obsidere (to lay siege, as it were, to his ears, but implying that no other is listened to; Liv., 40, 20, extr.); īnstāre alicui de aliqua re (to press him); fatīgāre aliquem precibus, followed by ut (to weary with prayers); auribus alicujus abūtī; assiduīs precibus aliquid exigere (when anything has been promised): to importune anybody unmercifully, surdās alicui ōrandō reddere aurēs (Ter., Heaut. 2, 3, 89). To importune anybody not to do anything, dēprecārī aliquem, or dēprecārī aliquem īnsistere, ne quid faciat."}
+{"id":"main:11974","headword":"IMPORTUNER","text":"flāgitātor molestus (if the importunity is annoying): assiduus et acer flāgitātor (if the importunity is not annoying; both Cic.)."}
+{"id":"main:11975","headword":"IMPORTUNITY","text":"efflāgitātiō (Cic.): efnagitatus, -us (e.g., coāctū atquo efflāgitātū meō, Cic., Verr., 2, 5, 29 no where else): preces assiduae: precum constantia (Tac., Germ., 8, 1). ☞ Not, of course, importunitas; Vid: Dict. To use importunity fatīgāre aliquem precibus: to tire anybody out by his importunity, fatīgāre saepe idem petendō aliquem (Liv., 40, 18). Vid: To IMPORTUNE."}
+{"id":"main:11976","headword":"IMPOSE","text":"Lay upon (figuratively), impōnere (the troper word; e.g. taxes, burdens, tasks, laws, names, a necessity, etc.): injungere (e.g., taxes, a burden): irrogāre (e.g., multam [Vid: FINE]; poenam; also a tax, tributum, Plin.); all alicui aliquid. To impose duties on anybody, alicui officia injungere: to impose upon the states the necessity of carrying corn (into the camp), vectūrās frūmentī cīvitātibus dēscrībere (according to a written scale of the amount to be delivered by each). To impose upon anybody the necessity, etc., alicui necessitātem impōnere (Cic., Phil., 4, 5) or afferre (Cic.): to impose a name, alicui nomen impōnere or cognōmen indere; cognōmine appellāre aliquem: to impose silence (on any subject), aliquid or de aliqua re tacēre aliquem jubēre; de aliqua re tacērī velle: to impose laws upon a state, cīvitātī legēs (per vim) impōnere. A fine was imposed on all the states, multa in singulās cīvitātēs imposita (Liv.)."}
+{"id":"main:11977","headword":"IMPOSE UPON","text":"impōnere alicui. Vid. CHEAT, DECEIVE."}
+{"id":"main:11978","headword":"IMPOSER","text":"by circumlocution, qui aliquid impōnit, injungit, etc. The imposer of on oath, qui jusjūrandum ab aliquō exigit (who requires him to swear); qui jūrisjūrandī verba concēpit (who drew up the form)."}
+{"id":"main:11979","headword":"IMPOSING","text":"cōnspicuus (attracting the eyes of people): admīrātiōnem sui cuivīs injiciēns (exciting general admiration): speciōsus (striking, remarkable in appearance; all three of persons and things): imperātōrius (majestic, suited to command; e.g., forma). He had an imposing form, erat imperātōria forma, ut ipsō aspectū cuivīs injiceret admīrātiōnem sui (Nep., Iphic., 3, 1): magnam habēbat corporis dignitātem (Nep., Dion., 1, 2)."}
+{"id":"main:11980","headword":"IMPOSITION","text":"Act of laying upon, impositiō (very rare: PROP., Plin.; IMPROP., of the imposition of names, Varr., L.L., 8, 2, 104, § 5, etc.): irrogātiō (the imposition of a fine or other punishment). By the imposition of hands, imposita manu. || Cheat; Imposture, Vid :"}
+{"id":"main:11981","headword":"IMPOSSIBILITY","text":"impossibilitās (late; only permissible as technical term in philosophical language). Circumlocution by fierī nōn posse, etc. To prove the impossibility of anything, probāre aliquid fierī nōn posse: I don’t consider anything an impossibility (to me), nihil nōn me efficere posse dūcō: he requires impossibilities, majōra concupīscit, quam quis efficere potest: don’t ask impossibilities, nōlīte id velle, quod fierī nōn potest."}
+{"id":"main:11982","headword":"IMPOSSIBLE","text":"impossibilis (Silver Age; only in a philosophical sense). But in usual language, circumlocution by quod fierī or efficī nōn potest. I think nothing is impossible to you, nihil tibi īnfectum crēdō: nothing is impossible to anything, nihil est, quod aliquid (e.g., benevolentia) efficere nōn possit: I consider this impossible, nōn putō hoc fierī posse: this is impossible to me, hoc facere or efficere nōn possum: it is mpossible that, etc. fierī nōn potest, ut, etc.; nequeō (with following infinitive): it is impossible for a king to live as a private man, nescit rēx vīvere prīvātus: I fear this is impossible, vereor, ne nōn liceat: it is impossible for me to believe this, hoc nullō pactō crēdere possum: it is impossible for me to believe that, etc., nōn possum addūcī, ut putem, etc.: this makes it impossible for me to believe, hoc crēdere prohibet, etc."}
+{"id":"main:11983","headword":"IMPOST","text":"Tax, Vid: || In Architecture, incumba, -ae (Vitr., 6, 11)."}
+{"id":"main:11984","headword":"IMPOSTHUME","text":"Vid: ABSCESS."}
+{"id":"main:11985","headword":"IMPOSTOR","text":"fraudātor: homo ad fallendum parātus or instructus (a person who imposes upon others): circumscriptor (an overreacher, especially one who endeavors to derive advantage from the inexperience of young persons): quadruplātor (one who, by fraud and cheating, endeavors to get for himself the property of others): praestigiātor (one who cheats by tricks and artifice): planus (an itinerant mountebank): falsus (of a false prophet; Vid: Suet., Caes., 81; Tiberius, 14): falsārius (one who imitates another’s hand). (☞ Dēceptor only in Sen., Thyest., 140; nebulo, a vain boaster, does not belong here.) A clever impostor, homo ad fraudem acūtus: an old and practised impostor, veterātor; homo totus ex fraude factus (opposed to homo sine fuco et fallaciis): to be a complete impostor, totum ex fraude et fallāciīs cōnstāre."}
+{"id":"main:11986","headword":"IMPOSTURE","text":"fraudātiō (a cheating; opposed to fides): fallendī studium (desire or inclination to cheat or im pose upon): to be condemned for imposture, falsī damnārī."}
+{"id":"main:11987","headword":"IMPOTENCE","text":"imbēcillitās: īnfirmitās [Vid: WEAKNESS]. ☞ Impotentia, once in this sense (Ter., Ad. 4, 3, 16): usually = want of self-government, etc."}
+{"id":"main:11988","headword":"IMPOTENT","text":"impotēns: invalidus: īnfirmus: imbēcillus [SYN. in WEAK]. || With reference to the procreation of children, spadō (whether naturally or from castration; ☞ Ulp., Dig., 50, 16, 28): sine vīribus (Juv.): To be impotent, spadōnem esse; *vī genitālī carere: līberōs prōcreāre nōn posse. || Crippled, etc. Vid: CRIPPLE."}
+{"id":"main:11989","headword":"IMPOTENTLY","text":"sine vī: infirme: languide. ☞ Impotenter, very rare in this sense, Liv., 27, 48, 11."}
+{"id":"main:11990","headword":"IMPRACTICABILITY","text":"[Vid: IMPOSSIBILITY.] Experience shows the impracticability of anything, ūsus coarguit aliquid."}
+{"id":"main:11991","headword":"IMPRACTICABLE","text":"quod efficī or fierī nōn potest: quite impracticable, quod nullō pactō fierī potest. Anything is found impracticable, aliquid ūsus coarguit. || Of persons: rigidus: pertināx: qui regī: flectī, etc.: nōn potest. || Impassable: invius: difficillimus: impervius (iter, Tac.): impedītus: inexplicābilis (hardly passable, if at all)."}
+{"id":"main:11992","headword":"IMPRECATE","text":"mala (male) precārī: exsecrārī; [Vid: To CURSE]. ☞ Imprecari (probably not prae-Augustan) = to wish good or evil to anybody."}
+{"id":"main:11993","headword":"IMPRECATION","text":"☞ imprecatio is post-Augustan (Sen.) for exsecrātiō: dētestātio. Vid: CURSE."}
+{"id":"main:11994","headword":"IMPREGNABLE","text":"inexpugnābilis (e.g., arx, Liv., 2, 7, 6; also IMPROP.)."}
+{"id":"main:11995","headword":"IMPREGNATE","text":"sēmināre (a field, an animal): gravidāre (a person, Aurelius Victor, Epit., 29, 14; figuratively the earth, as Cic., N.D., 2, 23, in., terra gravidāta sēminibus): implēre (an animal): marītāre (of animals and trees, post-Augustan)."}
+{"id":"main:11996","headword":"IMPRESS","text":"s. Vid. IMPRESSION, MARK."}
+{"id":"main:11997","headword":"IMPRESS","text":"v. PROPR., To press anything upon or into another, imprimere aliquid in aliqua re or alicui reī (to press into or on; also IMPROP., of impressing on the mind): alicui re aptāre et imprimere (to lay and press in upon anything; e.g., os cucurbitulae corporī): signāre aliquid aliquare [e.g., cervam figūrīs]; and IMPROP., signāre aliquid in animō (also proper word of impressing =stamping coins): impōnere aliquid alicui reī or in aliqua re: applicāre alicui reī (to lay or press upon; e.g., a plaster on a wound, etc.). To impress a kiss upon anybody’s lips, basium or suāvium imprimere alicui († Martisalis, 10, 42, 5; Apul., Met., 2, p. 119, 6); ōsculum applicāre alicui († Ov., Fast., 4, 851); ōsculum alicui ingerere (suddenly, against the person’s will, Suet., Gramm., 23). To impress a figure on wax, exprimere imāginem alicujus in cēra (Plaut., Pseud., 1, 1, 54: so faciem alicujus gypsō, Plin.) || IMPROPR., Of impressing the mind, imprimere aliquid in animō, or mente, or in animō atque mente alicujus; imprimere mentī alicujus, or imprimere alicui: īnsculpere aliquid in mente (to engrave it, as it were, on the mind; also with ut; e.g., ut deōs aeternōs... habērēmus, Cic.): signāre aliquid in animō (to stamp it on the mind). (The words are found in this connection and order.) imprimere et quasi signāre aliquid in animō (Cic.): affīgere: īnfīgere (the former post-Augustan, to fix into, etc.): inculcāre (litterally, to tread it in; to fix anything in the mind by frequent repetition; e.g., memoriae). To impress anything on one’s memory, memoriae mandāre, īnfīgere, or affīgere, or animō suō affīgere; on anybody’s memory, alicujus memoriae inculcāre: to be impressed upon one’s memory, haerēre in memoria: to have anything impressed on one’s mind, aliquid impressum est in alicujus animō atque mente; aliquid impressum est atque inustum (of a deep, permanent impression, Cic.): to impress upon one’s heart or feelings, aliquid penitus animō suō mentīque mandāre; aliquid dēmittere in pectus or in pectus animumque. Anything has deeply impressed me, or is impressed deeply upon me, aliquid alte dēscendit [Vid: “to make a deep IMPRESSION”]: to be impressed upon one’s mind, in animō īnsculptum esse, in animō īnsculptum habēre: to be apparently an innate motion, and impressed equally on the minds of all, innātum et in animō quasi īnsculptum esse: anything is deeply impressed upon me, aliquid penitus inhaerēscit in mente; īnfīxum haeret pectorī meō; mihi in vīsceribus haeret (of warnings; Cic., Att., 6, 1, 8): to impress the notion of anything on one’s mind, imprimere nōtiōnem alicujus reī in animō suō: notions that are impressed on every mind alike, nōtiōnēs in animīs hominum quasi consignātae: to have impressed anything on one’s mind from one’s youth upward, (praeceptīs) ab adolēscentia suādēre sibi."}
+{"id":"main:11998","headword":"IMPRESSIBLE","text":"by circumlocution with in aliquō (or cui) aliquid imprimī potest, etc.; or by imprimī (of the substance receiving the impression). Do we suppose the soul to be impressible, in the same literal sense that wax is? an imprimī quasi cēram animum putāmus? (Cic., Tusc., 1, 25, 61)."}
+{"id":"main:11999","headword":"IMPRESSION","text":"The act of imprinting or stamping, impressiō: || An impression (i. e., a copy, a cast), exemplum: exemplar aliqua re, or in aliqua re, expressum. The impression of a seal on wax, expressa (alicujus) in cēra ex ānnulō imāgō (Plaut., Pseud., 1, 1, 50). To make an impression, exprimere aliquid aliqua re, in aliqua re (to make an impression on anything): imprimere aliquid in aliqua re (to make an impression in anything). To make an impression of a seal in wax, sigillum in cēra imprimere: to print or strike off impressions of a print or copper-plate, *pictūram līneārem per aēneās lāminās exprimere. || On coins, signum nummī: nota nūmī or nummāria (the image or mark on the dye or on the coin itself): forma pūblica, or, from context, forma only (the dye with which the national coin is stamped). Coins with a clear sharp impression, nummī asperī (Suet., Ner., 44): coins that bear the same impression, nummī ūna forma, percussī (after Sen., Ep., 34, extr.). || IMPROPR. Effect on the mind, pondus, vis (effect): mōmentum (ῥοπή, decisive effect, influence): impressiō (the effect of a representation on the mind): sēnsus (a sensible impression on the mind, and the disposition thence arising): animī mōtus (a motion of the mind): appulsus (the effect of anything that is brought near and acts upon us; e.g., frīgoris). An external impression, pulsus externus or adventīcius: an impression made by an external object, impulsiō oblāta extrīnsecus (Cic., Acad., 1, 11, 40): sensible impression, or impression on the senses, pulsus externus, or quod pellit, or movet aliquem, or alicujus animum: sēnsus vīsa; also only vīsa (Vid: Cic., N.D., 1, 25, p. 733, Mos. et Creuz.): visio adventīcia (impression on the sense of sight): outward appearances make an impression upon us, vīsa nōs pellunt: a strong one, vīsa ācriter mentem sēnsumque pellunt (Cic., Acad., 2, 20, 66): To make a pleasant impression on the senses, sēnsus suāviter afficere or suāviter voluptāte movēre; dulcem mōtum sēnsibus afferre; sēnsus jūcundō mōtū hilarāre; sēnsus jūcunditāte quādam perfundere: sensible impressions excite us to action, vīsis ad actiōnem excitāmur (ib., 2, 32, 104): to be unable to resist external impressions, vīsis cēdere, neque posse resistere (ib: 2, 20, 66): to receive impressions like wax, imprimī quasi cēram (of the animus): impressions of sense, corporis sēnsus: easily to receive impressions (from without), facile movērī: to make an impression, pondus or vim habēre: to make an impression on anything, aliquid movēre (upon the eyes; of beauty, etc.): to make an impression on anybody, aliquem or alicujus animum movēre, commovēre, permovēre: pellere or ferīre alicujus animum: the first impression which a speech makes, prīma aggressiō (Cic., Or., 15, 50): to make an impression on the minds of the hearers, animōs audientium permovēre; in animōs audientium penetrāre: to make a strong impression on anybody, alicujus animum vehementer commovēre, magnopere movēre, ācriter percutere: a very strong impression, aliquem vehementissime permovēre: to make a deep impression, alte dēscendere (of teachers); in anybody’s heart, alte dēscendere in alicujus pectus (of an appearance; Vid: Sall., Jug., 11, 3): something has made a deep and lasting impression on me, haeret mihi aliquid in vīsceribus (of warnings; Vid: Cic., Att., 6, 1, 8): his prohibition makes no impression on the wicked, improbōs vetandō nōn movet: your letter has made more than one impression on me, varie sum affectus litterīs tuīs: these things make little impression on me, haec modice me tangunt: a girl makes an impression on me, commoveor in aliqua (comedy). || Effect upon a line of troops, etc. To make no impression on, etc., nihil mōmentī facere (e.g., neque quidquam mōmentī facere, Liv.). || Mark, trace, Vid: Anybody’s features bear an impression of sorrow, signa dolōris alicujus vultus ostendit. || Impression = amount of an edition: exemplāria (the copies printed). The whole impression, *omnia exemplāria (e.g., dīvēndita sunt, is sold)."}
+{"id":"main:12000","headword":"IMPRESSIVE","text":"gravis (weighty, etc.) vehemēns (impassioned): vim or pondus habēns (carrying force, weight, etc., with it): ad persuādendum accommodātus (e.g., oratio; persuasive)."}
+{"id":"main:12001","headword":"IMPRESSIVELY","text":"graviter: vehementer: *ad persuādendum accommodāte: sententiīs gravibus et severis (Cic.)."}
+{"id":"main:12002","headword":"IMPRESSURE","text":"Vid: IMPRESSION."}
+{"id":"main:12003","headword":"IMPRIMIS","text":"Vid: “in the FIRST place,” “FIRST. “"}
+{"id":"main:12004","headword":"IMPRINT","text":"Vid: IMPRESS."}
+{"id":"main:12005","headword":"IMPRISON","text":"inclūdere (also IMPROP.; e.g., avem in cavea): conclūdere: in custōdiam (or in vincula) mittere, trādere, condere, conjicere: in custōdiam (or in carcerem) dare, inclūdere (also, inclūsus in carcere, Cic.; carcere, Liv.) custōdiae or vinculīs mandāre: in carcerem conjicere, dētrūdere; in ergastulum mittere. To imprison for life, vinculīs aeternīs mandāre: to be imprisoned, in custōdia esse or servārī; custōdia tenerī: in carcere or in vinculīs esse."}
+{"id":"main:12006","headword":"IMPRISONMENT","text":"in custōdia inclūsiō: captīvitas (captivity). To be suffering imprisonment, in custōdia habērī or servārī; custōdia tenerī or retinērī: to keep anybody in close imprisonment, aliquem clausō conclāvī servāre; aliquem clausum asservāre: to release anybody from imprisonment, aliquem ē custōdia ēmittere: to deliver from imprisonment (by force), aliquem ē custōdia ēripere: not to bear imprisonment in the house, (IMPROP.), dūrāre in aedibus nōn posse."}
+{"id":"main:12007","headword":"IMPROBABILITY","text":"by circumlocution with adjective."}
+{"id":"main:12008","headword":"IMPROBABLE","text":"nōn vērisimilis: nōn probābilis (not easily proved, hence not credible)."}
+{"id":"main:12009","headword":"IMPROBABLY","text":"nōn probābiliter: not improbably., nōn sine quādam vēritātis speciē."}
+{"id":"main:12010","headword":"IMPROBITY","text":"Vid. DISHONESTY, WICKEDNESS."}
+{"id":"main:12011","headword":"IMPROMPTU","text":"versus ex tempore fūsī: poēma ex tempore factum. To be ready at an impromptu, in fingendīs poēmatibus (or carminibus) promptum et facilem esse ad extemporālitatem usque (Suet.)."}
+{"id":"main:12012","headword":"IMPROPER","text":"☞ improprius is post-Augustan, but used as a regular grammaticaltechnical term by Quintilian, with reference to words: ἄκυρος; opposed to proprius; e.g., nomen, tropus: so cognomen, Plin., etc. || Not suitable or adapted to an end, inūtilis (unserviceable; general term), for anything, alicui reī, or, more commonly, ad aliquid: nōn idōneus (not suitable or adapted; for anything, ad or [seldom] in aliquid): ad aliquid nōn aptus (not fit): inhabilis (not manageable; hence not proper), alicui reī or ad aliquid (all four of persons or things): aliēnus (foreign to the purpose in hand; hence unfavorable, and so not proper; especially of time and place): for anything, alicui reī or ab aliqua re. || Not becoming, indecōrus: indignus (unworthy). To be improper, indecorum esse; dēdecēre or nōn decēre aliquem; indignum esse aliquō. It does not seem improper to mention, etc., nōn indignum vidētur... memorāre (Sall.). || Wrong, Vid."}
+{"id":"main:12013","headword":"IMPROPERLY","text":"☞ improprie, post-Augustan; only opposed to proprie; of words, etc., e.g., haud improprie appellātus, Plin.: perperam (wrongly; e.g., jūdicāre, interpretārī, aliquid facere): vitiōse (faultily): secus (otherwise than as it should be; e.g., jūdicāre): male (ill): nōn recte (not rightly; e.g., jūdicāre, facere)."}
+{"id":"main:12014","headword":"IMPROPRIATE","text":"v. Appropriate, Vid: || Annex church property to a layman, *bona ecclēsiastica or fundum ecclēsiasticum lāicō addīcere, or *fundum ecclēsiasticum exaugurāre."}
+{"id":"main:12015","headword":"IMPROPRIATION","text":"exaugurātiō (act of unconsecrating what had been consecrated). Or, by circumlocution, an impropriation, *fundus ecclēsiasticus lāicō addictus."}
+{"id":"main:12016","headword":"IMPROPRIETY","text":"indignitās (e.g., of anything, reī): ineptiae (follies, etc.). To be guilty of no impropriety, nihil quod ipsō (or ipsīs) indignum sit, committere (Caes.): ☞ improprietas, only opposed to proprietas; e.g., verbī, Gell., 1, 22, fin."}
+{"id":"main:12017","headword":"IMPROSPEROUS","text":"improsper (Tac.); but better, īnfēlīx, miser, adversus, etc."}
+{"id":"main:12018","headword":"IMPROSPEROUSLY","text":"improsperē (e.g., cēdere, Col.), but better, male: īnfēlīciter: parum prospere."}
+{"id":"main:12019","headword":"IMPROVABLE","text":"by circumlocution with melius fierī posse."}
+{"id":"main:12020","headword":"IMPROVE","text":"TRANS., melius facere or efficere (to make better): corrigere (to correct or improve a whole that is defective, not right, etc.): ēmendāre (to free anything from faults). (The words are found in this connection and order.) corrigere et ēmendāre; ēmendāre et corrigere. To improve one’s ways, mōrēs corrigere or ēmendāre: to improve one’s estate or fortune, amplificāre fortūnam; augēre opes: to improve and enlarge one’s house, aedēs reficere in melius et in majus; anybody’s circumstances, amplificāre fortūnam: augēre opes. His circumstances are improved, ejus rēs sunt meliōre locō. INTRANS. || To make progress, prōgredī: prōcēdere: prōcēdere et prōgredī: prōficere (all in re): progressus facere in re. To improve in virtue, prōcēdere et prōgredī in virtūte; prōgressiōnem facere ad virtūtem. || To grow better in health, meliōrem fierī; ex morbō convalēscere; ex incommoda valētūdine ēmergere: the patient is already beginning to improve, inclīnāta jam in melius aegrī valētūdō est: I am beginning to improve, meliuscule est mihi. || To improve; of fortune, etc. Things are improving with me, meae rēs sunt meliōre locō."}
+{"id":"main:12021","headword":"IMPROVEMENT","text":"Improvement in a sick person’s health, convalescentia (Symm.): An improvement has already taken place, inclīnāta jam in melius aegrī valētūdō est; aegrōtus convalēscit. || Of circumstances, *melior rērum conditio: amplificātiō reī familiāris (improvement of one’s estate or income). || Of morals, mōrēs ēmendātiōrēs: vīta ēmendātior (Ulp., Dig.). || Progress, progressus: prōgressiō: prōcessus: to make an improvement in anything, progressus facere in re: to make great improvement in anything, multum prōficere in re: but little improvement, parum prōficere in re: I am satisfied with the amount of improvement I have made, me, quantum profēcerim, nōn poenitet. || Alteration for the better, corrēctiō: ēmendātiō. (The words are found in this connection and order.) corrēctiō et ēmendātiō [correction. SYN. in To CORRECT]. To introduce many improvements in military tactics, multa in re mīlitārī meliōra facere."}
+{"id":"main:12022","headword":"IMPROVER","text":"corrēctor: ēmendātor. (The words are found in this connection and order.) corrēctor et ēmendātor. SYN. in IMPROVE."}
+{"id":"main:12023","headword":"IMPROVIDENCE","text":"inconsīderantia: temeritas (rashness): imprūdentia (want of circumspection, etc.)."}
+{"id":"main:12024","headword":"IMPROVIDENT","text":"imprōvidus (not looking forward, to provide against distant dangers, etc.): incautus (incautious; opposed to prudens). (The words are found in this connection and order.) imprōvidus incautusque; imprōvidus et negligens: incōnsīderātus (acting without reflection, and a due examination and estimate of circumstances). (The words are found in this connection and order.) levis atque incōnsīderātus (Cic., of persons): temerārius (rash)."}
+{"id":"main:12025","headword":"IMPROVIDENTLY","text":"imprōvide: incaute: temere: inconsīderāte (Cic.)."}
+{"id":"main:12026","headword":"IMPRUDENCE","text":"imprūdentia (want of circumspection): inconsīderantia (want of consideration, etc.): imprōvidentia (want of foresight): temeritas (rashness): dēmentia (madness)."}
+{"id":"main:12027","headword":"IMPRUDENT","text":"imprūdēns (betraying in a particular instance a want of knowledge and circumspection): incōnsīderātus: inconsultus: imprōvidus: incautus: temerārius. (The words are found in this connection and order.) imprōvidus incautusque: levis atque incōnsīderātus [SYN. in IMPROVIDENT]: dēmēns (acting as beside himself)."}
+{"id":"main:12028","headword":"IMPRUDENTLY","text":"imprūdenter: inconsīderāte: incaute: dēmentī ratiōne."}
+{"id":"main:12029","headword":"IMPUDENCE","text":"Want of modesty, cōnfīdentia (e.g., vidēte quō vultū, qua cōnfīdentia dicant, Cic.): impudentia: os impudēns, or dūrum, or ferreum: a man of consummate impudence, homo perfrictae frontis."}
+{"id":"main:12030","headword":"IMPUDENT","text":"impudēns: impudīcus (without shame or modesty): procāx: protervus (forward, in a noisy, troublesome, reckless way; procax, especially in words, protervus in actions): petulāns (attacking others with raillery, etc., without any consideration): lascīvus (forward, from high animal spirits; also wanton). Impudent (in language), procāx lingua. Impudent language, sermō procāx or procāciter ortus (Curt.). Very impudent, summae audāciae, singulārī audācia. You are an impudent beggar, satis audācter petis. An impudent brow, os ferreum: an impudent fellow, homo perfrictae frontis (both in a bad sense)."}
+{"id":"main:12031","headword":"IMPUDENTLY","text":"impudenter: procāciter (comparative, procacius; Superlative, procacissime). To behave impudently in anything, procacius in re se gerere."}
+{"id":"main:12032","headword":"IMPUGN","text":"impugnāre: oppugnāre; or pugnāre contrā aliquid (to attack it): negō (I deny it; opposed to aio, both absolutely): in contrōversiam vocāre aliquid (to raise a controversy about it; throw doubts upon it): to impugn anybody’s opinion, alicujus opīniōnī repugnāre."}
+{"id":"main:12033","headword":"IMPULSE","text":"The act of impelling, impulsus: impulsiō (a driving on, impelling): incitātiō (an exciting, inciting): external impulse, impulse from without, pulsus externus. || Internal impulse, impetus: vis. By the impulse of one’s own mind, sua sponte, or sponte only (of one’s own free will): ultro (with a good will; willingly): “by anybody’s impulse” (e.g., Jove’s: Dryden), aliquō impulsōre or auctōre; alicujus impulsū; alicujus auctōritāte; also, aliquō impellente: by the impulse of another, aliēnō impulsū: under a divine impulse [Vid: INSPIRATION]. || Internal and instinctive desire, appetītiō (desire after anything; e.g. cognitiōnis): appetītus (a feeling of a natural want; instinct: ☞ not instinctus, in this sense, in classical writers): impetus (a vehement desire, involuntary motion toward anything). (The words are found in this connection and order.) impetus et appetītus rērum - cupiditās (a longing for anything): to feel a natural impulse toward anything, studiō alicujus reī ducī or impellī; appetere or concupīscere aliquid."}
+{"id":"main:12034","headword":"IMPULSION","text":"impulsiō. Vid: IMPULSE."}
+{"id":"main:12035","headword":"IMPULSIVE","text":"by circumlocution. An impulsive cause, cōnsiliī mōtus (Plin., Ep., 3, 4, 9); sometimes causa."}
+{"id":"main:12036","headword":"IMPUNITY","text":"impūnitās. (The words are found in this connection and order.) venia et impūnitās. The hope of impunity, spes impūnitātis. With impunity, impūne: impūnīte (rare; Cic.). To escape with impunity, impūne abīre or dīmittī: to commit anything with impunity, aliquid impūne ferre, habēre, or facere: to let anything be committed with impunity, aliquid impūnītum ferre, sinere, or omittere; also, omittere, praetermittere or relinquere aliquid (☞ Matth., ad Cic., Manil., 5, 11, p. 77); aliquid inultum impūnītumque dīmittere (Cic.): to let anybody escape with impunity, aliquem impūnītum or incastīgātum dīmittere; aliquem lion pūnire: sins are committed with impunity, peccāta impūne dīlābuntur: he shall not escape with impunity, inultum id nunquam ā me auferet; hoc haud sīc auferet; hoc ei nōn sīc abībit (comedy): to secure impunity, impūnitātem cōnsequī: to have secured forever an impunity for all one’s crimes, habēre impūnitātem et licentiam sempiternam."}
+{"id":"main:12037","headword":"IMPURE","text":"PROPR. Not pure, mixed with extraneous ingredients, nōn pūrus: (aliqua re) contāminātus (polluted by anything; opposed to integer). Impure air, āēr nōn pūrus: impure water, aqua turbida (Cic.); aqua aliqua re inquināta (ablative of that by which it is rendered impure); aqua limō turbāta (muddy, Hor.). || IMPROPR., Of moral impurity, impūrus (general term for what is opposed to moral purity: hence, also, unchaste, of persons and things; e.g., mores: ☞ not used PROP., in the best prose): incestus (unchaste): (flāgitiīs) inquinātus (stained; hence morally impure, of persons or things; with or without flagitiis): spurcus (probably aspirated from porcus; hence PROP., “swinish”: hence foully impure, etc., of persons or things). To lead an impure life, impūre atque flāgitiōse vīvere: an impure life, vīta parum verēcunda; vīta libīdinibus dēdita: impure desires, libīdinēs. || With reference to style, inquinātus (e.g., of words, Cic., Opt. Gen. Or., 3, 7): *nōn or parum pūrus (☞ impurus is not found in this sense, but purus is used several times by Quintilian): barbarus (barbarous): parum or minus Latinus (of impure Latin)."}
+{"id":"main:12038","headword":"IMPURELY","text":"With reference to morals, impūre: impūre atque flāgitiōse (e.g., vivere): impūre atque intemperanter: inceste (unchastely). || With reference to style, inquināte (e.g., loqui, Cic., Brut., 37, 140): male (ill)."}
+{"id":"main:12039","headword":"IMPURENESS","text":"Vid: IMPURITY."}
+{"id":"main:12040","headword":"IMPURITY","text":"With reference to morals, impūritās (only found in omnes impuritates, every kind of moral impurity, Cic., Phil., 2, 36: Plaut. has impuritia, Persius, 3, 3, 7): spurcitia (swinish impurity, not Cic.: Afranius, ap. Non.): obscoenitas (obscenity): impudīcitia (shameless immodesty; especially of the lustful passion of a female): libīdinēs (lust; especially of a male). || With reference to style, *inquinātus sermō or inquināta ōrātiō: *nulla castitās or sincēritās ōrātiōnis: *corrupta sermōnis integritās (Krebs)."}
+{"id":"main:12041","headword":"IMPUTABLE","text":"imputandus (e.g., an ei caedēs imputanda sit, qui, etc., Quint., 5, 10, 72); or by circumlocution with culpa alicujus reī in aliquem cōnferrī, trānsferrī, or dērīvārī potest, or alicui assignārī potest, etc., or culpa in aliquem cōnferenda est, etc."}
+{"id":"main:12042","headword":"IMPUTATION","text":"Act of imputing; by circumlocution with verbs under IMPUTE. || Charge imputed; Vid. CHARGE, s."}
+{"id":"main:12043","headword":"IMPUTATIVE","text":"by circumlocution with qui (quae, quod) alicui imputātur or alicui imputārī potest."}
+{"id":"main:12044","headword":"IMPUTE","text":"dare: dūcere: vertere: tribuere (all with dative of person to whom the fault is imputed): attribuere: adscrībere: assignāre (ascribe or assign it to). To impute it as a fault to anybody, vitiō dare, dūcere, or vertere; as a crime, crīminī dare: to impute it to pride, superbiae dūcere; to cowardice, ignāviae dūcere or dare (☞ imputare is post-claccical, Sen., Quint., Tac., Plin.): to impute it to fear, aliquid timōrī assignāre: you impute all this to me, haec tibi ā me ēveniunt. Vid: ASCRIBE."}
+{"id":"main:12045","headword":"IN","text":"(1) In answer to where? in what? in with ablative. ☞ Since, however, in denotes only a part of the whole space, it is not expressed, but the abative only used, when the space or place is not considered with reference to any one part, but as a general specification; thus, he accuses Alexander in one of his letters, epistola quādam Alexandrum accūsat (i. e., the accusation forms the general subject of the letter; Cic., Off., 2, 15, 53); but, he writes in one of his letters, scrībit in litterīs (= he introduces the mention of this in one of his letters, Caes., B.G., 5, 49): in the book which I have entitled Hortensius, I have done my best to recommend the study of philosophy, cohortātī sumus, ut maxime potuimus, philosophiae studium eo librō, qui est inscriptus Hortensius (the whole book treats of philosophy; Cic., De Div., 2, 1, 1): what these are [the duties of justice] has been stated in the preceding book, ea quae essent, dictum est in librō superiōre (in one chapter of it [viz., book 1, chap. vii.] Cic., Off., 2, 13): in Greece, in Graecia: in the whole of Greece, tota Graecia. ☞ When a writer is quoted without mention of the particular work, “in” is translated not by in, but apud [though Quint., 9, 4, 18, uses “in” in this way]; e.g., it is written in Xenophon, apud Xenophontem scriptum est. ☞ “In” is also omitted before the names of towns; sing. nouns of the first and second declension being placed in the genitive, others in the ablative, without any preposition. The names of small islands follow the same rule, those of larger islands take the preposition, Zumpt, § 398. ☞ If extension through a space is denoted, the Latins use per, as the Greeks ἀνά: he had debts in every country, aes aliēnum per omnes terrās. The other instances in which “in,” in answer to “where?” “in what?” is translated by a simple case, will be found under the verbs after which this occurs. ☞ It may still be remarked, that “in” before a substantive is often translated by a present participle; e.g., with a stick in his hand, baculum manu tenēns [to stand by with a stick in his hand, cum baculō astāre]; in the sight of the army, īnspectante exercitū: sometimes by an adjective, as, Davus in the play, Dāvus cōmicus †: or by adverbs, in earnest, sēriō; in truth, vere; in abundance, abundanter: or the Latins choose some other preposition, as, in joke, per jocum; in my presence, coram me. ☞ “To have an excellent friend in such a person,” is habēre aliquem bonum amīcum (bonum amicum in aliquo habere would be absurd): to have found a courageous friend or foe in anybody, aliquem fortem amīcum or inimīcum expertum esse (Nep.). ☞ “In ready money,” “in gold,” etc., are expressed litterally, at least in post-Augustan writers, in pecūnia, in aurō; ☞ Suet., Tib., 49; Galb., 8. (2) In answer to “whither?” “into what?” implying not merely rest in a place, but previous motion toward it; in with accusative. ☞ With verbs of placing, setting, laying, etc. (ponere, locare, collocare, statuere, constituere), the following rest is principally considered, and “in” with ablative used (Zumpt, § 489): only imponere (when it has not the dative of the place where) and reponere mostly take “in” with accusative; so, also, defigere (to fix in); describere, inscribere (to write or inscribe in); and insculpere (to engrave in) are followed by the accusative with “in” (or by the dative). ☞ Haase ad Reisig., note 573, says that pōnere in aliquid occurs only in the figuratively sense in good authors; e.g., in historiam, Cic.: that impōnere in aliquō locō is very rare (e.g., in equuleō impositus, Val. Max.); whereas impōnere in nāvem or nāvēs (regularly), in plaustrum, etc. For in ignem posita est (Terentianus, And., 1, 1, 102), Bentley’s Codicil has imposita; but librōs in ignem pōnere, Sen., De Ir., 3, 23. The preposition may also fall away after many verbs compounded with in (e.g., ingredī urbem or in urbem). For these the verbs must be consulted. (3) With reference to time: (a) In answer to “when?” in with ablative. But here, too, when the whole time is meant (as it usually is) the preposition is omitted, and the ablative only stands: in the present year, hoc annō; in our times, hāc aetāte. When the circumstances of the time, its dangerous character, etc., are to be noted, in is expressed; e.g., in hoc tempore = “in this critical period,” “in this time of distress;” so in illō tempore, hoc quidem in tempore: so when “in time” = “in good time,” in tempore is used, “but in both cases the ablative alone also occurs,” Zumpt, § 475, note. In descriptions of a man’s age, either the ablative only is used, or the participle agens, with the accusative of the time; in his eightieth year, octōgēsimō annō or octōgēsimum annum agens (☞ Liv. 39, 40): if the date refers to his death, either natus, with accusative of time, is used, or the genitive only, if closely joined with the substantive; e.g., Alexander died in his thirty-fourth year, dēcessit Alexander annōs trēs et trīginta nātus; or Alexander annōrum trium et trīginta dēcessit (Zumpt, 397). (b) In answer to “within what time?” ablative alone, or with in or intrā [Agamemnon... decem annīs ūnam cēpit urbem, Nep. Senātus dēcrēvit, ut... in diēbus proximīs Italia dēcēderent, Sall. Tarracōnem paucīs diēbus pervenit, Caes., omnia commemorābō, quae inter or intrā decem annōs nefārie facta sunt, in these last ten years; intrā nōnum diem opera absolūta sunt, before nine days had expired.] - intrā, inter (inter marks only the duration of the time that has elapsed while anything was taking place, not the points from which to which, which is denoted by intra). ☞ In so many days, years, etc., after another event, is variously translated: (I will do something) in eight days from the date of this letter, octo diēbus, quibus hās litterās dabam; in four days from his death, quatriduō, quō is occīsus est; I hope to see him in three days from the date of this letter, aliquem trīduō cum hās dabam litterās, exspectābam: so for years; tribus annīs (or tertio annō) postquam venerat; post trēs annōs (or annum tertium) quam venerat; tribus annīs or tertio annō, quam (or cum, or quō, quibus) venerat. (c) During what time, per (if the whole time is intended; e.g., the stars are visible in the night, per noctem cernuntur sīdera: in these last few days, per hōs dies, in a negative sentence; e.g., nulla abs te epistola venerat): inter: intrā (within; with reference to past time; qui intrā annōs quatuordecim tectum nōn subiissent, Caes., B.G., 1, 36; omnia... quae inter quatuordecim annōs postquam jūdicia ad senātum trānslāta sunt, nefārie fiagitioseque facta sunt, Cic., Verr., 1, 13). (4) In respect of, with regard to; ablative only (to express a particular circumstance or limitation; e.g., aequāre aliquem sapientia, in wisdom; mea sententia, jūdiciō, etc., in my opinion, judgement): ab (especially of that in respect of which a man is strong, well or ill prepared, etc.; e.g., firmus ab equitātū, strong in cavalry; ab omnī parte beātus, in every respect): ad (with reference to an object or purpose: ad speciem magnificus, splendid in appearance: ad cōnsilia prūdēns, wise in counsel; ad labōrēs bellī impiger, unwearied in the labors of war, etc.). (5) Relations in which “in” is translated by other prepositions, or by some of those already mentioned in other relations. (a) Ad [Vid: (4)]. (1) In the likeness, manner, etc., of, ad modum; ad effigiem, similitūdinem, or speciem alicujus reī: (2) = “in comparison of,” nihil ad hanc rem; ad hunc hominem. (b) apud: (1) “in” an author [Vid: (1)]: (2) apud locum for in loco, “very rare in Cic., very common in Tac.;” cf: Zumpt, and Orelli ad Cic., Verr., 4, 48, cēnam dabat apud vīllam in Tyndaritano; so apud forum modo ē Dāvō audīvī, Ter., Andr., 2, 1, 2. (c) Penes aliquem est = “is vested in;” penes rēgem omnis potestās est. (d) Per: per jocum, in joke; per īram, in anger; per rīdiculum, in a ridiculous manner. (e) secundum = (1) in accordance with, secundum nātūram vīvere [Vid: (h)]: (2) in favor of, secundum aliquem dēcernere or jūdicāre. (f) Ab: (1) ab initiō, “in the beginning,” not necessarily implying from that time onward; e.g., Cōnsulī nōn animus ab initiō, nōn fides ad extrēmum dēfuit; ab initiō hujus dēfensiōnis dīxī: (2) to be in our favor, a nōbīs facere (of a thing); ā nōbīs stāre (of persons): (3) = in consequence of, cum misericordia ab recentī memoria perfidiae auditī sunt; ā superstitiōne animī (in consequence of his superstitious feelings, Curt.). (g) Cum, before the name of a dress; majōrem partem diēī cum tunica pulla sedēre solēbat et palliō: also, to do anything in contempt of us, cum contemptiōne nostrī aliquid facere (Caes.). (h) Ex, (1) before the name of that in which anything is cooked or drunk, etc., ex aqua, vīnō, etc.: coquere or bibere: (2) = “in consequence of,” “in accordance with,” ex senātus consultō; ex testāmentō, etc.; ē nātūra vīvere; Vid: (e). (i) Prae = “in comparison of;” Rōmam prae sua Capua irrīdēbant; ☞ (a). (j) Prō: prō portiōne, in proportion; prō rata parte, in a proper proportion. (k) In: (1) in length, breadth, etc., in longitūdinem, lātitūdinem [Vid. LENGTH, BREADTH]: (2) aliquid in manibus est, is in hand (= is commenced); aliquid in manibus habēre, to have anything in hand = to be engaged upon it. ☞ Now and then in with accusative is found where we should have expected in with ablative, but only in a few political and legal expressions: in potestātem, amīcitiam, ditiōnem, etc., esse or manēre (Cic., Div. in Caec, 20; in Verr., 5, 30); mihi in mentem est, comedy [Bentl. on Ter., Heaut., 2, 33]. (3) “As far as in me lay,” quantum in me fuit, etc. (1) Super = “in addition to”: super annōnam bellum premit; super morbum etiam famēs affēcit exercitum. ☞ By an English idiom, an “in” at the end of a clause, after an infinitive, may = “in which,” and is to be translated by in quō (qua, quō) or ubi; e.g., unless he should have a country to triumph in, nisi... ubi triumphāret, esset habitūrus. He had made choice of Piso’s house, to reside in, Pīsōnis domum, ubi habitāret, lēgerat (Cic.). (6) || With the participial substantive; cum, with the indicative (of two statements that are virtually identical, or of two actions that are necessarily inseparable; e.g., “you do well in loving the child;” i. e., your loving the child is also doing a good action, praeclāre facis, cum puerum dīligis; so, cum in portum dicō, in urbem dicō, in saying into the port, I virtually say into the city). My object in doing anything was, etc., quod aliquid fēcī, eo pertinuit ut, etc. (e.g., quod autem plūres ā nōbīs nōminātī sunt, eo pertinuit, quod etc., Cic.) (7) MISCELLANEOUS: Hand in hand; to take in hand, have in hand, come or fall in anybody’s hands, etc. [Vid: HAND]. To die in anybody’s arms, inter manus alicujus exspīrāre (general term); inter manus sublevantis exstinguī (of one who is raising the dying person’s head); in alicujus amplexū ēmorī (in anybody’s embrace). To buy anything in, licitatorem appōnere (to place a bidder; e.g., I will rather have it bought in than let it go for less, licitatorem potius appōnam, quam id minōris vēneat, Cic.): it lies in the nature of the thing, ea est nātūra reī (Cic.): to carry anybody away in one’s arms, aliquem inter manus auferre: to march in square, īre quadrātō agmine: to treat a subject in verse, de aliqua re versibus scrībere: in the Greek language, aliquid Graecō sermōne or Graecīs litterīs tractāre: to do anything in the hope of anything, aliquid facere ad spem alicujus reī (e.g., urbem ad spem diūturnitātis condere). I am in hopes that, etc., in spem veniō, or magna me spes tenet, etc., with infinitive, or accusative and infinitive: to wound anybody in the forehead, face, etc., vulnerāre aliquem in frontem, in os (☞ not in fronte; ☞ Caes., B.G., 5, 35)."}
+{"id":"main:12046","headword":"INABILITY","text":"by circumlocution with facere aliquid nōn posse, etc.: or nōn potentem esse alicujus reī or ad aliquid faciendum. [Vid: INCAPABLE.] ☞ Impotentia can only be used either with a genitive, irae, animi, etc., in the sense of “inability to restrain one’s wrath, govern one’s temper,” etc., or absolutely, in the sense of “weakness,” hinc intelligitur... tacita impotentiae exprobrātiō, Quint., 6, 2, 16. Sometimes imbēcillitās, īnfirmitās (weakness) may serve. || Inability to pay, by circumlocution with solvendō nōn esse; solvere nōn posse, nōn idōneum esse. Vid: SOLVENT."}
+{"id":"main:12047","headword":"INACCESSIBLE","text":"inaccessus (post-classical; Plin.): aditū carens (which there is no approaching; e.g., saxa): quō adīre fas nōn est (which it is not lawful to approach). Somewhat inaccessible, difficilior aditū. Inaccessible to anything, impenetrābilis alicui reī (not to be penetrated by it; e.g., specus imbribus). To make anything inaccessible, aliquid ex omnī aditū claudere (to cut off all approach to it); aliquid obsepire (to block it up; e.g., viam). || IMPROPR., rārī aditus (of a person who does not easily allow himself to be approached). To make one’s self inaccessible, aditum petentibus conveniendī nōn dare: anybody is inaccessible, aditus ad aliquem interclūsī sunt: to be inaccessible to bribes, animum adversus dōna incorruptum gerere (after Sall., Jug., 43, fin): to be inaccessible to flattery, assentātōribus aurēs nōn patefacere: not to be inaccessible to flattery, assentātōribus aurēs patefacere; adūlārī (passively) se sinere (Cic.)."}
+{"id":"main:12048","headword":"INACCURACY","text":"indīligentia."}
+{"id":"main:12049","headword":"INACCURATE","text":"indīligēns."}
+{"id":"main:12050","headword":"INACCURATELY","text":"indīligenter."}
+{"id":"main:12051","headword":"INACTION","text":"by circumlocution with nihil agere. Vid: INACTIVITY."}
+{"id":"main:12052","headword":"INACTIVE","text":"parum efficāx (that accomplishes very little). (The words are found in this connection and order.) tardus et parum efficāx: sēgnis (opposed to industrius): ignāvus (opposed to navus, strenuus, industrius): iners (opposed to promptus). (The words are found in this connection and order.) sēgnis inersque or ignāvus et iners: dēses: dēsidiōsus. (The words are found in this connection and order.) sēgnis ac dēses [SYN. in IDLE and in INACTIVITY]: dēses (that is doing nothing or quietly sitting still, while others are busy or acting). (The words are found in this connection and order.) dēses ac sēgnis: lentus (one that goes slowly to work; opposed to acer): ōtiōsus (that has nothing to do, or who does nothing; opposed to laboriosus): quiētus (being in a state of rest; opposed to actuosus): nihil agens (not doing anything, in general; opposed to actuosus)."}
+{"id":"main:12053","headword":"INACTIVELY","text":"sēgniter: ignāve."}
+{"id":"main:12054","headword":"INACTIVITY","text":"segnities (sleepiness in acting, from an inclination to comfort; opposed to industria): ignāvia (want of anything like an inward impulse to be doing): inertia (long continued inactivity, and the consequent dislike of labor, opposed to navitas: ☞ inertia also expresses the state of inactivity to which a person may be compelled by circumstances, as Tac., Agr., 6, 4, tribūnātus annum quiēte et ōtiō trānsiit, gnārus sub Nerōne temporum, quibus inertia prō sapientia fuit). (The words are found in this connection and order.) segnities et inertia, or ignāvia et inertia: dēsidia (the sluggishness that leads a man to sit with his hands folded; slowth; opposed to industria, labor). (The words are found in this connection and order.) inertia atque dēsidia, or dēsidia segnitiesque: ōtium (leisure, rest after business, which in itself is irreproachable, but may likewise manifest itself as a consequence of “desidia;” ☞ Cic., Agr., 2, 39, 103, iī, qui propter dēsidiam in ōtiō vīvunt, tamen in sua turpī inertia capiunt voluptātem): quiēs (rest, repose, as the stale of not being in action). To be in a state of complete inactivity, nihil plane agere: to reduce anybody to a state of inactivity, aliquem transdere in ōtium (Ter., Phorm. prol., 2): to force anybody to a state of inactivity, aliquem ā rēbus gerendīs or ā mūnere āvocāre (to prevent him from employing himself in any public business or office): to sink into a state of inactivity, dēsidiae se dedere."}
+{"id":"main:12055","headword":"INADEQUACY","text":"by circumlocution with nōn sufficere: nōn satis idōneum esse: mancum esse, etc. Vid: INADEQUATE."}
+{"id":"main:12056","headword":"INADEQUATE","text":"nōn sufficiens: nōn idōneus (not fit for the purpose it is wanted for; of persons; e.g., witnesses, etc; or things, evidence, authority): mancus: mancus quōdammodo et inchoātus (deficient, from not being fully carried out; e.g., contemplātiō nātūrae ... nisi actiō cousequatur)."}
+{"id":"main:12057","headword":"INADMISSIBLE","text":"by circumlocution; quod admittī nōn potest; nōn licet."}
+{"id":"main:12058","headword":"INADVERTENCE, INADVERTENCY","text":"imprūdentia (the proper word). From inadvertence, per imprūdentiam: as often happens from inadvertence, quod saepe per imprūdentiam fit (Cic.). || Mistake made from inattention, *imprūdentiae peccātum (after stultitiae peccātum, Cic.). Inadvertencies (Addison), maculae, quās incūria fūdit († Hor.)."}
+{"id":"main:12059","headword":"INADVERTENTLY","text":"imprūdenter; per imprūdentiam; imprūdēns (adjectively): to omit the mention of anything or anybody inadvertently, aliquem or aliquid imprūdēns praeterīsse vidētur aliquis."}
+{"id":"main:12060","headword":"INALIENABLE","text":"by circumlocution with abaliēnārī nōn posse; aliēnārī, or vendī atque aliēnārī, or ā se in perpetuum aliēnārī nōn posse. Inalienable right; Vid: INDEFEASIBLE."}
+{"id":"main:12061","headword":"INANE","text":"Vid. EMPTY, JEJUNE."}
+{"id":"main:12062","headword":"INANIMATE","text":"inanimus: inanimātus."}
+{"id":"main:12063","headword":"INANITION","text":"Vid: EMPTINESS."}
+{"id":"main:12064","headword":"INANITY","text":"Vid: EMPTINESS."}
+{"id":"main:12065","headword":"INAPPETENCY","text":"fastīdium (e.g., cibi, a loathing of food; the word itself, of course, stronger than inappetency, which merely expresses indifference). by circumlocution with aliquid nōn appetere or dēsīderāre; alicujus reī appetentem nōn esse; aliquid nōn concupīscere, etc. (general terms): alicui cibī cupiditās nōn est (with reference to food)."}
+{"id":"main:12066","headword":"INAPPLICABLE","text":"(to anybody or anything), nōn cadere in, with accusative (to have no reference to): nōn valēre in, with an ablative (not to hold good in that case; e.g., in ūnō servulō familiae nomen nōn valet, Cic., Caecin., 19, 35, the name is inapplicable to a single slave): ad aliquem or aliquid nōn pertinēre (not to relate to him or it): aliquid nōn attingit aliquid (e.g., the name of law is as inapplicable to such decrees as it would be to the rules of a band of robbers, quae nōn magis legis nomen attingunt, quam sī latrōnēs aliqua sānxerint, Cic., Leg., 2, 5)."}
+{"id":"main:12067","headword":"INAPPLICATION","text":"incūria (want of the proper care): indīligentia (want of careful attention): socordia (laziness): animus nōn or parum attentus."}
+{"id":"main:12068","headword":"INAPPOSITE","text":"Vid: UNSUITABLE."}
+{"id":"main:12069","headword":"INAPTITUDE","text":"Vid: UNFITNESS."}
+{"id":"main:12070","headword":"INARTICULATE","text":"vōx nōn explānābilis et perturbāta et verbōrum inefficāx (Sen., De Ir., 1, 3, 5): to produce nothing but inarticulate sounds, inexplānātae esse linguae (Plin., 11, 36, 67)."}
+{"id":"main:12071","headword":"INARTIFICIAL","text":"inartificiālis (post-Augustan; ἄτεχνος, Quint., 5, 1, 1, etc): sine arte (with a suitable adjective; e.g., an inartificial beauty, sine arte formosus): simplex: sine affectātī. ne (of inartificial character): nullō cultū (not set off by any added ornament): inaffectātus (post-Augustan; e.g., jucunditas): nōn artificiōsus: inconditus (these two with blame). An inartificial style of oratory, genus dīcendī candidum (clear, pure)."}
+{"id":"main:12072","headword":"INARTIFICIALLY","text":"inartificialiter (post-Augustan; Quint.): sine arte: nullō cultū."}
+{"id":"main:12073","headword":"INASMUCH AS","text":"quoniam (indicatively): cum (subjunctively): quando: quandoquidem (indicatively). Vid: SINCE."}
+{"id":"main:12074","headword":"INATTENTION","text":"INATTENTIVENESS, animus nōn attentus: indīligentia: negligentia (negligence, etc.; opposed to diligentia): incūria (absence of the care that ought to be bestowed on anything): socordia (thoughtless indifference): ☞ oscitantia is without ancient authority."}
+{"id":"main:12075","headword":"INATTENTIVE","text":"nōn attentus (e.g., auditor, animus): indīligēns (Caes.): negligens (careless, letting things take their own course; opposed to diligens): socors (thoughtless from indifference). (The words are found in this connection and order.) socors negligensque."}
+{"id":"main:12076","headword":"INATTENTIVELY","text":"negligenter: sōcordius: ☞ incuriosus and incuriose are foreign to standard prose."}
+{"id":"main:12077","headword":"INAUDIBLE","text":"quod audīrī or auribus percipī nōn potest (which cannot be heard): audītuī nōn sēnsibilis (after vōx audītuī sēnsibilis, Vitr.; but sensibilis very rare). To be inaudible, audīrī nōn posse."}
+{"id":"main:12078","headword":"INAUGURAL","text":"aditiālis (e.g., augurālis aditiālis cēna, the banquet given by a person to celebrate his election into the college of augurs; hence the best word for an “inaugural discourse,” etc.; inauguralis not Latin). An inaugural discourse, *ōrātiō aditiālis: the inaugural discourse of a professor, *ōrātiō professiōnis adeundae causa dicta, recitāta (Ern.). To deliver an inaugural discourse, *ōrātiōne sollemnī mūnus auspicārī: on entering on the duties of a professorship, *ōrātiōnem professiōnis adeundae causa dicere; *professiōnem dicta ōrātiōne auspicārī."}
+{"id":"main:12079","headword":"INAUGURATE","text":"inaugurāre (to consecrate a place, or install a person in a priesthood, etc., by the intervention of the augurs; inaugurāre aliquem Fiaminem; also, absolutely, aliquem): aliquem cōnstituere in mūnere (to place in an office) Vid: INSTALL."}
+{"id":"main:12080","headword":"INAUGURATION","text":"by circumlocution with verbs in INAUGURATE: ☞ inauguratio very late. Tert."}
+{"id":"main:12081","headword":"INAUSPICIOUS","text":"īnfaustus (e.g., nomen, not lucky, and therefore causing ill-luck to be anticipated). (The words are found in this connection and order.) īnfaustus et īnfēlīx: ☞ inauspicatus is post-Augustan in this sense; nomen, Plin.: ōminōsus (containing an omen, especially of bad luck, post-Augustan; res, Plin., Ep., 3, 14, fin.): fūnestus (causing grief, etc.): sinister (happening on the left hand; hence of unfavorable omen, †, and post-Augustan, prose): adversus (opposed to one’s wishes)."}
+{"id":"main:12082","headword":"INAUSPICIOUSLY","text":"inaupicato (without the auspices; belonging PROP., to the augural language of Rome): ōminōse (pseudo-Quintilian): malīs ōminibus (with bad omens)."}
+{"id":"main:12083","headword":"INBORN","text":"Vid: INNATE."}
+{"id":"main:12084","headword":"INBRED","text":"Vid: INNATE."}
+{"id":"main:12085","headword":"INCANTATION","text":"carmen: canticum (the prescribed form): cantiō (the uttered form, or utterance of the form): fascinātiō: effascinātio (both of fascinating by the look and by words). To repeat an incantation, incantāre carmen (Cic.)."}
+{"id":"main:12086","headword":"INCANTATORY","text":"magicus."}
+{"id":"main:12087","headword":"INCAPABILITY","text":"Vid: INCAPACITY."}
+{"id":"main:12088","headword":"INCAPABLE","text":"indocilis (not easily taught): iners (unfit for business): hebes (blunt, not acute). Incapable of anything, inūtilis ad aliquid (unfit; e.g., of carrying arms, ad arma); nōn potens alicujus reī or ad aliquid faciendum (not in a state to do anything; e.g., nōn potens armōrum tenendōrum; nōn potens ad legiōnem cohibendam); inhabilis (not manageable, not easily made to serve the purpose; mulierem hīs rēbus inhabilem facere, Cic.: so labōrī inhabilis, Col., ; prōgenerandīs fētibus inbabilis, ib; multitūdō inhabilis ad consensum, incapable of being made to agree; Liv., 12, 16); hebes ad aliquid (blunt, not sharp; e.g., incapable of understanding, hebes ad intelligendum)."}
+{"id":"main:12089","headword":"INCAPACITATE","text":"Vid: DISQUALIFY."}
+{"id":"main:12090","headword":"INCAPACITY","text":"inertia (unfitness for business): *ingenium alicui reī, or ad aliquid, or alicui reī faciendae inhabile."}
+{"id":"main:12091","headword":"INCARCERATE","text":"Vid: IMPRISON."}
+{"id":"main:12092","headword":"INCARCERATION","text":"Vid: IMPRISONMENT."}
+{"id":"main:12093","headword":"INCARNATE","text":"hūmānam speciem induens (Cic., N.B., 2, 24, 63; but this is not sufficiently precise and unambiguous): inclūsus in hīs compāgibus corporis (Sen.): *corpore superinductō (after Quint., 5, 8, 2, where, however, he is speaking figuratively): *homo factus (ecclesiastically)."}
+{"id":"main:12094","headword":"INCARNATION","text":"by circumlocution with hūmānam speciem induere (Cic.), or corpus superindūcere (Quint.), or hominem fierī, or *hūmānam nātūram in se recipere."}
+{"id":"main:12095","headword":"INCASE","text":"inclūdere (in anything, in aliqua re or aliqua re; with anything, aliqua re)."}
+{"id":"main:12096","headword":"INCAUTIOUS","text":"Vid: INCONSIDERATE."}
+{"id":"main:12097","headword":"INCAUTIOUSLY","text":"incaute: imprōvide: temere."}
+{"id":"main:12098","headword":"INCENDIARY","text":"s. incendiārius: incendiī auctor (with reference to any single case; ☞ not ustor); or by circumlocution, cujus opera cōnflātum est incendium. It was the work of an incendiary, incendium hūmāna fraude factum est: to be proved an incendiary, dolō se fēcisse incendium convincī."}
+{"id":"main:12099","headword":"INCENDIARY","text":"adj., An incendiary fire, incendium dolō factum."}
+{"id":"main:12100","headword":"INCENSE","text":"s. tūs (frankincense). To burn incense, tūs accendere: (adjective) relating to incense, tūreus: bearing incense, tūrifer. The vapor of incense, *fūmus tūris: censer of incense, tūribulum; ☞ acerra was the box in which it was kept. A seller of incense, tūrārius (Inscript.)."}
+{"id":"main:12101","headword":"INCENSE","text":"v. incendere (e.g., judicem, animum alicujus): accendere aliquem in rabiem: facere aliquem īrātum: irritāre aliquem or alicujus īram: stomachum alicui facere or movēre: indignātiōnem alicui movēre: bīlem alicui movēre or commovēre: pungere aliquem (to sting a man): offendere aliquem (to annoy; of persons or things): aegrē facere alicui (Plaut., Terentianus). To incense anybody against anybody, aliquem facere alicui īrātum. Incensed, īra incēnsus, or accensus, or incitātus, or flagrans: īrācundia īnflammātus (inflamed with anger; of high degrees of passion). To be incensed, īrātum esse; with or against anybody, īrātum or offensum esse alicui. He is incensed against me, illum īrātum habeō. They are incensed against each other, īra inter eōs intercessit. To be incensed, īrāscī: īrātum fierī: indignārī: stomachārī: īra incendī, or exacerbārī, or excandēscere: īrācundia exardēscere, īnflammārī, efferrī. To make anybody incensed, facere aliquem īrātum: irritāre aliquem or alicujus īram: exacerbāre aliquem. Vid: ANGRY."}
+{"id":"main:12102","headword":"INCENSORY","text":"tūribulum: ☞ acerra, the chest in which it was kept."}
+{"id":"main:12103","headword":"INCENTIVE","text":"Vid: INCITEMENT."}
+{"id":"main:12104","headword":"INCESSANT","text":"perpetuus (without intermission, continual; e.g., laughter, rīsus): continens: continuus (without interruption or break; immediately following one another; e.g., accidents, incommoda; work, labor): assiduus (PROP., continually present; hence of things that continue long; e.g., rains, imbrēs): perennis (litterally, lasting through years; hence perpetual). (The words are found in this connection and order.) perennis atque perpetuus (e.g., perennēs atque perpetuī cursus stēllārum, Cic.)."}
+{"id":"main:12105","headword":"INCESSANTLY","text":"perpetuō: continenter (☞ continue or continuo are not classical): sine intermissiōne: nullō temporis punctō intermissō (without ceasing): assidue (uninterruptedly; but assiduo is not classical): usque (always, without leaving off): semper (always, at all times). I am singing incessantly, ita canō, ut nihil intermittam: to work incessantly, nullum tempus ad labōrem intermittere: to study incessantly, studia nunquam intermittere; tota vīta, assidere litterīs; haerēre in librīs (to be always poring over one’s books): to entreat anybody incessantly, aliquem precibus fatīgāre."}
+{"id":"main:12106","headword":"INCEST","text":"incestus, us; incestum: domesticum germānitātis stuprum (between brother and sister; Cic., Harusp. Resp., 20, 42). To commit incest, incestum facere, committere; with one’s own (whole or half) sister, cum germāna sorōre nefārium stuprum facere; with one’s daughter, incestāre fīliam."}
+{"id":"main:12107","headword":"INCESTUOUS","text":"incestus (☞ incastus, only an unchaste person, Sen., Contr., 2, 13)."}
+{"id":"main:12108","headword":"INCH","text":"digitus (a finger’s thickness); adjective, digitālis: uncia (the twelfth of a whole; as measure of length, Front., Aquaed., 24; Plin., 6, 34, 39). Not to depart a single inch from anything, ab aliqua re nōn (transversum) digitum dēcēdere: not an inch, ne tantulum quidem (IMPROP., not at all, however little). I don’t Vid: a single inch of land in Italy which, etc., pedem in Italia videō nullum esse, qui, etc. By inches, paullātim: sēnsim; Vid: GRADUALLY."}
+{"id":"main:12109","headword":"INCHOATE","text":"inchoātus (begun, and left unfinished)."}
+{"id":"main:12110","headword":"INCHOATIVE","text":"inchoativus (e.g., verbum. Charis. Diom. Prisc.)."}
+{"id":"main:12111","headword":"INCIDENCE","text":"Angle of incidence, *angulus, quō radiī in aliquid incidunt."}
+{"id":"main:12112","headword":"INCIDENT","text":"adj., by circumlocution. Dangers which are incident to anybody, cāsus perīculōrum, ad quōs objectus est aliquis (Cic.): diseases incident to a climate, *morbī, qui in regiōne aliqua vulgō ingruunt. To be incident to anybody, cadere in aliquem or aliquid (e.g., anybody is liable to it): alicui reī or ad aliquid objectus est aliquis (he is exposed to it)."}
+{"id":"main:12113","headword":"INCIDENT","text":"s. cāsus: rēs: Melancholy incidents, cāsus miserī, calamitōsī: an unexpected incident, cāsus imprōvīsus, inopīnātus: various incidents, rērum vicissitūdinēs: many incidents happen, incidunt saspe cāsus, etc. The incidents of a play, argūmentum fabulae (the subject generally); or rēs (general term)."}
+{"id":"main:12114","headword":"INCIDENTAL","text":"fortuitus (accidental). To make incidental mention of anything, (cāsū) in mentiōnem alicujus reī incidere. An incidental thought, cōgitātiō forte inefdens. Vid: ACCIDENTAL."}
+{"id":"main:12115","headword":"INCIDENTALLY","text":"quasi praeteriens: in trānsitū (“en passant,” Cic., Divin. in Coecil., 15, extr.; Quint., 6, 2, 2, and 7, 3, 27): strictim (only superficially): per occāsiōnem: occāsiōne oblāta (an opportunity having presented itself). To mention anything incidentally, (cāsū) in mentiōnem alicujus reī incidere. Vid: ACCIDENTALLY."}
+{"id":"main:12116","headword":"INCISED","text":"incīsus (e.g., leaves, folia)."}
+{"id":"main:12117","headword":"INCISION","text":"incīsūra (post-Augustan, Col.): ☞ incisio is rhetorical technical term = κόμμα; or grammatical technical term = caesura."}
+{"id":"main:12118","headword":"INCISORES, INCISIVE TEETH","text":"dentēs, qui dīgerunt cibum, lātī acūtīque (Plin., 11, 35, 61): dentēs, qui secant (Cels., 8, 1)."}
+{"id":"main:12119","headword":"INCITATION","text":"Vid: INCITEMENT."}

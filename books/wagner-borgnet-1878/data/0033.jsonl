@@ -1,450 +1,218 @@
-{"id":"gallico:1655","headword":"Se comporter comme un citoyen","text":"Se comporter comme un citoyen, Gero me prō cīve."}
-{"id":"gallico:1656","headword":"COMPOSER","text":"COMPOSER, Excūdō, compōnō, ēlūcubrō, condō."}
-{"id":"gallico:1657","headword":"Composé (être)","text":"Composé (être), Cōnstō, compōnor, fīō, cōnstituor."}
-{"id":"gallico:1658","headword":"COMPRENDRE","text":"COMPRENDRE, Comprehendō, intelligo, cognōscō, sentiō, capiō, percipiō, assequor, rem capiō."}
-{"id":"gallico:1659","headword":"COMPROMIS","text":"COMPROMIS, Comprōmissum, pactiō."}
-{"id":"gallico:1660","headword":"Faire un compromis","text":"Faire un compromis, Comprōmittō, comprōmissum faciō."}
-{"id":"gallico:1661","headword":"COMPTĒ","text":"COMPTE, Ratiō."}
-{"id":"gallico:1662","headword":"En ligne de compte","text":"En ligne de compte, In ratiōnem."}
-{"id":"gallico:1663","headword":"Porter en compte","text":"Porter en compte, Scrībō me alicui pecūniam dedisse."}
-{"id":"gallico:1664","headword":"Rendre ses comptes","text":"Rendre ses comptes, Ratiōnēs alicui reddō."}
-{"id":"gallico:1665","headword":"Tenir plūs compte de ... que","text":"Tenir plus compte de ... que, Tribuō plūs alicui quam."}
-{"id":"gallico:1666","headword":"Compter","text":"Compter, Numerō, adnumerō, recēnseō, percēnseō."}
-{"id":"gallico:1667","headword":"Compter sur","text":"Compter sur, Cōnfīdō, audeō, nōn timeō."}
-{"id":"gallico:1668","headword":"Vous pouvez y compter","text":"Vous pouvez y compter, Prō certō hoc tibi polliceor."}
-{"id":"gallico:1669","headword":"Compté̄","text":"Compté, Ratus."}
-{"id":"gallico:1670","headword":"CONCAVE","text":"CONCAVE, Concavus, cavus."}
-{"id":"gallico:1671","headword":"CONCEPTION","text":"CONCEPTION, Comprehēnsiō, agnitiō, phantasia."}
-{"id":"gallico:1672","headword":"Immaculée Conception","text":"Immaculée Conception, Conceptiō immaculāta B. M. V."}
-{"id":"gallico:1673","headword":"Concevoir","text":"Concevoir, Concipiō, comprehendō, colligō, accipiō, imbibō, hauriō."}
-{"id":"gallico:1674","headword":"CONCERNER","text":"CONCERNER, Pertinet, attinet, spectat, attingit."}
-{"id":"gallico:1675","headword":"CONCESSION","text":"CONCESSION, Concessiō."}
-{"id":"gallico:1676","headword":"CONCILE","text":"CONCILE, Concilium."}
-{"id":"gallico:1677","headword":"Concile œcuménique","text":"Concile œcuménique, Concilium sacrum œcūmenicum."}
-{"id":"gallico:1678","headword":"Concile national","text":"Concile national, Concilium nātiōnāle."}
-{"id":"gallico:1679","headword":"Concile provincial","text":"Concile provincial, Concilium prōvinciāle."}
-{"id":"gallico:1680","headword":"Conciliabule","text":"Conciliabule, Arcāna pactiō et factiōsa, coitiō."}
-{"id":"gallico:1681","headword":"CONCISION","text":"CONCISION, Compressiō, concīsiō."}
-{"id":"gallico:1682","headword":"D’ūne façon concīse","text":"D’une façon concise, Compresse."}
-{"id":"gallico:1683","headword":"CONCLĀVE","text":"CONCLAVE, Conclāve pontificium."}
-{"id":"gallico:1684","headword":"CONCLUSION","text":"CONCLUSION, Conclūsiō, clausula, perōrātio, epilogus."}
-{"id":"gallico:1685","headword":"Conclure","text":"Conclure, Conclūdō."}
-{"id":"gallico:1686","headword":"CONCERT","text":"CONCERT, Symphōnia, concentus."}
-{"id":"gallico:1687","headword":"Concerter (se)","text":"Concerter (se), Cōnsilia tua mēcum commūnicā."}
-{"id":"gallico:1688","headword":"Concert (de)","text":"Concert (de), Compactō, consultō, ex compositō."}
-{"id":"gallico:1689","headword":"CONCORDĒ","text":"CONCORDE, Concordia, consensus, pāx, compositiō."}
-{"id":"gallico:1690","headword":"Concorder","text":"Concorder, Concordō, congruō, cōnsentiō, idem sentiō, cum aliquō sentiō, concino."}
-{"id":"gallico:1691","headword":"CONCOURS","text":"CONCOURS, Frequentia, multitūdō."}
-{"id":"gallico:1692","headword":"CONCOURS (Aide)","text":"— (Aide), Auxilium."}
-{"id":"gallico:1693","headword":"Concurrent","text":"Concurrent, Competitor."}
-{"id":"gallico:1694","headword":"CONCUSSION","text":"CONCUSSION, Pecūlātus."}
-{"id":"gallico:1695","headword":"Concussionnaire","text":"Concussionnaire, Pecūlātor, ærāriī violātor, fūr pecūniæ pūblicæ."}
-{"id":"gallico:1696","headword":"CONDAMNATION","text":"CONDAMNATION, Damnātiō, condemnātiō."}
-{"id":"gallico:1697","headword":"Il a subi plusieurs condamnations","text":"Il a subi plusieurs condamnations, Sæpius condemnātus est, multīs jūdiciīs confossus."}
-{"id":"gallico:1698","headword":"Condamner","text":"Condamner, Damnō, condemnō, improbō, suppliciō addīcō, reprobo, rejiciō, improbō."}
-{"id":"gallico:1699","headword":"Condamner sans entendre","text":"Condamner sans entendre, Indicta causa aliquem condemnō."}
-{"id":"gallico:1700","headword":"CONDĒNSER (se)","text":"CONDENSER (se), Concrēscō."}
-{"id":"gallico:1701","headword":"CONDESCENDRE à","text":"CONDESCENDRE à, Obtemperō."}
-{"id":"gallico:1702","headword":"CONDISCIPLE","text":"CONDISCIPLE, Condiscipulus."}
-{"id":"gallico:1703","headword":"CONDITION","text":"CONDITION, Conditio, status, fortūna, ratiō, lēx, pactum, pactiō, conventio."}
-{"id":"gallico:1704","headword":"CONDUITE","text":"CONDUITE, Mōs, ūsus, modus, ductus."}
-{"id":"gallico:1705","headword":"CONDUIRE","text":"CONDUIRE, Dūcō, perdūcō."}
-{"id":"gallico:1706","headword":"Se bien conduire","text":"Se bien conduire, Bene me gero."}
-{"id":"gallico:1707","headword":"Se mal conduire","text":"Se mal conduire, Turpissime me gero."}
-{"id":"gallico:1708","headword":"Se conduire en roi","text":"Se conduire en roi, Partēs mihi regis sūmō."}
-{"id":"gallico:1709","headword":"Conducteur","text":"Conducteur, Ductor, dux, qui ōrdinem dūcit, perductor."}
-{"id":"gallico:1710","headword":"CONCLURE (un traité)","text":"CONCLURE (un traité), Contrahō, paciscor."}
-{"id":"gallico:1711","headword":"CÔ̄NE","text":"CÔNE, Cōnus."}
-{"id":"gallico:1712","headword":"CONFECTIONNER","text":"CONFECTIONNER, Cōnficiō, efficiō, faciō."}
-{"id":"gallico:1713","headword":"CONFESSION","text":"CONFESSION, Cōnfessiō sacra."}
-{"id":"gallico:1714","headword":"Confession générāle","text":"Confession générale, Tōtius vītæ maculās confessiōne ēluō."}
-{"id":"gallico:1715","headword":"Confesser","text":"Confesser, Cōnfitentibus de se reīs prō sacrō tribūnālī aurēs do."}
-{"id":"gallico:1716","headword":"Se confesser","text":"Se confesser, Ēluō animum peccātōrum sordibus, sacra confessiōne perpūrgō animum."}
-{"id":"gallico:1717","headword":"Confesseur","text":"Confesseur, Confessarius, a confessiōnibus sacris; cōnscientiæ jūdex, arbiter."}
-{"id":"gallico:1718","headword":"CONFIANCE","text":"CONFIANCE, Fīdūcia, spes certa."}
-{"id":"gallico:1719","headword":"Confiance (avoir)","text":"Confiance (avoir), Fīdo, crēdō, cōnfīdō, fīdūciam in aliquem repōnō."}
-{"id":"gallico:1720","headword":"Gagner la confiance","text":"Gagner la confiance, Mihi fidem præstruō."}
-{"id":"gallico:1721","headword":"Confier","text":"Confier, Commendō, committō, crēdō, trādō, dēmandō, cōnfīdō."}
-{"id":"gallico:1722","headword":"Cōnfīant","text":"Confiant, Fīdens, audens, fretus."}
-{"id":"gallico:1723","headword":"CONFINS","text":"CONFINS, Confīnium, fīnis, līmes, prōvinciæ extrēmum."}
-{"id":"gallico:1724","headword":"CONFIRMATION (donner la)","text":"CONFIRMATION (donner la), Chrīsmatis sacrāmentō cōnfirmō."}
-{"id":"gallico:1725","headword":"CŌNFIRMER (assurer)","text":"CONFIRMER (assurer), Cōnfirmō, stabiliō, corrōborō."}
-{"id":"gallico:1726","headword":"CONFISCATION","text":"CONFISCATION, Pūblicātiō."}
-{"id":"gallico:1727","headword":"Confisquer","text":"Confisquer, Pūblicō, prōscrībō, præcōnī subjicio."}
-{"id":"gallico:1728","headword":"CONFISERIE","text":"CONFISERIE, Cūpēdia, suāviōrēs epulæ, gulæ irrītāmenta."}
-{"id":"gallico:1729","headword":"Confiseur","text":"Confiseur, Cupedinarius."}
-{"id":"gallico:1730","headword":"CONFORMATION","text":"CONFORMATION, Cōnfōrmātiō, forma, compositiō, exōrnātiō."}
-{"id":"gallico:1731","headword":"Conformité","text":"Conformité, Convenientia, conjunctio."}
-{"id":"gallico:1732","headword":"Cōnfōrmer (se) à","text":"Conformer (se) à, Se cōnfōrmāre."}
-{"id":"gallico:1733","headword":"Cōnfōrme à","text":"Conforme à, Conveniens, cōnsonus, cōnsentāneus, congruens, concors, aptus, pār, decōrus, decens, dignus."}
-{"id":"gallico:1734","headword":"Conformément","text":"Conformément, Convenienter, congruenter, secundum, prō, congruenter."}
-{"id":"gallico:1735","headword":"CONFUSION","text":"CONFUSION, Perturbātiō, cōnfūsiō, admistiō."}
-{"id":"gallico:1736","headword":"Confondre","text":"Confondre, Permisceō, cōnfundō aliud aliō; in ūnum cōnfundō, misceō, cōnfundō."}
-{"id":"gallico:1737","headword":"Confondre qqn","text":"Confondre qqn, Aliquem in rubōrem do, rubōrem incutiō, verēcundiam afferō."}
-{"id":"gallico:1738","headword":"Confondu","text":"Confondu, Prōmiscuus, mistus, confūsus, incertus."}
-{"id":"gallico:1739","headword":"Confus","text":"Confus, Inōrdinātus, perturbātus, confūsus, inconcinnus, īnsulsus, nōn compositus."}
-{"id":"gallico:1740","headword":"Confusément","text":"Confusément, Perturbāte, confūse, incondite, insulse."}
-{"id":"gallico:1741","headword":"CONGÉ","text":"CONGÉ, Dīmissiō."}
-{"id":"gallico:1742","headword":"Prendre un congé","text":"Prendre un congé, Commeātum sūmere."}
-{"id":"gallico:1743","headword":"Expiration du congé","text":"Expiration du congé, Ad diem commeātus nōn venit."}
-{"id":"gallico:1744","headword":"Congédier","text":"Congédier, Dīmittō, āmittō, missum faciō, remittō."}
-{"id":"gallico:1745","headword":"CONGRÉGATION","text":"CONGRÉGATION, Congregātiō B. M. V., Mariāna sodālitās, sodālitium, conventus MARIÆ honōribus īnstitūtus."}
-{"id":"gallico:1746","headword":"CONJECTŪRE","text":"CONJECTURE, Conjectio, conjectūra, conjectus, opīniō, suspicio, augurātiō."}
-{"id":"gallico:1747","headword":"Fondé sur dēs conjectures","text":"Fondé sur des conjectures, Conjectūrālis, opīnābilis."}
-{"id":"gallico:1748","headword":"Conjecturer","text":"Conjecturer, Conjectō, conjicio, conjectūrum faciō, suspicor."}
-{"id":"gallico:1749","headword":"CONJOINTEMENT","text":"CONJOINTEMENT, Conjuncte, simul, conjūnctim."}
-{"id":"gallico:1750","headword":"CONJURATION","text":"CONJURATION, Conjūrātio, cōnsēnsiō."}
-{"id":"gallico:1751","headword":"Conjūrer","text":"Conjurer, Cōnspīrō, conjūrō."}
-{"id":"gallico:1752","headword":"CONNAISSANCE","text":"CONNAISSANCE, Cognitiō, agnitiō, intelligentia, notiō, scientia, perspicientia."}
-{"id":"gallico:1753","headword":"CONNAISSANCE (Notion)","text":"— (Notion), Nōtitia, notiō."}
-{"id":"gallico:1754","headword":"Connaître","text":"Connaître, Nōscō, cognōscō, agnōscō, percipiō, attendō, discō, nōn me latet, nōn me fugit, assequor, teneō, habeō."}
-{"id":"gallico:1755","headword":"Faire connaître d’avance","text":"Faire connaître d’avance, Præsignificō, prænuntiō, præmōnstrō."}
-{"id":"gallico:1756","headword":"Se faire connaître","text":"Se faire connaître, Se prōdere."}
-{"id":"gallico:1757","headword":"Connu","text":"Connu, Notus, cognitus, spectātus, perceptus, compertus, explōrātus, pervulgātus."}
-{"id":"gallico:1758","headword":"CONNIVENCE","text":"CONNIVENCE, Collūsiō."}
-{"id":"gallico:1759","headword":"Être de connivence avec","text":"Être de connivence avec, Prævāricor."}
-{"id":"gallico:1760","headword":"CONSANGUIN","text":"CONSANGUIN, Cōnsanguineus, sanguine conjunctus, conjunctiōne proximus."}
-{"id":"gallico:1761","headword":"CONSCIENCE","text":"CONSCIENCE, Cōnscientia."}
-{"id":"gallico:1762","headword":"Bonne conscience","text":"Bonne conscience, Cōnscientia bene actæ vītæ, cōnscientia recte factōrum."}
-{"id":"gallico:1763","headword":"Mauvaise conscience","text":"Mauvaise conscience, Cōnscientia sceleris, facinorum."}
-{"id":"gallico:1764","headword":"Remords de conscience","text":"Remords de conscience, Stimulī quibus mēns compungitur."}
-{"id":"gallico:1765","headword":"Homme d’ūne conscience pūre","text":"Homme d’une conscience pure, Vir integerrimæ mentis."}
-{"id":"gallico:1766","headword":"Consciencieux","text":"Consciencieux, Scrūpulōsus, religiōsus."}
-{"id":"gallico:1767","headword":"CONSÉCRATION","text":"CONSÉCRATION, Dēdicātiō, cōnsecrātiō."}
-{"id":"gallico:1768","headword":"Cōnsacrer","text":"Consacrer, Consecro, dicō, dēdicō, voveō, sacrō, religiōsum faciō, dēvoveō, inaugurō."}
-{"id":"gallico:1769","headword":"CONSEIL","text":"CONSEIL, Cōnsilium, dēlīberātiō, cōgitātiō, animadversio, ratiō, cōgitatum, consultum, sententia, monitum, monitiō, impulsus."}
-{"id":"gallico:1770","headword":"Conseil prīvé","text":"Conseil privé, Cōnsilium sānctius."}
-{"id":"gallico:1771","headword":"Dēmander un conseil","text":"Demander un conseil, Exigō cōnsilium, sententiam cōnsulō."}
-{"id":"gallico:1772","headword":"Prendre un conseil","text":"Prendre un conseil, Cōnsilium ineō, cōnsiliīs ūtor."}
-{"id":"gallico:1773","headword":"Suivre lē conseil","text":"Suivre le conseil, Monitīs me præbeō, monitīs pāreō."}
-{"id":"gallico:1774","headword":"Conseiller (verb.)","text":"Conseiller (verb.), Cōnsilior, cōnsilium do, cōnsulō, suādeō, moneō, hortor, suggerō."}
-{"id":"gallico:1775","headword":"Conseiller (subst.)","text":"Conseiller (subst.), Cōnsiliārius, suāsor, qui cōnsilium dat, hortātor."}
-{"id":"gallico:1776","headword":"CONSENTIR","text":"CONSENTIR, Cōnsentiō, idem sentiō, cum aliquō faciō, annuō."}
-{"id":"gallico:1777","headword":"CONSÉQUENCE","text":"CONSÉQUENCE, Cōnsecūtiō, cōnsequentia, connexum."}
-{"id":"gallico:1778","headword":"Conséquent","text":"Conséquent, Consequens."}
-{"id":"gallico:1779","headword":"Pār conséquent","text":"Par conséquent, Proin, proinde, itaque."}
-{"id":"gallico:1780","headword":"CONSERVATION","text":"CONSERVATION, Conservātio, custōdia, tuitiō, salūs, incolumitās."}
-{"id":"gallico:1781","headword":"Cōnserver","text":"Conserver, Cōnservō, custōdiō, tueor, servō, retineō, teneō."}
-{"id":"gallico:1782","headword":"Conservateur","text":"Conservateur, Cōnservātor, servātor, custos."}
-{"id":"gallico:1783","headword":"CONSIDÉRATION","text":"CONSIDÉRATION, Dignitās, honor, auctōritās, observantia, venerātio, cultus, reverentia, decus, laus."}
-{"id":"gallico:1784","headword":"Recouvrer son ancienne considération","text":"Recouvrer son ancienne considération, Ad pristinæ dignitātis gradum revocor."}
-{"id":"gallico:1785","headword":"Votre considération s’augmentera","text":"Votre considération s’augmentera, Crēscet dignitās tua."}
-{"id":"gallico:1786","headword":"En considération de","text":"En considération de, Causa."}
-{"id":"gallico:1787","headword":"Cōnsīdéré","text":"Considéré, Honestus, decōrus, honōrātus, spectātus, cognitus, probātus."}
-{"id":"gallico:1788","headword":"CŌNSIGNER dāns lēs annālēs","text":"CONSIGNER dans les annales, Rem annālibus mandō."}
-{"id":"gallico:1789","headword":"CONSISTANCE","text":"CONSISTANCE, Soliditās, firmitās."}
-{"id":"gallico:1790","headword":"Cōnsistant","text":"Consistant, Stabilis, firmus, fixus, solidus."}
-{"id":"gallico:1791","headword":"CONSOLATION","text":"CONSOLATION, Cōnsōlātiō, sōlātium, levāmen, levātio, medicīna, cōnfirmātiō."}
-{"id":"gallico:1792","headword":"Cōnsōler","text":"Consoler, Cōnsōlor, levō, dolōrem levō, mœrorem minuō, consōlātiōnem adhibeō, lūctum, flētum abstergō."}
-{"id":"gallico:1793","headword":"Consolateur","text":"Consolateur, Cōnsōlātor."}
-{"id":"gallico:1794","headword":"Propre à cōnsōler","text":"Propre à consoler, Cōnsōlātōrius."}
-{"id":"gallico:1795","headword":"Qui peut être consolé","text":"Qui peut être consolé, Cōnsōlābilis."}
-{"id":"gallico:1796","headword":"CŌNSOLIDER","text":"CONSOLIDER, Corrōborō, firmō, cōnfirmō, rōborō, sanciō, solidō."}
-{"id":"gallico:1797","headword":"CONSOMMER","text":"CONSOMMER, Cōnsūmō, exhauriō, cōnficiō, dissipo, comedō."}
-{"id":"gallico:1798","headword":"CONSOMPTION","text":"CONSOMPTION, Tabēs, macies."}
-{"id":"gallico:1799","headword":"Consumer lē temps","text":"Consumer le temps, Dēgō, trānsigō, vīvō."}
-{"id":"gallico:1800","headword":"Se consumer","text":"Se consumer, Intābēscō, extābēscō, langueō."}
-{"id":"gallico:1801","headword":"CONSPIRER","text":"CONSPIRER, Conjūrō, cōnspīrō, cōnsentiō."}
-{"id":"gallico:1802","headword":"CONSPUER","text":"CONSPUER, Conspuo, conspūto, spūtō aliquem fœdō."}
-{"id":"gallico:1803","headword":"CONSTANCE","text":"CONSTANCE, Constantia, firmitās, stabilitās, gravitās, æquālitās, persevērantia."}
-{"id":"gallico:1804","headword":"Constance à supporter","text":"Constance à supporter, Tolerantia, tolerātio."}
-{"id":"gallico:1805","headword":"Souffrir avec constance","text":"Souffrir avec constance, Perpetior, sufferō, patior, ferō, tolerō."}
-{"id":"gallico:1806","headword":"Cōnstant","text":"Constant, Constans, perpetuus."}
-{"id":"gallico:1807","headword":"Constamment","text":"Constamment, Cōnstanter, fortiter, æquāliter, perpetuō."}
-{"id":"gallico:1808","headword":"CONSTĀTÉ","text":"CONSTATÉ, Compertus, explōrātus, certus."}
-{"id":"gallico:1809","headword":"CONSTERNATION","text":"CONSTERNATION, Cōnsternātiō."}
-{"id":"gallico:1810","headword":"CONSTITUTION","text":"CONSTITUTION, Cōnstitūtiō, īnstitūtiō."}
-{"id":"gallico:1811","headword":"CONSTRUCTION","text":"CONSTRUCTION, Ædificātiō, cōnstrūctiō ædium, exstrūctiō."}
-{"id":"gallico:1812","headword":"Construire","text":"Construire, Exstruō, ædificō, mōlior, struō, māchinor, cōnstruō, cōnficiō, fabricor, coacervō."}
-{"id":"gallico:1813","headword":"Constructeur","text":"Constructeur, Fabricātor, architectus, artifex, ædificātor, molitor, māchinātor, fabricātor, architectus."}
-{"id":"gallico:1814","headword":"CŌNSULAT","text":"CONSULAT, Cōnsulātus."}
-{"id":"gallico:1815","headword":"Pēnser au cōnsulat","text":"Penser au consulat, Cōnsulātum spērō."}
-{"id":"gallico:1816","headword":"Briguer lē cōnsulat","text":"Briguer le consulat, Petō cōnsulātum."}
-{"id":"gallico:1817","headword":"Confier lē cōnsulat","text":"Confier le consulat, Dēmandō cōnsulātum."}
-{"id":"gallico:1818","headword":"Enlever lē cōnsulat","text":"Enlever le consulat, Cōnsulātū aliquem dejicio."}
-{"id":"gallico:1819","headword":"Cōnsul","text":"Consul, Cōnsul, reīpūblicæ princeps."}
-{"id":"gallico:1820","headword":"Consulaire","text":"Consulaire, Cōnsulāris."}
-{"id":"gallico:1821","headword":"CŌNSULTER","text":"CONSULTER, Dēlīberō, cōnsilium petō, cōnsulō."}
-{"id":"gallico:1822","headword":"CONTACT","text":"CONTACT, Attāctus."}
-{"id":"gallico:1823","headword":"CONTAGION","text":"CONTAGION, Contāgiō, fœditās, virus, venēnum, pestis, lues."}
-{"id":"gallico:1824","headword":"CONTEMPLATION","text":"CONTEMPLATION, Contemplātiō, cōnsīderātiō, cōgitātiō, mentis agitātiō."}
-{"id":"gallico:1825","headword":"Contempler","text":"Contempler, Contemplor, meditor, cōnsīderō, perspiciō, intueor, animō intueor, vīsō, invīsō."}
-{"id":"gallico:1826","headword":"Contemplateur","text":"Contemplateur, Contemplātor."}
-{"id":"gallico:1827","headword":"CONTEMPORAIN","text":"CONTEMPORAIN, Coævus."}
-{"id":"gallico:1828","headword":"CONTE","text":"CONTE, Fabula, fabella."}
-{"id":"gallico:1829","headword":"CONTENTER de (se)","text":"CONTENTER de (se), Contentus sum, satis habeō."}
-{"id":"gallico:1830","headword":"Il ne se contenta pas de","text":"Il ne se contenta pas de, Parum habuit."}
-{"id":"gallico:1831","headword":"CONTESTATION","text":"CONTESTATION, Lītigium, līs."}
-{"id":"gallico:1832","headword":"CONTESTE","text":"CONTESTE, Contrōversia."}
-{"id":"gallico:1833","headword":"Contester","text":"Contester, Pungor, rixor, contendō."}
-{"id":"gallico:1834","headword":"CONTENIR","text":"CONTENIR, Coerceō, contineō, refrēnō, comprimo, domō, reprimō, cohibeo, sedō, frēnō."}
-{"id":"gallico:1835","headword":"Se contenir","text":"Se contenir, Temperō, moderor."}
-{"id":"gallico:1836","headword":"CONTINUATION","text":"CONTINUATION, Continuātiō, perpetuitās."}
-{"id":"gallico:1837","headword":"Continuer","text":"Continuer, Persevērō, exsequor, pergō, continuō."}
-{"id":"gallico:1838","headword":"CONTINUITÉ","text":"CONTINUITÉ, Cursus, perpetuitās, perennitas, continuātiō, diūturnitās, tenor."}
-{"id":"gallico:1839","headword":"Continu","text":"Continu, Continuus, perpetuus, perennis, constans."}
-{"id":"gallico:1840","headword":"Rendre continu","text":"Rendre continu, Perpetuō, continuō."}
-{"id":"gallico:1841","headword":"Continuel","text":"Continuel, Perennis, jugis continuātus, perpetuus."}
-{"id":"gallico:1842","headword":"Continuellement","text":"Continuellement, Jūgiter, perpetuō, semper, cōnstanter."}
-{"id":"gallico:1843","headword":"CONTORSION","text":"CONTORSION, Distortiō."}
-{"id":"gallico:1844","headword":"CONTOUR","text":"CONTOUR, Līneāmentum, ductus līneārum."}
-{"id":"gallico:1845","headword":"CONTRACTION","text":"CONTRACTION, Contractiō, brevitās."}
-{"id":"gallico:1846","headword":"CONTREDIRE","text":"CONTREDIRE, Contrādīcō, reclāmō, refrāgor, adversor."}
-{"id":"gallico:1847","headword":"Se contredire","text":"Se contredire, Sibimet contrādīcere."}
-{"id":"gallico:1848","headword":"CONTRARIÉTÉS","text":"CONTRARIÉTÉS, Trīcæ."}
-{"id":"gallico:1849","headword":"CONTRASTE","text":"CONTRASTE, Oppositio."}
-{"id":"gallico:1850","headword":"CONTRAT","text":"CONTRAT, Pactum, pactiō, conventum, conventio."}
-{"id":"gallico:1851","headword":"CONTRE","text":"CONTRE, Contrā, adversum, adversus."}
-{"id":"gallico:1852","headword":"CONTRAĪRE","text":"CONTRAIRE, Adversus, contrārius, incommodus, sinister, aliēnus, molestus, inīquus."}
-{"id":"gallico:1853","headword":"Lē Sénat décida lē contraīre","text":"Le Sénat décida le contraire, Senātus contrārium sēnsit."}
-{"id":"gallico:1854","headword":"Au contraīre","text":"Au contraire, E contrāriō."}
-{"id":"gallico:1855","headword":"Bien au contraīre","text":"Bien au contraire, Longe secus."}
-{"id":"gallico:1856","headword":"Contrairement à","text":"Contrairement à, Contrā, aliter, secus."}
-{"id":"gallico:1857","headword":"A CONTRE CŒUR","text":"A CONTRE CŒUR, Repugnanter, invīte."}
-{"id":"gallico:1858","headword":"CONTRÉE","text":"CONTRÉE, Regiō, tractus, ora."}
-{"id":"gallico:1859","headword":"CONTREFAIRE","text":"CONTREFAIRE, Fingō, simulo, imitor."}
-{"id":"gallico:1860","headword":"Contrefait","text":"Contrefait, Distortus, contortus."}
-{"id":"gallico:1861","headword":"A CONTRE TEMPS","text":"A CONTRE TEMPS, Intempestīve."}
-{"id":"gallico:1862","headword":"CONTRIBUTIONS (lever dēs)","text":"CONTRIBUTIONS (lever des), A cīvitātibus pecūniam imperō."}
-{"id":"gallico:1863","headword":"Contribuable","text":"Contribuable, Ærārius."}
-{"id":"gallico:1864","headword":"CONTRITION","text":"CONTRITION, Dolor animī ex crīminum recordātiōne susceptus."}
-{"id":"gallico:1865","headword":"CONTRŌVERSE","text":"CONTROVERSE, Contrōversia."}
-{"id":"gallico:1866","headword":"Contrōversé","text":"Controversé, Contrōversus, lītigiōsus, dubius."}
-{"id":"gallico:1867","headword":"CONVENANCE","text":"CONVENANCE, Decentia, convenientia, venustās, decorum, ōrdō, concinnitās."}
-{"id":"gallico:1868","headword":"Convenir","text":"Convenir, Congruō, conveniō."}
-{"id":"gallico:1869","headword":"Convient (il)","text":"Convient (il), Decet, convenit, decorum est, æquum est, pār est, dignum est."}
-{"id":"gallico:1870","headword":"Convenable","text":"Convenable, Conveniens, appositus, aptus, accommodātus, bellus, rectus, tempestīvus."}
-{"id":"gallico:1871","headword":"Convenablement","text":"Convenablement, Convenienter, apposite, commode, bene, recte, commodum, idōnee, apte, decenter."}
-{"id":"gallico:1872","headword":"CONVENTION","text":"CONVENTION, Pactiō, pactum, conditio, fœdus, conventum, constitūtum."}
-{"id":"gallico:1873","headword":"Convenir de","text":"Convenir de, Paciscor, dēpaciscor, pactiōnem faciō."}
-{"id":"gallico:1874","headword":"CONVERSATION","text":"CONVERSATION, Dictiō."}
-{"id":"gallico:1875","headword":"Converser","text":"Converser, Sermōcinor, sermōnem habeō, colloquor, cōnfābulor."}
-{"id":"gallico:1876","headword":"CONVERSION","text":"CONVERSION, Ēmendātiō morum, vītæ correctioris studium."}
-{"id":"gallico:1877","headword":"Convertir","text":"Convertir, E gurgite peccātōrum extrahō aliquem."}
-{"id":"gallico:1878","headword":"Convertir (se)","text":"Convertir (se), Redeō in viam, abstineō a sceleribus, ad frūgem redeō."}
-{"id":"gallico:1879","headword":"CONVEXE","text":"CONVEXE, Convexus."}
-{"id":"gallico:1880","headword":"CONVICTION","text":"CONVICTION, Persuāsiō."}
-{"id":"gallico:1881","headword":"Convaincre","text":"Convaincre, Persuadeo, fidem faciō, ad crēdendum dūcō, cōgō, revincō."}
-{"id":"gallico:1882","headword":"CONVĪVE","text":"CONVIVE, Convīva, socius ad epulās, convīctor, prānsor."}
-{"id":"gallico:1883","headword":"CONVOCATION","text":"CONVOCATION, Convocātio, conventus, congregātiō, vocātus, arcessītus."}
-{"id":"gallico:1884","headword":"Convoquer","text":"Convoquer, Convocō, vocō, concieō, advocō, congregō, arcessō, adesse jubeō, concitō."}
-{"id":"gallico:1885","headword":"CONVOITER","text":"CONVOITER, Ligūriō."}
-{"id":"gallico:1886","headword":"COPEAUX","text":"COPEAUX, Rāmenta."}
-{"id":"gallico:1887","headword":"COPIE (envoyer ūne)","text":"COPIE (envoyer une), Epistolæ exemplum mittō."}
-{"id":"gallico:1888","headword":"Cōpier","text":"Copier, Trānscrībō, exscrībō, dēscrībō."}
-{"id":"gallico:1889","headword":"Copiste","text":"Copiste, Librārius."}
-{"id":"gallico:1890","headword":"COQ","text":"COQ, Gallus."}
-{"id":"gallico:1891","headword":"COQUILLE","text":"COQUILLE, Concha, testa."}
-{"id":"gallico:1892","headword":"COQUIN","text":"COQUIN, Furcifer, scelestus."}
-{"id":"gallico:1893","headword":"CORBEAU","text":"CORBEAU, Corvus."}
-{"id":"gallico:1894","headword":"CORBEILLE","text":"CORBEILLE, Corbis, canistrum, cista, fiscina, sporta."}
-{"id":"gallico:1895","headword":"CORDAGE","text":"CORDAGE, Restis."}
-{"id":"gallico:1896","headword":"CORDE","text":"CORDE, Fūnis, fūniculus."}
-{"id":"gallico:1897","headword":"La corde au cou","text":"La corde au cou, Obtorta gula."}
-{"id":"gallico:1898","headword":"Cordonnier","text":"Cordonnier, Sūtor."}
-{"id":"gallico:1899","headword":"CORNE","text":"CORNE, Cornu."}
-{"id":"gallico:1900","headword":"Corné","text":"Corné, Corneolus, corneus."}
-{"id":"gallico:1901","headword":"CORNEILLE","text":"CORNEILLE, Cornīx."}
-{"id":"gallico:1902","headword":"CORPS","text":"CORPS, Corpus."}
-{"id":"gallico:1903","headword":"Qui a un corps","text":"Qui a un corps, Corporeus, corporātus."}
-{"id":"gallico:1904","headword":"Corps (garde du)","text":"Corps (garde du), Stīpātor."}
-{"id":"gallico:1905","headword":"CORRECTION","text":"CORRECTION, Ēmendātiō."}
-{"id":"gallico:1906","headword":"CORRECTION (Châtiment)","text":"— (Châtiment), Verberātio, pulsātiō."}
-{"id":"gallico:1907","headword":"Corriger","text":"Corriger, Corrigō, emendō, correctiōnem adhibeō, aliquem ab errōre āverto."}
-{"id":"gallico:1908","headword":"Corriger (Châtier)","text":"— (Châtier), Verberō, pūnio."}
-{"id":"gallico:1909","headword":"Corriger un discours","text":"Corriger un discours, Ōrātiōnem limō, perpoliō, expoliō."}
-{"id":"gallico:1910","headword":"Correct","text":"Correct, Līmātus."}
-{"id":"gallico:1911","headword":"Correctement","text":"Correctement, Ēmendāte, castīgāte."}
-{"id":"gallico:1912","headword":"CORRŌBORER","text":"CORROBORER, Rōborō, corrōborō."}
-{"id":"gallico:1913","headword":"CORRUPTION","text":"CORRUPTION, Corruptio."}
-{"id":"gallico:1914","headword":"Corrompre","text":"Corrompre, Corrumpō, dēprāvō, vitiō, in vitium impellō, dēstruō, infuscō."}
-{"id":"gallico:1915","headword":"Corrupteur","text":"Corrupteur, Corruptor, largītor."}
-{"id":"gallico:1916","headword":"Corrompu","text":"Corrompu, Vitiōsus, convictus, dēprāvātus, corruptus, prōflīgātus."}
-{"id":"gallico:1917","headword":"Avec corruption","text":"Avec corruption, Corrupte, male, prāve nēquiter."}
-{"id":"gallico:1918","headword":"CORSAIRE","text":"CORSAIRE, Pīrāta."}
-{"id":"gallico:1919","headword":"De corsaire","text":"De corsaire, Pīrāticus."}
-{"id":"gallico:1920","headword":"CORTÉGE","text":"CORTÉGE, Comitātus, assectātiō, comitum multitūdō, chorus, caterva, stīpātiō."}
-{"id":"gallico:1921","headword":"Il a un long cortége","text":"Il a un long cortége, Comitātum habet amplum."}
-{"id":"gallico:1922","headword":"Qui fait cortége","text":"Qui fait cortége, Assectātor, assecla."}
-{"id":"gallico:1923","headword":"CORYPHÉE","text":"CORYPHÉE, Coryphæus, dux, princeps."}
-{"id":"gallico:1924","headword":"COSTUME","text":"COSTUME, Vestīmentum, vestis, vestītus."}
-{"id":"gallico:1925","headword":"CÔTE","text":"CÔTE, Costa."}
-{"id":"gallico:1926","headword":"CÔTE (Littoral)","text":"— (Littoral), Littus, ora."}
-{"id":"gallico:1927","headword":"CÔTOYER","text":"CÔTOYER, Littus radō, circumveho."}
-{"id":"gallico:1928","headword":"De ce côté-là","text":"De ce côté-là, Ab ultro, hūc illuc."}
-{"id":"gallico:1929","headword":"De l’autre côté","text":"De l’autre côté, Altrīnsecus, e regiōne, ex altera parte."}
-{"id":"gallico:1930","headword":"De quelque côté","text":"De quelque côté, Aliqua, per aliquam partem."}
-{"id":"gallico:1931","headword":"De tous cô̄tés","text":"De tous côtés, Quaquaversus."}
-{"id":"gallico:1932","headword":"D’un côté, de l’autre","text":"D’un côté, de l’autre, Cum, tum."}
-{"id":"gallico:1933","headword":"Laisser de côté","text":"Laisser de côté, Contemnō."}
-{"id":"gallico:1934","headword":"Mettre de côté","text":"Mettre de côté, Sēpōnō, sēgregō, sēparō."}
-{"id":"gallico:1935","headword":"COTHURNE","text":"COTHURNE, Cothurnus."}
-{"id":"gallico:1936","headword":"COU","text":"COU, Collum, cervīcī subjecta pars."}
-{"id":"gallico:1937","headword":"Se jeter au cou","text":"Se jeter au cou, In collum alicui invādō."}
-{"id":"gallico:1938","headword":"Couper lē cou","text":"Couper le cou, Collum alicujus secō."}
-{"id":"gallico:1939","headword":"COUCHER (dēs astres)","text":"COUCHER (des astres), Obitus, occāsus."}
-{"id":"gallico:1940","headword":"Se coucher","text":"Se coucher, Lectō me commendō, dēcumbō."}
-{"id":"gallico:1941","headword":"Il va se coucher","text":"Il va se coucher, Dormītum se cōnfert."}
-{"id":"gallico:1942","headword":"Couché (être)","text":"Couché (être), Cubo, recumbō, accumbō, quiēscō, jaceō."}
-{"id":"gallico:1943","headword":"COUDE","text":"COUDE, Cubitus."}
-{"id":"gallico:1944","headword":"COUDRE","text":"COUDRE, Suō, cōnsuō."}
-{"id":"gallico:1945","headword":"Coudre à","text":"Coudre à, Assuō, suendō annecto."}
-{"id":"gallico:1946","headword":"Coudre dāns","text":"Coudre dans, Īnsuō, inclūdō."}
-{"id":"gallico:1947","headword":"COULER","text":"COULER, Fluō, exeō, effluō, fundor, ēmānō."}
-{"id":"gallico:1948","headword":"Couler à travers","text":"Couler à travers, Perfluō."}
-{"id":"gallico:1949","headword":"Couler dāns","text":"Couler dans, Influō, illator."}
-{"id":"gallico:1950","headword":"Couler de tous cô̄tés","text":"Couler de tous côtés, Diffluō, liquēscō, fluō."}
-{"id":"gallico:1951","headword":"Coulé à fond","text":"Coulé à fond, Dēmersus."}
-{"id":"gallico:1952","headword":"COULEUR","text":"COULEUR, Color, figmentum."}
-{"id":"gallico:1953","headword":"Ses couleurs disparaissent","text":"Ses couleurs disparaissent, Color dēfluit."}
-{"id":"gallico:1954","headword":"Colōrer","text":"Colorer, Colōrō, tingō, colōrem indūcō, colōre imbuō."}
-{"id":"gallico:1955","headword":"COUP","text":"COUP, Pulsātiō, verberātio, percussiō, ictus."}
-{"id":"gallico:1956","headword":"Appliquer un coup de poing","text":"Appliquer un coup de poing, Pugnō icō."}
-{"id":"gallico:1957","headword":"Frapper à coups de pied","text":"Frapper à coups de pied, Calibus impetō."}
-{"id":"gallico:1958","headword":"Porter un coup mortel","text":"Porter un coup mortel, Graviter lædō."}
-{"id":"gallico:1959","headword":"Percé de coups","text":"Percé de coups, Multīs plagīs cōnfectus."}
-{"id":"gallico:1960","headword":"A coups d’épingle","text":"A coups d’épingle, Minūtissimīs ictibus."}
-{"id":"gallico:1961","headword":"Tout à coup","text":"Tout à coup, Repente, subitō, repentīnō."}
-{"id":"gallico:1962","headword":"Coupable","text":"Coupable, Sōns, nocens, reus, crīminōsus, suspiciōsus."}
-{"id":"gallico:1963","headword":"Se rendre coupable","text":"Se rendre coupable, Peccō, dēlinquō."}
-{"id":"gallico:1964","headword":"COUPE","text":"COUPE, Crātēr, pōculum, crātēra, scyphus, calix."}
-{"id":"gallico:1965","headword":"COUPE (action de couper)","text":"COUPE (action de couper), Sectiō, cōnsectiō."}
-{"id":"gallico:1966","headword":"Couper","text":"Couper, Incidō, cædō, resecō, præcīdō, amputō, secūrim injicio, dētruncō, secō."}
-{"id":"gallico:1967","headword":"Couper autour","text":"Couper autour, Circumseco, circumcīdō."}
-{"id":"gallico:1968","headword":"Couper court à","text":"Couper court à, Præcīdere semel."}
-{"id":"gallico:1969","headword":"Couper en morceaux","text":"Couper en morceaux, Concēdō, cædō, trucīdō, secō."}
-{"id":"gallico:1970","headword":"Couper pār lē milieu","text":"Couper par le milieu, Intercidō, interscindō."}
-{"id":"gallico:1971","headword":"COUR","text":"COUR, Aula, atrium, rēgia."}
-{"id":"gallico:1972","headword":"Cour (basse)","text":"Cour (basse), Cōrs, area vīllæ, spatium intrā māceriem."}
-{"id":"gallico:1973","headword":"COURAGE","text":"COURAGE, Fortitūdō, magnitūdō animī, virtūs, vis, rōbur."}
-{"id":"gallico:1974","headword":"Perdre courage","text":"Perdre courage, Animō dēficiō, animō concidō."}
-{"id":"gallico:1975","headword":"Rendre courage","text":"Rendre courage, Ērigō animum dēpressum, recreō afflictum."}
-{"id":"gallico:1976","headword":"Reprendre courage","text":"Reprendre courage, Animum reficiō, me colligō, animum resūmō, revocō."}
-{"id":"gallico:1977","headword":"Courage!","text":"Courage! Macte, age, agedum, euge."}
-{"id":"gallico:1978","headword":"Courageux","text":"Courageux, Animōsus, plēnus animī, plēnus rōboris, intrepidus, fortis, strēnuus."}
-{"id":"gallico:1979","headword":"Courageusement","text":"Courageusement, Fortiter, virīliter, cōnstanter, ācriter, strēnue, animōse."}
-{"id":"gallico:1980","headword":"Supporter courageusement","text":"Supporter courageusement, Fortiter ferō."}
-{"id":"gallico:1981","headword":"COURANT (n’être pas au... dēs affaires)","text":"COURANT (n’être pas au... des affaires), In rēbus tīrō ac rudis sum."}
-{"id":"gallico:1982","headword":"COURANT (lē... est rapide)","text":"COURANT (le... est rapide), Citātum fertur men."}
-{"id":"gallico:1983","headword":"En dēscendant lē courant","text":"En descendant le courant, Flūmine secundō."}
-{"id":"gallico:1984","headword":"En remontant lē courant","text":"En remontant le courant, Flūmine adversō."}
-{"id":"gallico:1985","headword":"COURBURE","text":"COURBURE, Aduncitās, īnflexiō."}
-{"id":"gallico:1986","headword":"Courber","text":"Courber, Flectō, īnflectō, torqueō, intorqueō, curvō, arcuō."}
-{"id":"gallico:1987","headword":"Courber (se)","text":"Courber (se), Incurvēscō, incurvō."}
-{"id":"gallico:1988","headword":"Courbé","text":"Courbé, Incurvus, curvātus, curvus."}
-{"id":"gallico:1989","headword":"COURONNE","text":"COURONNE, Corona, diadēma, sertum, īnsigne rēgnī, īnsigne rēgium."}
-{"id":"gallico:1990","headword":"Couronne de laurier","text":"Couronne de laurier, Laurea, corona laurea."}
-{"id":"gallico:1991","headword":"Couronnement (mettre lē... à un ouvrage)","text":"Couronnement (mettre le... à un ouvrage), Impōnere fastīgium operī."}
-{"id":"gallico:1992","headword":"Couronner","text":"Couronner, Corōnō, coronam impōnō, corona dōnō."}
-{"id":"gallico:1993","headword":"Couronné de","text":"Couronné de, Laureātus."}
-{"id":"gallico:1994","headword":"Qui se rapporte aux couronnes","text":"Qui se rapporte aux couronnes, Corōnārius."}
-{"id":"gallico:1995","headword":"COURROIE (de soulier)","text":"COURROIE (de soulier), Corrigia, lōrum."}
-{"id":"gallico:1996","headword":"COURROUCÉ CONTRE (être)","text":"COURROUCÉ CONTRE (être), Succēnseō, īrāscor."}
-{"id":"gallico:1997","headword":"COURSE","text":"COURSE, Cursus, iter, nāvigātio."}
-{"id":"gallico:1998","headword":"Courir","text":"Courir, Currō, cursum teneō, cursum currō."}
-{"id":"gallico:1999","headword":"Courir à travers","text":"Courir à travers, Percurrō."}
-{"id":"gallico:2000","headword":"Courir çà et là","text":"Courir çà et là, Ēvagor, vagor, circumcursō, dēcēdō via, concursor, discurro."}
-{"id":"gallico:2001","headword":"Courir ensemble","text":"Courir ensemble, Concurrō, conveniō, convolō, fugiō, concursō, cōnfluō, concursus faciō."}
-{"id":"gallico:2002","headword":"Courir hors","text":"Courir hors, Excurrō."}
-{"id":"gallico:2003","headword":"Courir vers","text":"Courir vers, Accurrō, aliquō contendō, advolō, me cōnferō, concurrō."}
-{"id":"gallico:2004","headword":"En courant","text":"En courant, Cursim."}
-{"id":"gallico:2005","headword":"Coureur","text":"Coureur, Cursor."}
-{"id":"gallico:2006","headword":"Courrier","text":"Courrier, Tabellārius, qui litterās fert, nuntius, cursor."}
-{"id":"gallico:2007","headword":"COURTOIS","text":"COURTOIS, Urbānus, comis, ēlegāns mōribus."}
-{"id":"gallico:2008","headword":"COUSIN","text":"COUSIN, Patruēlis, cōnsobrīnus."}
-{"id":"gallico:2009","headword":"Couteau","text":"Couteau, Culter."}
-{"id":"gallico:2010","headword":"COÛTER","text":"COÛTER, Cōnstō, valeō."}
-{"id":"gallico:2011","headword":"Coûte que coûte","text":"Coûte que coûte, Quantī quantī."}
-{"id":"gallico:2012","headword":"COUTUME","text":"COUTUME, Mōs, cōnsuētūdō, rītus, īnstitūtum, ūsus."}
-{"id":"gallico:2013","headword":"Coutume (avoir)","text":"Coutume (avoir), Assoleō, soleō."}
-{"id":"gallico:2014","headword":"Changer ūne coutume","text":"Changer une coutume, A vetere consuētūdine recēdō."}
-{"id":"gallico:2015","headword":"S’éloigner de la coutume","text":"S’éloigner de la coutume, A consuētūdine longissime discēdō."}
-{"id":"gallico:2016","headword":"Garder ūne coutume","text":"Garder une coutume, Hāc consuētūdine ūtor, veterum consuētūdinem servō."}
-{"id":"gallico:2017","headword":"Revenir aux vieilles coutumes","text":"Revenir aux vieilles coutumes, Ad consuētūdinem redeō."}
-{"id":"gallico:2018","headword":"Contre la coutume","text":"Contre la coutume, Præter mōrem, nōn ex more."}
-{"id":"gallico:2019","headword":"COUVER","text":"COUVER, Ova incubāre."}
-{"id":"gallico:2020","headword":"COUVERCLE","text":"COUVERCLE, Operculum."}
-{"id":"gallico:2021","headword":"COUVERTURE","text":"COUVERTURE, Operīmentum, tegmen, tegumentum."}
-{"id":"gallico:2022","headword":"Couvrir","text":"Couvrir, Cooperiō, tegō, obnūbō, vēlō, operiō, vestiō, occulō, occultō, abscondō."}
-{"id":"gallico:2023","headword":"Se couvrir de crimes","text":"Se couvrir de crimes, Scelus scelere cumulō."}
-{"id":"gallico:2024","headword":"CRABE","text":"CRABE, Cancer."}
-{"id":"gallico:2025","headword":"CRACHAT","text":"CRACHAT, Spūtum."}
-{"id":"gallico:2026","headword":"Cracher","text":"Cracher, Exscreō, spuō."}
-{"id":"gallico:2027","headword":"CRAIE","text":"CRAIE, Crēta."}
-{"id":"gallico:2028","headword":"Blanchi avec de la craie","text":"Blanchi avec de la craie, Crētātus, crēta īnfectus."}
-{"id":"gallico:2029","headword":"CRAINTE","text":"CRAINTE, Metus, timor, formidō, pavor."}
-{"id":"gallico:2030","headword":"Crainte (sans)","text":"Crainte (sans), Impavide, audācter, impavidus, audāx, intrepidus."}
-{"id":"gallico:2031","headword":"Causer dēs craintes","text":"Causer des craintes, Metum injicio."}
-{"id":"gallico:2032","headword":"Dissiper dēs craintes","text":"Dissiper des craintes, Metū līberō."}
-{"id":"gallico:2033","headword":"Craindre","text":"Craindre, Horreō, timeō, metuō, formidō, paveo, vereor, metum habeō, extimēscō, reformīdo, afficior timōre."}
-{"id":"gallico:2034","headword":"Craindre de","text":"Craindre de, Vereor."}
-{"id":"gallico:2035","headword":"Je crains de ne pouvoir vous satisfaire","text":"Je crains de ne pouvoir vous satisfaire, Vereor ut tibi faciam satis."}
-{"id":"gallico:2036","headword":"Cesser de craindre","text":"Cesser de craindre, Timōrem dēpōnō."}
-{"id":"gallico:2037","headword":"CRAQUEMENT","text":"CRAQUEMENT, Crepitus."}
-{"id":"gallico:2038","headword":"Craquer","text":"Craquer, Crepō."}
-{"id":"gallico:2039","headword":"CRATÈRE","text":"CRATÈRE, Crātēr."}
-{"id":"gallico:2040","headword":"CRÉANCIER","text":"CRÉANCIER, Crēditor."}
-{"id":"gallico:2041","headword":"CRÉATION","text":"CRÉATION, Creātiō."}
-{"id":"gallico:2042","headword":"Créātūre","text":"Créature, Creātūra."}
-{"id":"gallico:2043","headword":"Créer","text":"Créer, Creo, gignō, faciō."}
-{"id":"gallico:2044","headword":"DIEU a créé l’univers","text":"DIEU a créé l’univers, Ex nihilo prōcreāvit omnia DEUS."}
-{"id":"gallico:2045","headword":"Créer roi","text":"Créer roi, Rēgem appello, jubeō; rēgnum alicui dēferō."}
-{"id":"gallico:2046","headword":"Créateur","text":"Créateur, Creātor, effector."}
-{"id":"gallico:2047","headword":"CRÉ̄DIT","text":"CRÉDIT, Grātia."}
-{"id":"gallico:2048","headword":"Qui a du cré̄dit","text":"Qui a du crédit, Grātiōsus."}
-{"id":"gallico:2049","headword":"Être en grand cré̄dit","text":"Être en grand crédit, Summum apud aliquem locum teneō."}
-{"id":"gallico:2050","headword":"Cōnserver son cré̄dit","text":"Conserver son crédit, Tueor grātiam."}
-{"id":"gallico:2051","headword":"Diminuer lē cré̄dit de qqn","text":"Diminuer le crédit de qqn, Fidem īnfirmō."}
-{"id":"gallico:2052","headword":"Ruīner lē cré̄dit","text":"Ruiner le crédit, Opes ēvertō."}
-{"id":"gallico:2053","headword":"CRÉDULITÉ","text":"CRÉDULITÉ, Crēdulitās, crēdendī facilitās."}
-{"id":"gallico:2054","headword":"Cré̄dule","text":"Crédule, Crēdulus, simplex."}
-{"id":"gallico:2055","headword":"CRÉPIR","text":"CRÉPIR, Sublinō."}
-{"id":"gallico:2056","headword":"CRÉPU","text":"CRÉPU, Crispus."}
-{"id":"gallico:2057","headword":"CRÉPUSCULE","text":"CRÉPUSCULE, Crepusculum."}
-{"id":"gallico:2058","headword":"CRÈ̄TĒ","text":"CRÈTE, Crista."}
-{"id":"gallico:2059","headword":"Qui a ūne crè̄te","text":"Qui a une crète, Cristātus."}
-{"id":"gallico:2060","headword":"CRÈ̄TE d’ūne montagne","text":"CRÈTE d’une montagne, Montis vertex."}
-{"id":"gallico:2061","headword":"CREVASSE","text":"CREVASSE, Rīma."}
-{"id":"gallico:2062","headword":"CRÈVE-CŒUR","text":"CRÈVE-CŒUR, Cordolium, dolor cordis."}
-{"id":"gallico:2063","headword":"CREUX","text":"CREUX, Lacūna, hiātus."}
-{"id":"gallico:2064","headword":"Creuser","text":"Creuser, Fodiō, effodio, perfodio, cavō, excavo."}
-{"id":"gallico:2065","headword":"Creux","text":"Creux, Cavus, concavus."}
-{"id":"gallico:2066","headword":"CRĪ (de guerre)","text":"CRI (de guerre), Clāmor, vōciferātio."}
-{"id":"gallico:2067","headword":"Transmettre lē crī","text":"Transmettre le cri, Clāmōrem proximīs trādō, clāmōrem arcto."}
-{"id":"gallico:2068","headword":"Exciter lēs cris","text":"Exciter les cris, Clāmōrem moveō, excitō."}
-{"id":"gallico:2069","headword":"Pousser dēs eris","text":"Pousser des eris, Clāmōrem edo, tollō, profundō, vōciferor."}
-{"id":"gallico:2070","headword":"Répondre aux cris","text":"Répondre aux cris, Clāmōrem reddō."}
-{"id":"gallico:2071","headword":"Crier aux armēs","text":"Crier aux armes, Conclāmō ad arma."}
-{"id":"gallico:2072","headword":"Crier","text":"Crier, Clāmō, vociferō, clāmōrem do, personō, inclāmō, ejulō, vocō."}
-{"id":"gallico:2073","headword":"Criard","text":"Criard, Clāmōsus, raucus."}
-{"id":"gallico:2074","headword":"CRIBLE","text":"CRIBLE, Crībrum."}
-{"id":"gallico:2075","headword":"Criblé de blessures","text":"Criblé de blessures, Vulneribus cōnfectus."}
-{"id":"gallico:2076","headword":"CRIME","text":"CRIME, Scelus, flāgitium, nefas, dēlictum, crīmen, peccātum, facinus, maleficium, noxia, noxa, culpa."}
-{"id":"gallico:2077","headword":"Crime capital","text":"Crime capital, Crīmen capitāle, capite aliquem accūsō."}
-{"id":"gallico:2078","headword":"Pousser au crime","text":"Pousser au crime, Ad facinus addūcō, impellō."}
-{"id":"gallico:2079","headword":"Il a commis un grand crime","text":"Il a commis un grand crime, Commīsit magnum flāgitium, magnum admīsit in se facinus."}
-{"id":"gallico:2080","headword":"Criminel","text":"Criminel, Scelerātus, scelestus, nefārius, facinorōsus, flāgitiōsus, maleficus."}
-{"id":"gallico:2081","headword":"Criminellement","text":"Criminellement, Scelerāte."}
-{"id":"gallico:2082","headword":"CRIN","text":"CRIN, Seta."}
-{"id":"gallico:2083","headword":"CRĪNIÈ̄RE","text":"CRINIÈRE, Juba."}
-{"id":"gallico:2084","headword":"Qui porte crīniè̄re","text":"Qui porte crinière, Jubātus."}
-{"id":"gallico:2085","headword":"CRITIQUE","text":"CRITIQUE, Reprehēnsiō."}
-{"id":"gallico:2086","headword":"Critiquer","text":"Critiquer, Lacerō, dīlacerō, dīlaniō, improbō, rejiciō, vitupero."}
-{"id":"gallico:2087","headword":"Critique","text":"Critique, Vituperātor, reprehēnsor."}
-{"id":"gallico:2088","headword":"CROC","text":"CROC, crochet, Uncus."}
-{"id":"gallico:2089","headword":"Crochu","text":"Crochu, Hāmātus, aduncus, uncīnātus."}
-{"id":"gallico:2090","headword":"CROCODĪLE","text":"CROCODILE, Crocodīlus."}
-{"id":"gallico:2091","headword":"CROÎTRE","text":"CROÎTRE, Crēscō, augēscō, adolesco, ingravēscō, serpō, surgo, ascendō."}
-{"id":"gallico:2092","headword":"CROIX","text":"CROIX, Crux, patibulum."}
-{"id":"gallico:2093","headword":"Crucifier","text":"Crucifier, Crucī affīgere."}
-{"id":"gallico:2094","headword":"CRUCIFIX","text":"CRUCIFIX, Imāgō Christī crucī affixī."}
-{"id":"gallico:2095","headword":"Faire lē signe de la croix","text":"Faire le signe de la croix, Cruce me signō."}
-{"id":"gallico:2096","headword":"Croiser en sautoir","text":"Croiser en sautoir, Decussō."}
-{"id":"gallico:2097","headword":"CROIRE","text":"CROIRE, Crēdō, fidem habeō, auctōritātem tribuō, putō, exīstimō, cēnseo, jūdicō."}
-{"id":"gallico:2098","headword":"Ne croyez pas lē premier vēnū","text":"Ne croyez pas le premier venu, Ne cujusvis testimōniīs fidem adjungās."}
-{"id":"gallico:2099","headword":"Il ne faut pas croire tout lē monde","text":"Il ne faut pas croire tout le monde, Quibusdam fidem et auctōritātem justa suspicio dērogāvit."}
-{"id":"gallico:2100","headword":"Croyable","text":"Croyable, Crēdibilis, probābilis, vērisimilis."}
-{"id":"gallico:2101","headword":"CRUAUTÉ","text":"CRUAUTÉ, Sævitia, crūdēlitās, feritās, immānitās, acerbitās, inhūmānitās, violentia."}
-{"id":"gallico:2102","headword":"Cruel","text":"Cruel, Crūdēlis, dūrus, inhūmānus, nātūra asper, barbarus atque immānis, īnfestus, ferus, sævus."}
-{"id":"gallico:2103","headword":"Qui a l’air cruel","text":"Qui a l’air cruel, Truculentus."}
-{"id":"gallico:2104","headword":"Cruellement","text":"Cruellement, Crūdēliter, dure, acerbe, cum cruciātū, truculenter, atrōciter."}
+{"id":"html:INTERPONO","headword":"INTERPŌNŌ","text":"INTERPŌNŌ, is, pŏsŭī, pŏsĭtum, ere, a. Mettre entre, insérer. Syn. Interjicio, in mediō collocō. Adv. Facēte. Phras. 1. Mediæ ōrātiōnī leviōra argūmenta interpōnimus, au milieu du discours, nous plaçons des arguments plus faibles. Leviōra argūmenta mediæ ōrātiōnī inteximus, inclūdimus, īnserimus, interjicimus; in mediam ōrātiōnem conjicimus, cōnferimus; leviōribus argūmentīs in media ōrātiōne locum damus. 2. Hīs me causīs nōn interpōnam, je ne me mêlerai pas à ces affaires. In rēs tam ancipitēs et tumultuōsās me nōn immittam; nōn īnferam, nōn intrūdam, nōn offeram, nōn implicābō, nōn miscēbō; cūrandō aliēna nōn me eo sciens prūdēnsque dēmittam, unde exitum videam nullum. Cf. Implicō. Usus: Sæpe etiam versus interpōnitur. Se, suam fidem in aliquam rem interpōnere. Auctōritātem suam ac operam, studium, labōrem prō aliquō interpōnere. Nōn interpōnō meum jūdicium. Audāciæ alicujus se, lēgem, religiōnem interpōnere."}
+{"id":"html:INTERPOSITIO","headword":"INTERPŎSĬTĬŌ","text":"INTERPŎSĬTĬŌ, ōnis, f. Interposition. Epith. Difficilior. Usus: Cum personārum certārum interpositiōne."}
+{"id":"html:INTERPOSITUS","headword":"INTERPŎSĬTŬS","text":"INTERPŎSĬTŬS, ūs, m. Interposition. Syn. Interjectio. Usus: Interpositus terræ."}
+{"id":"html:INTERPRES","headword":"INTERPRES","text":"INTERPRES, ĕtis, m. Qui explique, interprète. Syn. Explānātor, internuntius, conjector. Epith. Præclārus, religiōsus, vaferrimus. Interpretēs exercitātissimī, fallācēs, indisertī, mollēs, prūdentissimī, pūblicī, veterēs. Usus: Interpretēs Poētārum Grammaticī. Astrologus cœlī interpres. Per interpretem agere, loquī. Per amīcōs, sequestrēs et interpretēs jūdicium corrumpere."}
+{"id":"html:INTERPRETATIO","headword":"INTERPRĔTĀTĬŌ","text":"INTERPRĔTĀTĬŌ, ōnis, f. Interprétation, sens. Syn. Notātiō, etymologia. Epith. Satis acūta, nimis callida, indigna, magna, malitiōsa, mendāx, nōn molesta. Usus: Jūris, verbī, scriptī vis et interpretātiō. Somnia interpretātiōne explicāre."}
+{"id":"html:INTERPRETOR","headword":"INTERPRĔTOR","text":"INTERPRĔTOR, aris, atus sum, ari, d. Interpréter, expliquer. Syn. Interpretātiōnem faciō, expōnō, interpretātiōne explicō, expōnō; rem obscūram dēclārō. Phras. 1. Interpretārī Græcōs Platōnis librōs, expliquer les livres de Platon. Platōnem de Græcīs convertere; Græca prope iisdem verbīs Latīne versa dicere. Quæ Plato Græcō sermōne tractāvit, Latīnīs litterīs mandāre. Græca Latīne reddere; in Latīnum convertere; de Græcīs latīne dicere, in Latīnum trānsferre; Latinō sermōnī, Latīnæ consuētūdinī trādere. 2. Eam rem varie interpretabantur hominēs, les hommes interprétaient différemment cette action. Eam rem alii aliō trahēbant; alii cīvīle id rebantur, quīdam ad sævitiam trahēbant; ea rēs nōn ūnō modo ab omnibus accepta est, aliīs in superbiam vertentibus, ac per ambitiōnem factam memorantibus, aliīs benignius interpretantibus; rēs accepta asperē a plērisque omnia prāve æstimantibus, in dēterius referentibus, in dēterius recta dētorquentibus, mollius contrā ab aliīs, ex indole mītiōre, facta æstimantibus. Cf. Accipiō in bonam vel malam partem. Usus: Lēgum, verbōrum vim interpretārī. Interpretārī voluntātem alicujus ex factō. Dicta male, vel mītiōrem in partem interpretārī. Neque recte, an perperam, interpretor, est-ce bien, est-ce mal? Je ne me prononce pas."}
+{"id":"html:INTERPUNCTIO","headword":"INTERPŪNCTĬŌ","text":"INTERPŪNCTĬŌ, ōnis, Signe de ponctuation. Syn. Interpunctum, interductus. Usus: Rēs parvæ prope in singulis litterīs, atque interpunctiōnibus verbōrum occupātæ."}
+{"id":"html:INTERPUNCTUM","headword":"INTERPUNCTUM","text":"INTERPUNCTUM, i, n. Pause, signe de ponctuation. Syn. Interpūnctiō, distīnctiō. Usus: Interpuncta verbōrum."}
+{"id":"html:INTERPUNCTUS","headword":"INTERPUNCTUS","text":"INTERPUNCTUS, a, um, Ponctué. Syn. Distinctus. Usus: Interpuncta alias et distincta intervalla ōrātiōnis dēlectant."}
+{"id":"html:INTERQUIESCO","headword":"INTERQUĬĒSCŌ","text":"INTERQUĬĒSCŌ, is, quĭēvī, quĭētum, ere, n. Se reposer de temps en temps. Syn. Requiēscō. Adv. Paulum."}
+{"id":"html:INTERREGNUM","headword":"INTERRĒGNUM","text":"INTERRĒGNUM, i, n. Interrêgne. Syn. Tempus, quō rege vacat rēgnum, dum novus creētur. Usus: Rēs ad interrēgnum spectat, venit, dēducta est."}
+{"id":"html:INTERREX","headword":"INTERRĒX","text":"INTERRĒX, rēgis, m. Interroi. Syn. Qui dēmortuī regis locum tenet. Usus: Interrēgem facere, creāre, ēligere, prōdere."}
+{"id":"html:INTERROGATIO","headword":"INTERRŎGĀTĬŌ","text":"INTERRŎGĀTĬŌ, ōnis, f. Interrogation, question. Epith. Interrogātiōnēs captiōsæ, fallācēs, facilēs, aptæ, paucissimæ, stultissimæ."}
+{"id":"html:INTERROGATIUNCULA","headword":"INTERRŎGĀTĬUNCŬLA","text":"INTERRŎGĀTĬUNCŬLA, æ, f. Petite interrogation. Epith. Interrogātiunculæ angustæ, minūtæ. Usus: Cato minūtīs interrogātiunculīs, quasi punctīs, quod prōposuit, effēcit."}
+{"id":"html:INTERROGO","headword":"INTERRŎGŌ","text":"INTERRŎGŌ, as, avi, atum, are, a. Interroger. Syn. Quærō, percunctor, rogō, requīrō, scīscitor, rogitō. Phras. Multīs eum interrogāvī, je l’ai longuement interrogé. Interrogandō ursī, quæsīvī de eo, quid ēgisset; requīrēbam ex eo, sciscitabar; captiōsō etiam interrogātiōnis genere ūtebar; percontabar sollicite, rogitābam, nihil tamen percontātiōnibus ex eo exsculpere poteram. Usus: Interrogārī ab aliquō de aliqua re."}
+{"id":"html:INTERRUMPO","headword":"INTERRUMPŌ","text":"INTERRUMPŌ, is, rūpī, ruptum, ere, a. Rompre par le milieu, briser; interrompre. Syn. Interpellō, dirimō. Usus: Pontem interrumpere. Amīcitiam interruptam īnstaurāre. Interruptīs ac morientibus vōcibus."}
+{"id":"html:INTERRUPTE","headword":"INTERRUPTE","text":"INTERRUPTE, D’une manière coupée. )( Continenter. Syn. Intercīse, incīsim."}
+{"id":"html:INTERSCINDO","headword":"INTERSCINDŌ","text":"INTERSCINDŌ, is, scĭdī, scissum, ere, a. Couper par le milieu, détruire. Usus: Pontem ei a tergō interscindī jussit."}
+{"id":"html:INTERSCRIBO","headword":"INTERSCRĪBŌ","text":"INTERSCRĪBŌ, is, scripsi, scriptum, ere, a. Écrire entre deux lignes. Usus: In litterīs tuīs aliquid interscrīpsī."}
+{"id":"html:INTERSECO","headword":"INTERSĔCŌ","text":"INTERSĔCŌ, as, cui, sectum, are, a. Couper par le milieu. Syn. Secō."}
+{"id":"html:INTERSEPIO","headword":"INTERSĒPĬO","text":"INTERSĒPĬO, is, sepsi, septum, ire, a. Fermer, enclore. Usus: Urbem vallō intersepire."}
+{"id":"html:INTERSEPTUS","headword":"INTERSEPTUS","text":"INTERSEPTUS, a, um, Bouché, interdit. Syn. Interclūsus, obstrūctus, vallātus, mūnītus. Usus: Iter ad glōriam nēminī est interseptum."}
+{"id":"html:INTERSPIRATIO","headword":"INTERSPĪRĀTĬŌ","text":"INTERSPĪRĀTĬŌ, ōnis, f. Respiration. Syn. Respīrātiō. Usus: Æquālibus interspīrātiōnibus uti."}
+{"id":"html:INTERSUM","headword":"INTERSUM","text":"INTERSUM, es, fŭī, esse, n. Être présent. Syn. Adsum. )( Absum. Usus: 1. Cōnsiliīs, in cōnsiliīs aliōrum interesse. Ipse interfuī, præsens vidī. 2. Intercēdō, être placé entre. Inter eōs Tiberis et pōns interest. Cf. Præsens, Coram."}
+{"id":"html:INTERTRIMENTUM","headword":"INTERTRĪMENTUM","text":"INTERTRĪMENTUM, i, n. Usure, dommage. Syn. Dētrīmentum."}
+{"id":"html:INTERTURBATIO","headword":"INTERTURBĀTĬŌ","text":"INTERTURBĀTĬŌ, ōnis, f. Trouble, émotion. Usus: Animī interturbātiō."}
+{"id":"html:INTERTURBO","headword":"INTERTURBŌ","text":"INTERTURBŌ, as, avi, atum, are, a. Troubler, inquiéter. Syn. Valdē turbō."}
+{"id":"html:INTERVALLUM","headword":"INTERVALLUM","text":"INTERVALLUM, i, n. Séparation, intervalle. Syn. Spatium, discrīmen. Epith. Īnfīnītum, longum, majus, minimum, perlongum, lātum, tantum; intervalla æquālia, certa, distincta, interpuncta, dupla et tripla, imparia, modica, multa, reliqua, sesquialtera. Usus: 1. Temporum locōrumque intervallō longō disjunctī sumus. Dolor si longus, est levior, dat enim intervalla et relaxat. Intervalla vōcis, sonōrum in loquendō. 2. Temporis spatium, intervalle (de temps). Tantō intervallō ad te revīsī. Longō intervallō te nōn vidī. Atticismus mihi ex intervallō regustandus est. Cf. Spatium."}
+{"id":"html:INTERVENIO","headword":"INTERVĔNĬŌ","text":"INTERVĔNĬŌ, is, vēnī, ventum, ire, n., nonnunquam a. Venir à l’improviste. Syn. De imprōvīsō veniō, incurrō; intercēdō, intersum. Usus: Vereor, ne molestī quīdam loquentibus nōbīs interveniant. Cāsū interventum est."}
+{"id":"html:INTERVENTOR","headword":"INTERVĔNTOR","text":"INTERVĔNTOR, ōris, m. Visiteur. Usus: Vacuō ac ab interventōribus līberiōre die."}
+{"id":"html:INTERVENTUS","headword":"INTERVENTŪS","text":"INTERVENTŪS, ūs, m. Arrivée imprévue. Syn. Inopīnātus adventus. Usus: Interventū ejus et interpellātiōne jurgium discussum est."}
+{"id":"html:INTERVERTO","headword":"INTERVERTŌ","text":"INTERVERTŌ, is, verti, versum, ere, a. Soustraire, détourner; dépouiller, frustrer qqn de qqch. Syn. Præripiō, intercipiō. Usus: Dōna, pecūniās, ædīlitātem intervertere alicui atque ad se trānsferre."}
+{"id":"html:INTERVISO","headword":"INTERVĪSŌ","text":"INTERVĪSŌ, is, ere, a. Aller voir, visiter, rendre visite. Syn. Invīsō. Adv. Crēbrō. Cf. Vīsō."}
+{"id":"html:INTESTABILIS","headword":"INTESTĀBĬLIS","text":"INTESTĀBĬLIS, e, gen. com. Qui ne peut témoigner (en justice). Syn. Qui nec testem agere, nec testimōnium facere potest. Usus: Homo sacer, scelerātus et intestābilis."}
+{"id":"html:INTESTATO","headword":"INTESTĀTŌ","text":"INTESTĀTŌ, Intestat, qui n’a pas testé. Syn. Nullō factō testāmentō. Usus: Intestātō mortuus est."}
+{"id":"html:INTESTATUS","headword":"INTESTĀTUS","text":"INTESTĀTUS, a, um, Qui n’a pas fait de testament. Syn. Intestātō mortuus."}
+{"id":"html:INTESTINUM","headword":"INTESTĪNUM","text":"INTESTĪNUM, i, sæpissimē: INTESTĪNA, orum, n. pl. Intestins, entrailles. Syn. Ilia, vīscera. Epith. Medium. Usus: Graviter ex intestīnīs labōrābam. Tum adstringentibus se intestīnīs, tum relaxantibus."}
+{"id":"html:INTESTINUS","headword":"INTESTĪNUS","text":"INTESTĪNUS, a, um, Intérieur, domestique. Syn. Domesticus, interior. )( Extrāneus. Usus: Occultum, intestīnum bellum, guerre civile. Intestīnum, inclūsum malum. Intestīnus timor, dolor."}
+{"id":"html:INTEXO","headword":"INTEXŌ","text":"INTEXŌ, is, xŭi, textum, ere, a. Tisser dans ou sur. Syn. Contexō, interpōnō, implicō. Adv. Prūdenter. Usus: Aliquid in causa prūdenter intexere, glisser prudemment qqchose dans une cause. Vestis colōribus variīs intexta."}
+{"id":"html:INTIME","headword":"INTĬMĒ","text":"INTĬMĒ, Affectueusement. Syn. Ēnixe, ex animō. Usus: Intime aliquem commendāre."}
+{"id":"html:INTIMUS","headword":"INTĬMUS","text":"INTĬMUS, a, um, Intérieur, caché. Syn. Reconditus, arcānus, familiāris. Phras. Intima sua mihi concrēdit, il me confis tous ses secrets. Ad intima ejus cōnsilia pervenī; arcāna omnia, abditōsque sēnsus speculor; arcāna omnia vel ipsō prōdente cognōscō; arcāna ejus omnia ēlicio. Intimus sum ejus cōnsiliīs; nihil cōnsiliōrum ejus me latet. Cf. Arcānus, Usus: 1. Intimī sēnsus animī, cōnsilia intima. Ex intima arte et philosophia multa disputāvī. 2. Domesticus, familiāris, intime. Antōnius Clōdiō intimus. Est in meis intimīs. Tectissimus ad aliēnōs, intimīs apertior sum."}
+{"id":"html:INTINGO","headword":"INTINGŌ","text":"INTINGŌ, is, tinxi, tinctum, ere, a. Tremper dans. Syn. Madefaciō, humecto."}
+{"id":"html:INTOLERABILIS","headword":"INTŎLERĀBILIS","text":"INTŎLERĀBILIS, e, gen. com. Intolérable, insupportable. Syn. Nōn ferendus, intolerandus. )( Tolerābilis. Adv. Admodum. Phras. Intolerābilis est ejus arrogantia, son orgueil est intolérable. Rēs est indigna, acerba et omnibus intoleranda; immēnsa est ejus, nec ferenda insolentia. Quis hominem cum ea superbia et insolentia ferat? Usus: Dolor, fœditās intolerābilis."}
+{"id":"html:INTOLERANDUS","headword":"INTŎLĔRANDUS","text":"INTŎLĔRANDUS, a, um, Intolérable. Syn. Intolerābilis. Usus: Intoleranda licentia."}
+{"id":"html:INTOLERANS","headword":"INTŎLĔRĀNS","text":"INTŎLĔRĀNS, antis, omn. gen. Qui ne peut supporter. Syn. Impatiēns, impotēns. Usus: Corpora labōris intolerantissima. Cf. Impatiēns."}
+{"id":"html:INTOLERANTER","headword":"INTŎLĔRANTER","text":"INTŎLĔRANTER, D’une manière insupportable. Syn. Īnsolenter. Usus: Intoleranter dolēre, se jactāre."}
+{"id":"html:INTOLERANTIA","headword":"INTŎLĔRANTĬA","text":"INTŎLĔRANTĬA, æ, f. Insolence, tyrannie insupportable. Syn. Insolentia. Usus: Hæc nōn prīvātī īnsānia sed regis intolerantia est."}
+{"id":"html:INTONO","headword":"INTŎNŌ","text":"INTŎNŌ, as, ŭī, ātum, are, a. Tonner; crier avec force. Syn. Tonō, sonō. Usus: Hesterna cōnciōne vōx ejus intonuit."}
+{"id":"html:INTONSUS","headword":"INTONSUS","text":"INTONSUS, a, um, Qui n’est pas tondu. )( Tōnsus. Coma intonsa, longs cheveux."}
+{"id":"html:INTORQUEO","headword":"INTORQUĔŌ","text":"INTORQUĔŌ, es, torsi, tortum, ere, a. Brandir, lancer contre. Immitto, jacio, jaculor. Usus: Tēlum, calumniam intorquēre in aliquem."}
+{"id":"html:INTRA","headword":"INTRĀ","text":"INTRĀ, A l’intérieur, dans. Syn. Inter, in interiōre parte. Usus: 1. Intrā mūrōs. Hæc intrā decem annōs sunt gesta. 2. Minus quam necesse sit, au-dessous de. Intrā modum loquī. Epulāmur nōn modo nōn contrā lēgem, sed etiam intrā lēgem."}
+{"id":"html:INTRACTATUS","headword":"INTRĀCTĀTUS","text":"INTRĀCTĀTUS, a, um, Indompté. Usus: Equus intrāctātus, indomitus."}
+{"id":"html:INTREMO","headword":"INTREMŌ","text":"INTREMŌ, is, ŭī, ere, n. Trembler. Syn. Tremō."}
+{"id":"html:INTREPIDE","headword":"INTRĔPĬDĒ","text":"INTRĔPĬDĒ, Sans trembler. Syn. Sine pavōre, audācter, positō metū."}
+{"id":"html:INTREPIDUS","headword":"INTRĔPĬDUS","text":"INTRĔPĬDUS, a, um, Intrépide. Syn. Impavidus, timōre solūtus. Cf. Audāx."}
+{"id":"html:INTRICO","headword":"INTRĪCŌ","text":"INTRĪCŌ, as, avi, atum, are, a. Embarrasser, embrouiller. )( Extrīcō. Cf. Implicō."}
+{"id":"html:INTRO_1","headword":"INTRŌ","text":"INTRŌ, A l’intérieur. Usus: Ire, ferre intrō."}
+{"id":"html:INTRO_2","headword":"INTRŌ","text":"INTRŌ, as, avi, atum, are, a. et n. Entrer. Syn. Introeō, ineō, subeō, ingredior, accēdō. )( Exeō. Adv. Penitus. Phras. Tū meam domum intrāre ausus es? Quoi! vous osez entrer dans ma maison? Tū meās ædēs accēdere; tū vestīgium in ædēs facere; tū intrō te conjicere ausus es? Tū eo pedem īnferre; tū vestīgium ibi pōnere; eo te īnferre; pedem ibi pōnere ausus es? Cf. Ingredior. Usus: Intrāre līmen, domum, rēgnum. In alicujus familiāritātem intrāre. Cf. Ineō."}
+{"id":"html:INTRODUCO","headword":"INTRŌDŪCŌ","text":"INTRŌDŪCŌ, is, duxi, ductum ere, a. Introduire. Syn. Indūcō, faciō, addūcō, fingō. Usus: Consuētūdinem, ambitiōnem in urbem intrōdūcere. Illum reprehende, qui initium intrōdūxit. Intrōdūcere aliquem loquentem."}
+{"id":"html:INTRODUCTIO","headword":"INTRŌDUCTĬŌ","text":"INTRŌDUCTĬŌ, ōnis, f. Introduction. Usus: Adolescentum nōbilium intrōductiōnēs jūdicibus prō præmiō fuēre."}
+{"id":"html:INTROEO","headword":"INTRŎĔŌ","text":"INTRŎĔŌ, is, ĭi vel īvī, ĭtum, ire, n. Entrer. Syn. Intrō. )( Exeō. Adv. Honeste. Usus: In urbem, in vītam introīre. Cf. Intrō, Ingredior."}
+{"id":"html:INTROFERO","headword":"INTRŌFĔRŌ","text":"INTRŌFĔRŌ, fers, tŭli, lātum, ferre, v. anom. a. Porter dans. Usus: Lectīca intrōferrī solitus est in urbem."}
+{"id":"html:INTROITUS","headword":"INTRŎĬTŪS","text":"INTRŎĬTŪS, ūs, m. Entrée. Syn. Aditus. Epith. Apertus, clandestīnus, dēsertus, nocturnus, prīmus. Usus: 1. Ad omnes portās et introitus armātōs hominēs oppōnit. 2. Ingressiō, initium, commencement. Hic sit introitus dēfensiōnis."}
+{"id":"html:INTROMITTO","headword":"INTRŌMITTŌ","text":"INTRŌMITTŌ, is, mīsī, missum, ere, a. Introduire. )( Ēmittō. Usus: Līmen patefactum est, ut intrōmissus me in lectō trucīdāret."}
+{"id":"html:INTRORSUM","headword":"INTRŌRSUM vel INTRŌRSUS","text":"INTRŌRSUM vel INTRŌRSUS, Au dedans, à l’intérieur. Usus: Intrōrsum turpis, foncièrement vicieux."}
+{"id":"html:INTROSPICIO","headword":"INTRŌSPĬCĬŌ","text":"INTRŌSPĬCĬŌ, is, spexi, spectum, ere, a. et n. Regarder dans, examiner à fond. Syn. Inspiciō. Adv. Penitus. Usus: Agite, īnferte oculōs in cūriam, intrōspicite omnes reīpūblicæ partēs, perspicite omnium mentēs. Cf. Cōnsīderō."}
+{"id":"html:INTROVOCO","headword":"INTRŌVŎCŌ","text":"INTRŌVŎCŌ, as, avi, atum, are, a. Appeler au dedans, faire entrer. Syn. Accersō, advocō. )( Ēvocō."}
+{"id":"html:INTRUDO","headword":"INTRŪDŌ","text":"INTRŪDŌ, is, trūsī, trūsum, ere, a. Pousser par force, — se, s’imposer. Usus: Ipse se inferēbat, intrūdēbat. Cf. Implicō, Interpōnō."}
+{"id":"html:INTUEOR","headword":"INTŬĔOR","text":"INTŬĔOR, ĕris, tŭĭtus sum, eri, d. Regarder. Syn. Videō, contueor, contemplor, aspiciō. Adv. Ācriter, bene, paulisper, studiōse. Phras. Hic mōs est hominum, ut in repentīnīs adversīsque cāsibus cœlum intueantur, c’est la coutume des hommes, quand il leur arrive quelque malheur, de regarder le ciel. Ut si quid præter opīniōnem et contrā voluntātem accidit, cœlum suspiciant, aspectent; ad cœlum spectent, oculōs tollant, aciem oculōrum intendant. 2. Immōtīs oculīs me intuetur, il me regarde fixement. Aciem in me intendit, exacuit, exercet; oculōs in me dēfīgit; hæret in vultū meō; oculōs a vultū nōn movet. Cf. Aspiciō. Usus: Intuebamur, nec tuendī satietās nōs capere poterat. Intueri aliquid oculīs, animō complectī. Animō aliquem īnfestō, inīquō, īnfēnsō intueri. Aliquid ācriter intueri. Cf. Videō."}
+{"id":"html:INTUMEO","headword":"INTŬMĔO vel INTŬMĒSCŌ","text":"INTŬMĔO vel INTŬMĒSCŌ, is, tŭmŭī, ere, n. S’enfler. Syn. Īnflor, in tumōrem convertor. Cf. Tumeō."}
+{"id":"html:INTUS","headword":"INTUS","text":"INTUS, Au dedans. )( Foris. Usus: Intus inclūsum perīculum, intus equus Trojānus."}
+{"id":"html:INULTUS","headword":"ĬNULTUS","text":"ĬNULTUS, a, um, Impuni. Syn. Impūnītus. Usus: Inultum aliquid patī, relinquere. Cf. Impūnītus."}
+{"id":"html:INUNDO","headword":"ĬNUNDŌ","text":"ĬNUNDŌ, as, avi, atum, are, n. et a. Inonder. Syn. Alluō, obruō. Phras. 1. Aqua inundat late omnia, l’eau inonde au loin la plaine. Effert aqua se alveō; alveum exit; extrā alveum effunditur; littora superat, trānsgreditur; diffunditur unda, campōsque circumjectōs rigat; flūctibus terram occupat; effūsus super rīpās amnis campōs segetēsque operit. Usus: Terram inundat aqua."}
+{"id":"html:INURBANE","headword":"ĬNURBĀNĒ","text":"ĬNURBĀNĒ, Sans élégance, sans esprit. Syn. Insulse, inconcinne."}
+{"id":"html:INURBANUS","headword":"ĬNURBĀNUS","text":"ĬNURBĀNUS, a, um, Incivil, grossier. Syn. Īnsulsus, īnfacētus, inhūmānus, inops hūmānitātis, ineptus, odiōsus, pūtidus. )( Urbānus. Cf. Ineptus."}
+{"id":"html:INURO","headword":"ĬNŪRŌ","text":"ĬNŪRŌ, is, ussi, ustum, ere, a. Brûler sur, graver, imprimer; imprimer (une tache), appliquer, imposer. Syn. Īnflīgō, imprimō. Usus: Æternās alicujus nōminī maculās, fāmam superbiæ alicui, dolōrem ossibus et cinerī alicujus inūrere. Cēnsōriæ sevēritātis notam alicui inūrere. Odium inustum penitus hominum mentibus."}
+{"id":"html:INUSITATE","headword":"ĬNŪSĬTĀTĒ","text":"ĬNŪSĬTĀTĒ, Contre l’usage. Syn. Īnsolenter."}
+{"id":"html:INUSITATUS","headword":"ĬNŪSĬTĀTUS","text":"ĬNŪSĬTĀTUS, a, um. Inusité. Syn. In solēns, inaudītus, præter consuētūdinem novus. )( Ūsitātus. Usus: Inūsitāta sunt, prīsca fere et vetusta, ac ab ūsū quotīdiānī sermōnis intermissa. Ecquid in rēbus inūsitātīs Græcōrum more verbīs etiam ūtāmur inaudītis. Cf. Īnsolitus, Novus."}
+{"id":"html:INUTILIS","headword":"ĬNŪTĬLIS","text":"ĬNŪTĬLIS, e, gen. com. Inutile. Syn. Ad nullam rem ūtilis, ad nullam partem ūtilis, qui nullī ūsuī est. )( Ūtilis. Adv. Summe. Usus: Perniciōsus et inūtilis cīvis."}
+{"id":"html:INUTILITAS","headword":"ĬNŪTĬLĬTĀS","text":"ĬNŪTĬLĬTĀS, ātis, f. Inutilité; danger. Syn. Damnum."}
+{"id":"html:INUTILITER","headword":"ĬNŪTĬLĬTER","text":"ĬNŪTĬLĬTER, Inutilement, en vain. Syn. Frūstrā. Usus: Frūstrā aliquid prōferre et inūtiliter. Cf. Frūstrā."}
+{"id":"html:INVADO","headword":"INVĀDŌ","text":"INVĀDŌ, is, vāsī, vāsum, ere, n. et a. Attaquer, se jeter sur. Syn. Adorior, impetum faciō, involō, irruō, irrumpō, petō, vim faciō, incurrō in aliquem, incursō, invehor. Phras. Invāsit hominem terror, la frayeur s’est emparée de cet homme. Incidit terror animō hominis; incessit hominem terror; repentīnō terrōre perculsus est. Cf. Terror. Usus: Invādere aliquem, in alicujus nomen; in prædam. Mīrus hominem furor, dolor, terror invāsit. Cf. Aggredior, Impetus, Adorior."}
+{"id":"html:INVALESCO","headword":"INVĂLĒSCŌ","text":"INVĂLĒSCŌ, is, lŭi, ere, n. Se fortifier. Syn. Novās vires sūmō, corrōboror, cōnfirmor, firmior fīō. Usus: Invaluit, potentius jam malum est quam ut sēdārī possit. Invaluit adeo ejus audācia, et vetustāte corrōborāta est. Cf. Crēscō."}
+{"id":"html:INVALETUDO","headword":"INVĂLĒTŪDŌ","text":"INVĂLĒTŪDŌ, ĭnīs, f. Indisposition, mauvaise santé. Syn. Valētūdō īnfirma. Usus: Invalētūdine tua valdē commoveor et conturbor."}
+{"id":"html:INVALIDUS","headword":"INVĂLĬDUS","text":"INVĂLĬDUS, a, um, Faible, malade. Syn. Īnfirmus. Usus: Invalidī mīlitēs. Cf. Dēbilis, Īnfirmus."}
+{"id":"html:INVECTIO","headword":"INVECTĬO","text":"INVECTĬO, ōnis, f. Importation. )( Exportātiō. Usus: Rērum, quibus abundāmus, exportātiō, quibus egēmus, invectio."}
+{"id":"html:INVEHO","headword":"INVĔHŌ","text":"INVĔHŌ, is, vexi, vectum, ere, a. Amener, importer. Syn. Importō. Adv. Acerbius, aperte, asperius, contumeliosius, cōpiōse, graviter, līberius, parātius, petulanter, rhētorice, vehementius. Usus: 1. Pecūniæ in ærārium invectæ. Quemcumque casum fortūna invexerit, feram. 2. Īnsurgō in aliquem, objurgo, se jeter, s’emporter contre qqn. Acerbe in aliquem invehī, maledīcere, īnsectārī. Vehementius in illum nūgātōrem invehēbat. Invehēns in Catōnem Cæsar. Cf. Objurgo."}
+{"id":"html:INVENIO","headword":"INVĔNĬŌ","text":"INVĔNĬŌ, is, vēnī, ventum, ire, a. Trouver. Syn. Reperio, dēprehendō, pervestīgō, nancīscor, excōgitō. Adv. Acūte, plane, sapientius, subdole, versūte. Phras. Plērāsque artēs Græcī invēnēre, les Grecs ont inventé presque tous les arts. Græcia inventrīx doctrīnārum; prīmī artēs peperēre, prōtulēre Græcī; artium plērārumque cognitiōnem Græcia aperuit; artium incūnābula plūrimārum in Græcia sunt. Cf. Excōgitō. Usus: Facinus, astūtiam, crīmen, remedium, ratiōnem invenīre et comminīscī. Inveniō te in culpa esse."}
+{"id":"html:INVENTIO","headword":"INVENTĬO","text":"INVENTĬO, ōnis, f. Découverte. Illa, quæ investigat occulta, inventio et excogitatio dicitur."}
+{"id":"html:INVENTOR","headword":"INVENTOR","text":"INVENTOR, ōris, m. Auteur. Syn. Auctor. Usus: Cicero princeps et auctor cōpiæ verbōrum, inventor, compositor, architectus."}
+{"id":"html:INVENTRIX","headword":"INVENTRĪX","text":"INVENTRĪX, īcis, Celle qui découvre. Inventrix et magistra legum Philosophia, la Philosophie est la mère des lois."}
+{"id":"html:INVENTUM","headword":"INVENTUM","text":"INVENTUM, i, n. Découverte. Epith. Probābile, necessārium, antīquīs dīvīnum. Usus: Tot artēs, tot scientiæ, tot inventa. Eōrum inventīs et lēgibus omnem rempūblicam constitūtam habēmus."}
+{"id":"html:INVENUSTUS","headword":"INVĔNUSTUS","text":"INVĔNUSTUS, a, um, Qui est sans beauté, sans grâce. Usus: Quod prōposuit, explicat expedīte nōn invenustus auctor."}
+{"id":"html:INVERECUNDUS","headword":"INVĔRĒCUNDUS","text":"INVĔRĒCUNDUS, a, um, Impudent. Syn. Impudēns, nōn verēcundus. )( Verēcundus. Usus: Inverēcundum animī ingenium possidet. Cf. Impudēns."}
+{"id":"html:INVERSIO","headword":"INVERSĬO","text":"INVERSĬO, ōnis, f. Ironie. Syn. Īrōnīa. Usus: Inversio verbōrum."}
+{"id":"html:INVERTO","headword":"INVERTŌ","text":"INVERTŌ, is, verti, versum, ere, a. Retourner, changer. Syn. Immūtō, vertō, pervertō. Usus: Pompeius totum nōbīs negōtium invertit. Quam cito se invertit. Cf. Vertō."}
+{"id":"html:INVESTIGATIO","headword":"INVESTĪGĀTĬO","text":"INVESTĪGĀTĬO, ōnis, f. Recherche attentive. Syn. Inquīsītiō, indāgātiō, conquīsītiō verī. Epith. Facilior, propria."}
+{"id":"html:INVESTIGATOR","headword":"INVESTĪGĀTOR","text":"INVESTĪGĀTOR, ōris, m. Investigateur. Epith. Acer et dīligens. Usus: Varrō dīligentissimus investīgātor antīquitātis."}
+{"id":"html:INVESTIGO","headword":"INVESTĪGŌ","text":"INVESTĪGŌ, as, avi, atum, are, a. Rechercher attentivement. Syn. Exquīrō, indāgō, scrūtor, perscrūtor, perquīrō, persequor, vestīgiīs odōror. Adv. Dīligentius. Usus: Perquīrere, patefacere, investīgāre conjūrātiōnem. Cf. Indāgō, Quærō."}
+{"id":"html:INVETERASCO","headword":"INVĔTĔRĀSCŌ","text":"INVĔTĔRĀSCŌ, is, ere, n. et a. Item:"}
+{"id":"html:INVETERO","headword":"INVĔTĔRŌ","text":"INVĔTĔRŌ, as, avi, atum, are, a. Vieillir, s’affaiblir avec le temps. Syn. Cōnsenēscō. Usus: Nihil inveterāscere, nihil exstinguī, nihil cadere dēbet eōrum, in quibus beāta vīta cōnsistit. Inveterāvit jam ea opīniō. Macula hæc īnsēdit, et inveterāvit in nōmine populī Rōmānī. Inveterāta nostra amīcitia."}
+{"id":"html:INVETERATIO","headword":"INVĔTĔRĀTĬO","text":"INVĔTĔRĀTĬO, ōnis, f. Maladie invétérée. Usus: Ut in corporibus inveterātio ægrē pellitur, sīc in animīs perturbātiō."}
+{"id":"html:INVICEM","headword":"INVĬCEM","text":"INVĬCEM, Tour à tour, mutuellement. Syn. Mūtuō, vicissim. Usus: Totōs dies erāmus simul invicem."}
+{"id":"html:INVICTUS","headword":"INVICTUS","text":"INVICTUS, a, um, Invincible. Syn. Qui vincī nōn potest, inexpugnābilis, īnsuperābilis. )( Dēvictus. Usus: Quibus virīs respublica invicta stat? nomen invictissimī imperātōris cōnsecūtus. Animī excelsī atque invictī magnitūdō, Cf. Fortis, Facta ēgregia."}
+{"id":"html:INVIDENTIA","headword":"INVĬDENTĬA","text":"INVĬDENTĬA, æ, f. Sentiment de jalousie. )( Misericordia. Usus: Invidentia est ægritūdō suscepta propter alterius rēs secundās, quæ nihil nocent invidentī. Cf. Invidia."}
+{"id":"html:INVIDEO","headword":"INVĬDEO","text":"INVĬDEO, es, īdi, isum, ere, n., nonnunquam a. Porter envie. Syn. Aliēnīs bonīs mœreō. )( Faveō. Adv. Aperte, maxime, obscūre, occulte, paululum, vehementer, valdē, sane. Phras. Multī mihi invident, bien des hommes me jalousent. Sunt, quōs meus in hāc republ. splendor offendat, lædat, pungat, angat, sollicitet, afficiat, ūrat, torqueat, excruciet, gravius afficiat. Nōn dēsunt, quōs mea dignitās, mea amplitūdō male habeat; quibus dolōrī sit meus honor. Flōrēre me dignitāte, existimātiōne, honōre; tantum honōris mihi habērī nonnullī moleste, graviter, acerbe, ægrē, inīquō animō, nōn satis æquō animō ferunt. Angit animōs quōrumdam hic splendor meus; sollicitōs habet quōsdam hæc dignitās mea. Valdē me multōrum invidia exercet; multum est mihi cum invidīs negōtiī; novi multōrum animōs in me malevolentia suffūsōs; invident multī mihi, mordent clanculum. Cf. Invidus. Usus: Alterius honōrī, virtūtī, fortūnīs præstantibus et flōrentibus invidēre."}
+{"id":"html:INVIDIA","headword":"INVĬDĬA","text":"INVĬDĬA, æ, f. Jalousie, envie; haine, malveillance. Syn. Malevolentia, offēnsiō. Epith. Aliēna, commūnis, dētestanda, falsa, imbēcilla, inīquissima, inveterāta, jūstissima, magna, pār, populāris, recēns, senātōria, singulāris, summa, tribūnitia, vehemēns. Phras. 1. Invidiam alicui cōnflāre, rendre quelqu’un odieux. Invidiam alicui concitāre, commovēre, facere, parāre; in invidiam rapere, vocāre, addūcere; invidiam factī cōnferre in alterum; invidia grātiæ externæ onerāre aliquem; lacerāre invidia clārissimum quemque; invidiæ mactare. 2. Invidiam incurrī, on a excité contre moi l’envie. In invidiam venī; invidiam subiī; in invidiam adductus sum; invidiam contrāxī. 3. In invidia sum apud omnes, tout le monde me jalouse. Invidiam omnem omnium habeō, sustineō; in invidia sum; ex invidia labōrō; invidia premor, flagrō, cōnflagrō, ārdeō aliēna. Invidia sum præcipua inter omnes. Cf. Odiōsus, Invidiōsus, Odium. 4. Modestia invidiam lēnit, la modération empêche l’envie. Invidiam modestia sēdat, comprimit, restinguit, exstinguit; modesta vīvendī ratiō multum de invidia opum deonerat; invidiam levat, līberat; efficit, ut invidia pōnātur, dēpōnātur, dēcēdat; ut invidiæ quasi sanguis mittātur. Usus: Invidiam alicui cōnflāre. Invidiam augēre, īnflammāre, exciter l’envie. Invidiam a se trānsferre, écarter de soi l’envie. Aliēna splendēre invidia, s’élever en calomniant les autres. Disrumpī, æstuāre invidia, crever de dépit."}
+{"id":"html:INVIDIOLA","headword":"INVĬDĬŎLA","text":"INVĬDĬŎLA, æ, f. Petite jalousie. Usus: Nesciō, quid inter eōs invidiolæ exortum est."}
+{"id":"html:INVIDIOSE","headword":"INVĬDĬŌSĒ","text":"INVĬDĬŌSĒ, Par jalousie, par haine. Syn. Odiōse. Usus: Invidiōse aliquem crīminārī."}
+{"id":"html:INVIDIOSUS","headword":"INVĬDĬŌSUS","text":"INVĬDĬŌSUS, a, um, Qui excite l’envie. Syn. Odiōsus, invīsus, invidiam habēns. Phras. 1. Invidiōsa est ea dignitās, cette dignité excite l’envie. Magnam habet ea dignitās invidiam; multōrum lūminibus officit; multōrum lūminibus obstruit ea fortūnæ meæ amplitūdō; invidiæ est; in invidia est ea dignitātis amplitūdō; ūrit animōs multōrum dignitātis ista species. Cf. Invideo. 2. Invidiōsus est multīsque invīsus, il est haï de tous. In summam plūrimōrum invidiam incidit; nulla fruitur hominum benevolentia; premitur odio multōrum; in odio, in invidia est apud multōs; pauci sunt, qui illī faveant; qui bene sint in illum animātī; qui bene de illō exīstiment. Cf. Odiōsus, Invīsus. Usus: Invidiōsæ possessiōnēs. Erit hoc tibi invidiōsum. Aliquis invidiōsus, ac multīs offensus."}
+{"id":"html:INVIDUS","headword":"INVĬDUS","text":"INVĬDUS, a, um, Envieux, jaloux. Syn. Obtrectātor, niger, malevolus, līvidus, inīquus, maledicus, inimīcus, aliēnīs bonīs mœrens. Phras. Multī sunt tibi invidī, bien des gens sont jaloux de vous. Multī sunt tuæ laudis inimīcī; multōs habēs obtrectātōrēs malevolentissimos; multōrum de te minus commodī sermōnēs a malevolentia profectī volitant, lacerant te, fāmamque tuam invidī nōn pauci; magna invidiæ pestis tibi imminet, in te conflāta est. 2. Nunquam dēsunt invidī, jamais les envieux ne manquent. Nunquam dēsunt pestēs quædam hominum aliēna laude dolentium, aliēnīs bonīs mœrentium; ubique incurrās in hominēs malevolōs, līvidōs, et ad crīminātiōnem expedītōs. Quis est, quem nulla unquam attigit invidia? qui invidiam nōn experiātur? quem nōn mordeat aliōrum invidentia? Cf. Invideo, Invidia."}
+{"id":"html:INVIGILO","headword":"INVĬGĬLŌ","text":"INVĬGĬLŌ, as, avi, atum, are, n. Veiller à. Syn. Cum cūra et sollicitūdine vigilō. Phras. Scītō me quiētī pūblicæ invigilāre, sachez que je veille au repos de la république. Scītō, me in speculīs esse; in specula collocātum, constitūtum; scītō, mihi quiētem pūblicam cūræ esse; meæ cūræ ac vigilantiæ esse dēmandātum excubāre; me animō; cūrās meās omnes, cōnsilia, cōgitātiōnēs in tuenda quiēte pūblica ēvigilāre. Cf. Sollicitus."}
+{"id":"html:INVIOLATE","headword":"INVĬŎLĀTĒ","text":"INVĬŎLĀTĒ, Inviolablement. Syn. Integrē, incorrupte."}
+{"id":"html:INVIOLATUS","headword":"INVĬŎLĀTŬS","text":"INVĬŎLĀTŬS, a, um, Inviolable; sacré, respecté. Syn. Integer, incorruptus. )( Violātus. Usus: Inviolāta stābit vestra amīcitia."}
+{"id":"html:INVISO","headword":"INVĪSŌ","text":"INVĪSŌ, is, i, um, ere, a. Visiter. Syn. Vīsō, vīsitō. Usus: Sæpius dominam nostram invīsās, rogō. Cf. Vīsō."}
+{"id":"html:INVISUS","headword":"INVĪSUS","text":"INVĪSUS, a, um, Odieux, haï, détesté. Syn. Odiōsus, quem æquō animō vidēre, ferre, intueri nōn possumus; qui in odio est apud aliquem. Usus: Quō quis callidor et versūtior, hoc invīsior et suspectior est. Cf. Odiōsus."}
+{"id":"html:INVITAMENTUM","headword":"INVĪTĀMENTUM","text":"INVĪTĀMENTUM, i, n. Attrait, charme. Syn. Invitātio, incitāmentum. Epith. Multum. Usus: Multa habet invītāmenta urbis et forī. Invītāmentum afferre. Cf. Illecebra."}
+{"id":"html:INVITATIO","headword":"INVĪTĀTĬO","text":"INVĪTĀTĬO, ōnis, f. Invitation. Epith. Crēbra, līberālis. Usus: Invitātiōnēs, adventusque nostrōrum hominum."}
+{"id":"html:INVITATUS","headword":"INVĪTĀTŬS","text":"INVĪTĀTŬS, ūs, m. (à l’abl. sing.). Invitation. Syn. Invitātio. Usus: Prīmō mea sponte, deinde invītātū tuō hoc ēgī."}
+{"id":"html:INVITE","headword":"INVĪTĒ","text":"INVĪTĒ, Non volontiers, malgré soi. Syn. Repugnanter, invītō."}
+{"id":"html:INVITO","headword":"INVĪTŌ","text":"INVĪTŌ, as, avi, atum, are, a. Inviter. Syn. Vocō, alliciō. )( Dēterreō, dehortor. Adv. Aliquoties, benigne, honōrificentissime, līberāliter, magnopere, passim, pūblice, studiōse, valdē, vulgō. Phras. Ad cœnam me invītāvit, il m’a invité à dîner. Ad cœnam me dēvocāvit; adhibuit ad convīvium; convīvam sibi esse me voluit; vocātū ejus cœnandum mihi erat apud illum; ad cœnam me vocāvit; cœnam dedit; cœna me accēpit. Usus: Tū invīta mulierēs, ego vires accīvero. Quis est, qui eum tectō domōque nōn invītet? Invītāre aliquem, et allicere præmiīs ad agendum aliquid. Glōria invītārī ad magna audenda. Cf. Vocō."}
+{"id":"html:INVITUS","headword":"INVĪTUS","text":"INVĪTUS, a, um, Qui agit à contre-cœur, malgré soi. Syn. Nōn libenter, rogātus, recūsāns, tergiversātus, contrā voluntātem, repugnans, repugnanter, coactus, dolens, perinvītus. Phras. 1. Invītus illum adiī, c’est malgré moi que je suis allé le trouver. Cum magna mea molestia illum compellāvī; adversante et repugnante nātūra; contrā voluntātem meam; cūnctābundus, diūque reluctans, ac tergiversātus; prope resistēns ad eum pertractus fuī; ingrātiīs et coactus ad illum attrahendus fuī. 2. Quanquam invītus, mūnus tamen in rēpublicā suscēpī, malgré moi, j’ai accepté une charge dans la république. Quanquam gravātus, accessī tamen ad rempūblicam; quanquam abhorrērem reīpūblicæ tractātiōnem, quanquam mihi nihil inimīcius, nihil molestius forēnsī illō strepitū, tamen, ingrātiīs licet meis, in hās quotīdiānās dīmicātiōnēs me obtulī; nōn sine aliqua molestia et resistentī similis dignitātem eam admīsī; commovēbat equidem oblātō eo honōre, onusque impositum fremēns mœrensque accēpī; extorquendum erat invītō, atque ingrātiīs, ut honōrem eum admitterem; prope resistentī mūnus id injunctum est; ad honōris ejus īnsignia frontem cum addūcerem, vultum āverterem, jugum tamen ad extrēmum, quanquam invītus, recēpī. Cf. Abhorreō, Nōlō. Usus: Invītus, per vim et imperium fēcī. Sapiens nihil facit invītus, dolens, coactus. Eæ molestiæ, dūdum enim circumrōdō, invītō dēvorandæ sunt."}
+{"id":"html:INVIUS","headword":"INVĬUS","text":"INVĬUS, a, um, Inaccessible, inabordable. )( Pervius. Usus: Inviī saltus."}
+{"id":"html:INVOCO","headword":"INVŎCŌ","text":"INVŎCŌ, as, avi, atum, are, a. Appeler, invoquer. Syn. Implōrō. Usus: Lūcīnam in pariendō invocant. Sociōrum subsidium invocāre. Cf. Implōrō."}
+{"id":"html:INVOLATUS","headword":"INVŎLĀTŬS","text":"INVŎLĀTŬS, ūs, m. (à l’abl. sing.). Vol. Syn. Volātus avium."}
+{"id":"html:INVOLO","headword":"INVŎLŌ","text":"INVŎLŌ, as, avi, atum, are, a. Se jeter sur, attaquer qqn. Syn. Invādō. Usus: Involāre in aliēna. Cf. Impetus."}
+{"id":"html:INVOLUCRUM","headword":"INVŎLŪCRUM","text":"INVŎLŪCRUM, i, n. Enveloppe. Syn. Integumentum. Epith. Involūcra multa. Usus: Multīs simulātiōnum involūcrīs tegitur, et quasi velīs quibusdam obtenditur hominis nātūra. Clypeī involūcrum."}
+{"id":"html:INVOLVO","headword":"INVOLVŌ","text":"INVOLVŌ, is, vi, vŏlūtum, ere, a. Envelopper. Syn. Circumplicō. )( Ēvolvō. Usus: Litterīs me involvō. Virtūte sua se involvere. Occulta, involūta, latentia aperīre. Vidēbam pacis nōmine involūtum fore bellum."}
+{"id":"html:INVULNERATUS","headword":"INVULNĔRĀTŬS","text":"INVULNĔRĀTŬS, a, um, Qui n’a reçu aucune blessure. Syn. Integer, inviolātus. )( Vulnerātus."}
+{"id":"html:IPSE","headword":"IPSE","text":"IPSE, a, um, Même; ce, cet; lui-même. )( Alter. Usus: Illō ipsō tempore. Ille ipse Cæsar. Decem ipsōs dies ibi fuī. Istud ipsum miserrimum putō. Hoc quid sit, per se ipsum nōn videō, sed ex sequentibus."}
+{"id":"html:IRA","headword":"ĪRA","text":"ĪRA, æ, f. Colère. Syn. Īrācundia, indignātiō; stomachus, excandēscentia. Epith. Acerbior, inveterāta, nātūrālis, recēns. Phras. 1. Atrōx calumnia ad īram me concitāvit, cette atroce calomnie m’a mis en colère. Bīlem mihi mōvit, commōvit, concīvit; ad īrācundiam me addūxit; stomachum mihi mōvit; stomachum mihi fēcit; ad īram me impulit, indūxit, incitāvit; calumniæ indignitās mōvit animum, īram mihi mōvit, animum vehementer sollicitāvit, accendit; animum exasperāvit, odium exacerbāvit, irritāvit; īram prōvocāvit; animum indignātiōne accendit atrōcis calumniæ injūria, īra me implēvit; īram exacuit, stomachō fuit atrōcis calumniæ indignitās. 2. Gravem īram concēpī, je me suis mis fort en colère. Īram imbibī vehementem et acerbam; īra animum cēpit; ingentem mōlem īrārum altō ex animō ciēbam; exarsī graviter īrācundia; excanduī; stomachabar, commovēbar vehementius; exarsī īrācundia et stomachō; ingentēs jam dūdum īrās in pectore volvēbam; īra repente efferbuī. Cf. Īrāscor. 3. Īram suam in aliquem effundere, accabler qqn du poids de sa colère. Vertere īram in aliquem, factīs simul dictīsque odium explēre; īrācundiæ in aliquem indulgēre; īrācundiam exercēre; īrācundiæ servīre, obsequī, parere; īram odiumque profundere in aliquem; omne virus acerbitātis in aliquem ēvomere, effundere; stomachum in aliquem ērumpere, fremere, sævīre, furere, nec īræ modum reperīre. 4. Īra jam dēficit, sa colère se calme. Dēfervēscit īra, remittit, dēcēdit, abscēdit; mollītur īra; dēflagrat paulātim; animōrum ille ārdor residet; īra cadit. 5. Īram dēposuit, il n’est plūs en colère. Īrācundiam omīsit, dēmīsit; īram repressit, sēdāvit, coercuit, continuit; īram expedīvit; missam fēcit; ex animō ejēcit. 6. Īram sēdāvit, il a apaisé sa colère. Lēniter permulsit īram; īrās lēnīvit; īrācundiæ facēs exstīnxit; impetum animī dēlīnīvit; ārdōrem animī compressit. Usus: Īra est libīdō pūniendī ejus, qui videātur læsisse injūria, cum qua nihil recte, aut consīderāte fierī potest. Facere aliquid per īram. Īram gerere, concīre, ēvomere. Īra incendī, ārdēre. Orta est inter illōs īra. Īra dēcessit."}
+{"id":"html:IRACUNDE","headword":"ĪRĀCUNDĒ","text":"ĪRĀCUNDĒ, Avec colère. Syn. Per īram, cum īrācundia, cum stomachō. )( Lēniter, quiēte. Usus: Vehementer agō, nōn īrācunde. Īrācunde et intemperanter facere."}
+{"id":"html:IRACUNDIA","headword":"ĪRĀCUNDĬA","text":"ĪRĀCUNDĬA, æ, f. Penchant à la colère, colère. Syn. Īra, acerbitās quædam nātūræ et rabies. )( Lēnitās. Epith. Bellātrīx, effervēscēns, gladiātōria, gravior, inimīca, injūsta, justa, præsens, vehemēns, ūtilis. Usus: Aliquem ad īrācundiam addūcere, mettre qqn en colère. Īrācundia et stomachō effervēscere, efferrī, īnflammārī, ārdēre, furere, être enflammé par la colère. Īrācundiam exercēre; īrācundiæ servīre, obsequī, parere, céder à la colère. Īrācundiæ resistere, résister à la colère. Īrācundiam continēre, contenir sa colère. Īrācundiam omittere, dīmittere, éviter la colère. Īrācundiam sēdāre, se calmer."}
+{"id":"html:IRACUNDUS","headword":"ĪRĀCUNDUS","text":"ĪRĀCUNDUS, a, um, Qui se met facilement en colère, irascible. Syn. Qui facile et cito īrāscitur, prōclīvis ad īram, irrītābilis. Phras. 1. Nātūra īrācundus est, il est naturellement irascible. Animī quōdam impetū dolōrī fere et īrācundiæ paret; summa est nātūræ acerbitāte; nullum animō spatium dat, nec indignātiōnem intrā se premit, aut continet, sed īra ac cupiditāte, pessimīs cōnsultōribus, grassātur; ingeniō præceps in īram est; ægritūdinem animī nōn facile dissimulat; præcipitis in īram animī est; īræ potens nōn est; īram nec premere nōvit, nec tenere; īrācundia illī præfervida; nātūra præceps in īram; īram in prōmptū gerit; nātūra stomachosior est, et facile excandēscit. Cf. Īra. 2. Nātūra nōn adeo īrācundus sum, je ne suis pas naturellement très irascible. Nōn adeo prōnus, prōpensus ad īram sum; īræ nōn admodum dēditus sum; jūris in me parum habet īra; nōn admodum inclīnō, prōpendeō ad īram, īra mihi minime dominātur; aliēnus, remōtus, intactus ab īra sum; animus is est meus, in quō nulla pars īrācundiæ locum habeat, resideat. Usus: Morōsī, anxiī, īrācundī et difficilēs senēs sunt. Īrācundus est factus."}
+{"id":"html:IRASCOR","headword":"ĪRĀSCOR","text":"ĪRĀSCOR, ĕris, ratus sum, asci, d. S’irriter, se fâcher. Syn. Incendor; īra incendor, īrātus fīō; succēnseō; animō incitor, excandēscō, stomachō et īrācundia excandēscō vel effervēscō. Adv. Admodum, facile, furenter, jūstius, occulte, omnīnō, temere. Phras. 1. Nōn facile īrāscor amicīs, je ne me mets pas facilement en colère contre mes amis. Nōn temere excandēscō, commoveor, animō incitor, tametsī læsus ab amicīs. Nōn facile indignātiō oborītur, indignātiōne nōn facile accendor, nōn facile stomachō effervēscō, īram gero in amīcōs; etiam in stomachō rīdere soleō. 2. Īrāscor etiamnum, je suis encore en colère. Īrācundiās adhūc recentēs habeō; īra etiamnum, et tacita indignātiō animum stimulant; necdum īra resēdit; nondum īra mihi cecidit; nondum dēflāgrārunt conceptæ in hominem īræ; frūstrā indignātiōnem premō; frūstrā animī ægritūdinem dissimulō; clausæ etiamnum aurēs sunt obstrepente īra; nondum rabies cōnsēdit; suis adhūc ārdet ignibus concepta indignātiō. Ārdet adhūc īra et dolōre animus; ērumpere adhūc īra gestit et in nefārium hominis caput effundī; nōn mediocrī etiamnum incēdō īrātus īrācundia; adhūc totus in fermentō sum. 3. En, ut īrāscitur homo improbus! Voyez, comme ce drôle se fâche! En, ut īra implācābilis implicat animum; en, ut in rabiem īra dēgenerat; ut exardēscit homo improbus īrācundia! quam commōtus, quam incēnsus est! ut īra īnflammātus est, ut excandēscit, ut furit, ut stomachātur! En, quis furor hominem invāsit! qua īra, quō furōre percitus, quam īrātō animō, quam percitō agit omnia! En, quæ hominem intemperies agitat! Vidē, ut stomachō effervēscat; ut īrācundia efferātur, īnflammētur, ārdeat, excandēscat! ut vultum addūcat, supercilia contrahat, ut scintillet oculīs, spūmet ōre, rabiem furōremque totō pectore anhēlet? En quās animō īrās ingentēs concipiat! ut īra ac dolōre confūsus, præceps āmentia ferātur! ut bīle turgeat ac intumēscat! ut īram animō capere vix possit! Usus: Peripatēticī virum negant esse, qui nesciat īrāscī."}
+{"id":"html:IRATUS","headword":"ĪRĀTUS","text":"ĪRĀTUS, a, um, Irrité. Syn. Incēnsus, īra incēnsus; īrācundia percitus, incitātus, īnflammātus; in aliquem īnfestus, īnfēnsus; qui animō aliēnō et āversō est ab aliquō. )( Propitius. Adv. Dissimulanter, meritō. Phras. Illud īrātus dīxit, il a parlé étant en colère. Īra incēnsus; animō īrātō et percitō; incēnsus odio; īrācundiæ permittēns dominātum animī; īra flagrans, occæcātus, tumēns; impotēns īræ in eās contumēliās ērūpit; īrārum plēnus; īra īnfēnsus; efferātus odio; īra mōtus, victus, percitus; ardens īra; furēns, īnflammātus īra; accensus īra tam inclēmenter locūtus est; ēlātus īrācundia sīc stomachum ērūpit. Usus: Īrātī proprium est cupere, a quō læsus videātur, ei quam maximum dolōrem inūrere. Īrātum proprie dīcimus, exīsse de potestāte. Cf. Īra, Īrāscor."}
+{"id":"html:IRONIA","headword":"ĪRŌNĪA","text":"ĪRŌNĪA, æ, f. Ironie. Syn. Inversio, dissimulātiō, dissimulantia. Usus: Licenter ūsus est dissimulātiōne, quam īrōnīam Græcī vocant."}
+{"id":"html:IRRAUCEO","headword":"IRRAUCĔO","text":"IRRAUCĔO, es, ausi, ere, n. S’enrouer. Syn. Raucus fīō. Usus: Æsōpus, si paulum irrauserit, rīdētur."}
+{"id":"html:IRREPARABILIS","headword":"IRRĔPĂRĀBĬLIS","text":"IRRĔPĂRĀBĬLIS, e, gen. com. Irréparable. Usus: Tempus irreparabile."}
+{"id":"html:IRREPO","headword":"IRRĒPŌ","text":"IRRĒPŌ, is, psi, ere, n. Ramper vers; se glisser, s’insinuer. Syn. Adrēpō, obrēpō, influō, illābor. Usus: In grātiam, familiāritātem, in sēnsus alterius, in testāmenta irrēpere. Crēdulitās in optimī cujusque mentem facile irrēpit."}
+{"id":"html:IRRETIO","headword":"IRRĒTĬŌ","text":"IRRĒTĬŌ, is, īvī vel ĭi, itum, ire, a. Embarrasser; captiver. Syn. Implicō, illaqueō, impediō laqueīs. Usus: Hīs se errātis irrētiit ætāte imprōvida. Disputātiōnum laqueīs aliquem irrētīre. Irrētītus odio bonōrum omnium. Adolescentulos illecebrīs corruptēlārum irrētīre. Cf. Implicō."}
+{"id":"html:IRRETORTUS","headword":"IRRĔTORTUS","text":"IRRĔTORTUS, a, um, Qu’on ne détourne pas. Syn. Rectus. Usus: Oculō irretortō aliquem spectāre."}
+{"id":"html:IRREVOCABILIS","headword":"IRRĔVŎCĀBĬLIS","text":"IRRĔVŎCĀBĬLIS, e, gen. com. Qu’on ne peut rappeler. Usus: Ætās irrevocābilis."}
+{"id":"html:IRRIDEO","headword":"IRRĪDĔŌ","text":"IRRĪDĔŌ, es, rīsī, rīsum, ere, n. et a. Se moquer. Syn. Dērīdeō, rīdeō. Adv. Facēte, turpiter, maxime. Phras. 1. Hominem irrīdent omnes, tous se moquent de cet homme. Est ejusmodi, quem omnes per rīsum ac jocum contemnant; cujus levitātī ac imprūdentiæ illūdant omnes; quem puerī sectentur, et dērīdeant; qui irrīsiōnibus omnium sit subjectus; qui lūdibrium sit cæterōrum; qui lūdibriō sit omnibus; quem omnes ēlūdant, lūdificentur; qui in ora hominum prō lūdibriō abeat; quem omnes lūdibriō habeant; qui rīsuī sit omnibus; qui omnibus cīvibus spectāculō sit; per ora hominum trādūcātur; cui convītium facere, quem lūdibriō lædere, in quem ea dicere, quibus totus explōdātur, impūne quisque audeat; qui ostentui, dērīdiculō sit omnibus; quem prō rīdiculō ac dēlectāmentō habeant cæterī: omnes illum idōneum arbitrantur, quem lūdōs faciant; quem albis dentibus dērīdeant; quem dērīdendum propīnent; quem dērīdiculī grātia indignīs modīs lūdificent. 2. Ille ipse præbet ānsam irrīdendī sui, il prête lui-même le flanc à la moquerie. Sēsē ipse dērīdendum propīnat; rīsuī, lūdibriō sībilīsque aliōrum os præbet, sēsē offert, objicit. Usus: Irrīdēns īnsontēs, ōlim vicissim irrīdēbitur. Cf. Explōdō."}
+{"id":"html:IRRIGATIO","headword":"IRRĬGĀTĬŌ","text":"IRRĬGĀTĬŌ, ōnis, f. Irrigation. Usus: Agrōrum irrigātiōnēs."}
+{"id":"html:IRRIGO","headword":"IRRĬGŌ","text":"IRRĬGŌ, as, avi, atum, are, a. Arroser. Syn. Rigō. Usus: Ægyptum Nīlus irrigat."}
+{"id":"html:IRRIGUUS","headword":"IRRĬGŬUS","text":"IRRĬGŬUS, a, um, Arrosé. Syn. Quod facile irrigārī potest. Usus: Hortus irriguus."}
+{"id":"html:IRRISIO","headword":"IRRĪSĬŌ","text":"IRRĪSĬŌ, ōnis, f. Moquerie. Syn. Lūdibrium. Usus: Cum irrīsiōne audientium imitārī mīlitem glōriōsum."}
+{"id":"html:IRRISOR","headword":"IRRĪSOR","text":"IRRĪSOR, ōris, Moqueur. Usus: Irrīsōrēs ōrātiōnis."}
+{"id":"html:IRRITABILIS","headword":"IRRĪTĀBĬLIS","text":"IRRĪTĀBĬLIS, e, gen. com. Irritable, susceptible. Syn. Īrācundus, qui facile irritātur, et accenditur."}
+{"id":"html:IRRITAMENTUM","headword":"IRRĪTĀMENTUM","text":"IRRĪTĀMENTUM, i, n. Stimulant, aiguillon. Usus: Certāminum irrītāmentum."}
+{"id":"html:IRRITATIO","headword":"IRRĪTĀTĬŌ","text":"IRRĪTĀTĬŌ, ōnis, f. Stimulant. Usus: Animōrum irrītātiō."}
+{"id":"html:IRRITO","headword":"IRRĪTŌ","text":"IRRĪTŌ, as, avi, atum, are, a. Irriter, aigrir; exciter. Usus: Irritāre et lacessere aliquem. Cf. Excitō."}
+{"id":"html:IRRITUS","headword":"IRRĬTUS","text":"IRRĬTUS, a, um, Sans effet, inutile, vain, stérile. Syn. Vānus, inānis. )( Ratus. Phras. 1. Irritus fuit omnis labor meus, tout mon travail a été inutile. Quæ gesseram, concidere omnia; ad nihilum recidere; ad irritum cecidēre; vāna atque irrita ēvāsēre. Labor meus omnis in irritum redāctus est. 2. Spes irrita fuit, cette espérance a été vaine. Incīsa spes erat; spes erat in irritum redācta, ad irritum spes cecidit; spes ea luxuriāverat, et vāna ēvāserat; vāna atque irrita ea spes fuit. 3. Acta mea irrita dēclārāvit senātus, le sénat a annulé tous mes actes. Acta mea senātus rescidit, irrita fēcit, irrita esse jussit, sustulit, rādīcitus ēvellit, dissolvit, īnfirmāvit, labefactāvit, ēvertit, subvertit. Cf. Frūstrā, Labor inānis. Usus: Irritum et īnfectum facere aliquid. Testāmentum irritum."}
+{"id":"html:IRROGATIO","headword":"IRRŎGĀTĬŌ","text":"IRRŎGĀTĬŌ, ōnis, f. Condamnation. Usus: Irrogātiō mulctæ."}
+{"id":"html:IRROGO","headword":"IRRŎGŌ","text":"IRRŎGŌ, as, avi, atum, are, a. Imposer, infliger, decréter. Syn. Lēgem ferō, cōnstituō. Usus: Irrogāre legēs, pœnās, mulctam."}
+{"id":"html:IRRUMPO","headword":"IRRUMPŌ","text":"IRRUMPŌ, is, rūpī, ruptum, ere, n. et a. Se précipiter sur, attaquer. Syn. Irruō, invādō. )( Ērumpō. Adv. Æquābiliter, temere, cursim; dērepente, effrēnātius, extrīnsecus, imprōvīsō. Phras. Irrumpere in latus hostium, attaquer l’ennemi en flanc. In cornua impressiōnem facere, irruptiōnem facere; impetum, vim facere; irrumpere cornua; permittere se in mediōs hostium cuneōs; incursū petere; impetū oppugnāre nūda peditātū cornua, incursiōnem in dextrum latus facere. Cf. Impetus. Usus: Hostis in castra irrūpit. Invidī in meās fortūnās irrūpēre. Cf. Impressiō."}
+{"id":"html:IRRUO","headword":"IRRŬŌ","text":"IRRŬŌ, is, ŭī, ere, n., nonnunquam a. Se jeter sur; attaquer. Syn. Impetum in aliquem faciō, invādō, in aliquem me permittō, irrumpō. Usus: In aliēnās possessiōnēs irruit. Cf. Impetus, Adorior, Invādō."}
+{"id":"html:IRRUPTIO","headword":"IRRUPTĬŌ","text":"IRRUPTĬŌ, ōnis, Irruption. Syn. Incursiō. )( Ēruptiō. Usus: Irruptiōnem facere. Cf. Irrumpō."}
+{"id":"html:IS","headword":"IS","text":"IS, ĕa, id, Ce, cet. Syn. Ille, tālis. Usus: Is tū vir es; neque enim is erās, qui, etc."}
+{"id":"html:ISTE","headword":"ISTE","text":"ISTE, a, ud, Celui-ci, celle-ci. Usus: Atque ego ex istis sæpe audīvī."}
+{"id":"html:ISTHIC","headword":"ISTHIC","text":"ISTHIC, Ici, là, (sans mouv.). Usus: Ubi malīs esse, quam isthic?"}
+{"id":"html:ISTHINC","headword":"ISTHINC","text":"ISTHINC, D’ici, de ce côté. Usus: Qui isthinc veniunt."}
+{"id":"html:ISTIUSMODI","headword":"ISTĬUSMŎDI","text":"ISTĬUSMŎDI, De cette manière, de cette sorte. Usus: Dēlectantur disputātiōnibus istiusmodi."}
+{"id":"html:ISTHUC","headword":"ISTHUC","text":"ISTHUC, Là (avec mouv.). Syn. Istud. Usus: Idem isthuc dīcunt, quod dictum a te est."}
+{"id":"html:ITA","headword":"ĬTA","text":"ĬTA, Ainsi. Syn. Sīc, ita enimvēro, præclāre, certe, sīcut dicis, dīcī aliter nōn potest, vero quidem, admodum, ut maxime, næ, profectō. Usus: 1. Ita est; ita cēnseo. 2. Valdē, fort, très. Simulācra quidem præclāra, sed nōn ita antīqua. 3. Adeo, tellement, ainsi. O Dāve, itane contemnor abs te!"}
+{"id":"html:ITAQUE","headword":"ĬTĂQUE","text":"ĬTĂQUE, C’est pourquoi. Syn. Idcircō, quam ob rem. Usus: Itaque ex me quærunt."}
+{"id":"html:ITEM","headword":"ĬTEM","text":"ĬTEM, De même, pareillement. Syn. Similiter, etiam, quoque, nōn minus. Usus: 1. Solis dēfectiōnēs itemque lūnæ. 2. Ita, sīc, comme. Fēcistī item, uti prædōnēs solent. Si e meō capite nātus sīs item, ut aiunt Minervam. 3. Vicissim, à mon tour. Tū meās epistolās concerpitō, ego item tuās."}
+{"id":"html:ITER","headword":"ĬTER","text":"ĬTER, ĭtĭnĕris, n. Route, chemin. Epith. Aliēnum, dēvium, difficillimum, festīvum, flexuōsum, glōriōsum, ineptum, longum, medium, molestum, necessārium, nefārium, reliquum, simplex, sōlemne, subitum, totum, trītum, tutum, verum, Phras. 1. Iter aliquō suscipere, faire route pour quelque endroit. iter aliquō apparāre, suscipere, petere, habēre, ingredī, facere, dīrigere, convertere, mātūrāre; itinerī se committere; committere se viæ; in viam se dare; iter aggredī. Cf. Proficiscor. 2. Iter prōsequī, continuer son chemin. Pergere iter cœptum; iter īnsistere; cursum persevērāre, seu exsequī; iter cōnficere. 3. Iter suum suspendere, s’arrêter. Iter supprimere; profectiōnis cōnsilium abjicere, omittere, dīmittere; itinere dēsistere. 4. Iter molestum habuī, avoir une route ennuyeuse. Iter cōnficiēbam æstuōsa et pulverulenta via; profectiō ea fuit, in qua et luctandum mihi cum tenacissimo sabulō et vestīgiīs cēdente, et cum via inepta, qua ægrē mōliuntur pedes. Iter parum commode explicuī, inīquitāte locōrum viæ errōrēs ubique implicante. 5. Rōmam iter mihi faciendum est, il me faut aller à Rome. Rōma mihi terrestrī itinere petenda est; longum iter graveque īnstat. Italia percursanda, ēmētienda, peragranda. Rōmam terrestrī itinere contendendum est. Rōmam iter suscipiendum, pedibusque cōnficiendum. Cf. Proficiscor. Usus: Iter gubernāre, diriger un voyage. Iter equō, pedibus cōnficere, voyager à pied, à cheval. Iter aliō flectere, se détourner de sa route. Iter impedīre, interclūdere, empêcher un voyage. Iter belle prōcessit, le voyage fut heureux."}
+{"id":"html:ITERATIO","headword":"ĬTĔRĀTĬŌ","text":"ĬTĔRĀTĬŌ, ōnis, f. Répétition. Syn. Geminātiō, repetītiō, redintegrātiō."}
+{"id":"html:ITERO","headword":"ĬTĔRŌ","text":"ĬTĔRŌ, as, avi, atum, are, a. Faire une seconde fois, répéter. Syn. Geminō, repetō, duplicō. Usus: Verbum iterāre."}
+{"id":"html:ITERUM","headword":"ĬTĔRUM","text":"ĬTĔRUM, De nouveau. Syn. Rūrsum. Phras. Dicta iterum dīcenda fuēre, je dus répéter mes paroles. Locus ille de integrō retractandus fuit; ad prius dicta redeundum mihi erat; eōdem dēvolvī ōrātiō dēbēbat; ad priōra revertī; priōra recolere dēbēbam; dēcursō jam spatiō, tanquam a mēta ad carcerēs revocanda erat ōrātiō; novus mihi renāscebatur labor; novus erat de integrō exsūdandus labor, et quæ dīxeram, repetenda. Cf. Repetō. Usus: Iterum atque iterum te rogō. Iterum ac tertium cōnsul."}
+{"id":"html:ITIDEM","headword":"ĬTĬDEM","text":"ĬTĬDEM, De la même manière, semblablement. Syn. Similiter, pariter, item. Usus: Vinctus itidem a Sāturnō fīlius. Cf. Item."}
+{"id":"html:ITIO","headword":"ĬTĬŌ","text":"ĬTĬŌ, ōnis, f. Action d’aller. Syn. Iter, itus, incessus. Usus: De obviam itiōne faciam, ut suādēs. Illī domum itiō concessa est ac data. Crēbræ itiōnēs, allées et venues."}
+{"id":"html:ITO","headword":"ITŌ","text":"ITŌ, as, are, n. Aller souvent. Syn. Frequenter eo. Usus: Ad cænas itāre."}
+{"id":"html:ITUS","headword":"ITŬS","text":"ITŬS, ūs, Marche. Syn. Itiō. Usus: Quis noster itus, incessus, vultus?"}
+{"id":"html:JACEO","headword":"JĂCĔŌ","text":"JĂCĔŌ, es, cui, ere, n. Être couché. Syn. Prōstrātus sum, prōcumbō. )( Vigeō, flōreō. Adv. In perpetuum, longe, obscūre, sæpe et diū stratum ad pedes, sigillātim, tam diū, turpiter, valdē. Phras. Vix erat, ubi jacerent, il y avait à peine de la place pour se coucher. Vix erat, ubi sternerent corpora; quō se conjicerent cui incubārent, ubi acquiēscerent; vix erat, ut fūsī in herba recubārent. Usus: 1. Māter diū ad pedes misere strāta jacuit; mœrens jacēbat in locō. 2. Negligor, être négligé, délaissé. Jacent litteræ, ingenia, religiōnēs, legēs, studia. Absēns in tenebrīs, in oblīviōne diū jacuit, dum in lūcem reīpūblicæ extraherētur. In sordibus et lūctū jacere."}
+{"id":"html:JACIO","headword":"JĂCĬŌ","text":"JĂCĬŌ, is, jēcī, jactum, ere, a. Jeter, lancer. Syn. Immittō, objiciō, conjicio. Phras. Tēla jacere, lancer des traits. Ēmittere, conjicere in hostem; tēla effundere, intorquēre, ingerere in subeuntēs; missilibus incessere hostem; quidquid sors in manus dedit, jaculārī, mittere in hostem. Usus: Saxa, tēla jacere; jacere contumēliam, probrum, injūriās; terrōrēs, minās, perīculum in aliquem jacere, dēnūntiāre, faire entendre, proférer. Is casus me in mediam contentiōnem jēcit. Jacere fundāmenta, suspīciōnem, gradum, aditum ad glōriam. Cf. Conjicio."}
+{"id":"html:JACTATIO","headword":"JACTĀTĬO","text":"JACTĀTĬO, ōnis, f. Jactance, faveur populaire. Syn. Favor, aura populāris, ostentātiō, concitātiō. Epith. Magna, inānis, modica, multa. Usus: 1. Nōn jactātiōne populārī, sed dignitāte et innocentia se tuetur. 2. Ostentātiō, ostentation, vanité. Jactātiōne verbōrum et perīculōrum terrēre aliquem. 3. Concitātiō, mouvement, agitation. Jactātiōne maris fessus. Jactātio corporis exigua. Cf. Glōrior, Ostentātiō."}
+{"id":"html:JACTO","headword":"JACTŌ","text":"JACTŌ, as, avi, atum, are, a. Publier, vanter;—se (exprimé ou sous-entendu), se vanter, être fier de. Syn. Magnifice loquor, glōrior, verbīs me magnum faciō, glōria me et prædicātiōne efferō, me ostentō, de me prædicō. Adv. Dupliciter se, gravissime, incōnstanter, īnsolentius, intolerantius, lēniter primas hastās, magnificentissime, nōn ita diū sumptuōsius, turbide, valdē, vehementius, vehementissime. Jactārī facētius, gravius, immoderāte, petulantius, vulgō, inīque. Phras. Solet se īnsolenter jactāre, il se vante sans mesure. Īnsolenter glōriari de rēbus suis; rēs suās īnflātius commemorāre; de suis laudibus verbōsius prædicāre; plēnās ostentātiōnis vocēs mittere; facta sua prædicandō extollere; sēsē verbīs īnsolenter efferre; magnificīs verbīs de se suisque rēbus loquī; agere suārum rērum ambitiōsum ostentātōrem; laudis suæ buccinatorem; sui suārumque rērum odiōsum prædicātōrem; agere ubique mīlitem glōriōsum, et īnsolentius de se prædicāre; ostentāre ac vēnditāre rēs suās pūtide; nullum sui ostentandī fīnem facere; omnia nātūræ ingeniīque īnstrūmenta ad laudis jactātiōnem convertere; glōriæ ac existimātiōnī suæ falsa etiam laudis commemorātiōne servīre. Cf. Glōrior, Superbus. Usus: 1. Magnifice se et īnsolenter de re aliqua jactāre. 2. Jaciō, agitō, commoveō, remuer, secouer, agiter. Oculōs, caput, cervīculam jactāre. 3. Injicio, īnferō, dire, proférer, répandre. Terrōrem, minās, perīcula jactāre. 4. Exagitō, poursuivre. Convītiīs, clāmōre aliquem; æquitātem multīs modīs jactāre. Æstū, febribus, labōre forēnsī, tempestāte populī jactārī. 5. Hūc illuc impellī, être ballotté. Turbātō marī jactātur nāvis, ventōque rapitur."}
+{"id":"html:JACTURA","headword":"JACTŪRA","text":"JACTŪRA, æ, f. Perte. Syn. Damnum. Epith. Immānis, magna, mediocris, minima, tanta, tolerābilis, turpis. Usus: Reī familiāris jactūram facere. Magna jactūra pecūniæ, vel in pecūnia est facta. Cf. Damnum, Dētrīmentum."}
+{"id":"html:JACTUS","headword":"JACTŬS","text":"JACTŬS, ūs, m. Action de jeter, de lancer. Syn. Conjectus. Usus: Fulminum jactus, action de foudroyer."}
+{"id":"html:JACULATOR","headword":"JĂCŬLĀTOR","text":"JĂCŬLĀTOR, ōris, m. Qui jette, qui lance. Qui jaculum emittit, telum mittit. Usus: Sæpe optimī juculatores errant."}
+{"id":"html:JACULOR","headword":"JĂCŬLOR","text":"JĂCŬLOR, aris, atus sum, ari, d. Brandir, lancer. Syn. Torqueō, conjicio, jaciō. Phras. Jaculārī, frapper, atteindre. Jaculo petere, ferīre; jacula in hostem ingerere; tēlōrum ingentem vim effundere, hostibus injicere. Usus: Jaculārī ad metam. Cf. Jaciō."}
+{"id":"html:JACULUM","headword":"JĂCŬLUM","text":"JĂCŬLUM, i, n. Trait, javelot. Syn. Tēlum. Usus: Mūrum jaculo trājicere."}
+{"id":"html:JAM","headword":"JAM","text":"JAM, Déjà, depuis. Usus: Jam illō tempore, cum; jam a principiō bellī; jam inde ab adolēscentia; jam a Sōcrate; jam usque ab hērōicīs temporibus; jam, jamque pluit; jam dēlector. Jam vero."}
+{"id":"html:JAMDIU","headword":"JAMDĬU","text":"JAMDĬU, Depuis longtemps. Syn. Jampridem, jam dūdum, aliquot jam per annōs, multōrum jam diērum intervallō. Usus: Rēs jamdiu gestæ."}
+{"id":"html:JAMPRIDEM","headword":"JAMPRĪDEM","text":"JAMPRĪDEM, Depuis longtemps. Syn. Jamdiu. Usus: Jam sum prīdem tuus."}
+{"id":"html:JANITOR","headword":"JĀNĬTOR","text":"JĀNĬTOR, ōris, m. Portier. Syn. Jānuæ custos seu præfectus."}
+{"id":"html:JANUA","headword":"JĀNŬA","text":"JĀNŬA, æ, f. Porte. Syn. Ōstium, aditus. Epith. Cōnsulāris, effrācta et ēvulsa. Phras. 1. Jānuam claudere, fermer la porte. Forēs addūcere, obserāre, occlūdere; foribus pessulum obdere; forēs firmāre pessulīs. 2. Jānuam effringere, briser la porte. Forēs arietāre; postēs, līmina secūribus comminuere; mōlīrī forēs; foribus proterve injūriam facere; exitium ferre; impetum facere in jānuam; jānuam refringere. 3. Ad jānuam multī exspectant, bien des gens attendent à la porte. Multī assistunt ad forēs; observantur vestibulō; ejus jānua et vestibulum magna hominum frequentia celebrātur."}
+{"id":"html:JANUARIUS_1","headword":"JĀNŬĀRĬUS","text":"1. JĀNŬĀRĬUS, a, um, De janvier. Usus: Calendæ Jānuāriæ."}
+{"id":"html:JANUARIUS_2","headword":"JĀNŬĀRĬUS","text":"2. JĀNŬĀRĬUS, ii, m. Janvier. Usus: Mensis prīmus Jānuārius."}
+{"id":"html:JECUR","headword":"JĔCUR","text":"JĔCUR, cŏris et jĕcĭnŏris, n. Foie. Syn. Hēpar. Epith. Nitidum, plēnum, horridum et exīle, optimum. Usus: Cerebrum, cor, pulmōnēs, jecur."}
+{"id":"html:JECUSCULUM","headword":"JĔCUSCŬLUM","text":"JĔCUSCŬLUM, i, n. Petit foie."}
+{"id":"html:JEJUNE","headword":"JEJŪNĒ","text":"JEJŪNĒ, D’une manière sèche, pauvrement. Syn. Tenuiter, exīliter. Usus: Jejūne dicere agere."}
+{"id":"html:JEJUNITAS","headword":"JEJŪNĬTAS","text":"JEJŪNĬTAS, ātis, f. Manque de; sécheresse (de style). Syn. Tenuitās. )( Ūbertās, cōpia. Usus: Cavenda ōrātōrī jejūnitas, siccitās, inopia. Verbōrum jejūnitātem ac famem, quam uberitatem nimiam malō."}
+{"id":"html:JEJUNIUM","headword":"JEJŪNĬUM","text":"JEJŪNĬUM, ĭi, n. Privation de nourriture, jeûne. Syn. Inedia; indicta, stata a certa cibōrum ūsū abstinentia. Phras. 1. (Jejūnium quadragesimale, Vulg.), Carême. Fēriæ ēsuriālēs; vernī jejūniī quadrāgintā dies; jejūnium quadrāgēnum diērum; hebdomades, quæ anniversāriam Christī morientis revīvīscentisque memoriam præcurrunt; sōlemnis jejūniī quadrāgintā dies; jejūnium maximum, quadrāgēnārium. 2. Jejūnium servāre, jeûner. Abstinēre se certō cibōrum ūsū, parciusque ac frūgālius vīvere; ēsuriālēs sēriās agere; quadrāgintā continenter dies vescendī voluptātem reprimere, coercēre, cibīs contentum inanimis; interpositō quadrāgintā diērum jejūniō corpus exhaurīre; jejūnium servāre; inedia voluntāria se mācerāre; inedia, jejūniō corpus afflīgere; gulæ ventrīque bellum indicere; jejūnium sancte colere; adhibēre inediam; certō cibōrum ūsū sibi intercēdere; parco inopīque victū corpus domāre, frangere; avidum ventrem jejūniīs domāre, corporī cibōs lautiōrēs subtrahere; voluntāriam inediam in plūres dies tolerāre, sustinēre, prōferre; corpus arctius contentiusque certōrum obsōniōrum abstinentia habēre. Cf. Abstineō."}
+{"id":"html:JEJUNUS","headword":"JEJŪNUS","text":"JEJŪNUS, a, um, Qui est à jeun; sec, maigre, décharné (en parl. du style). Syn. Qui nihil edit, āridus, siccus, tenuis. Phras. Biduō jejūnus sum, je n’ai pas mangé depuis deux jours. Biduō nihil cibī cēpī; jejūnum, fessumque mihi corpus est biduī inedia; biduum sine alimentō trahō; biduī abstinentia siccus et languens; biduō imprānsus, incœnatus perstō; ēsuriālēs feriās agō biduum. Cf. Jejūnium, Tenuis."}
+{"id":"html:JENTACULUM","headword":"JENTĀCŬLUM","text":"JENTĀCŬLUM, i, n. Déjeuner. Syn. Cibus, qui ante prandium sūmitur."}
+{"id":"html:JOCATIO","headword":"JŎCĀTĬO","text":"JŎCĀTĬO, ōnis, f. Plaisanterie. Syn. Jocus, urbānitās, cavillātio. Cf. Facētiæ, Jocus."}
+{"id":"html:JOCOR","headword":"JŎCOR","text":"JŎCOR, aris, atus sum, ari, d. Plaisanter, badiner. Syn. Cavillor, lūdō; jocō aliquid dicō vel faciō. Adv. Familiārius, hūmānissime, libere. Phras. Jocatur interdum, il plaisante de temps en temps. Lūdit interdum, ac familiāriter per rīsum et jocum facēte cavillātur; jocōs interdum cum familiāribus miscet; jocōse satis lūdit interdum; joculāria interdum fundit; multa ridicula dīcit; salibus ūtitur interdum; facētiārum et urbānitātis leporibus amīcōs exhilarat; salēs nonnunquam ōrātiōnī aspergit. Cf. Nugor. Usus: Familiāriter cum ipsō cavillor et jocor. Homo in jocandō suāvis."}
+{"id":"html:JOCOSE","headword":"JŎCŌSĒ","text":"JŎCŌSĒ, En plaisantant. Syn. Facēte, urbāne. Usus: Hominem lusī jocōse satis."}
+{"id":"html:JOCOSUS","headword":"JŎCŌSUS","text":"JŎCŌSUS, a, um, Enjoué, badin, gai. Syn. Facētus, urbānus. )( Sērius. Cf. Facētus, Jocus."}
+{"id":"html:JOCULARIS","headword":"JŎCŬLĀRIS","text":"JŎCŬLĀRIS, e, gen. com. Plaisant, drôle, risible. Syn. Rīdiculus, lūdicrus. Usus: O licentiam joculārem! Cf. Ineptus."}
+{"id":"html:JOCULATOR","headword":"JŎCŬLĀTOR","text":"JŎCŬLĀTOR, ōris, m. Rieur, plaisant, railleur. Syn. Nūgātor, narrātor facētus, ad jocandum aptus. Cf. Facētus."}
+{"id":"html:JOCULATORIUS","headword":"JŎCŬLĀTŌRĬUS","text":"JŎCŬLĀTŌRĬUS, a, um, Plaisant, badin. Syn. Jocōsus, festīvus. Usus: Joculātōria disputātiō."}
+{"id":"html:JOCUS","headword":"JŎCUS","text":"JŎCUS, i, m. Plaisanterie. Syn. Lūdus, rīsus, facētiæ, lepor, salēs, hilaritās, festīvitas, cavillātio. Epith. Comis, dignus, familiāris, ingenuus, ōrātōrius, scurrīlis, suāvis. Phras. 1. Ex jocō fēcit, il l’a fait en riant. Per jocum, per lūdum et jocum, per rīsum ac jocum; animī causa, jocī causa, jocī grātia, jocō; rīdiculī causa hæc facta sunt. 2. Sine jocō, sans plaisanter, sérieusement. Extrā jocum; remōtō jocō; aufer nūgas, et rem sēriō ēdissere. 3. (Jocum ex re facere, Vulg.), se moquer de qqch. In jocum vertere, trahere, convertere; rem jocō accipere; in rīsum vertere. 4. Nēmo ad jocōs faciendōs illō est aptior, personne ne badine mieux que lui. Grātiæ hominem fīnxerint, leporēs Atticī ēducārint, necesse est, adeo promptō est ac extemporālī ad jocātiōnēs ingeniō; a Grātiīs vidētur fictus, adeo multus est in eo lepos, adeo venustæ sermōnis facētiæ; sale facētiīsque omnibus antestat; ōrātiō omnibus salibus facētiīsque abundat; nihil est illō homine fēstīvius, facētius; sermōnis festīvitāte ingenuīsque salibus nēmo cum illō est cōnferendus; ejus festīve dictīs ac facētiīs mīre capiuntur omnes; ita scite, ita venuste, lepide, argūte sermōnem condit, ut audientēs mīra voluptāte perfundat; ita facētiīs valet, ut verba prope singula audientium rīsus cōnsequātur; comis in eo verbōrum urbānitās, jocīque facētiārum plēnī. 5. Fugiendī obscœni verbōrum jocī, il faut éviter les plaisanteries obscènes. Omnis verbōrum obscœnitas vītanda; abstinendum prætextātīs verbīs; jocī ne īnfrā soccum līberi sint ac solūtī; genus jocandī illīberāle ac petulāns; Atellanæ fabulæ, versusque Fescennīnī nostrō in sermōne locum ne habeant. Omnis verbōrum lascīvia procul a congressū nostrō arceātur. Usus: Dicere aliquid per jocum, extrā jocum. Nōn hilaritāte, nōn lascīvia, nec rīsū, nec jocō, qui levitātis comes, beātī sumus, nec enim ad lūdum et jocum factī sumus."}
+{"id":"html:JUBA","headword":"JŬBA","text":"JŬBA, æ, f. Crinière. Syn. Crīnēs leōnum aut equōrum collō fluentēs. Usus: Equus jubam quatiēns."}
+{"id":"html:JUBATUS","headword":"JŬBĀTUS","text":"JŬBĀTUS, a, um, Qui a une crinière. Syn. Juba ornātus. Usus: Jubātus dracō, serpent qui a une crête."}
+{"id":"html:JUBEO","headword":"JŬBĔŌ","text":"JŬBĔŌ, es, jussi, jussum, ere, n. et a. Ordonner, commander. Syn. Imperō, mandō, præcipiō, ēdīcō, in mandātis do, mandāta do, negōtium do. )( Vetō. Adv. Līberāliter, pūblice, valdē, aperte. Phras. Rem imperās difficilem, vous commandez une chose difficile. Mandāta dās ardua, negōtium dās difficile; fierī, præstārī a me vis, quæ vires meās exsuperant; magnī negōtiī est, summæ difficultātis, operæ nōn exiguæ est, quod mandās; rem in mandātis dās, quam exsequī, efficere, præstāre, sustinēre vix possum; jubēs, ut mandāta tua dīgeram, exsequar, persequar, cōnficiam, ad exitum perdūcam, sed ea ejusmodi sunt, quæ vires meās exsuperent; quæ in mandātis a te habeō, nōn istārum sunt virium. Cf. Imperō, Mandō, Præscrībō. Usus: Jubeō te bene spērāre, salvēre. Populus hanc lēgem jussit. Senātus dēcrēvit, populus jussit."}
+{"id":"html:JUCUNDE","headword":"JŪCUNDĒ","text":"JŪCUNDĒ, Agréablement. Syn. Suāviter, dulciter. Usus: In convīviō comiter et jūcunde fuimus."}
+{"id":"html:JUCUNDITAS","headword":"JŪCUNDĬTĀS","text":"JŪCUNDĬTĀS, ātis, f. Charme, agrément, plaisir, gaieté. Syn. Festīvitas, lepor, hilaritās, frūctus suāvissimæ jūcunditātis. )( Molestia. Epith. Prima, major, multa, summa, tanta. Usus: Relaxāre animum, et dare se jūcunditātī. Ex re aliqua jūcunditātem fructumque percipere. Dēlectātiō, tranquillitās jūcunditāsque animī. Hoc condūcit ad vītæ commoditātem jūcunditātemque. Urbānī agrī jūcunditās. Cf. Jocus."}
+{"id":"html:JUCUNDUS","headword":"JŪCUNDUS","text":"JŪCUNDUS, a, um, Agréable, gai. Syn. Amœnus, dulcis, suāvis, grātus. Adv. Magnopere, maxime, summe, vehementer. Phras. Jūcundus erit mihi reditus tuus, votre retour me sera agréable. Dulcissimus erit mihi reditus tuus; omnes amœnitātēs in te ūnō habeō; grātiæ omnes tecum remigrābunt; plūrimum suāvitātis habēbit reditus tuus; optātissimus erit reditus tuus, hilariōra mihi tecum erunt omnia; adventū tuō læta mihi erunt omnia et candida. 2. Te præsente convīvium jūcundius erit, si vous êtes présent le repas sera plus gai. Te præsente nōn magis epulis corpus, quam animus jūcundissimæ consuētūdinis tuæ voluptāte explēbitur; tū si convīva accesseris, epulæ ipsæ plūs suāvitātis accipient, habēbunt; quādam hilaritāte conspersa erunt omnia. Talī convīva, in quō tantum leporis est, lūculente hunc habēbimus diem. Usus: Est mihi jūcunda et grāta in malīs meis voluntās tua. Comes alicui cārus et jūcundus. Ager, conspectus, odor jūcundus. Cf. Hilaris."}
+{"id":"html:JUDEX","headword":"JŪDEX","text":"JŪDEX, ĭcis, m. Juge, arbitre. Rad. a Jūs dicō. Syn. Arbiter, disceptātor, animadversor, recuperātor, cognitor, exīstimātor, æstimātor, cēnsor, quæsitor. Epith. Acer, æquus, attentus, benevolus, bonus, cupidus, dūrus, ērectus, fortis, grātissimus, satis idōneus, immānis, inīquus, integer, īrātus, jūrātus, misericors, nēquam, obscūrus, sapiens, sevērus, trīstis, vērissimus. Usus: Jūdicem sortīrī, legere, accipere, sibi sūmere, choisir qqn pour arbitre. Jūdicem alicui dēcernere, dare, cōnstituere, pōnere, donner un juge à qqn. Is mihi obvenit jūdex. Cf. Jūdicō, Jūdicium."}
+{"id":"html:JUDICATIO","headword":"JŪDĬCĀTĬO","text":"JŪDĬCĀTĬO, ōnis, f. Action de juger, jugement. Syn. Disceptātiō, quæstiō. Epith. Comparātīva, dubia, simplex. Usus: Quæstiō in conjectūrālī eadem, quæ jūdicātio."}
+{"id":"html:JUDICATUM","headword":"JŪDĬCĀTUM","text":"JŪDĬCĀTUM, i, n. Action de juger. Syn. Rēs jūdicāta. Epith. Difficilius, majus, sōlitārium, rārius. Usus: Jūdicātum est, de quō jam ante sententia constitūta est. Jūdicātum facere, rendre un arrêt. Jūdicātō stāre, s’en tenir au jugement. Jūdicātum solvere, rescindere, īnfirmāre, irritum facere, negāre, casser un jugement."}
+{"id":"html:JUDICIALIS","headword":"JŪDĬCĬĀLIS","text":"JŪDĬCĬĀLIS, e, gen. com. Judiciaire. Syn. Forēnsis, pertinēns ad jūdicium. Usus: Jūdiciālī jūre, et consuētūdine. Jūdiciāle dīcendī genus."}
+{"id":"html:JUDICIARIUS","headword":"JŪDĬCĬĀRĬUS","text":"JŪDĬCĬĀRĬUS, a, um, Judiciaire. Syn. Jūdiciālis. Usus: Lēx, quæstiō, contrōversia jūdiciāria."}

@@ -1,450 +1,167 @@
-{"id":"gallico:5255","headword":"LIVRE (volume)","text":"LIVRE (volume), Liber, opus, volūmen, cōdex, libellus."}
-{"id":"gallico:5256","headword":"Écrire un livre","text":"Écrire un livre, Librum compōnō."}
-{"id":"gallico:5257","headword":"Feuilleter un livre","text":"Feuilleter un livre, Librum ēvolvō, percurrō."}
-{"id":"gallico:5258","headword":"Publier un livre","text":"Publier un livre, In lūcem prōdō librum."}
-{"id":"gallico:5259","headword":"LIVRER","text":"LIVRER, Dēdō, addīcō, do, trādō, mancipō, prōdō."}
-{"id":"gallico:5260","headword":"Livré à","text":"Livré à, Dēditus."}
-{"id":"gallico:5261","headword":"LOCATION","text":"LOCATION, Conductiō, redēmptiō."}
-{"id":"gallico:5262","headword":"Louer","text":"Louer, Condūcō."}
-{"id":"gallico:5263","headword":"Locataire","text":"Locataire, Inquilīnus."}
-{"id":"gallico:5264","headword":"Loué","text":"Loué, Conductītius."}
-{"id":"gallico:5265","headword":"LOGER (en voyage)","text":"LOGER (en voyage), Dīversor."}
-{"id":"gallico:5266","headword":"LOI","text":"LOI, Lēx, canōn, rēgula."}
-{"id":"gallico:5267","headword":"É̄dicter ūne loi","text":"Édicter une loi, Lēgem perferō."}
-{"id":"gallico:5268","headword":"Observer la loi","text":"Observer la loi, Legī pāreō."}
-{"id":"gallico:5269","headword":"Violer la loi","text":"Violer la loi, Contrā lēgem faciō."}
-{"id":"gallico:5270","headword":"Abroger ūne loi","text":"Abroger une loi, Lēgem irritam faciō."}
-{"id":"gallico:5271","headword":"Agir conformément à la loi","text":"Agir conformément à la loi, Lege agō."}
-{"id":"gallico:5272","headword":"Législateur","text":"Législateur, Lēgislātor, lātor legis."}
-{"id":"gallico:5273","headword":"Légiste","text":"Légiste, Jūriscōnsultus, interpres lēgum."}
-{"id":"gallico:5274","headword":"Légal","text":"Légal, Lēgitimus, æquus, secundum lēgem."}
-{"id":"gallico:5275","headword":"Qui n’est pas soumis à la loi","text":"Qui n’est pas soumis à la loi, Exlēx."}
-{"id":"gallico:5276","headword":"LOIN","text":"LOIN, Remōte, procul."}
-{"id":"gallico:5277","headword":"Au loin","text":"Au loin, Ēminus, e longinquō."}
-{"id":"gallico:5278","headword":"Bien loin que","text":"Bien loin que, Nēdum."}
-{"id":"gallico:5279","headword":"Plūs loin","text":"Plus loin, Ultra, suprā."}
-{"id":"gallico:5280","headword":"Voir de loin","text":"Voir de loin, Prōspiciō."}
-{"id":"gallico:5281","headword":"LOISIR","text":"LOISIR, Ōtium, vacuum tempus, vacātio a labōre."}
-{"id":"gallico:5282","headword":"Avoir de loisir","text":"Avoir de loisir, Ōtior, nihil agō, cessō, vacō, ōtiō abūtor."}
-{"id":"gallico:5283","headword":"A loisir","text":"A loisir, Ōtiōse, per ōtium."}
-{"id":"gallico:5284","headword":"LONGUEUR","text":"LONGUEUR, Longitūdō, longinquitās, diūturnitās."}
-{"id":"gallico:5285","headword":"Long","text":"Long, Longus, longinquus, diuturnus, prōcērus."}
-{"id":"gallico:5286","headword":"Pour n’être pas trop long","text":"Pour n’être pas trop long, Ne multus ac insolens sim."}
-{"id":"gallico:5287","headword":"A la longue","text":"A la longue, Mora."}
-{"id":"gallico:5288","headword":"LONGTEMPS","text":"LONGTEMPS, Diū, longō intervallō."}
-{"id":"gallico:5289","headword":"Longtemps avant","text":"Longtemps avant, Diū ante, multō ante."}
-{"id":"gallico:5290","headword":"Longtemps après","text":"Longtemps après, Diū post, longō ex intervallō."}
-{"id":"gallico:5291","headword":"Qui dure longtemps","text":"Qui dure longtemps, Diuturnus, longinquus."}
-{"id":"gallico:5292","headword":"Aussi longtemps que","text":"Aussi longtemps que, Quamdiu, dum, quantum, tamdiū... quamdiu."}
-{"id":"gallico:5293","headword":"Il y a déjà longtemps","text":"Il y a déjà longtemps, Prīdem, dūdum."}
-{"id":"gallico:5294","headword":"Si longtemps","text":"Si longtemps, Tantō tempore."}
-{"id":"gallico:5295","headword":"LORSQUE","text":"LORSQUE, Quum, cum, postquam, ubi, simul, simul ac."}
-{"id":"gallico:5296","headword":"LOUANGE","text":"LOUANGE, Prædicātiō, celebrātiō, commemorātiō, laudātiō, præcōnium, commendātiō."}
-{"id":"gallico:5297","headword":"Louer","text":"Louer, Laudō, commendō, celebrō, extollō, collaudō."}
-{"id":"gallico:5298","headword":"Louable","text":"Louable, Laudābilis, laudandus, prædicandus, laude dignus, prædicābilis, tolerābilis."}
-{"id":"gallico:5299","headword":"D’ūne façon louable","text":"D’une façon louable, Laudābiliter, recte, laudāte, honeste, cum laude."}
-{"id":"gallico:5300","headword":"Loué","text":"Loué, Laudātus, spectātus, probātus."}
-{"id":"gallico:5301","headword":"LOUCHE","text":"LOUCHE, Līmus, oblīquus."}
-{"id":"gallico:5302","headword":"LOUP","text":"LOUP, Lupus."}
-{"id":"gallico:5303","headword":"De loup","text":"De loup, Lupīnus."}
-{"id":"gallico:5304","headword":"LOURD","text":"LOURD, Onerōsus, gravis, ponderōsus."}
-{"id":"gallico:5305","headword":"LOYER","text":"LOYER, Locātiō."}
-{"id":"gallico:5306","headword":"Donner à loyer","text":"Donner à loyer, Locō."}
-{"id":"gallico:5307","headword":"LUCRE","text":"LUCRE, Lucrum, feneratio."}
-{"id":"gallico:5308","headword":"LŪGUBRĒ","text":"LUGUBRE, Lūgubris, fūnebris."}
-{"id":"gallico:5309","headword":"LUI-MÊ̄MĒ","text":"LUI-MÊME, Ipse."}
-{"id":"gallico:5310","headword":"LUIRE","text":"LUIRE, Ēlūceō, ēmicō, effulgeō, resplendeō, niteō, nitēscō, splendeō, lūceō."}
-{"id":"gallico:5311","headword":"Luire sur","text":"Luire sur, Ēlūceō, illūceō, exorior, appāreō."}
-{"id":"gallico:5312","headword":"Luisant","text":"Luisant, Nitidus, nitens."}
-{"id":"gallico:5313","headword":"LUMIÈRE","text":"LUMIÈRE, Lūx, lūmen."}
-{"id":"gallico:5314","headword":"Prīver de la lumière","text":"Priver de la lumière, Obscūrō, lūminibus officiō."}
-{"id":"gallico:5315","headword":"Qui craint la lumière","text":"Qui craint la lumière, Lūcifugus."}
-{"id":"gallico:5316","headword":"LŪNE","text":"LUNE, Lūna."}
-{"id":"gallico:5317","headword":"Relatif à la lūne","text":"Relatif à la lune, Lūnāris."}
-{"id":"gallico:5318","headword":"LUTTE","text":"LUTTE, Contentiō, certātiō, luctātiō, certāmen, dīmicātiō, pugna, concertātiō."}
-{"id":"gallico:5319","headword":"Lutter","text":"Lutter, Obsistō, pugnō, dīmicō, certō, contendō, belligerō, concertō, luctor."}
-{"id":"gallico:5320","headword":"Lutteur","text":"Lutteur, Luctātor."}
-{"id":"gallico:5321","headword":"LUXE","text":"LUXE, Luxus, opulentia."}
-{"id":"gallico:5322","headword":"Son luxe est extraordinaire","text":"Son luxe est extraordinaire, Luxus in eo est tantus, ut nihil suprā possit esse."}
-{"id":"gallico:5323","headword":"LYCÉ̄E","text":"LYCÉE, Lycēum."}
-{"id":"gallico:5324","headword":"LYRE","text":"LYRE, Fides, lyra."}
-{"id":"gallico:5325","headword":"Joueur de lyre","text":"Joueur de lyre, Fidicen, qui fidibus canit."}
-{"id":"gallico:5326","headword":"Lyrique","text":"Lyrique, Lyricus."}
-{"id":"gallico:5327","headword":"Mācérer","text":"Macérer, Mācerō, conterō."}
-{"id":"gallico:5328","headword":"MÂCHOIRE","text":"MÂCHOIRE, Māxilla, mala."}
-{"id":"gallico:5329","headword":"Mâcher","text":"Mâcher, Mandō."}
-{"id":"gallico:5330","headword":"MACHINE","text":"MACHINE, Māchina, māchināmentum."}
-{"id":"gallico:5331","headword":"MACHINATION","text":"MACHINATION, Māchinātiō, artificium."}
-{"id":"gallico:5332","headword":"Māchiner","text":"Machiner, Māchinor, excoquō."}
-{"id":"gallico:5333","headword":"MAÇON","text":"MAÇON, Strūctor."}
-{"id":"gallico:5334","headword":"MAGASIN","text":"MAGASIN, Receptāculum."}
-{"id":"gallico:5335","headword":"MAGE","text":"MAGE, Magus."}
-{"id":"gallico:5336","headword":"Magicien","text":"Magicien, Magus."}
-{"id":"gallico:5337","headword":"Magīque","text":"Magique, Magicus."}
-{"id":"gallico:5338","headword":"MAGISTRATURE","text":"MAGISTRATURE, Magistrātus, dignitās, honor, potestās."}
-{"id":"gallico:5339","headword":"MAGNANIMITÉ","text":"MAGNANIMITÉ, Magnanimitās, magnitūdō animī."}
-{"id":"gallico:5340","headword":"Magnanime","text":"Magnanime, Magnificus, generōsus, clārus."}
-{"id":"gallico:5341","headword":"MAGNIFICENCE","text":"MAGNIFICENCE, Apparātio, magnificentia, lautitia."}
-{"id":"gallico:5342","headword":"Magnifīque","text":"Magnifique, Speciōsus, illūstris."}
-{"id":"gallico:5343","headword":"Magnifiquement","text":"Magnifiquement, Magnifice, opipare, laute, apparāte, splendide, speciōse, artificiōse, ēleganter, pretiōse."}
-{"id":"gallico:5344","headword":"MAĪ","text":"MAI, Maius."}
-{"id":"gallico:5345","headword":"MAIGREUR","text":"MAIGREUR, Macies, gracilitās, tenuitās."}
-{"id":"gallico:5346","headword":"D’ūne maigreur extrê̄me","text":"D’une maigreur extrême, Torridus maciē."}
-{"id":"gallico:5347","headword":"Maigre","text":"Maigre, Macer, maciē extenuātus, tenuis, gracilis."}
-{"id":"gallico:5348","headword":"MAIN","text":"MAIN, Manus."}
-{"id":"gallico:5349","headword":"Main droite","text":"Main droite, Dextera, dextra."}
-{"id":"gallico:5350","headword":"Main gauche","text":"Main gauche, Sinistra."}
-{"id":"gallico:5351","headword":"En venir aux mains","text":"En venir aux mains, Cōnflīctum ineō, adversīs signīs maximō clāmōre concurrō, cum hoste congredior."}
-{"id":"gallico:5352","headword":"Donne la main","text":"Donne la main, Cedo manum."}
-{"id":"gallico:5353","headword":"Sous la main, Être sous la main","text":"Sous la main, Être sous la main, Suppetō, suppeditō."}
-{"id":"gallico:5354","headword":"La dernière main","text":"La dernière main, Perpolītio, expolītiō."}
-{"id":"gallico:5355","headword":"Mettre la dernière main","text":"Mettre la dernière main, Perficiō, perpoliō, ēlīmō."}
-{"id":"gallico:5356","headword":"De main en main","text":"De main en main, Per manus."}
-{"id":"gallico:5357","headword":"Sous la main","text":"Sous la main, Sub manu, præstō, in prōmptū, in manu, in manibus, ad manum."}
-{"id":"gallico:5358","headword":"MAINTENANT","text":"MAINTENANT, Nunc, hoc tempore, hodiē, modo."}
-{"id":"gallico:5359","headword":"MAINTENIR","text":"MAINTENIR, Sustineō, tueor, lābentem excipiō."}
-{"id":"gallico:5360","headword":"MAIS","text":"MAIS, Ast, at, sed, atquī, certe, verum, sed, enim, autem, vero."}
-{"id":"gallico:5361","headword":"MAISON","text":"MAISON, Domus, ædēs, domicilium, tectum, penātes, lares."}
-{"id":"gallico:5362","headword":"Maison de campagne","text":"Maison de campagne, Villa, prædium."}
-{"id":"gallico:5363","headword":"Demeurer chez soi","text":"Demeurer chez soi, Domō se tenere, domī manēre."}
-{"id":"gallico:5364","headword":"De la maison","text":"De la maison, Domesticus, familiāris, prīvātus, intimus."}
-{"id":"gallico:5365","headword":"MAÎTRE (de maison)","text":"MAÎTRE (de maison), Dominus, herus, paterfamilias."}
-{"id":"gallico:5366","headword":"MAÎTRE (Précepteur)","text":"— (Précepteur), Doctor, magister, præceptor, interpres, pædagōgus."}
-{"id":"gallico:5367","headword":"Qui n’est pas maître de soi","text":"Qui n’est pas maître de soi, Impos."}
-{"id":"gallico:5368","headword":"Maîtriser","text":"Maîtriser, Contineō, reprimō, cohibeo, coerceō."}
-{"id":"gallico:5369","headword":"Se rendre maître","text":"Se rendre maître, Præoccupō, anteoccupo."}
-{"id":"gallico:5370","headword":"Être maître de sa colère","text":"Être maître de sa colère, Īram in potestāte habeō."}
-{"id":"gallico:5371","headword":"MAJESTÉ","text":"MAJESTÉ, Majestās, summa gravitās."}
-{"id":"gallico:5372","headword":"MAL","text":"MAL, Malum."}
-{"id":"gallico:5373","headword":"Faire du mal à","text":"Faire du mal à, Malefaciō."}
-{"id":"gallico:5374","headword":"Mal","text":"Mal, Male, prāve, nēquiter, perperam perverse, corrupte, vitiōse."}
-{"id":"gallico:5375","headword":"Vos affaires vont mal","text":"Vos affaires vont mal, Claudicant rēs vestræ."}
-{"id":"gallico:5376","headword":"Parler mal de","text":"Parler mal de, Maledicō."}
-{"id":"gallico:5377","headword":"MAL","text":"MAL, Morbus."}
-{"id":"gallico:5378","headword":"Lē mal empire","text":"Le mal empire, Crēscit morbus."}
-{"id":"gallico:5379","headword":"Lē mal dīminue","text":"Le mal diminue, Dēcrēscit."}
-{"id":"gallico:5380","headword":"MALADIE","text":"MALADIE, Morbus, invalētūdō, ægrōtātiō."}
-{"id":"gallico:5381","headword":"Maladie invétérée","text":"Maladie invétérée, Inveterātio."}
-{"id":"gallico:5382","headword":"Arrêté, empêché pār la maladie","text":"Arrêté, empêché par la maladie, Morbō præpedītus."}
-{"id":"gallico:5383","headword":"Malade","text":"Malade, Æger, ægrōtus, morbidus, invalidus, īnfirmus."}
-{"id":"gallico:5384","headword":"Malade (être)","text":"Malade (être), Ægrōtō, morbō sum implicātus, ægrō corpore, sum."}
-{"id":"gallico:5385","headword":"MALADROIT","text":"MALADROIT, Inconcinnus, ineptus."}
-{"id":"gallico:5386","headword":"Maladroitement","text":"Maladroitement, Inepte, insulse."}
-{"id":"gallico:5387","headword":"MÂLE","text":"MÂLE, Mās, masculus, virīlis, fortis."}
-{"id":"gallico:5388","headword":"MALÉDICTION","text":"MALÉDICTION, Exsecrātiō, dīræ, imprecātiō."}
-{"id":"gallico:5389","headword":"Maudire","text":"Maudire, Exsecror, imprecor, abōminor, dētestor, dīrās alicui imprecor."}
-{"id":"gallico:5390","headword":"MALFAISANT","text":"MALFAISANT, Maleficus, reus, damnificus."}
-{"id":"gallico:5391","headword":"MALFAMÉ","text":"MALFAMÉ, Īnfāmis, turpis; sceleribus, ignōminia notātus."}
-{"id":"gallico:5392","headword":"MALGRÉ","text":"MALGRÉ, Ingrātīs, invītō."}
-{"id":"gallico:5393","headword":"Malgré soi","text":"Malgré soi, Invīte, repugnanter, invītō."}
-{"id":"gallico:5394","headword":"Qui agit malgré soi","text":"Qui agit malgré soi, Invītus, rogātus, repugnans, coactus."}
-{"id":"gallico:5395","headword":"MALHEUR!","text":"MALHEUR! Væ."}
-{"id":"gallico:5396","headword":"MALHEUR","text":"MALHEUR, Malum, damnum, incommodum, pestis, dētrīmentum, miseria, calamitās, pernicies, īnfortūnium, ærumna."}
-{"id":"gallico:5397","headword":"Être sous lē coup d’un malheur","text":"Être sous le coup d’un malheur, Sum in maximīs malīs."}
-{"id":"gallico:5398","headword":"Éloigner un malheur","text":"Éloigner un malheur, Pestem āverto."}
-{"id":"gallico:5399","headword":"Un malheur menace","text":"Un malheur menace, Malum imminet."}
-{"id":"gallico:5400","headword":"Tomber dāns lē malheur","text":"Tomber dans le malheur, In miseriam incidō."}
-{"id":"gallico:5401","headword":"Être dāns lē malheur","text":"Être dans le malheur, Miseriīs premor."}
-{"id":"gallico:5402","headword":"Arracher au malheur","text":"Arracher au malheur, A miseria vindicō."}
-{"id":"gallico:5403","headword":"Être délivré d’un malheur","text":"Être délivré d’un malheur, E malīs ēmergō."}
-{"id":"gallico:5404","headword":"Malheureux","text":"Malheureux, Īnfēlīx, miser, calamitōsus, īnfortūnātus, ærumnōsus, nefāstus, impius, prōstrātus, jacēns."}
-{"id":"gallico:5405","headword":"Devenir malheureux","text":"Devenir malheureux, Malum contrahō, in calamitātem incidō."}
-{"id":"gallico:5406","headword":"MALHONNÊTE","text":"MALHONNÊTE, Inhonestus, turpis, nēquam, improbus."}
-{"id":"gallico:5407","headword":"Malhonnêtement","text":"Malhonnêtement, Inhoneste, spurce."}
-{"id":"gallico:5408","headword":"MALICE","text":"MALICE, Malitia, fraus, calliditās, nēquitia."}
-{"id":"gallico:5409","headword":"Malicieusement","text":"Malicieusement, Malitiōse, callide, versūte, vafrē, dolōse, nēquiter."}
-{"id":"gallico:5410","headword":"MALPROPRETÉ","text":"MALPROPRETÉ, Squālor, sordēs, lutum."}
-{"id":"gallico:5411","headword":"Malpropre","text":"Malpropre, Squālidus, sordidus."}
-{"id":"gallico:5412","headword":"Être malpropre","text":"Être malpropre, Squāleō, sordeō."}
-{"id":"gallico:5413","headword":"MALSÉANT","text":"MALSÉANT, Inconveniens."}
-{"id":"gallico:5414","headword":"Il est malséant","text":"Il est malséant, Dēdecet, indecorum est."}
-{"id":"gallico:5415","headword":"MALTRAITER","text":"MALTRAITER, Asperē aliquem accipiō, vexo, male tractō."}
-{"id":"gallico:5416","headword":"Qui maltraite","text":"Qui maltraite, Vexātor."}
-{"id":"gallico:5417","headword":"MALVEILLANCE","text":"MALVEILLANCE, Malevolentia."}
-{"id":"gallico:5418","headword":"Malveillant","text":"Malveillant, Malevolus."}
-{"id":"gallico:5419","headword":"MAMELLE","text":"MAMELLE, Mamma, ūber."}
-{"id":"gallico:5420","headword":"Qui est à la mamelle","text":"Qui est à la mamelle, Lactēns."}
-{"id":"gallico:5421","headword":"MANCHE","text":"MANCHE, Manica."}
-{"id":"gallico:5422","headword":"Pourvu de manches","text":"Pourvu de manches, Manicātus."}
-{"id":"gallico:5423","headword":"MÂNES","text":"MÂNES, Manes."}
-{"id":"gallico:5424","headword":"MANGER","text":"MANGER, Comedō, edo, cibum capiō, cibum sūmō, cœnō."}
-{"id":"gallico:5425","headword":"MANGER (Consumer)","text":"— (Consumer), Exedō, cōnsūmō, obligūriō."}
-{"id":"gallico:5426","headword":"Manger avidement","text":"Manger avidement, Helluor, cōmessor."}
-{"id":"gallico:5427","headword":"Je n’ai pas mangé depuis deux jours","text":"Je n’ai pas mangé depuis deux jours, Biduō nihil cibī cēpī."}
-{"id":"gallico:5428","headword":"MANIEMENT","text":"MANIEMENT, Tractātiō."}
-{"id":"gallico:5429","headword":"Maniable","text":"Maniable, Tractābilis."}
-{"id":"gallico:5430","headword":"MANIÈRE","text":"MANIÈRE, Modus."}
-{"id":"gallico:5431","headword":"A la manière de","text":"A la manière de, Rītū."}
-{"id":"gallico:5432","headword":"A la manière dēs vieilles","text":"A la manière des vieilles, Anīliter."}
-{"id":"gallico:5433","headword":"D’ūne autre manière","text":"D’une autre manière, Alīusmodi, ratiōnis disparis, alterius, dissimilis."}
-{"id":"gallico:5434","headword":"Pār manière d’acquit","text":"Par manière d’acquit, Ōscitanter, negligenter, indīligenter, in speciem, per simulātiōnem."}
-{"id":"gallico:5435","headword":"MANIFESTĒ","text":"MANIFESTE, Manifestus, clārus, perspicuus, nōn obscūrus, perspectus, apertus, ēvidens."}
-{"id":"gallico:5436","headword":"Manifester","text":"Manifester, Patefaciō, in lūcem prōferō, dīvulgō, præferō, significō."}
-{"id":"gallico:5437","headword":"Manifestement","text":"Manifestement, Manifestō, palam, aperte, clare, perspicue."}
-{"id":"gallico:5438","headword":"MANŒUVRE (milit.)","text":"MANŒUVRE (milit.), Exercitium."}
-{"id":"gallico:5439","headword":"MANŒUVRE","text":"MANŒUVRE, Operārius."}
-{"id":"gallico:5440","headword":"MANQUE de","text":"MANQUE de, Jejūnitas, inopia, indigentia, pēnūria, egestās."}
-{"id":"gallico:5441","headword":"Manquer","text":"Manquer, Dēficiō, dēsum."}
-{"id":"gallico:5442","headword":"Il manque","text":"Il manque, Dēficit, deest."}
-{"id":"gallico:5443","headword":"Manquer à","text":"Manquer à, Dēlinquō, peccō, errōrem committō."}
-{"id":"gallico:5444","headword":"Manquer de","text":"Manquer de, Careō, vacō, dēficior, vacuus sum, egeō, indigeō."}
-{"id":"gallico:5445","headword":"MANTEAU","text":"MANTEAU, Læna, amiculum, pallium."}
-{"id":"gallico:5446","headword":"Manteau militaire","text":"Manteau militaire, Palūdāmentum."}
-{"id":"gallico:5447","headword":"Mettre son manteau","text":"Mettre son manteau, Onerō humerum palliō, pallium humeris injicio."}
-{"id":"gallico:5448","headword":"Retrousser lē manteau","text":"Retrousser le manteau, Colligō pallium."}
-{"id":"gallico:5449","headword":"MANUSCRIT","text":"MANUSCRIT, Chīrographum, volūmen."}
-{"id":"gallico:5450","headword":"MARAIS","text":"MARAIS, Palus."}
-{"id":"gallico:5451","headword":"Marécageux","text":"Marécageux, Palūstris."}
-{"id":"gallico:5452","headword":"MARÂTRE","text":"MARÂTRE, Noverca."}
-{"id":"gallico:5453","headword":"MARAUDEUR","text":"MARAUDEUR, Prædātor."}
-{"id":"gallico:5454","headword":"MARBRE","text":"MARBRE, Marmor."}
-{"id":"gallico:5455","headword":"De marbre","text":"De marbre, Marmoreus."}
-{"id":"gallico:5456","headword":"MARCHANDISE","text":"MARCHANDISE, Mercimōnium, merx."}
-{"id":"gallico:5457","headword":"Commerce de marchandise","text":"Commerce de marchandise, Mercātūra, negōtiātiō, nūndinātiō."}
-{"id":"gallico:5458","headword":"Marchand","text":"Marchand, Mercātor, negōtiātor, qui mercātūram facit, propōla."}
-{"id":"gallico:5459","headword":"MARCHÉ","text":"MARCHÉ, Macellum, emporium, mercātus."}
-{"id":"gallico:5460","headword":"Jour de marché","text":"Jour de marché, Nundinæ, mercātus."}
-{"id":"gallico:5461","headword":"Tenue d’un marché","text":"Tenue d’un marché, Nūndinātus."}
-{"id":"gallico:5462","headword":"MARCHE","text":"MARCHE, Ingressiō, incessus, itiō, ingressus, gressus."}
-{"id":"gallico:5463","headword":"Marcher","text":"Marcher, Incēdō, ingredior, ambulō, eo."}
-{"id":"gallico:5464","headword":"Ils marchent rapidement","text":"Ils marchent rapidement, Celerēs sunt."}
-{"id":"gallico:5465","headword":"MARÉCHAL-DE-CAMP","text":"MARÉCHAL-DE-CAMP, Suprēmus castrōrum præfectus."}
-{"id":"gallico:5466","headword":"MARÉE","text":"MARÉE, Æstus marinī."}
-{"id":"gallico:5467","headword":"MARĪ","text":"MARI, Marītus, vir."}
-{"id":"gallico:5468","headword":"MARIAGE","text":"MARIAGE, Mātrimōnium, conjugium, connubium, nuptiæ."}
-{"id":"gallico:5469","headword":"Contracter mariage","text":"Contracter mariage, (en parl. d’ūne femme), Ineō mātrimōnium."}
-{"id":"gallico:5470","headword":"Faire un mariage","text":"Faire un mariage, Mātrimōniō habeō conjugem."}
-{"id":"gallico:5471","headword":"Se marier","text":"Se marier, Nuptiās conciliō, uxōrem dūcō."}
-{"id":"gallico:5472","headword":"Femme mariée","text":"Femme mariée, Matrona, mulier, uxor."}
-{"id":"gallico:5473","headword":"Nōn marié","text":"Non marié, Innuptus, nōn nuptus."}
-{"id":"gallico:5474","headword":"MARMITE","text":"MARMITE, Olla."}
-{"id":"gallico:5475","headword":"MARQUE","text":"MARQUE, Nota, signum."}
-{"id":"gallico:5476","headword":"Apposer ūne marque","text":"Apposer une marque, Notam appōnō."}
-{"id":"gallico:5477","headword":"Faire ūne marque","text":"Faire une marque, Notō, signō."}
-{"id":"gallico:5478","headword":"Marquer","text":"Marquer, Cōnsignō, obsignō, firmō."}
-{"id":"gallico:5479","headword":"Marqueté","text":"Marqueté, Vermiculātus."}
-{"id":"gallico:5480","headword":"MARTEAU","text":"MARTEAU, Malleus."}
-{"id":"gallico:5481","headword":"MARTYR","text":"MARTYR, Laureātus Fideī pugil."}
-{"id":"gallico:5482","headword":"MĀSQUE","text":"MASQUE, Persona, larva, facies ficta."}
-{"id":"gallico:5483","headword":"Lever lē māsque","text":"Lever le masque, Integumenta ēvolvō, lārvam dēpōnō."}
-{"id":"gallico:5484","headword":"Māsqué","text":"Masqué, Lārvātus, personātus."}
-{"id":"gallico:5485","headword":"Masquer la vue","text":"Masquer la vue, Lūminibus obstruō."}
-{"id":"gallico:5486","headword":"MASSACRE","text":"MASSACRE, Trucīdātiō, cædēs, clādēs, jugulātio."}
-{"id":"gallico:5487","headword":"Massacrer","text":"Massacrer, Interficiō, necō, occido, cædō, jugulō, morte mulctō, interimō, contrucīdō."}
-{"id":"gallico:5488","headword":"MASSE","text":"MASSE, Molēs."}
-{"id":"gallico:5489","headword":"En masse","text":"En masse, Conglobātim."}
-{"id":"gallico:5490","headword":"MASSUE","text":"MASSUE, Clāva."}
-{"id":"gallico:5491","headword":"MÂT","text":"MÂT, Malus."}
-{"id":"gallico:5492","headword":"Matelot","text":"Matelot, Nauta, nāvita."}
-{"id":"gallico:5493","headword":"MATHÉMATIQUE","text":"MATHÉMATIQUE, Mathēmaticus."}
-{"id":"gallico:5494","headword":"MATIÈRE","text":"MATIÈRE, Māteria."}
-{"id":"gallico:5495","headword":"Matériaux","text":"Matériaux, Māteria, apparātus."}
-{"id":"gallico:5496","headword":"MATIN (lē)","text":"MATIN (le), Mane, dīlūculō, prima lūce, mātūtīnō tempore."}
-{"id":"gallico:5497","headword":"Matin (du)","text":"Matin (du), Mātūtīnus."}
-{"id":"gallico:5498","headword":"MATURITÉ","text":"MATURITÉ, Mātūritās, tempestīvitas, tempus mātūrum."}
-{"id":"gallico:5499","headword":"Mûr","text":"Mûr, Mātūrus, coctus, tempestīvus, mītis."}
-{"id":"gallico:5500","headword":"Mûrir","text":"Mûrir, Mātūrēscō, mātūrō, mītēscō, mītior fīō, excoquō."}
-{"id":"gallico:5501","headword":"Lēs moissons mûrissent","text":"Les moissons mûrissent, Frūges prope mātūritātem sunt."}
-{"id":"gallico:5502","headword":"MAUVAIS","text":"MAUVAIS, Malus, inprobus, perditus, facinorōsus, nēquam, homo nihili."}
-{"id":"gallico:5503","headword":"MAUX","text":"MAUX, Miseria, calamitās."}
-{"id":"gallico:5504","headword":"Soulager lēs maux","text":"Soulager les maux, Miseriam lēniō."}
-{"id":"gallico:5505","headword":"MAXIMĒ","text":"MAXIME, Dogma, dēcrētum, citum, præceptum."}
-{"id":"gallico:5506","headword":"MÉCANICIEN","text":"MÉCANICIEN, Māchinātor, fabricātor."}
-{"id":"gallico:5507","headword":"MÉCHANCETÉ","text":"MÉCHANCETÉ, Improbitas, perversitās vēcordia, malignitās."}
-{"id":"gallico:5508","headword":"Méchant","text":"Méchant, Improbus, scelerātus, nēquam."}
-{"id":"gallico:5509","headword":"Méchamment","text":"Méchamment, Improbe, maligne, malitiōse, nefārie, perverse, nēquiter."}
-{"id":"gallico:5510","headword":"MÉCONTENTEMENT","text":"MÉCONTENTEMENT, Bīlis, īra."}
-{"id":"gallico:5511","headword":"MÉDIATEUR","text":"MÉDIATEUR, Conciliātor, pactor."}
-{"id":"gallico:5512","headword":"MÉDICAMENT","text":"MÉDICAMENT, Medicāmen, medicāmentum, medicīna, remedium."}
-{"id":"gallico:5513","headword":"MÉDECINE","text":"MÉDECINE, Medicīna, medicāmentum, remedium, ars medendī."}
-{"id":"gallico:5514","headword":"Médecin","text":"Médecin, Medicus, medicīnæ peritus."}
-{"id":"gallico:5515","headword":"MÉDIOCRITÉ","text":"MÉDIOCRITÉ, Mediocritās."}
-{"id":"gallico:5516","headword":"Médiocre","text":"Médiocre, Modicus, mediocris, paucus, nonnullus."}
-{"id":"gallico:5517","headword":"Médiocrement","text":"Médiocrement, Modice, moderāte, modeste, mediocriter."}
-{"id":"gallico:5518","headword":"Médisance","text":"Médisance, Maledictiō, maledictum."}
-{"id":"gallico:5519","headword":"Médire","text":"Médire, Maledicō."}
-{"id":"gallico:5520","headword":"Médisant","text":"Médisant, Maledicus, obtrectātor, mordāx."}
-{"id":"gallico:5521","headword":"En médisant","text":"En médisant, Maledice."}
-{"id":"gallico:5522","headword":"MÉDITATION","text":"MÉDITATION, Meditātiō, commentātiō."}
-{"id":"gallico:5523","headword":"Méditer","text":"Méditer, Meditor, attente cōgitō, commentor, contemplor, cōnsīderō."}
-{"id":"gallico:5524","headword":"Méditer ūne ruse","text":"Méditer une ruse, Māchinor."}
-{"id":"gallico:5525","headword":"Il médite je ne sais quoi au fond de son cœur","text":"Il médite je ne sais quoi au fond de son cœur, Clam nesciō quid agitat."}
-{"id":"gallico:5526","headword":"MÉFAIT","text":"MÉFAIT, Noxa, noxia, culpa, crīmen."}
-{"id":"gallico:5527","headword":"MEILLEUR","text":"MEILLEUR, Melior, potior, præstābilior, commodior, prior."}
-{"id":"gallico:5528","headword":"MÉLANCOLIE","text":"MÉLANCOLIE, Melancholia, ātra bīlis."}
-{"id":"gallico:5529","headword":"Mélancolique","text":"Mélancolique, Melancholicus."}
-{"id":"gallico:5530","headword":"MÉLANGE","text":"MÉLANGE, Permistio, admistiō, cōnfūsiō."}
-{"id":"gallico:5531","headword":"Sans mélange","text":"Sans mélange, Merācus, merus."}
-{"id":"gallico:5532","headword":"Mêler","text":"Mêler, Prōmiscua habeō, commisceō, īnserō, cōnfundō."}
-{"id":"gallico:5533","headword":"Mêler à (se)","text":"Mêler à (se), Me interpōnō, in rēs me immittō."}
-{"id":"gallico:5534","headword":"Mêlé̄","text":"Mêlé, Prōmiscuus, mixtus, confūsus."}
-{"id":"gallico:5535","headword":"MEMBRE","text":"MEMBRE, Artus, membrum."}
-{"id":"gallico:5536","headword":"Prīvé d’un membre","text":"Privé d’un membre, Mancus."}
-{"id":"gallico:5537","headword":"MÊ̄MĒ","text":"MÊME, Etiam, et, item, vel, quidem, profectō."}
-{"id":"gallico:5538","headword":"De mê̄mē","text":"De même, Item, similiter, quoque."}
-{"id":"gallico:5539","headword":"De mê̄mē que","text":"De même que, Sīcut, sīcuti, perinde ut, similiter atque, velut, tanquam, quōdammodo ac."}
-{"id":"gallico:5540","headword":"De la mê̄mē manière","text":"De la même manière, Itidem, similiter, pariter, item."}
-{"id":"gallico:5541","headword":"Et mê̄mē","text":"Et même, Quīn etiam, idem."}
-{"id":"gallico:5542","headword":"Pas mê̄mē","text":"Pas même, Ne quidem."}
-{"id":"gallico:5543","headword":"LĒ MÊ̄MĒ","text":"LE MÊME, Idem."}
-{"id":"gallico:5544","headword":"Mémoire","text":"Mémoire, Memoria."}
-{"id":"gallico:5545","headword":"Avoir bonne mémoire","text":"Avoir bonne mémoire, Memoria valeō."}
-{"id":"gallico:5546","headword":"Avoir ūne mémoire ingrāte","text":"Avoir une mémoire ingrate, Memoria vacillat."}
-{"id":"gallico:5547","headword":"Exercer la mémoire","text":"Exercer la mémoire, Mémoriæ studeō."}
-{"id":"gallico:5548","headword":"Mémorable","text":"Mémorable, Memorābilis, memorandus, memoria dignus."}
-{"id":"gallico:5549","headword":"De mémoire","text":"De mémoire, Memoriter, e memoria, sine scriptō."}
-{"id":"gallico:5550","headword":"Réciter de mémoire","text":"Réciter de mémoire, Ex memoria prōnūntiō."}
-{"id":"gallico:5551","headword":"De mémoire d’homme","text":"De mémoire d’homme, Post hominum memoriam."}
-{"id":"gallico:5552","headword":"MÉMOIRES","text":"MÉMOIRES, Commentārium, commentāriī."}
-{"id":"gallico:5553","headword":"MENACE","text":"MENACE, Minæ, minātiō, terror."}
-{"id":"gallico:5554","headword":"Proférer dēs menaces","text":"Proférer des menaces, Terrōrēs jactō."}
-{"id":"gallico:5555","headword":"Menacer","text":"Menacer, Minor, minitor, terreō."}
-{"id":"gallico:5556","headword":"Menacer (Être imminent)","text":"— (Être imminent), Impendeō, immineō, īnstō."}
-{"id":"gallico:5557","headword":"Menaçant","text":"Menaçant, Mināx, horrificus, minitābundus, minitans."}
-{"id":"gallico:5558","headword":"Menaçant (en)","text":"Menaçant (en), Mināciter, asperē."}
-{"id":"gallico:5559","headword":"MÉNAGER la chèvre et lē chou","text":"MÉNAGER la chèvre et le chou, Utrōsque parietēs liniō. (PROV.)"}
-{"id":"gallico:5560","headword":"MENDICITÉ","text":"MENDICITÉ, Mendīcitās."}
-{"id":"gallico:5561","headword":"Mendier","text":"Mendier, Mendīcō, ostiātim quærō."}
-{"id":"gallico:5562","headword":"Mendiant","text":"Mendiant, Mendīcus."}
-{"id":"gallico:5563","headword":"MENER","text":"MENER, Prōpellō, impellō, prōpulsō."}
-{"id":"gallico:5564","headword":"MENSONGE","text":"MENSONGE, Mendācium, falsitās."}
-{"id":"gallico:5565","headword":"Mentir","text":"Mentir, Mentior, ēmentior, mendācium dicō."}
-{"id":"gallico:5566","headword":"Menteur","text":"Menteur, Mendāx, fraudulentus."}
-{"id":"gallico:5567","headword":"Mensonger","text":"Mensonger, Mendāx, fraudulentus."}
-{"id":"gallico:5568","headword":"MENSUEL","text":"MENSUEL, Menstruus."}
-{"id":"gallico:5569","headword":"Mention","text":"Mention, Commemorātiō, mentiō, recordātiō."}
-{"id":"gallico:5570","headword":"Faire mention","text":"Faire mention, Mentiōnem de re faciō."}
-{"id":"gallico:5571","headword":"Mentionner","text":"Mentionner, Commemorō, memorō, dicō, meminī, narrō."}
-{"id":"gallico:5572","headword":"MENTON","text":"MENTON, Mentum."}
-{"id":"gallico:5573","headword":"MÉPRIS","text":"MÉPRIS, Contemptiō, contemptus, dēspicientia, dēspectiō, vīlitās, āspernātiō, dēspectus."}
-{"id":"gallico:5574","headword":"Mépriser","text":"Mépriser, Floccī faciō, contemnō, dēspiciō, spernō, prō nihilo putō, rejiciō āspernor, abhorreō, respuō, repudiō."}
-{"id":"gallico:5575","headword":"Méprisable","text":"Méprisable, Luteus, nūllius pretiī, ineptus."}
-{"id":"gallico:5576","headword":"MER","text":"MER, Pelagus, mare, pontus, æquor, salum."}
-{"id":"gallico:5577","headword":"La pleine mer","text":"La pleine mer, Altum."}
-{"id":"gallico:5578","headword":"En pleine mer","text":"En pleine mer, In salum."}
-{"id":"gallico:5579","headword":"Mal de mer","text":"Mal de mer, Nausea."}
-{"id":"gallico:5580","headword":"Se mettre en mer","text":"Se mettre en mer, Nāvigō, mare ingredior."}
-{"id":"gallico:5581","headword":"Marin","text":"Marin, Marinus, maritimus."}
-{"id":"gallico:5582","headword":"Marin (Soldat)","text":"— (Soldat), Classiārius."}
-{"id":"gallico:5583","headword":"MERCENAIRE","text":"MERCENAIRE, Mercēnārius, operārius."}
-{"id":"gallico:5584","headword":"MÈRĒ","text":"MÈRE, Māter, parens, genitrix."}
-{"id":"gallico:5585","headword":"MÈRE DE FAMILLE","text":"MÈRE DE FAMILLE, Māterfamilias."}
-{"id":"gallico:5586","headword":"Maternel","text":"Maternel, Māternus."}
-{"id":"gallico:5587","headword":"MÉRITE","text":"MÉRITE, Prōmeritum, meritum, beneficium."}
-{"id":"gallico:5588","headword":"Favoriser lē mérite","text":"Favoriser le mérite, Dignitātī faveō."}
-{"id":"gallico:5589","headword":"Mériter","text":"Mériter, Mereō, mereor, commereō, prōmereor."}
-{"id":"gallico:5590","headword":"Je ne mérite pas autant","text":"Je ne mérite pas autant, Nōn id est meritum meum, ut....."}
-{"id":"gallico:5591","headword":"Mériter (de)","text":"Mériter (de), Benemereor, beneficiō afficiō, beneficium collocō."}
-{"id":"gallico:5592","headword":"Mérité","text":"Mérité, Meritus, jūstus, dēbitus."}
-{"id":"gallico:5593","headword":"MERLE","text":"MERLE, Merula."}
-{"id":"gallico:5594","headword":"MERVEILLE","text":"MERVEILLE, Mīrāculum, prōdigium, portentum."}
-{"id":"gallico:5595","headword":"A merveille","text":"A merveille, Mīrum in modum."}
-{"id":"gallico:5596","headword":"Merveilleux","text":"Merveilleux, Portentōsus, mōnstrōsus, prōdigiōsus, mīrandus, mīrābilis."}
-{"id":"gallico:5597","headword":"Merveilleusement","text":"Merveilleusement, Mīrifice, mīre, admīrābiliter."}
-{"id":"gallico:5598","headword":"Mésintelligence","text":"Mésintelligence, Dissidium, dissēnsiō, dīvortium."}
-{"id":"gallico:5599","headword":"MESSAGE","text":"MESSAGE, Nuntium."}
-{"id":"gallico:5600","headword":"Messager","text":"Messager, Nuntius, tabellārius, cursor."}
-{"id":"gallico:5601","headword":"MESSE","text":"MESSE, Rēs sacra, missa, rēs dīvīna."}
-{"id":"gallico:5602","headword":"Dīre la messe","text":"Dire la messe, Sacrum faciō."}
-{"id":"gallico:5603","headword":"Servir la messe","text":"Servir la messe, Sacerdōtī sacra operantī ministrō."}
-{"id":"gallico:5604","headword":"Entendre la messe","text":"Entendre la messe, Intersum dīvīnīs."}
-{"id":"gallico:5605","headword":"MESURE","text":"MESURE, Mēnsūra."}
-{"id":"gallico:5606","headword":"MESURE (Manière)","text":"— (Manière), Modus."}
-{"id":"gallico:5607","headword":"Garder la mesure convenable","text":"Garder la mesure convenable, Modum in rēbus servō."}
-{"id":"gallico:5608","headword":"Avec mesure","text":"Avec mesure, Numerōse."}
-{"id":"gallico:5609","headword":"Sans mesure","text":"Sans mesure, Immoderāte, immodeste, extrā modum."}
-{"id":"gallico:5610","headword":"Mesurer","text":"Mesurer, Commētior, mētior."}
-{"id":"gallico:5611","headword":"Qui mesure","text":"Qui mesure, Mētātor."}
-{"id":"gallico:5612","headword":"MÉTAL","text":"MÉTAL, Metallum."}
-{"id":"gallico:5613","headword":"MÉTAMORPHOSER","text":"MÉTAMORPHOSER, Trānsfōrmō."}
-{"id":"gallico:5614","headword":"MÉTHODE","text":"MÉTHODE, Methodus, via, ars."}
-{"id":"gallico:5615","headword":"Méthodiquement","text":"Méthodiquement, Distincte, disposite, distribūte."}
-{"id":"gallico:5616","headword":"METS","text":"METS, Ēsculenta, ēscæ, cibī, pulmentum."}
-{"id":"gallico:5617","headword":"METTRE","text":"METTRE, Pōno, collocō."}
-{"id":"gallico:5618","headword":"Il se mit à","text":"Il se mit à, Cœpit."}
-{"id":"gallico:5619","headword":"MEUNIER","text":"MEUNIER, Pistor."}
-{"id":"gallico:5620","headword":"MEURTRE","text":"MEURTRE, Homicīdium, cædēs."}
-{"id":"gallico:5621","headword":"MEURTRIER","text":"MEURTRIER, Homicīda, sīcārius, interfector."}
-{"id":"gallico:5622","headword":"Meurtrier (adj.)","text":"Meurtrier (adj.), Internecīnus, crūdēlis."}
-{"id":"gallico:5623","headword":"MIDI","text":"MIDI, Merīdies."}
-{"id":"gallico:5624","headword":"De midi","text":"De midi, Merīdiānus."}
-{"id":"gallico:5625","headword":"Avant midi","text":"Avant midi, Ante merīdiem."}
-{"id":"gallico:5626","headword":"Après midi","text":"Après midi, Post merīdiem."}
-{"id":"gallico:5627","headword":"MIEL","text":"MIEL, Mel."}
-{"id":"gallico:5628","headword":"Rayon de miel","text":"Rayon de miel, Favus."}
-{"id":"gallico:5629","headword":"Mielleux","text":"Mielleux, Mellārius, mellītus, suāvis, jūcundus."}
-{"id":"gallico:5630","headword":"MIEN","text":"MIEN, Meus."}
-{"id":"gallico:5631","headword":"MIEUX","text":"MIEUX, Melius, commodius, potius, præstābilius."}
-{"id":"gallico:5632","headword":"Un peu mieux","text":"Un peu mieux, Meliuscule, aliquantō melius."}
-{"id":"gallico:5633","headword":"Aimer mieux","text":"Aimer mieux, Malō, magis volo, præoptō."}
-{"id":"gallico:5634","headword":"MIGRATION","text":"MIGRATION, Migrātiō, locī mūtātiō, discessus."}
-{"id":"gallico:5635","headword":"MILAN","text":"MILAN, Mīlvus."}
-{"id":"gallico:5636","headword":"De milan","text":"De milan, Mīlvīnus."}
-{"id":"gallico:5637","headword":"MILIEU (lē)","text":"MILIEU (le), Medietās, medium, media pars."}
-{"id":"gallico:5638","headword":"Juste milieu","text":"Juste milieu, Mediocritās; nec parum, nec nimium."}
-{"id":"gallico:5639","headword":"Qui est au milieu","text":"Qui est au milieu, Medius, intermedius."}
-{"id":"gallico:5640","headword":"Arriver au milieu de la nuit","text":"Arriver au milieu de la nuit, Nocte intempesta adsum."}
-{"id":"gallico:5641","headword":"MILITAIRE","text":"MILITAIRE, Mīlitāris."}
-{"id":"gallico:5642","headword":"MILLE","text":"MILLE, Mille."}
-{"id":"gallico:5643","headword":"MILLE (Longueur)","text":"— (Longueur), Mīllium, milliare."}
-{"id":"gallico:5644","headword":"Mille fois","text":"Mille fois, Millies."}
-{"id":"gallico:5645","headword":"De mille façons","text":"De mille façons, Multīs modīs."}
-{"id":"gallico:5646","headword":"Millé̄sime","text":"Millésime, Millēsimus."}
-{"id":"gallico:5647","headword":"MĪME","text":"MIME, Mīma, mīmus."}
-{"id":"gallico:5648","headword":"Miner","text":"Miner, Peredō."}
-{"id":"gallico:5649","headword":"MINUTIEUX","text":"MINUTIEUX, Scrūpulōsus."}
-{"id":"gallico:5650","headword":"MIROIR","text":"MIROIR, Speculum."}
-{"id":"gallico:5651","headword":"MISÈRĒ","text":"MISÈRE, Miseria, calamitās, ærumna."}
-{"id":"gallico:5652","headword":"Soulager la misère","text":"Soulager la misère, Medeor inopiæ."}
-{"id":"gallico:5653","headword":"Misérable","text":"Misérable, Miserandus, miserābilis."}
-{"id":"gallico:5654","headword":"Misérablement","text":"Misérablement, Miserabiliter, misere."}
-{"id":"gallico:5655","headword":"MISÉRICORDIEUX","text":"MISÉRICORDIEUX, Misericors, clēmens."}
-{"id":"gallico:5656","headword":"MISSION","text":"MISSION, Expedītiō sacra."}
-{"id":"gallico:5657","headword":"MŌBILE","text":"MOBILE, Mōbilis, volubilis, īnstabilis, incōnstāns."}
-{"id":"gallico:5658","headword":"MOBILIER","text":"MOBILIER, Supellex."}
-{"id":"gallico:5659","headword":"A l’ancienne mode","text":"A l’ancienne mode, Obsolēte."}
-{"id":"gallico:5660","headword":"MODÈLE","text":"MODÈLE, Specimen, exemplum, exemplar."}
-{"id":"gallico:5661","headword":"MODÉRATION","text":"MODÉRATION, Moderātiō, modestia, modus, temperantia, gravitās."}
-{"id":"gallico:5662","headword":"Modérer","text":"Modérer, Moderor, modum adhibeō, frēnō, temperō, moderātiōnem adhibeō, plācō, domō, reprimō, imperō animō, cohibeo īram."}
-{"id":"gallico:5663","headword":"Modéré","text":"Modéré, Moderātus, temperātus, restrictus."}
-{"id":"gallico:5664","headword":"Modérément","text":"Modérément, Sōbrie, parum, modeste, moderāte, modice, temperāte, parce, restricte."}
-{"id":"gallico:5665","headword":"MODESTIE","text":"MODESTIE, Dēmissiō, animī abjectio, verēcundia."}
-{"id":"gallico:5666","headword":"Modestē","text":"Modeste, Dēmissus, humilis, modestus, pudens, verēcundus."}
-{"id":"gallico:5667","headword":"Il est trè̄s modeste","text":"Il est très modeste, Modestia animī est īnsignī."}
-{"id":"gallico:5668","headword":"Modestement","text":"Modestement, Pudenter, verēcunde."}
-{"id":"gallico:5669","headword":"MODIFIER","text":"MODIFIER, Interpolō, renovō, muto."}
-{"id":"gallico:5670","headword":"Modifié","text":"Modifié, Modificātus."}
-{"id":"gallico:5671","headword":"MODĪQUE","text":"MODIQUE, Modicus, mediocris, paucus."}
-{"id":"gallico:5672","headword":"Modiquement","text":"Modiquement, Modice."}
-{"id":"gallico:5673","headword":"MOELLE","text":"MOELLE, Medulla."}
-{"id":"gallico:5674","headword":"MOELLON","text":"MOELLON, Cœmentum."}
-{"id":"gallico:5675","headword":"Bâti en moellon","text":"Bâti en moellon, Cœmentitius."}
-{"id":"gallico:5676","headword":"MŒURS","text":"MŒURS, Mōrēs."}
-{"id":"gallico:5677","headword":"Bonnes mœurs","text":"Bonnes mœurs, Optimī mōrēs."}
-{"id":"gallico:5678","headword":"Mœurs dépravées","text":"Mœurs dépravées, Prāvī mōrēs."}
-{"id":"gallico:5679","headword":"Mœurs sévères","text":"Mœurs sévères, Castīgātī mōrēs."}
-{"id":"gallico:5680","headword":"MOI","text":"MOI, Ego."}
-{"id":"gallico:5681","headword":"MOINE","text":"MOINE, Monachus."}
-{"id":"gallico:5682","headword":"MOINEAU","text":"MOINEAU, Passer."}
-{"id":"gallico:5683","headword":"MOINS","text":"MOINS, Minus, secius."}
-{"id":"gallico:5684","headword":"Du moins, au moins","text":"Du moins, au moins, Saltem, modo."}
-{"id":"gallico:5685","headword":"Lē moins possible","text":"Le moins possible, Minime, nēquāquam."}
-{"id":"gallico:5686","headword":"Lē moins du monde","text":"Le moins du monde, Minimum."}
-{"id":"gallico:5687","headword":"MOIS","text":"MOIS, Mensis."}
-{"id":"gallico:5688","headword":"MOISSON","text":"MOISSON, Messis, prōventus."}
-{"id":"gallico:5689","headword":"Moissonner","text":"Moissonner, Meto, messem faciō."}
-{"id":"gallico:5690","headword":"Moissonneur","text":"Moissonneur, Messor."}
-{"id":"gallico:5691","headword":"MOITIÉ","text":"MOITIÉ, Dīmidia pars."}
-{"id":"gallico:5692","headword":"Moitié (pār)","text":"Moitié (par), Bipartītō, bifāriam."}
-{"id":"gallico:5693","headword":"Partagé pār moitié","text":"Partagé par moitié, Dīmidiātus."}
-{"id":"gallico:5694","headword":"MÔLE","text":"MÔLE, Crepīdō."}
-{"id":"gallico:5695","headword":"MOLESTER","text":"MOLESTER, Pervellō, vellō, vellicō."}
-{"id":"gallico:5696","headword":"MOLLESSE","text":"MOLLESSE, Mollitia, mollities, teneritās."}
-{"id":"gallico:5697","headword":"Mou","text":"Mou, Mollis, tener, tractābilis, flexibilis."}
-{"id":"gallico:5698","headword":"Mollement","text":"Mollement, Molliter, sēgniter, dēlicāte."}
-{"id":"gallico:5699","headword":"MOMENT","text":"MOMENT, Punctum, mōmentum."}
-{"id":"gallico:5700","headword":"Moments perdus","text":"Moments perdus, Horæ subsecīvæ."}
-{"id":"gallico:5701","headword":"Moment défavorable","text":"Moment défavorable, Aliēnō tempore."}
-{"id":"gallico:5702","headword":"En ce moment","text":"En ce moment, Ibi."}
-{"id":"gallico:5703","headword":"Assigner un moment","text":"Assigner un moment, Tempus alicui cōnstituō."}
-{"id":"gallico:5704","headword":"Saisir lē moment","text":"Saisir le moment, Tempus scite capiō."}
+{"id":"html:OBTUTUS","headword":"OBTŪTŬS","text":"OBTŪTŬS, ūs, m. Action de regarder, regard, vue. Syn. Aspectus, conjectus oculōrum. Usus: Fīgere obtūtum oculōrum aliquō, fixer ses regards sur un objet. Cf. Aspectus."}
+{"id":"html:OBUMBRO","headword":"ŎBUMBRŌ","text":"ŎBUMBRŌ, as, avi, atum, are, Ombrager; obscurcir. Usus: Arbor vestibulum obumbrat."}
+{"id":"html:OBVALLO","headword":"OBVALLŌ","text":"OBVALLŌ, as, avi, atum, are, a. Entourer d’un retranchement, retrancher, fortifier. Syn. Circumvāllō, munio, firmō. Cf. Munio."}
+{"id":"html:OBVENIO","headword":"OBVĔNĬŌ","text":"OBVĔNĬŌ, is, vēnī, ventum, ire, n. Venir à; échoir à, survenir, arriver. Syn. Obtingō. Usus: Hērēditās ei opulenta obvenit. Cf. Ēveniō."}
+{"id":"html:OBVERSOR","headword":"OBVERSOR","text":"OBVERSOR, aris, atus sum, ari, d. Se tenir, se trouver devant; s’offrir à la vue, se présenter aux regards. Syn. Versor, occurro. Usus: Obversātur mihi ante oculōs Reīpūblicæ dignitās, à mes yeux se présente la majesté de la république. Cf. Versor."}
+{"id":"html:OBVERTO","headword":"OBVERTŌ","text":"OBVERTŌ, is, ti, sum, ere, a. Tourner vers, diriger vers. Usus: Os alicui, nāvem aliquō obvertere. Cf. Vertō."}
+{"id":"html:OBVIAM","headword":"OBVĬAM","text":"OBVĬAM, A la rencontre, au-devant de. Phras. 1. Obviam īvit parentī, il alla au-devant de son père. Obviam se tulit, obviam prōcessit, prōdiit, venit; obviam profectus est; obviam properāvit; in complexum parentis venit. 2. Latrō obviam factus est proficiscentī, le voleur le rencontra au moment où il se mettait en route. Obviam se dedit latrō proficiscentī; obtulit se proficiscentī latrō; obviam se obtulit; adversus me īvit; oculīs meis se obtulit; obviam fuit proficiscentī; proficiscentī latrōnem casus obtulit, in conspectum dedit; incidit in latrōnem; latrō in conspectum incurrit; occurrit mihi latrō. Usus: 1. Obviam mittere, ēgredī; obviam effundī. 2. Contrā, contre. Obviam ire cōnātibus improbōrum, s’opposer aux efforts des méchants."}
+{"id":"html:OBVIUS","headword":"OBVĬUS","text":"OBVĬUS, a, um, Qui se trouve sur le chemin, sur le passage. Syn. Occurrēns. Usus: Fac, ut litteræ tuæ veniant obviæ, obviæ mihi fīant, fais en sorte que tes lettres me parviennent en route. Classis hostibus in obviō est, la flotte est en face des ennemis."}
+{"id":"html:OBVOLVO","headword":"OBVOLVŌ","text":"OBVOLVŌ, is, volvi, vŏlūtum, ere, a. Envelopper, voiler. Syn. Tegō, obdūcō. Usus: Obvolūtus et obligātus coriō."}
+{"id":"html:OCCÆCO","headword":"OCCÆCŌ","text":"OCCÆCŌ, as, avi, atum, are, a. Aveugler, priver de la vue; rendre obscur. Syn. Excæcō, obscūrō. Usus: Stultitia, cupiditāte occæcātus."}
+{"id":"html:OCCALLESCO","headword":"OCCALLĒSCŌ","text":"OCCALLĒSCŌ, is, callŭī, escere, n. Devenir calleux; devenir insensible, dur. Syn. Percallescō, obdūrēscō. Adv. Prōrsus, nōn dubitanter, plane. Usus: Jam prōrsus ad omnem dolōrem occalui, je suis devenu insensible à la douleur."}
+{"id":"html:OCCASIO","headword":"OCCĀSĬŌ","text":"OCCĀSĬŌ, ōnis, f. Action de se produire, d’arriver, inde: occasion, moment favorable. Syn. Locus, tempus, opportūnitās, facultās; ānsa, campus, causa, tempus oblātum. Epith. Tanta, ampla, āmissa, bona, mīrifica, oblāta; quantæ, præclāræ. Phras. 1. Occāsiōnem ēgregiam habēs rem bene gerendī, vous avez une belle occasion de bien faire. Magnum theātrum tibi glōriæ panditur. Locus tibi aperītur reī strēnue agendæ. Mūnīta tibi via est ad ingentem laudem; patefactus cursus virtūtis; māteria crēscendī per summam glōriam tibi suppeditātur. Nōn deest tibi māteria crēscendī. Ānsa hoc locō tibi datur, māteria præbētur, facultās offertur, præbētur, datur magnōrum in Rempubl. meritōrum. Nactus es ēgregiam opportūnitātem, nactus es hāc re aditum ad præclāra in omnes merita. Locus hic est de Republ. optime merendī. 2. Occāsiōnem ne negligās, ne négligez pas l’occasion, le moment favorable. Quem ad maxima quæque nactus es aditum, quam reī gerendæ facultātem habēs, ne āmitte. Locō ne dēsīs et temporī. Quid dubitās uti hāc temporis opportūnitāte? Tempus reī bene gerendæ ne prætermittās. Offerentibus se rēbus, e manibus ne omittās, dīmittās, quæ mox repetī nōn possunt. Ne pereat tibi hæc occāsiō; ne e manibus ēlāpsa effluat, abeat, prætereat, fugiat, ēvolet, vidē. 3. Utere occāsiōne oblāta, saisissez l’occasion qui vous est offerte. Oblāta oppurtunitate, facultāte, occāsiōne utere. Occāsiōnem, quæ se offert, nōn omittēs, nōn āmittēs. Complectere, quam nactus es, occāsiōnem; arripe, quam oblātam tenes, temporis opportūnitātem; tene hanc horam, urgē opportūnitātem. Quīn tū urgēs istam occāsiōnem et facultātem? Nōlī, quod ultro offertur, fastīdīre. Hoc aditū jānuaque patefacta, nōlī tempus āmittere; occāsiōnem, quam casus aperuit, e manibus dīmittere; facultātēs, quæ tibi multæ dantur, temporisque opportūnitātēs corrumpere. Oblāta facultāte ne tibi ipse dēsīs. 4. Nullam occāsiōnem omittam tibi grātificandī, je ne laisserai passer aucune occasion de vous être agréable. Nullum locum prætermittam, relinquam tuīs commodīs serviendī; nullō locō tibi deerō; inter meās tot cūrās, etiam de te cōgitandī locus erit. 5. Si occāsiō erit, si l’occasion se présente. Ubi rēs et causa postulābit; ubi rēs feret; si occāsiō se offeret; ubi commodum erit; si occāsiō tulerit. 6. (Tua bona occāsiōne, Vulg.), à votre occasion. Oblāta facultāte; quod commodo tuō fīat, fierī possit. 7. Ex occāsiōne reī, à l’occasion. Prō re nata; e re nata. Usus: Teneō, quam captāvī, occāsiōnem. Ea rēs illī occāsiōnem maxime laudis dedit, peperit, obtulit. Habeō, nactus sum occāsiōnem ad agendum aliquid. Occāsiōnem omittere, āmittere. Occāsiōne prīvārī. In occāsiōnem imminēre. Si occāsiō tulerit. Cf. Opportūnus, Māteria, Facultās."}
+{"id":"html:OCCASUS","headword":"OCCĀSŬS","text":"OCCĀSŬS, ūs, m. Chute, coucher (des astres); ruine, fin, mort. Syn. Obitus, interitus. Usus: Sōl ab ortū ad occāsum commeāns. Senectus est quasi occāsus vītæ. Reīpūblicæ interitus et occāsus imminet, le déclin et la ruine de l’état."}
+{"id":"html:OCCATIO","headword":"OCCĀTĬŌ","text":"OCCĀTĬŌ, ōnis, f. Hersage."}
+{"id":"html:OCCIDENS","headword":"OCCĬDENS","text":"OCCĬDENS, entis, omn. gen. Se couchant, étant sur son déclin. Syn. Occāsus. )( Oriens. Usus: In orientis aut occidentis solis partibus."}
+{"id":"html:OCCIDO_1","headword":"OCCĪDO","text":"1. OCCĪDO, is, cīdi, cīsum, ere, a. Abattre; tuer, massacrer; détruire. Syn. Interficiō, interimō, cædō, necō, mactō, jugulō, trucīdō, perimō, vītam ēripiō, de mediō tollō, lūce commūnī prīvō, vītam auferō, necem afferō, mortem afferō, vīta prīvō; morte mulctō, afficiō; vītam adimō, vīta expellō, vītam violō, exhauriō; victimam per me ad īnferōs mittō; aliēnō me sanguine respergo. Cf. Interficiō. Adv. Vulgō, nefāriō, palam. Phras. 1. Multī occīsī sunt, bien des gens furent tués. Multī hominēs morte dēlētī, e numerō vīvōrum exturbātī sunt; atrōx facta, commissa, ēdita, perpetrāta mortālium multōrum cædēs est; multōrum cīvium sanguine cruentātæ manus; multōrum sanguine aspersæ sunt; arma multōrum cæde imbūta sunt; multī gladiō ictī, obtruncātī cecidēre; barbara mīlitum crūdēlitās vix multōrum sanguine est explēta. Multī ferrō consumptī sunt; multum cīvīlis sanguinis fūsum est. Mīlitum manus multōrum sanguine rubuēre. Multīs oblāta, illāta mors est; multī ad mortem missī, dēductī sunt. 2. Occidendum se præbuit, il se laissa mettre à mort sans résistance. Jugulum hostī, inimīcō dedit; hauriendum sanguinem præbuit; ferrō jugulum præbuit, cervīcem gladiō subjēcit; in suam ipse perniciem incurrit. 3. (Sēsē ipse occidit, Vulg.), il se donna lui-même la mort, se suicida. Rēctius: Mortem sibi cōnscīvit; in gladium incubuit; manus sibi attulit, intulit; vītæ ūsūram sibi ēripuit; fātī diem manu ipse sua occupāvit; līberum mortis arbitrium occupāvit; vītam sibi ipse voluntāria morte abrūpit; latus gladiō hausit mortisque diem antevertit. Usus: Hostium cōpiās occīdiōne occidit."}
+{"id":"html:OCCIDO_2","headword":"OCCĬDO","text":"2. OCCĬDO, is, cīdi, cāsum, ere, n. Tomber en avant; se coucher (des astres); mourir, périr, disparaître; être perdu, ruiné. Usus: Vītæ occidentī opem ferre. In nihilum occidere. Nondum omnium diērum sōl occidit. Memoria occidit. Cf. Pereō."}
+{"id":"html:OCCIDIO","headword":"OCCĪDĬŌ","text":"OCCĪDĬŌ, ōnis, f. Carnage, massacre. Usus: Occīdiōne occidere, ad interneciōnem dēlēre, tuer jusqu’au dernier, faire un massacre général. Occīdiōne occumbere, périr, être massacré jusqu’au dernier."}
+{"id":"html:OCCINO","headword":"OCCĬNO","text":"OCCĬNO, is, nŭī, ere, n. Chanter. Usus: Si avis occinuerit, si, par ses chants, un oiseau a donné un mauvais présage."}
+{"id":"html:OCCIPIO","headword":"OCCĬPĬO","text":"OCCĬPĬO, is, cēpī, ceptum, ere, a. et n. Commencer, entreprendre. Syn. Incipiō. Cf. Incipiō."}
+{"id":"html:OCCISIO","headword":"OCCĪSĬŌ","text":"OCCĪSĬŌ, ōnis, f. Meurtre, carnage, assassinat. Syn. Cædēs, occīdiō. Usus: Tū vim negābis esse factam, cum cædēs et occīsiō facta sit? Cf. Cædēs."}
+{"id":"html:OCCLUDO","headword":"OCCLŪDŌ","text":"OCCLŪDŌ, is, clūsī, clūsum, ere, a. Clore, fermer. Syn. Claudo. Cf. Claudo."}
+{"id":"html:OCCO","headword":"OCCŌ","text":"OCCŌ, as, avi, atum, are, a. Herser, briser les mottes de terre. Syn. Crate occultō, et dēprimō jacta in agrum sēmina."}
+{"id":"html:OCCULO","headword":"OCCŬLŌ","text":"OCCŬLŌ, is, cŭlŭi, cultum, ere, a, Couvrir; cacher, dissimuler. Syn. Occultō, abscondō. Usus: Parietum se umbrīs occulere. Cf. Occultō, Tegō."}
+{"id":"html:OCCULTATIO","headword":"OCCULTĀTĬŌ","text":"OCCULTĀTĬŌ, ōnis, f. Action de se cacher. Usus: Aliæ feræ fuga, se aliæ morsū, aliæ occultātiōne tuentur, d’autres en se cachant. Turpis occultātiō sui."}
+{"id":"html:OCCULTATOR","headword":"OCCULTĀTOR","text":"OCCULTĀTOR, ōris, m. Celui qui cache, recéleur. Syn. Receptor. Usus: Occultātor, et exceptor latrōnum locus."}
+{"id":"html:OCCULTE","headword":"OCCULTĒ","text":"OCCULTĒ, En cachette, en secret, secrètement. Syn. Abdite, tecte, ex occultō, ex īnsidiīs; per ambāgēs, circuitiōne. )( Aperte. Usus: Quæ rēs aperte petēbātur, ea nunc occulte cunīculīs oppugnātur, ce qu’on demandait alors ouvertement, on cherche aujourd’hui à le prendre comme par surprise et par des voies souterraines. Cf. Clam."}
+{"id":"html:OCCULTO","headword":"OCCULTŌ","text":"OCCULTŌ, as, avi, atum, are, a. Cacher, faire disparaître. Syn. Tegō, obtegō, contegō, cēlo, recondō, supprimō, involvō, tenebrīs obscūrō, ab oculīs removeō, dissimulō. Usus: Occultāre sententiam suam, animī sēnsus. Quæ nātūra occultāvit, eadem omnes ab oculīs removent. Cf. Abdō, Abscondō."}
+{"id":"html:OCCULTUS","headword":"OCCULTUS","text":"OCCULTUS, a, um, Caché, secret. Syn. Latens, abditus, absconditus, reconditus, involūtus, abstrūsus, tectus, obscūrus, tacitus, clandestīnus, furtīvus, penetrālis. )( Apertus, manifestus. Adv. Consultō, mīrābiliter. Usus: Occultum et intestīnum malum. Cf. Lateō."}
+{"id":"html:OCCUMBO","headword":"OCCUMBŌ","text":"OCCUMBŌ, is, cŭbŭī, cŭbĭtum, ere, n. Tomber, se jeter; tomber mort; mourir. Syn. Obeō, oppetō, fātō cadō, vītam pōno, acquiēscō, nātūræ concēdō, vīta excēdō; e vīta discēdō. Cf. Morior. Adv. Honeste. Usus: Prō patria mortem nōn dubitāvit occumbere. Ictus clāva, fidem pāstōrum nēquidquam invocāns, morte occubuit, frappé d’un coup de massue, il succomba, implorant en vain la protection des bergers."}
+{"id":"html:OCCUPATIO","headword":"OCCŬPĀTĬŌ","text":"OCCŬPĀTĬŌ, ōnis, f. Action de prendre, de s’emparer, envahissement; occupation, travail. Syn. Impedīmentum, negōtium. Epith. Assidua, magna, summa, tanta, vetus, recondita, exquīsīta, molesta. Phras. Occupātiōnēs quædam morabantur iter meum, quelques travaux retardaient mon départ. Occupātiōnēs quædam, quibus assidue impellor, implicor, distineor, quibus vix me relaxāre, minus ēvolvere, expedīre, explicāre poteram, iter morabantur. Quō minus in viam me darem, in causa erant negōtia, quibus assidue implicor, impedior, oneror, gravissima rērum susceptārum onera, quibus premor assidue et obruor, occupātiōnēs, quibus urgeor assidue et opprimor. Cf. Occupātus, Negōtium. Usus: Vix mihi tempus erat, ad hanc epistolam scrībendam, idque summīs occupātiōnibus ēreptum. Occupātiōnibus impedīrī, implicārī, distinērī. Occupātiōnibus relaxāre se et expedīre."}
+{"id":"html:OCCUPATUS","headword":"OCCŬPĀTUS","text":"OCCŬPĀTUS, a, um, Occupé. Syn. Distentus, districtus, impedītus, distractus, implicātus. Adv. Æque, honeste. Phras. 1. Occupātus sum, je suis occupé. Multīs gravibusque occupātiōnibus sum implicātus; gravissimīs rērum susceptārum oneribus premor; multārum rērum cūra animum distinet; noctēs et dies nōn ūnō in opere urgeor; animum habeō nōn ūnō in opere occupātum; occupātissimus sum, nunquam a labōribus districtior fuī; prīvātis pūblicīsque curis sum implicitus; multīs occupātiōnibus distineor, distringor. Cf. Negōtium, Occupātiō. 2. Occupātus jam nōn sum, je n’ai plus rien à faire maintenant. Ōtiī habeō plusculum; vacuī temporis aliquid habeō; vacuus nunc a labōre sum; ōtiī nunc aliquid nactus sum, expedīvī me molestīs occupātiōnibus, aut certe relaxāvī; cōnfectīs iis negōtiīs, respīrō nunc aliquantulum et acquiēscō. Cf. Ōtium. Usus: Id me occupātum habet. Habēre animum occupātum in opere. Animus occupātus. Quid dicam de occupātis meis temporibus. Tot occupātī rēbus, in ministeria sua discursū trepidant."}
+{"id":"html:OCCUPO","headword":"OCCŬPŌ","text":"OCCŬPŌ, as, avi, atum, are, a. S’emparer d’un objet, d’un lieu, l’occuper; saisir, prendre. Syn. Obsideō, præsidiīs interclūsum teneō, præsidiīs dēvinciō; teneō, ūsūrpō, possideō. Phras. 1. Prōvinciam totam occupāvit, il s’empara de toute la province. Prōvinciam totam suæ ditiōnis fēcit; in ditiōnem suam redēgit; sub ditiōnem subjūnxit; ad imperium adjūnxit; in potestātem, sub imperium redēgit; prōvinciam cōnfēcit; ad singula oppida arma circum tulit et Latīnum nomen omne domuit. 2. Aliēna bona vī occupāvit, il a pris violemment le bien d’autrui. In rem suam vertit; in bona et possessiōnēs aliēnās invāsit; aliquem de suis fortūnīs dēturbāvit; bonīs fundisque patriīs exturbāvit; de sua possessiōne dejēcit; se in alicujus cōpiās ingurgitāvit; in eōrum fundōs armātōs immīsit; armātōs in possessiōnem fundī mīsit; patrimōnia illōrum circumplexus, quasi thēsaurum dracō, possessiōnēs īnsēdit; in fundis illōrum violentus cōnsēdit. Usus: Cæsar præsidiīs Italiam omnem obsidet atque occupat, César occupe par ses garnisons toute l’Italie. Rēgnum, tyrannidem occupāre. Tanta religiō eōrum mentēs occupāverat."}
+{"id":"html:OCCURRO","headword":"OCCURRO","text":"OCCURRO, is, curri, cursum, ere, n. Aller au-devant, rencontrer; se présenter, s’offrir aux regards ou à l’esprit. Syn. Obviam eo, obviam fīō; obsistō, repugnō, resistō. Adv. Abundantius, angustius. Phras. 1. Nihil mihi tum occurrit, rien ne se présenta alors à mon esprit. Diū cōgitantī nihil succurrit; nihil in mentem venit; idōneī cōnsiliī nihil suppetēbat; nihil in mentem inciderat. 2. Id ūnum occurrit mihi, je ne pus trouver que cette réponse. Ea subiit animum cōgitātiō ūnica; illud ūnum in animō versabatur; animō obversabatur; id ūnum succurrēbat. Illud ūnum in buccam venerat; illud ūnum se obtulit, ostendit. Usus: 1. Malevolentiæ hominum, cōnsiliīs improbōrum occurrere et obsistere. 2. In mentem venit, s’offrir à l’esprit. Nihil te effugiet, atque omne, quod erit in re, occurret et incidet. Inquīrentibus nōbīs omnīque aciē ingeniī contemplantibus ostendent se atque occurrent. Occurrunt mihi aliqua, sed ea coram. 3. Obviam flō, aller au-devant. Scrīpsī illī, ut mihi occurrat. Misericordia tua supplicibus occurrit, nullīs precibus ēvocāta. Cf. Obviam, Incidit."}
+{"id":"html:OCCURSATIO","headword":"OCCURSĀTĬŌ","text":"OCCURSĀTĬŌ, ōnis, f., Prévenances, soins empressés. Syn. Studium salūtandī et prēnsandī eōs, a quibus honōrum suffrāgia exspectantur. Epith. Facilis. Usus: Vestras occursātiōnēs, studia, blanditiās populārēs sēcum ablāta esse ait, vos prévenances amicales, votre empressement, vos félicitations."}
+{"id":"html:OCEANUS","headword":"ŌCĔANUS","text":"ŌCĔANUS, i, m. Océan, la mer qui environne la terre. Syn. Mare magnum. Usus: Ōceanus, Atlanticus, Oceani freta. Terra circumfūsa illō marī, quod magnum, quod Ōceanum appellātis. Oceani fervor cōnstantissimus. Ōceanō fīnēs terminēmus, qui orbem terrārum amplexū fīnit. Cf. Mare."}
+{"id":"html:OCELLUS","headword":"ŎCELLUS","text":"ŎCELLUS, i, m. Petit œil. Syn. Parvus oculus. Usus: 1. Ocellī rādīcēs. 2. Transl. Ocelle mi, mon petit œil, c. à d., mon petit bijou, mon petit cœur."}
+{"id":"html:OCIUS","headword":"ŌCĬUS","text":"ŌCĬUS, Plus promptement, plus tôt. Syn. Citius. )( Tardius."}
+{"id":"html:OCREA","headword":"ŎCRĔA","text":"ŎCRĔA, æ, f. * Jambière, chaussure des soldats, chasseurs et paysans. Usus: Sinistrum crūs ocrea tectum."}
+{"id":"html:OCREATUS","headword":"ŎCRĔĀTUS","text":"ŎCRĔĀTUS, a, um, * Qui porte des jambières, des guêtres."}
+{"id":"html:OCTO","headword":"OCTO","text":"OCTO, Huit. Octavus, a, um, huitième. Octies, huit fois. Octingenti, æ, a, huit cents. Octingentesimus, a, um, huit centième. (Octodecim, Vulg.), Latine: Duodeviginti, dix-huit. Octogesimus, quatre-vingtième. Octogesies, quatre-vingt fois. Octoginta, quatre-vingts. Octoni, æ, a, qui sont au nombre de huit. Octuplus, a, um, octuple, redoublé huit fois."}
+{"id":"html:OCTOPHORON","headword":"OCTŌPHŎRON","text":"OCTŌPHŎRON, i, n. Litière à huit porteurs. Syn. Lectīca, quæ ab octo servīs gestātur."}
+{"id":"html:OCULATUS","headword":"ŎCŬLĀTUS","text":"ŎCŬLĀTUS, a, um, Qui a des yeux, clairvoyant. Usus: Testis oculātus, témoin oculaire. Plūris est testis oculātus ūnus, quam aurītī decem, un témoin oculaire vaut plus que dix témoins auriculaires."}
+{"id":"html:OCULUS","headword":"ŎCŬLUS","text":"ŎCŬLUS, i, m. Œil. Syn. Lūmen, aciēs qua cernimus. Epith. Abstinentēs, perspicācēs, ācrēs, acūtī, apertī, integrī, nimis argūtī, cæcī, cæruleī, perversī, nōn solum cūriōsī, sed etiam errantēs, licentiōrēs, ēminentēs, lūbricī, mōbilēs, venustī, tenebricōsī, in cernendō subtīlēs, emissitii, in aspectū micantēs, variantēs, testēs et indicēs animī, hūmānitātis et benevolentiæ plēnissimī, amplī, prōtūberantēs, tumidī, blandientēs, lūcidī, albicantēs, lætī et quasi gaudiō totī, dolīs circumsēptī, parvī, concavī, subnigrī, maculōsī, sanguineī, trucēs, igneī, flāvescentēs. Usus: Oculōrum est in nōbīs sēnsus ācerrimus, quōrum tum intentiōne, tum remissiōne, tum conjectū, tum hilaritāte mōtus animōrum significāmus. Oculōs attollere, lever les yeux. Oculōs dējicere, baisser les yeux. Oculōs in aliquem conjicere, jeter les yeux sur qqn, le regarder. Oculōs in se omnium āvertere, attirer sur soi les regards. Cupiditātis oculōs ad aliquid adjicere; reī vel ad rem oculōs adjicere, attacher ses regards sur qqche, la désirer, la convoiter. Scelus alicujus ante oculōs pōnere, statuere, placer sous les yeux, mettre en évidence. In oculīs atque auribus omnium gentium aliquid prōpōnere, cōnstituere, proposer qqche, développer son opinion. Ea rēs oberrat oculīs; versātur ante oculōs, avoir sous les yeux. Ad rem investīgandam oculōs habēre advocātōs, faire attention à une chose, avoir les yeux ouverts sur qqche. Oculōs ab aliquō nunquam dējicere, aciem nunquam abdūcere, fixer qqn. Rem palam est omnium oculīs, la chose est évidente. Oculōrum aciēs hebēscit, præstringitur, perstringitur, splendōre obruitur, la vue s’affaiblit. Oculōs effodere, exsculpere, ēlīdere, crever, arracher les yeux. Oculīs capi, perdre la vue. In oculīs aliquem gerere, ferre, aimer, chérir qqn, le porter dans ses yeux, l’avoir constamment présent à la mémoire. In oculīs habitāre, être aimé, chéri. Oculōs reī cōnspectū pāscere, repaître ses yeux de la vue d’une chose. Oculī perspicācēs, ācrēs, acūtī, argūtī, explōrātōrēs, yeux vifs, clair-voyants. Oculī hūmānitātis ac benevolentiæ plēnissimī, blandientēs, lætī et quasi gaudiō totī circumsēptī, testēs et indicēs animī prōpensī, regards favorables."}
+{"id":"html:ODEUM","headword":"ŌDĒUM","text":"ŌDĒUM, i, n. Odéon, édifice où avaient lieu les concours de musique et de poésie. Locus musicis cantibus destinatus."}
+{"id":"html:ODI","headword":"ŌDI","text":"ŌDI, isti, isse, a. Haïr. Syn. Odio habeō, odium reī habeō, odio in aliquem feror, animum habeō aliēnum. Adv. Acerbe, aperte, clam, impendiō, magis, libenter, male, palam, pejus, penitus. Usus: Quem metuunt, ōdērunt. Cf. Odium."}
+{"id":"html:ODIOSUS","headword":"ŎDĬŌSŬS","text":"ŎDĬŌSŬS, a, um, Odieux, détesté, détestable. Syn. Molestus, odio, dignus, invīsus, invidiōsus. Phras. Odiōsa est cōnsuētūdō tua, votre amitié est désagréable. Nimium difficilis, dūrus, asper, acerbus es. Abest cōnsuētūdō tua ab omnī suāvitāte. Nōn ea est cōnsuētūdō tua, quæ propter suāvitātem expetātur; minime jūcunda est cōnsuētūdō tua. Asperitātis tantum habent mōrēs tui, quantum in consuētūdine ferrī vix potest. Ūsus tibi nullō cum homine diuturnus intercēdit, ita difficilis, ac morōsus es; iis mōribus, eo ingeniō præditus es. Hīs tuīs mōribus, hāc agendī ratiōne fit, ut nēmo tibi valdē cupiat; nēmo te ferat. Quis istam ingeniī tui morōsitātem in consuētūdine ferat? Quis te uti velit homine omnium difficillimō et asperrimō? Quis tuam consuētūdinem expetat carentem omnī sōlātiō, omnī suāvitāte, nulla re jūcundam. Cf. Molestus, Morōsus. Usus: Omnis arrogantia odiōsa. In fragilī corpore odiōsa est omnis offēnsiō. Cf. Odium, Invidiōsus, Invidia."}
+{"id":"html:ODIUM","headword":"ŎDĬUM","text":"ŎDĬUM, ĭi, n. Haine. Syn. Invidia, offensa, offēnsiō. Epith. Acerbum, ācre, apertum, capitāle, diuturnum, inveterātum, cīvīle, grave, hostīle, immane, incrēdibile, īnfestum, īnfīnītum, injūstum, īnsigne, penitus insitum, intimum, jūstum, leve, magnum, majus, mediocre, mīrificum, nefārium, obscūrum, populāre, pristinum, prīvātum, proprium, pūblicum, singulāre. Venēnum amīcitiæ, totum, ūniversum, vetus, ūtile. Phras. 1. Arrogantia tibi odium parit, votre orgueil vous rend haïssable. Tibi invidiæ est; offendit animōs hominum; invīsum te plērisque facit; multōrum mentēs sēnsusque vulnerat; odium tibi creat, gignit. Arrogantiæ debes, quod odio atque acerbitātī sīs plūrimīs; quod odium pūblicum sīs populī; quod omnes te ōderint, nēmo vidēre velit. Arrogantia est, quæ grātiam omnem convellit; omnium voluntātēs a te aliēnat. 2. Ille ubique odium in te excitat, odiōsum reddere satagit, il cherche sans cesse à exciter contre vous la haine. Odium in te concitat, struit, excitat; odium ac invidiam tibi cōnflat; conciliat ubique grave tibi odium; in odium ac invidiam revocat; quærit ubique in te invidiam; invidiam in te commovet, concitat; in invidiam addūcere ac odium labōrat. In invidiam trahere, rapere nītitur; magna tibi invidiæ tempestās ex illō imminet. 3. Magnum odium incurrī, je suis fort haï. Magnam subiī, habuī, sustineō invidiam; magna sum apud omnes in invidia; multōrum premor odiīs; odio labōrō; multōrum incurrī odia ac reprehensiōnēs hominum; odio flagrō pūblicō; aliēna invidia cōnflagrō; invidia premor, flagrō, ārdeō; in odium venī, pervenī multōrum; odia subiī multōrum; in multōrum odia offensiōnēsque irruī et incurrī; multōrum odia in me converti; invidia opprimor; magnam mihi ex re collēgī invidiam; in multōrum odia ac invidiam pervenī; multōrum invidiæ ea me re obtulī. 4. Odia hominum sēnsim restīnxī, peu à peu j’ai apaisé la haine des hommes. Invidiam lēnīvī; invidiæ sanguinem mīsī; de invidia multum deonerāvī; invidiam magna ex parte restīnxī, exstīnxī, compressī et levāvī; mītigāvī odia hominum, sēdāvī, plācāvī, restīnxī; odia vetustāte jam exolēta dēpulī, prōpulsāvī. 5. Odium grave in me concēpit, il a conçu contre moi une haine violente. Grave in me odium cēpit, suscēpit; gravī est in me odio; gravī odio a me dissidet; grave in me odium habet, profitētur, exprōmit; gravī in me odio fertur; odio tenētur; grave ejus in me flagrat et ārdet odium; grave illum tenet nōminis meī odium; est illī mēcum odium grave et diuturnum; odio sum illī; in odio sum apud illum. 6. Omnes bonī te odio habent, tous les gens de bien vous haïssent. Omnes te bonī ōdērunt; te inexpiābilī odio dētestantur et exsecrantur; quis te aditū, quis ullō honōre, quis commūnī lūce dignum putat; omnes conspectum, facta, nomen dētestantur; omnes aditum, sermōnem, aspectum tuum fugiunt ac horrent; pūblicum es populī odium; nomen tuum bonīs omnibus odio est et acerbitātī; omnes bonī capitālī a te odio dissident, te exsecrantur, tibi pestem ac perniciem precantur. 7. Odium remittere, abandonner, apaiser sa haine. Odium concoquere, sorbēre, dēpōnere; odium mittere et fīnīre; offensiōnem dēpōnere, obliterāre. 8. Odium renovāre, incendere, augēre, īnflammāre, cumulāre invidiam, renouveler, augmenter la haine. 9. Odium effundere, satisfaire, assouvir sa haine. Omne odium inclūsum nefāriīs sēnsibus in aliquem profundere; explēre odium ac saturāre. Cf. Īra, Inimīcitia, Invidia. Usus: Odium est īra inveterāta, la haine est une colère invétérée. Odium alicui creāre. Ad odium revocāre jūdicēs. Odia suscipere. Odia subīre. Odio esse. Odium precibus sublevāre."}
+{"id":"html:ODOR","headword":"ŎDOR","text":"ŎDOR, ōris, m. Odeur. Syn. Afflāta suāvitas odōrātū percepta. Epith. Suāvis, jūcundus, tēterrimus, nonnullus. Usus: Suāvitātēs odōrum afflantur a flōribus. Odōrēs incendere. Odōribus capi. Odōrem nōn ferre."}
+{"id":"html:ODORATUS_1","headword":"ŎDŌRĀTUS","text":"ŎDŌRĀTUS, ūs, m. Odeur; odorat. Syn. Odōrātiō."}
+{"id":"html:ODORATUS_2","headword":"ŎDŌRĀTUS","text":"ŎDŌRĀTUS, a, um, Odorant; parfumé. Usus: Laurī nemus odōrātum."}
+{"id":"html:ODOROR","headword":"ŎDŌROR","text":"ŎDŌROR, aris, atus sum, ari, d. Flairer, suivre à la piste. Syn. Olfaciō. Adv. Coram, dīligentius, festīve; sagācius. Usus: 1. Canes vēnāticī odōrantur omnia et pervestīgant, les chiens de chasse ont l’odorat subtil et suivent parfaitement une piste. 2. Transl. Animadvertō, quærō, investīgō, conjectūra aliquid assequor, chercher, rechercher, explorer, pressentir. Dīligenter, sagācissime odōrābor quid sentiant jūdicēs. Cf. Conjectūra, Animadvertō."}
+{"id":"html:ŒCONOMIA","headword":"ŒCŎNŎMĬA","text":"ŒCŎNŎMĬA, æ, f. Ordre, arrangement convenable."}
+{"id":"html:ŒCONOMICUS","headword":"ŒCŎNŎMĬCUS","text":"ŒCŎNŎMĬCUS, a, um, Économique, relatif à l’économie domestique. Usus: Liber, qui œconomicus īnscrībitur, de tuenda re familiārī."}
+{"id":"html:ŒCONOMUS","headword":"ŒCŎNŎMUS","text":"ŒCŎNŎMUS, i, m. Économe, administrateur. Syn. Administer reī familiāris, cūrātor reī familiāris, qui reī familiārī præest, qui reī familiāris cūram gerit, qui rem familiārem, domesticam administrat."}
+{"id":"html:ŒNOPHORUM","headword":"ŒNOPHŎRUM","text":"ŒNOPHŎRUM, i, n. Vase pour transporter le vin. Syn. Vas vīnārium."}
+{"id":"html:OFFA","headword":"OFFA","text":"OFFA, æ, f. Boulette de pâte, masse de pâte; gâteau. Cibi genus forma et figura orbiculata. Usus: In offam pultis invādere."}
+{"id":"html:OFFENDO","headword":"OFFENDŌ","text":"OFFENDŌ, is, di, sum, ere, a. Heurter contre; trouver; faillir, pécher; choquer, offenser. Syn. Offensiōnem afferō, injūriam faciō, offensiōnī sum; incurrō in rem; peccō; lædō. Adv. Graviter, vehementer, paululum, tantulum. Phras. 1. Nōn voluī illum graviter offendere, je n’ai pas voulu gravement l’offenser. Nihil in illum paulō gravius cōgitāvī; commovēre hominem leviter et calefacere voluī, nōn acerbius lædere. Nōluī hominem injūriōsius lacessere, tractāre; nōn voluī hominem asperius accipere. 2. Nōn parum offendī apud illum, je l’ai blessé gravement. Nōn parvam in offensiōnem incurrī apud hominem; nōn parvam offensam subiī; offensiōnī nōn mediocrī fuī; nōn parvam cecidī in offensiōnem; nōn levem offensiōnem mihi concitāvit. Usus: 1. Nēminem unquam nōn re, nōn verbō, nōn vultū dēnique offendī. Graviter mihi videris offensus. Offendit aurēs insolentia sermōnis. 2. Incurrō, se heurter, donner contre, commettre une faute. Quis tam lynceus, ut in tantīs tenebrīs nihil offendat, nusquam incurrat? (Vulgō impingō), quel est le lynx à vue assez perçante pour ne pas se heurter au milieu de si épaisses ténèbres? In arrogantiam incurrit. 3. Peccō, dēlinquō, failler, pécher. In quō ipse offendis, ne alium reprehenderis. 4. Inveniō, rencontrer qqn ou qqche, trouver. Nōn offendēs eumdem. Offendēs vastātās urbēs, lacerātam Italiam. 5. Lædō, blesser en heurtant, choquer, déplaire. Lapsus brāchium offendit. Existimātiōnem meam in dictum gravissime offendit. Cf. Lædō."}
+{"id":"html:OFFENSA","headword":"OFFĒNSA","text":"OFFĒNSA, æ, f. Offense; colère, rancune; lésion, mal, malaise. Epith. Magna. Usus: Magna in offensa sum; magnam offensam subiī apud Pompeium, je suis en grande défaveur auprès de Pompée, je suis très-mal avec lui."}
+{"id":"html:OFFENSIO","headword":"OFFĒNSĬŌ","text":"OFFĒNSĬŌ, ōnis, f. Action de heurter contre qqche; action de choquer qqn, colère, haine; échec, revers, malheur. Syn. Incommodum, dētrīmentum, damnum, molestia, calamitās, odium, simultās, dissidium, inimīcitia. Epith. Acerba, nōn dissimilis, gravis, magna, odiōsa, perīculōsa, populāris, prīvāta, vitiōsa, contrāria. Usus: 1. Gravēs solent esse offensiōnēs e gravibus morbīs, si qua culpa commissa est, dans les maladies graves, la moindre imprudence détermine souvent de graves rechutes. Corporum offensiōnēs sine culpa accidere possunt, animōrum nōn item. Præstābō, nihil ex eo te offensiōnis habitūrum. Nōn offensiōnibus bellī, sed victōriīs ad scientiam mīlitārem ērudītus, dont l’éducation militaire a été faite non par des échecs, mais par des victoires. 2. Odium, simultās, inimīcitia, mécontentement, colère, rancune. Ea rēs illī magnam offensiōnem concitāvit, fēcit, attulit; offensiōnī fuit. Justa inde offēnsiō nata est et exorta. In offensiōnem populī incurrit, cecidit. Offensiōnem sublevāre, lēnīre, omittere; dēpōnere ac obliterāre pristinās offensiōnēs omnes, déposer, oublier toutes les causes anciennes de mécontentement. Cf. Odium, Offendō."}
+{"id":"html:OFFENSIUNCULA","headword":"OFFĒNSĬUNCŬLA","text":"OFFĒNSĬUNCŬLA, æ, f. Chagrin, contrariété, déplaisir. Syn. Offensa."}
+{"id":"html:OFFERO","headword":"OFFĔRŌ","text":"OFFĔRŌ, fers, obtŭlī, oblātum, offerre, a. Porter devant, offrir, montrer; donner. Syn. Polliceor, profiteor, dēferō. )( Recūsō. Usus: 1. Ille pecūniās pollicitus, et quod cārius, se ipsum obtulit. Offerre se in discrīmen prō salūte patriæ. Quod sors obtulerit, hoc agam. Mortī se, ad mortem prō patria offerre. Os importūnum nōn, ostendere modo, sed offerre. Ultro se offerre, se prōjicere, et potestātem sui facere hostibus, se livrer à l’ennemi. 2. Præbeō, afferō, apporter, fournir. Alicui spem, metum, lūctum, mœrorem, gaudium, religiōnem, mendīcitātem, incendium, injūriam offerre. 3. Expōnō, exposer. Perīculīs caput suum offerre; invidiæ se offerre. 4. Resistō, me oppōno, s’opposer à. Scelerī Antōniī et dēmentiæ me obtulī."}
+{"id":"html:OFFICINA","headword":"OFFĬCĪNA","text":"OFFĬCĪNA, æ, f. Atelier, fabrique, boutique. Syn. Locus operis et quæstus quotīdiānī. Usus: Officīnās armōrum īnstituere, īnstruere. Hæc domus officīna nēquitiæ. Philosophī quasi lūdum quemdam, atque officīnam sapientiæ īnstituere. Lūdus et officīna dīcendī. Officīna chīrographōrum, bureau. Officīna ferrāria, manufacture d’armes. Officīna mercātōrum, boutique de marchand; rēctius: taberna īnstitōrum. Officīna librāria alias taberna librāria, librairie."}
+{"id":"html:OFFICIO","headword":"OFFĬCĬŌ","text":"OFFĬCĬŌ, is, fēcī, ere, n. Faire, obstacle, faire du tort, nuire à. Syn. Noceō, obsum, obstō, obsistō. Usus: Cūr meis commodīs officis? Nec mentis lūminibus officit altitūdō fortūnæ. Umbra terræ solī nōn officit. Alii laude sua fāmæ nostræ obstant et nōminī officiunt. Cf. Obsum, Lædō."}
+{"id":"html:OFFICIOSE","headword":"OFFĬCĬŌSĒ","text":"OFFĬCĬŌSĒ, Officieusement, d’une manière complaisante. Syn. Amanter, amīce."}
+{"id":"html:OFFICIOSUS","headword":"OFFĬCĬŌSUS","text":"OFFĬCĬŌSUS, a, um, Serviable, complaisant, bienveillant. Syn. Plēnus officiī, in quō inest līberālis grātificandī voluntās, hūmānissimus, in officiō dīligens, qui cupit omnium īnservīre studiīs. Adv. Summe. Usus: Homo summe in omnes officiōsus."}
+{"id":"html:OFFICIA_SUA_DEFERENTIS_FORMULÆ","headword":"Officia sua dēferentis fōrmulæ","text":"Officia sua dēferentis fōrmulæ, Formules pour offrir ses services: Nihil non agam tua causa, je ferai tout pour vous. Tua causa subibo omnia; nullum prote laborem, nullum onus aut officium recuso. Tuis in rebus toto pectore, cunctis viribus contendam. Nervos omnes, ubi res tuæ postulabunt, intendam. Omnia mihi pro te suscepta nec difficilia, nec injucunda erunt. Ubique mea tibi studia atque officia præsto erunt. Omnem operam, curam, studium, in tuis rebus ponam, consumam. Omne meum tempus tuis temporibus transmittam. Officium meum nunquam, nusquam requires. Mea studia nusquam desiderabis, Quibuscumque in rebus tibi commodare potero, nusquam deero. Res tuas omnes omni cura ac diligentia complectar. Quæ tibi intelligam esse commoda, omni studio persequar, diligenter præstabo. Quæ te velle quæque ad te pertinere arbitrabor, studiose diligenterque curabo. Meum in te studium iis maxime rebus declarabo, quas te velle cognovero. Tuam mihi dignitatem esse clarissimam, studium meum dignitatis tuæ vel tuendæ, vel etiam augendæ et amplificandæ, summum esse, omnes intelligent. Nihil tibi erit tam promptum aut paratum, quam in omnibus, quæ ad commodum vel amplitudinem tuam pertinent, opera, cura, diligentia uti mea; profiteor atque polliceor eximium et singulare meum studium in omni genere officii, quod ad honestatem, ad decus, ad gloriam, ad rem tuam et commodum pertinet. Nulla tibi in re, neque studium, neque benevolentia deerit, præsto non erit. Qui antea fui, idem semper futurus sum in te amando et amplificando. Quæcumque mihi tui honestandi potestas dabitur, nihil prætermittam, quod positum sit, aut in ipsa re, aut in honore verborum. Nunquam mihi tui aut colendi aut ornandi voluntas deerit. Polliceor tibi studium meum ac operam sine exceptione ulla aut temporis, aut occupationis. Universum studium ac benevolentiam ad te defero. Vincam meis officiis cogitationes tuas. Dabo operam, ut intelligas, me neminem esse officiorum studiosiorem, in officio diligentiorem."}
+{"id":"html:OFFICIUM","headword":"OFFĬCĬUM","text":"OFFĬCĬUM, ĭi, n. Bon office, service volontaire, bienfait. Syn. Hūmānitās, studium, benevolentiæ significātiō, mūnus, partēs, mūneris officium. Epith. Antīquum, cīvīle, commūne, cōnsulāre, dēbitum, diuturnum, domesticum, ēgregium, fictum, grātum, hūmānum, inchoātum, integrum, interruptum, jūstum, pium, līberāle, necessārium, magnum, maximum, mediocre, medium, melius, mīrificum, multum, novum, obscūrum, perpetuum, perfectum, pristinum, prīvātum, proprium, prōvinciāle, pūblicum, quæstōrium, quotīdiānum, recēns, rectum, salvum, sanctum, simplex, singulāre, summum. Phras. 1. Omnia tibi hūmānitātis officia dēbeo, je vous dois toute sorte de bons offices. Præstāre tua causa dēbeo, quidquid possum. Quantum vīribus possum cōnsequī, tantum cōnferre studiī in te dēbeo. Tua in me beneficia meum omne studium, omne officium, omnes a me cūrās, omnem industriam a me nōn solum postulant, sed exigunt. Quid est, quod tua causa nōn dēbeam? Tuīs īnservīre studiīs, tuæ voluntātī mōrem gerere omnibus in rēbus dēbeo. Pār est, ut omnia a me studia ac officia in te proficīscantur. 2. Omnia amōris officia illī exhibuī, je lui ai rendu tous les devoirs de l’amitié. Omnibus eum officiīs prōsecūtus, amplexus, complexus sum; omnibus eum officiīs mihi dēvīnxī; omnia illī officia præstitī, tribuī, in eum contulī; omnia a me officia in illum collāta sunt, profecta sunt; amicī officium integrē explēvī, ēgregie tuitus sum. Multa exstant, cōnstant mea in illum officia. 3. Officium officiō reddidī, j’ai rendu bienfait pour bienfait. Officium cumulāte solvī, persolvī, reddidī; officiīs cumulāte respondī; vici studiīs meis amicī officia. 4. Officium nullum neglēxī, je n’ai négligé aucune fonction. Tibi nullum a me amōris, studiī, pietātis officium dēfuit; nullum officium prætermīsī, intermīsī. Officiō amicī nunquam dēfuī; nunquam cessātum in officiō est. Usus: 1. Nōn committam, ut meum officium dēsiderēs. Multa mihi tecum officia intercēdunt. Officia sua aliīs pollicērī. 2. Partēs, devoir, obligation morale. Officiō fungī bonī virī. In officiō esse, manēre, s’acquitter de son devoir, vivre en honnête homme. Ab officiō bonī virī discēdere, recēdere, abdūcī, failler à son devoir. 3. Mūnus, emploi, fonction, ministère. Officiō præesse; officium suscipere, exsequī. Aliēnum aliquid ab officiī dignitāte admittere. Cf. Mūnus, Magistrātus, Honor, Dignitās."}
+{"id":"html:OFFUNDO","headword":"OFFUNDŌ","text":"OFFUNDŌ, is, fūdī, fūsum, ere, a. Répandre, verser; étendre. Syn. Objiciō, offerō. Usus: Tū majōribus tuīs magnās offūdistī tenebrās. Errōrem alicui offundere et noctem, induire qqn en erreur."}
+{"id":"html:OLEA","headword":"ŎLĔA","text":"ŎLĔA, æ, f. Olivier. Epith. Sempiterna. Usus: Agricola, cum flōrem oleæ videt, baccam quoque se vidēre putat."}
+{"id":"html:OLEARIUS","headword":"ŎLĔĀRĬUS","text":"ŎLĔĀRĬUS, a, um, Relatif à l’huile. Usus: Cella oleāria, cellier à l’huile."}
+{"id":"html:OLEASTER","headword":"ŎLĔASTER","text":"ŎLĔASTER, tri, m. Olivier sauvage."}
+{"id":"html:OLEO","headword":"ŎLĔŌ","text":"ŎLĔŌ, es, lŭi, ere, n. et a. Avoir ou répandre une odeur. Syn. Redoleō; odōrem spīrō, spargo, fundō, afflō. Adv. Bene, male. Usus: Bene olent, qui nihil olent. Ōrātiō peregrīnum aliquid olet, ce discours trahit une origine étrangère."}
+{"id":"html:OLEUM","headword":"ŎLĔUM","text":"ŎLĔUM, i, n. Huile. Usus: Ignis glīscit oleō. Aristeus inventor oleī. Oleum et operam perdere, perdre son huile et ses soins, c. à d., son temps et sa peine (Prov.)."}
+{"id":"html:OLFACIO","headword":"OLFĂCĬŌ","text":"OLFĂCĬŌ, is, fēcī, factum, ere, a. Flairer, sentir. Syn. Odōror, odōrem percipiō. Usus: Olfacere aliquid."}
+{"id":"html:OLIM","headword":"ŌLIM","text":"ŌLIM, Autrefois, jadis. Syn. Quondam, patrum memoria, aliquando, jam dūdum. )( Nunc. Sīc ōlim loquebantur."}
+{"id":"html:OLITOR","headword":"ŎLĬTOR","text":"ŎLĬTOR, ōris, m. Jardinier. Usus: Olitōrem prō hortō condūcere."}
+{"id":"html:OLITORIUS","headword":"ŎLĬTŌRĬUS","text":"ŎLĬTŌRĬUS, a, um, De jardinier, de légumes. Usus: Forum olitōrium, marché aux légumes."}
+{"id":"html:OLIVA","headword":"ŎLĪVA","text":"ŎLĪVA, æ, f. Olive, fruit de l’olivier. Syn. Olea."}
+{"id":"html:OLIVETUM","headword":"ŎLĪVĒTUM","text":"ŎLĪVĒTUM, i, n. Lieu planté d’oliviers, plant d’oliviers. Syn. Collis olīvīs cōnsitus."}
+{"id":"html:OLLA","headword":"ŌLLA","text":"ŌLLA, æ, f. Pot, marmite. Syn. Dēnāriōrum implēre ollam."}
+{"id":"html:OLUS","headword":"ŎLUS","text":"ŎLUS, ĕris, n. Toute espèce de légume, chou, navet, etc. Syn. Herba satīva, quæ est in ūsū cibāriō. Usus: Olera fastīdīre."}
+{"id":"html:OLUSCULUM","headword":"ŎLUSCŬLUM","text":"ŎLUSCŬLUM, i, n. Petit légume, chou. Syn. Olus minūtum."}
+{"id":"html:OMEN","headword":"ŌMEN","text":"ŌMEN, ĭnīs, n. Toute manifestation, tout signe, tout acte, considéré comme annonce, présage, indice de l’avenir. Dictum aut factum casu exceptum, quo rei cujuspiam eventus portendi posse videatur. Epith. Clarum, dētestābile; prærogātīvum, pāgānum, bonum, faustum, fūnestum, trīste, malum. Usus: Bonīs vel trīstibus ōminibus abeuntem prōsequī. Ōmen capiō. Accipiō ōmen. Quod dii ōmen āvertant, obruant, prohibeant! Nullīs auspiciīs, fūnestīs ōminibus omnium, et exsecrātiōnibus rem aggressus est. Territīs omnibus, velut fœdō ōmine incipiendæ reī. Id a plērisque in magnī terrōris ōmen acceptum est. In ōmen vertere."}
+{"id":"html:OMINATOR","headword":"ŌMĬNĀTOR","text":"ŌMĬNĀTOR, ōris, m. Devin, celui qui présage l’avenir. Syn. Qui capit ōmina."}
+{"id":"html:OMINOR","headword":"ŌMĬNOR","text":"ŌMĬNOR, aris, atus sum, ari, d. Présager, augurer. Syn. Auguror. Cf. Augurium."}
+{"id":"html:OMITTO","headword":"ŎMITTŌ","text":"ŎMITTŌ, is, mīsī, missum, ere, a. Renvoyer, lâcher; omettre. Syn. Mittō, missum faciō, prætermittō, relinquō, prætereō. Adv. Omnīnō, plane. Phras. 1. Negōtium hoc melius omittēs, vous ferez mieux d’abandonner cette affaire. Negōtium id melius prætermittēs; cōnsultius erit supersedēre totī huic negōtiō; negōtium hoc, si sapis, repudiābis; tūtius cœptum negōtium abrumpēs, missum facies, de manibus dēpōnēs. 2. Omitte contumēliās, cesse tes injures. Aufer contumēliās et probra; mitte cavillātiōnēs; missās fac contumēliās. 3. Ut omittam cætera, pour ne pas parler du reste. Ut præteream, prætermittam, relinquam, ut mittam, ut missa faciam cætera; ut supersedeam plūribus. Usus: Omitte timōrem, īram, sollicitūdinem, spem inānem. Nihil omīsī pietātis et hūmānitātis. Cf. Relinquō, Negligō, Prætermittō."}
+{"id":"html:OMNINO","headword":"OMNĪNŌ","text":"OMNĪNŌ, Entièrement, complètement. Syn. Plane, prōrsus, funditus, usquequāque. Phras. 1. Malum id vix omnīnō tollētur, on aura de la peine à faire disparaître entièrement ce mal. Vix rādīcitus ab ipsa stirpe extrahētur; vix funditus exstirpābitur; ramī fortāsse amputābuntur, rādīcum fibræ nōn item ēvellentur. Malum illud vix auferētur, removēbitur ex integrō. 2. Rēs est omnīnō necessāria, la chose est tout à fait nécessaire. Rēs est in omnes partēs necessāria. Rēs est plane atque omnīnō necessāria; per omnia, sine dubiō, omnibus modīs, omnium rērum causa necessāria. Usus: Vix aut omnīnō nōn potest fierī."}
+{"id":"html:OMNIPOTENS","headword":"OMNĬPŎTĒNS","text":"OMNĬPŎTĒNS, tis, omn. gen. Tout-puissant. Verb. poetic. Cf. Penitus."}
+{"id":"html:OMNIS","headword":"OMNIS","text":"OMNIS, e, gen. com. Tout, chaque, chacun. Syn. Cūnctus, ūniversus, quisque, quīvīs, quis nōn? summī, īnfimī, ad ūnum omnes, totus. )( Nullus. Adv. Omnīnō. Phras. Omnes de victōria sibi grātulantur, tous se réjouissent de la victoire. Omnium generum, ætātum, ōrdinum hominēs, omnis fortūnæ ac locī hominēs; omnes populī cūnctæque gentēs; quantum est hominum in orbe, singuli et ūniversī de inaudīta hāc post hominum memoriam victōria lætantur. Omnes sibi virī, mulierēs, cīvēs ac peregrīnī, servī ac līberi de tam illūstrī victōria grātulantur. Cum a summīs, mediīs, īnfimīs, tum dēnique ab ūniversīs victōria hæc ingentī lætitia celebrātur. Omnes certātim, alius luculentius aliō, hanc sibi victōriam grātulantur. Usus: Omnia minima, maxima per se agit. Nēmo omnium. Ubi hæc omnia prima, postrēma recitāta sunt."}
+{"id":"html:OMNIVAGUS","headword":"OMNĬVĂGUS","text":"OMNĬVĂGUS, a, um, Qui erre en tous lieux, errant, vagabond. Usus: Diāna omnivaga dīcitur."}
+{"id":"html:ONAGER","headword":"ŎNĂGER","text":"ŎNĂGER, gri, m. Onagre, âne sauvage. Syn. Asinus silvester."}
+{"id":"html:ONERARIUS","headword":"ŎNĔRĀRĬUS","text":"ŎNĔRĀRĬUS, a, um, De charge, de transport. Usus: Nāvis onerāria, vaisseau de transport."}
+{"id":"html:ONERO","headword":"ŎNĔRŌ","text":"ŎNĔRŌ, as, avi, atum, are, a. Charger d’un fardeau; accabler, combler, etc. Usus: Aurēs alicujus onerāre mendāciō, prodiguer les mensonges à qqn, lui débiter mille mensonges. Cf. Onus."}
+{"id":"html:ONEROSUS","headword":"ŎNĔRŌSUS","text":"ŎNĔRŌSUS, a, um, Lourd, pesant, accablant. Syn. Gravis, ponderōsus. Cf. Gravis."}
+{"id":"html:ONUS","headword":"ŎNUS","text":"ŎNUS, ĕris, n. Charge, fardeau, poids. Epith. Commūne, grave, leve, magnum, tantum. Phras. 1. Onus habeō gravissimum, je porte un très lourd fardeau. Onus mihi impositum est gravissimum; onus labōris maximum in me recēpī, suscēpī; onus sustuli, sustineō sane grave; onere premor ac pene opprimor gravissimō; onus mihi incumbit, onus cervīcibus meis impositum est immēnsum; plūra simul in me onera inclīnāta sunt. Nōn ūnum mihi injunctum est onus; nōn leve onus subiī. 2. Sub onere fatīscere, succomber sous le faix. Onerī succumbere; onere opprimī, sub onere concidere. Usus: Onus alicui addere. Onere levāre, onus allevāre. Onus dēpōnere, abjicere, propter īnfirmitātem animī dētrectāre. Onus ferre, perferre."}
+{"id":"html:ONUSTUS","headword":"ŎNUSTUS","text":"ŎNUSTUS, a, um, Chargé. Usus: Asellus aurō onustus, ânon chargé d’or."}
+{"id":"html:OPACO","headword":"ŎPĀCŌ","text":"ŎPĀCŌ, as, avi, atum, are, a. Ombrager, donner de l’ombre à. Syn. Obscūrō. Usus: Terra nōs opācat. Platanus patulīs diffūsa ramīs ad opācandum locum aliquem. Cf. Obscūrō."}
+{"id":"html:OPACUS","headword":"ŎPĀCUS","text":"ŎPĀCUS, a, um, Qui a de l’ombre, ombragé; ténébreux, noir. Syn. Obscūrus, umbrōsus. )( Aprīcus. Usus: Opāca nūbēs. Locus opācus et frīgidus in silvīs."}
+{"id":"html:OPERA","headword":"ŎPĔRA","text":"ŎPĔRA, æ, f. Peine, mal qu’on se donne, travail, application, soin. Syn. Studium, labor, cūra, industria. Epith. Ēgregia, forēnsis, fortis, fidēlis, grātior, īnsignis, nōn mediocris, melior, mīlitāris, mīrifica, multa, magis opportūna, pār, patria, pūblica, singulāris, summa, tenuis. Annuæ, grātissimæ, mercēnāriæ, pulcherrimæ, subsecīvæ, urbānæ. Phras. 1. Græcīs litterīs multam operam impendī, je me suis appliqué avec beaucoup de zèle à l’étude des lettres grecques. Græcīs litterīs multum operæ dedī; multam cūram operamque ad Græcās litterās contulī, vel in Græcās litterās; multum labōris et operæ in Græcīs litterīs posuī, cōnsūmpsī; multum operæ tribuī Græcārum artium magistrīs. Cf. Dīligentia. 2. Omnis opera mea frūstrā fuit, tous mes soins ont été inutiles. In ea re opera abūsus sum; operam omnem lusī, perdidī. Opera mihi omnis periit; oleum ac operam perdidī; operæ pretium nullum fēcī; spes et opera me frustrāta est; nēquidquam omnī opera ac dīligentia, summa vī ac ope ēnīsus sum. Nihil tanta contentiōne profectum est. Cf. Frūstrā. Usus: Operam suam profitērī. Majōrem operam suscēpī, quam rēs posceret; operam dare, nāvāre reī. Operam amicīs locāre, dicāre. Opera illī mea dīligenter ūtuntur. Operam dare rēbus dīvīnīs, sapientiæ. Operæ nōn pepercī, je n’ai pas épargné mes soins. De priōre opera multum dētrāxī, je me suis beaucoup relâché de mon zèle d’autrefois. Operam a Græcīs litterīs remōvī, je ne m’occupe plus des lettres grecques. Data, dēdita opera id fēcit, il le fit à dessein. Vix erit operæ pretium, cela ne vaudra pas la peine de...."}
+{"id":"html:OPERÆ","headword":"ŎPĔRÆ","text":"ŎPĔRÆ, arum, f. pl. Ouvrier à la journée, mercenaire, travailleur. Syn. Operāriī, qui fabrōrum ministeriīs et servīlī in opera habentur; hominēs ad operās conductī. Usus: Mercēnāriæ operæ, troupes mercenaires. Vēnditat se operis."}
+{"id":"html:OPERARIUS_1","headword":"ŎPĔRĀRĬUS","text":"1. ŎPĔRĀRĬUS, a, um, De travail. Usus: Operārius homo, travailleur, manœuvre."}
+{"id":"html:OPERARIUS_2","headword":"ŎPĔRĀRĬUS","text":"2. ŎPĔRĀRĬUS, ĭi, m. Travailleur, ouvrier, manœuvre. Syn. Operæ, bajulus. Usus: Operāriī, qui in tabernīs sunt, amantissimī sunt ōtiī. Cf. Merces, Mercēnārius."}
+{"id":"html:OPERATIO","headword":"ŎPĔRĀTĬŌ","text":"ŎPĔRĀTĬŌ, ōnis, f. Action de travailler, travail, ouvrage. Syn. Opera."}
+{"id":"html:OPERCULUM","headword":"ŎPERCŬLUM","text":"ŎPERCŬLUM, i, n. Couvercle. Usus: Artēria tegitur quōdam quasi operculō. Dignum patella operculum, ce sont deux personnes l’une digne de l’autre, les deux font la paire (Prov.)."}
+{"id":"html:OPERIMENTUM","headword":"ŎPĔRĪMENTUM","text":"ŎPĔRĪMENTUM, i, n. Couverture. Syn. Integumentum, operculum."}
+{"id":"html:OPERIO","headword":"ŎPĔRĬŌ","text":"ŎPĔRĬŌ, is, ŭī, ertum, ire, a. Couvrir, fermer. Syn. Tegō, obvolvō. Usus: Capite est fere opertō. )( Apertō capite. Operīre ōstium."}
+{"id":"html:OPEROR","headword":"ŎPĔROR","text":"ŎPĔROR, aris, atus sum, ari, d. Travailler, se donner de la peine. Syn. In opere faciundō labōrō. Usus: Operārī reī dīvīnæ, faire un acte religieux, célébrer l’office divin. (Medicīna operātur, Vulg.), la médecine opère. Latīne: Venīs concipitur, in vēnās se diffundit medicāmentum. Cf. Labōrō."}
+{"id":"html:OPEROSE","headword":"ŎPĔRŌSĒ","text":"ŎPĔRŌSĒ, Avec peine, difficilement. Syn. Labōriōse, multa cūra et opera. Usus: Ne fīat operōse."}
+{"id":"html:OPEROSUS","headword":"ŎPĔRŌSUS","text":"ŎPĔRŌSUS, a, um, Actif, occupé, laborieux; qui exige beaucoup de travail, difficile, pénible. Syn. Labōriōsus, āctuōsus. )( Iners, languidus. Phras. Rēs est operōsa, la chose demande du travail. Rēs est ejusmodi, quæ cūram ac dīligentiam nōn mediocrem postulet; rēs est nōn mollī brachiō tractanda; in qua sūdandum et multum operæ pōnendum. Exsūdandus hic nōn levis labor est. Cf. Labōriōsus, Difficilis, Labor. Usus: Opus spissum et operōsum. Senectus nōn modo languida et iners nōn est, verum operōsa semperque aliquid agens. Molestus ac operōsus labor."}
+{"id":"html:OPES","headword":"ŎPES","text":"ŎPES, um, f. pl. Ressources, richesses, trésors; puissance, pouvoir. Syn. Dīvitiæ, facultātēs, cōpiæ; item: Potentia. Epith. Aliēnæ, dīvīnæ, exiguæ, firmiōrēs, incrēdibilēs, invidiōsæ, magnæ, mediocrēs, nimiæ, novæ, præstantēs, pristinæ, rēgiæ, tantæ, tenuēs, violentæ, urbānæ, ūtilēs. Usus: Opibus affluere, abundāre, præditum esse, être riche. Opes cōnsectārī, augēre rem, pecūniam facere, amasser des richesses. Opes ēvertere, frangere, détruire, ruiner le crédit. Omnibus opibus ac vīribus repugnāre, résister de toutes ses forces et par tous les moyens. Fundātæ ac bene constitūtæ opes, richesses bien assises. Affecta re familiārī accisīsque opibus ac domesticīs cōpiīs, qui a perdu ses ressources. Prō habitū opum, pecūniārum, suivant l’état de leur fortune. Cf. Dīvitiæ, Cōpiæ, Fortūnæ, Pecūniæ."}
+{"id":"html:OPIFEX","headword":"ŎPĬFEX","text":"ŎPĬFEX, ĭcis, m. Travailleur, ouvrier; artisan. Syn. Artifex. Usus: Opifex et ædificātor mundī DEUS, DIEU, l’artisan et l’architecte de l’univers. Opificēs ac tabernāriōs, ac fēcem omnem cīvitātis concitāre. Omne opificum īnstrūmentum, omnis opera ac quæstus frequentia sustinētur, alitur ōtiō."}
+{"id":"html:OPIMUS","headword":"ŎPĪMUS","text":"ŎPĪMUS, a, um, Gras, plein; riche, opulent. Syn. Pinguis, amplus. )( Tenuis, strigōsus, sterilis. Usus: Spolia opīma. Præda opīma. Terra opīma et fertilis. Opīmum et adipāle dīcendī genus, style chargé et pour ainsi dire empâté."}
+{"id":"html:OPINABILIS","headword":"ŎPĪNĀBĬLIS","text":"ŎPĪNĀBĬLIS, e, gen. com. Qui repose sur des conjectures, présumé, imaginé. Syn. Quod in opīniōne positum est. Usus: Artēs, quæ conjectūra continentur et sunt opīnābilēs, les sciences qui reposent sur des conjectures, et qui résultent de l’opinion."}
+{"id":"html:OPINATIO","headword":"ŎPĪNĀTĬŌ","text":"ŎPĪNĀTĬŌ, ōnis, f. Conjecture, opinion, idée. Syn. Opīniō."}
+{"id":"html:OPINATOR","headword":"ŎPĪNĀTOR","text":"ŎPĪNĀTOR, ōris, m. Qui n’affirme pas, sceptique. Usus: Magnus opīnātor sum, nōn enim sum sapiens."}
+{"id":"html:OPINIO","headword":"ŎPĪNĬŌ","text":"ŎPĪNĬŌ, ōnis, f. Opinion, manière de voir, avis, pensée, croyance. Syn. Sententia, sēnsus, exīstimātiō, conjectūra. Epith. Adversāria, æterna, bona, cēnsōria, certa, commūnis, conciliātrīx amīcitiæ, dubia, effrēnāta, errāns, ēmentīta, falsa, firma, gravis, stabilis, honesta, imbēcilla, improba, incommoda, incorrupta, penitus insita, jūcunda, longior, magna, mala, necessāria, obscūra, perniciōsa, populāris, pūblica, recēns, tacita, tanta, varia, vehemēns, vēra, vetus, vulgāris, vitiōsa, brevis, dēprāvāta, glōriōsa, hūmāna, laudābilis. Phras. 1. Ūna est omnium opīniō, il n’y a qu’un avis, qu’une opinion. Eōdem concurrunt omnes sententiæ; idem omnes spectant, probant, sequuntur. Ūna est cōnsentiensque vōx omnium; opīniōnum nulla est varietas; ūna eademque omnium est sententia; opīniōnēs nihil variant; omnium firmāta cōnsēnsū opīniō est; eadem est omnium sine varietāte opīniō. Eadem est omnium, nullō prōrsus dissentiente, opīniō. 2. Plērīque sunt in ea opīniōne, presque tous sont de cet avis. Plūrimōrum hæc est opīniō, fert opīniō; in eam opīniōnem adductī, ea opīniōne imbūtī sunt plērīque; ea opīniō plērōsque tenet, pervāsit; eam opīniōnem plērīque imbibere, in plērōrumque mentibus inveterāvit hæc opīniō. Cf. Sententia. 3. Nēmo me ab ista opīniōne āmovēbit, personne ne pourra m’ôter de l’esprit cette pensée. Ab ista opīniōne dēdūcet; istam opīniōnem ex animō mihi extrahet; nēmo mihi opīniōnem eam ēvellet ex animō, excutiet; de sententia me dīmovēbit, dēpellet, abdūcet. Usus: 1. Ea opīniō urbem implēvit. Ea opīniō ēdita in vulgus est. In eam opīniōnem plērīque discessēre. In eam opīniōnem venī. In ea opīniōne sunt cīvēs. Eam de te opīniōnem accēpēre. Multa erant, quæ eam opīniōnem cōnfirmārent. Opīniōnem nēmo dēpōnet. Sed hæc sint in opīniōne, mais, quoique ce soit l’opinion générale. 2. Sententia, opinion, avis. Opīniōnēs antīquās convellere, excutere; novās īnserere, trādere. 3. Exīstimātiō, fāma, bonne ou haute opinion qu’on a, estime qu’on fait de qqche, espérance. Conceptæ de se opīniōnī respondere; opīniōnem de se præbitam superāre, vincere; opīniōne meliōrem se ostendere. Cf. Sententia, Exīstimātiō."}
+{"id":"html:OPINIOSUS","headword":"ŎPĪNĬŌSUS","text":"ŎPĪNĬŌSUS, a, um, Plein d’opinion, sceptique. Syn. Magnus opīnātor. Usus: Homo omnium opīniōsissimus."}
+{"id":"html:OPINOR","headword":"ŎPĪNOR","text":"ŎPĪNOR, aris, atus sum, ari, d. Penser, présumer, juger. Cum accus. vel prop. inf. vel de. Syn. Opīniōnem habeō, in opīniōne sum; opīniō mea est; putō, exīstimō; animus in eam partem inclīnat. Adv. Falsō, temere. Usus: Hominēs multa in vīta falsō opīnantur. Cf. Putō, Jūdicō, Exīstimō."}
+{"id":"html:OPIPARE","headword":"ŎPĬPĂRĒ","text":"ŎPĬPĂRĒ, Somptueusement, magnifiquement. Syn. Laute, apparāte, splendide."}
+{"id":"html:OPIPARUS","headword":"ŎPĬPĂRUS","text":"ŎPĬPĂRUS, a, um, Somptueux, magnifique. Syn. Magnārum opum."}
+{"id":"html:OPIS","headword":"ŎPIS","text":"ŎPIS, is, f. Aide, assistance, secours, appui, concours. Syn. Auxilium. Usus: 1. Opis indigēre. Opem petere, implōrāre, exspectāre. Salūtem indigentibus et opem ferre, afferre, porrigere, tendere. Quācumque ope poterō, te juvābō. 2. Omnī vī, de toutes ses forces. Summa ope connītī. Cf. Auxilium, Juvō, Opitulor."}
+{"id":"html:OPITULOR","headword":"ŎPĬTŬLOR","text":"ŎPĬTŬLOR, aris, atus sum, ari, d. n. Porter secours, aider. Syn. Opem ferō; subveniō. Phras. 1. Labōrantibus amicīs opitulārī, venir en aide à ses amis dans le besoin. Amicīs præstō esse; auxilium, opem ferre; auxilio esse; subsidiō esse, adesse; miseriīs oppressōs levāre, ērigere jacentēs; eōrum miseriīs occurrere, subvenīre. Cf. Auxilium. 2. Patriæ ruentī opitulāre, secourez la patrie qui va périr. Fer opem occidentī patriæ; cadentem patriam excipe; ēripe ex hīs miseriīs labōrantem gravissime patriam; patriæ tuæ deesse nōlī; nōlī committere, ut auxilium tuum patria in tam adversa fortūna, in tantīs malīs ac calamitātibus dēsideret. Usus: Hominī oppressō jam et dēspērātō opitulātus sum. Ut quisque opis maxime indiget, ita opitulārī decet. Cf. Adjuvō, Auxilium, Succurrō."}
+{"id":"html:OPORTET","headword":"ŎPORTET","text":"ŎPORTET, ŭit, ere, imp. Il faut, il est juste, nécessaire. Syn. Convenit, decet, necesse est. Adv. Omnīnō, contrā, jam prīdem. Usus: Contrā, ac oportet, ēgistī. Ex rērum cognitiōne efflōrēscat ōrātiō, oportet. Cf. Necesse."}
+{"id":"html:OPPERIOR","headword":"OPPĔRĬOR","text":"OPPĔRĬOR, iris, iri, d. Attendre qqn ou qqche. Syn. Exspectō."}
+{"id":"html:OPPESSULATUS","headword":"OPPESSŬLĀTUS","text":"OPPESSŬLĀTUS, a, um, particip. v. anom. Oppessulo. Verrouillé, fermé au verrou. Usus: Forēs oppessulātæ. Cf. Jānuæ."}
+{"id":"html:OPPETO","headword":"OPPĔTŌ","text":"OPPĔTŌ, is, īvī vel ĭi, itum, ere, a. Aller au devant, affronter; mourir, succomber. Syn. Morior, occumbō, obeō. Adv. Millies. Usus: Mortem prō Rēpublicā oppetere."}
+{"id":"html:OPPIDANUS","headword":"OPPĬDĀNUS","text":"OPPĬDĀNUS, a, um, Qui est d’une ville (autre que Rome). Usus: Oppidānum dīcendī genus, éloquence provinciale."}
+{"id":"html:OPPIDO","headword":"OPPĬDŌ","text":"OPPĬDŌ, Beaucoup, fort, très, extrêmement. Syn. Sane, valdē. Usus: Homo oppidō rīdiculus."}
+{"id":"html:OPPIDUM","headword":"OPPĬDUM","text":"OPPĬDUM, i, n. Ville, place. Syn. Mūnicipium, urbs modica. Epith. Antīquum, celebre, clarum, frequēns, nobile, ornātum, dēvium, lautissimum, locuples, honestum, mūnītum, nōn maximum, vetus, sānum, tenue, vacuum a bellō, flōrentissimum, miserrimum, prōstrātum ac dīrutum. Usus: Cōnstituere oppidum, fonder une ville."}
+{"id":"html:OPPIGNERO","headword":"OPPIGNĔRŌ","text":"OPPIGNĔRŌ, as, avi, atum, are, a. Engager, donner en gage. Syn. Do pignorī, relinquō pignorī, pignorī oppōno."}
+{"id":"html:OPPILO","headword":"OPPĪLŌ","text":"OPPĪLŌ, as, avi, atum, are, a. Boucher, obstruer. Syn. Obstruō, claudo. Cf. Obstruō."}
+{"id":"html:OPPLEO","headword":"OPPLĔŌ","text":"OPPLĔŌ, es, ēvi, ētum, ere, a. Emplir, remplir. Syn. Impleō."}
+{"id":"html:OPPLORO","headword":"OPPLŌRŌ","text":"OPPLŌRŌ, as, avi, atum, are, n. Fatiguer de ses pleurs, de ses gémissements. Syn. Plōrō. Usus: Nōn dēsinēs opplōrāre auribus meis?"}
+{"id":"html:OPPONO","headword":"OPPŌNO","text":"OPPŌNO, is, pŏsŭī, pŏsĭtum, ere, a. Mettre devant, opposer. Syn. Objiciō, contrā statuō. Adv. Falsō, formīdolōse. Usus: Sed quid oppōnēs tandem? Auctōritātem suam invidiæ oppōnere. Cf. Resistō."}
+{"id":"html:OPPORTUNE","headword":"OPPORTŪNĒ","text":"OPPORTŪNĒ, A propos, à temps, justement. Syn. In locō; in tempore; nōn incommode, locō, tempore. )( Aliēnō locō, tempore. Usus: Opportūne adest."}
+{"id":"html:OPPORTUNITAS","headword":"OPPORTŪNĬTĀS","text":"OPPORTŪNĬTĀS, ātis, f. Commodité, disposition, arrangement favorable. Epith. Dīvīna, idōnea major, maritima, melior, magna, maxima, plūrima. Usus: 1. Opportūnitās idōneōrum ad agendum temporum. Tenendam hanc horam putō, urgendam opportūnitātem. Locī opportūnitātem crēdō, secūtus est. 2. Usus, ūtilitās, avantage, utilité, profit. Magnæ sunt flūminum opportūnitātēs. Nātūra prōvida ūtilitātum opportūnitātumque omnium. Cf. Occāsiō."}
+{"id":"html:OPPORTUNUS","headword":"OPPORTŪNUS","text":"OPPORTŪNUS, a, um, Commode, convenable, favorable. Syn. Commodus. )( Importūnus. Adv. Maxime. Phras. Opportūnus fuit adventus tuus, vous êtes arrivé au moment favorable. Commodum advēnistī; tempestīvīs sane temporibus nōbīs advēnistī. Ades plane in tempore; peropportūne vēnistī; plane per tempus advēnistī; optima opportūnitāte vēnistī. Usus: Opportūnum actiōnis tempus. Nihil post hominum memoriam opportūnius accidere vidī. Opportūnum dīversōrium. Cf. Commodus, Aptus."}
+{"id":"html:OPPOSITIO","headword":"OPPŎSĬTĬŌ","text":"OPPŎSĬTĬŌ, ōnis, f. Opposition, contraste. Usus: Oppositio negātiōnis."}
+{"id":"html:OPPOSITUS_1","headword":"OPPŎSĬTŬS","text":"1. OPPŎSĬTŬS, ūs, m. Action de se mettre devant. Usus: Nōn modo excubiās sed oppositus nostrōrum corporum tibi pollicēmur, nous promettons non-seulement de veiller et de faire bonne garde, mais encore de te faire un rempart de nos corps."}
+{"id":"html:OPPOSITUS_2","headword":"OPPŎSĬTUS","text":"2. OPPŎSĬTUS, a, um, Opposé, mis en face, placé devant, situé vis-à-vis. Syn. Dīversus, adversus, āversus, contrārius, e regiōne situs. Usus: Prōpugnāculum hostibus oppositum et objectum. Molēs oppositæ flūctibus, digues opposées aux flots. In oppositō, āversa urbis parte. Cf. Contrārius."}
+{"id":"html:OPPRESSIO","headword":"OPPRESSĬŌ","text":"OPPRESSĬŌ, ōnis, f. Oppression, violence, occupation violente. Syn. Obsessiō, oppugnātiō. Epith. Tētra, dētestābilis. Usus: Oppressiō cūriæ, lēgum, lībertātis."}
+{"id":"html:OPPRESSOR","headword":"OPPRESSOR","text":"OPPRESSOR, ōris, m. Oppresseur, destructeur. Usus: Vindex et oppressor conjūrātiōnis."}
+{"id":"html:OPPRIMO","headword":"OPPRĬMŌ","text":"OPPRĬMŌ, is, pressi, pressum, ere, a. Presser, accabler, étouffer, cacher. Syn. Obruō, pondere afflīgō, subigō, servitūte oppressum teneō. Adv. Maxime, misere, imprōvīsō, studiōsius, funditus, indignissime, plane, iampridem. Usus: Onere, dolōre opprimī. Circumvenīrī te dicis et opprimī. Hostēs imparātōs opprimere. Sōpītōs lūx oppressit, le soleil les surprit encore endormis. Proficiscentem nox oppressit. Contumēliīs opertus et oppressus. Captus, obrutus, oppressus malīs. Cf. Afflīgō."}
+{"id":"html:OPPROBRIUM","headword":"OPPRŎBRĬUM","text":"OPPRŎBRĬUM, ĭi, n. Opprobre, honte, déshonneur, infamie. Syn. Dēdecus, ignōminia. Cf. Ignōminia."}
+{"id":"html:OPPUGNATIO","headword":"OPPUGNĀTĬŌ","text":"OPPUGNĀTĬŌ, ōnis, f. Attaque, siége, assaut. )( Dēfēnsiō. Epith. Pūblica. Usus: Oppugnātiōnem īnferre, sustinēre, donner, soutenir un assaut."}
+{"id":"html:OPPUGNATOR","headword":"OPPUGNĀTOR","text":"OPPUGNĀTOR, ōris, Celui qui attaque, donne l’assaut, assiége. Syn. Qui fert arma contrā. )( Dēfēnsor. Usus: Patriæ, salūtis meæ oppugnātor. Cf. Adversārius."}
+{"id":"html:OPPUGNO","headword":"OPPUGNO","text":"OPPUGNO, as, avi, atum, are, a. Combattre, attaquer, donner l’assaut, assiéger. Syn. Impugnō, arma contrā ferō; oppugnātiōnem īnferō. Phras. Urbem oppugnāvit, il assiégea la ville. Admōvit urbī exercitum; castra ad urbem posuit; urbem exercitū circumdedit; circa mūrōs hæsit; vīneās et aggerēs mūrō injūnxit; mūrōs tormentīs quassātōs, omnī īnstrūmentī bellicī apparātū labefactāvit; cunīculīs aliīsque operibus oppugnāvit. Cf. Obsideō. Usus: Oppugnāre urbem et labefactāre. Clandestīnīs īnsidiīs, cunīculīs caput alicujus oppugnāre. Cf. Adversārius, Inimīcus, Hostis, Mūrus."}
+{"id":"html:OPTABILIS","headword":"OPTĀBĬLIS","text":"OPTĀBĬLIS, e, gen. com. Désirable, souhaitable. Syn. Optandus, expetendus. Usus: Quæ vulgō optābilia et expetenda videntur."}
+{"id":"html:OPTABILITER","headword":"OPTĀBĬLĬTER","text":"OPTĀBĬLĬTER, D’une manière désirable, Syn. Optātō."}
+{"id":"html:OPTATIO","headword":"OPTĀTĬŌ","text":"OPTĀTĬŌ, ōnis, f. Souhait, vœu. Syn. Optātum; optiō. Usus: Cum ei trēs optātiōnēs dedisset, optāvit interitum, comme il lui avait donné trois choses à souhaiter, il souhaita la mort."}
+{"id":"html:OPTATO","headword":"OPTĀTŌ","text":"OPTĀTŌ, Selon le désir, à souhait. Syn. Optabiliter. Usus: Optātō veneris."}
+{"id":"html:OPTATUM","headword":"OPTĀTUM","text":"OPTĀTUM, i, n. Souhait, vœu, désir. Syn. Dēsīderium, vōtum. Usus: Fortūna optātis respondit. Illud præter optātum accidit. Est mihi in optātis proficīscī."}
+{"id":"html:OPTIMAS","headword":"OPTĬMĀS","text":"OPTĬMĀS, ātis, gen. com.; in pl. Optimates, um et ĭum, Le parti de l’aristocratie, les grands, les nobles. Syn. Vir prīmārius, princeps, nobilis, homo optimārum partium, ūnus ex virīs summīs et principibus cīvitātis. Epith. Gravissimī, nocentēs. Usus: Contrā voluntātem omnium optimātum. Optimātēs matronæ. Cf. Princeps."}
+{"id":"html:OPTIME","headword":"OPTĬMĒ","text":"OPTĬMĒ, Très bien. Syn. Præclāre."}
+{"id":"html:OPTIMUS","headword":"OPTĬMUS","text":"OPTĬMUS, a, um, Très bon, excellent; le premier. Syn. Lēctissimus, præstantissimus. Phras. Vir est omnium optimus, cet homme est le meilleur de tous. Flōs Reīpūblicæ, Princeps senātus; ōrnāmentum ac firmāmentum Reīpūblicæ; in quō omnia summa; columen rērum nostrārum; omnis ætātis omnis memoriæ princeps; vir, quantum terra tegit hominum, optimus. Usus: In omnibus rēbus difficilis est optimī perfectiō et absolūtiō. (Est optimus in schola, Vulg.), il est le premier de sa classe. Latīne: ūnus inter omnes ēminet; prīmus inter condiscipulōs et litterārum laude præcipuus. Cf. Perfectus."}
+{"id":"html:OPTIO","headword":"OPTĬŌ","text":"OPTĬŌ, ōnis, f. Option, libre choix, faculté de choisir. Syn. Potestās ēligendī, ēlēctiō. Epith. Misera. Usus: Tua sit optiō. Optiōnem ēligendī alicui dare, dēferre, facere."}
+{"id":"html:OPTO","headword":"OPTŌ","text":"OPTŌ, as, avi, atum, are, a. Choisir; souhaiter, désirer. Syn. Cupiō, dēsīderō, exoptō, expetō, voto expetō, vota faciō; spectō; ēligō. Adv. Valdē, false, amīce, maxime, suāvissime. Phras. Optō tibi bonum successum reī, je désire pour vous le succès de cette entreprise. Hanc rem fēlīciter ēvenīre cupiō; velim tibi prospere ēvenīre, quæ facta sunt; tū quod egeris, id velim DEUS approbet; id tibi DEUS fortūnet, velim. Usus: Quod ut tibi proprium sit ac perpetuum, velle et optāre dēbēmus. Cf. Dēsīderō, Cupiō."}
+{"id":"html:OPULENTIA","headword":"ŎPŬLENTĬA","text":"ŎPŬLENTĬA, æ, Richesse, opulence. Syn. Opes. )( Inopia. Usus: Opulentiam parāstī ex sanguine cīvium."}
+{"id":"html:OPULENTUS","headword":"ŎPŬLENTUS","text":"ŎPŬLENTUS, a, um, Riche, opulent. Syn. Dīves. )( Inops. Opulentissima et beātissima cīvitas. Castra opulenta ac omnium rērum plēna. Cf. Dīves, Pecūniōsus, Bona."}
+{"id":"html:OPUS","headword":"ŎPUS","text":"ŎPUS, ĕris, n. Ouvrage, œuvre, travail. Syn. Opera, artificium. Epith. Antīquum, artificiōsum, bonum, cēnsōrium, dēclāmātōrium, ēgregium, grave, inchoātum, ingēns, magnificum, arduum, difficile, menstruum, mīrābile, multum, nimium, operōsum, optimum, ōrātōrium, perfectum, ēlegāns, ēlabōrātum, singulāre, spissum, summum, supervacuum, totum, vitiōsum, urbānum. Annua, dīvīna, flōrentissima, grāta, hūmāna, inculta, rustica, sacra, tanta. Usus: 1. Magnum opus est, et forte de hūmānīs maximum. Opus vel in hāc urbis magnificentia conspiciendum. Opus magnum et arduum perfēcistī, cōnfēcistī, concinnāstī, absolvistī. 2. Mūnītiō, ouvrages de fortification, machines de siége. Arcem magnīs operibus sēpsit. 3. Artificium, ouvrage, travail d’artiste, façon. Vas antīquō, præclārō opere, summō artificiō. Galeæ opere Corinthiō cælātæ. Opera manufacta. (Bona Opera, Vulg.), bonnes œuvres. Actiōnēs sanctæ, virtūtum officia, pietātis studia."}
+{"id":"html:OPUSCULUM","headword":"ŎPUSCŬLUM","text":"ŎPUSCŬLUM, i, n. Petit ouvrage, petit travail. Epith. Lūcubrātum, parvum, minūtum. Usus: Minūtōrum opusculōrum fabricātor. Opusculum hīs contractiōribus noctibus lūcubrātum."}
+{"id":"html:OPUS_EST","headword":"ŎPUS EST","text":"ŎPUS EST, imp. Il est nécessaire, il faut, il est besoin. Syn. Necesse est, convenit. Adv. Multum, plane, valdē, vehementer. Phras. Si ita opus est, s’il est nécessaire d’agir ainsi. Si ita factō opus; si ita rēs feret; si quid causæ fuerit; si ita ratiōnēs tuæ postulābunt; si ita rēs cōget. Si rērum ōrdō postulābit; si rēs dēsideret; si ita cōgit necessitās; si rēs tuæ ita flāgitent; si rēs ratiōnēsque tuæ sīc ferunt ac postulant; si ita necesse fuerit; si satis causæ putāveris; si ita ūsus est; si qua rēs necessitātem imposuerit; si quid fuerit, cūr, etc. Si operæ fuerit, referre, etc. Usus: Opus quidem est, minus tamen necessārium. Factō, properātō, mātūrātō opus est. Omnia mihi pollicitus est, quæ mihi opus forent. Acūtō et expedītō homine opus est. Cf. Oportet, Necesse."}
+{"id":"html:ORA","headword":"ŌRA","text":"ŌRA, æ, f. Extrémité d’une chose, bord, fin, limite; région, contrée, pays. Syn. Regiō, pars terrārum, extrēmitās. Epith. Altissima, austrālis, externa, lātior, maritima, prima. Usus: Æther extrēma ora et dēterminātiō mundī, l’éther qui est l’extrémité et la limite du monde. Ora maritima."}
+{"id":"html:ORACULUM","headword":"ŌRĀCŬLUM","text":"ŌRĀCŬLUM, i, n. Réponse d’un dieu, oracle. Syn. Deī respōnsiō, vāticinium. Epith. Celebre, grātum, proprium, vērāx, verum. Usus: Ab Apolline ōrāculum petēbant. Ōrācula funduntur, dantur, eduntur. Discordia responsa velut ex ancipitī ōrāculō dabantur. Ōrāculī sortem vel ēlūsit vel implēvit. Ōrācula īnstīnctū dīvīnō afflātūque funduntur."}
+{"id":"html:ORATIO","headword":"ŌRĀTĬŌ","text":"ŌRĀTĬŌ, ōnis, f. Discours d’un orateur, harangue. Syn. Sermō, concio. Phras. 1. Ōrātiō laudāta, discours excellent. Ōrātiō scrīpta ēlegantissime sententiīs et verbīs; cōpiōsissima et ōrnātissima; bonīs artibus institūta, curis et vigiliīs ēlabōrāta; diū, et multīs lūcubrātiōnibus commentāta; pūris et ēlectīs verbīs composita; sapientissimīs sententiīs et gravibus verbīs ornāta atque perpolīta; composita, ornāta et artificiō quōdam ac expolītiōne distincta; fortis, lēnis, placida, submissa; plēna, teres, docta, ērudīta, admīrābilis; conspersa verbōrum et sententiārum flōribus; lūminibus verbōrum et sententiārum conspersa; sententiīs argūta; verbīs sonans; incitāta, vibrāns, accūrāta; plēna litterātæ senectūtis; acris et contorta; cohærens, æquābiliter fluens; pugnāx et incitāta; ōrātiō, in qua omnes verbōrum, omnes sententiārum illigantur leporēs; quæ mīra verbōrum ac rērum cōpia efflōrēscit; quam multa verbōrum et sententiārum lūmina distinguunt. 2. Ōrātiō vitiōsa, discours plein de défauts. Diffluens, dissolūta; turgēns et inflāta; jejūna, arida, spīnōsa, exilis, exsanguis; priscīs aut dūriter trānslātīs verbīs composita; abhorrēns ab auribus vulgī; trīstis, horrida, aspera, inculta, rapida, angusta; neque perfecta, neque conclūsa. 3. Nōn opus est longa ōrātiōne, il n’est pas besoin de plus de paroles. Longiōrem ōrātiōnem tua nōn exspectat, nōn patitur hūmānitās. Respuit, recūsat, renuit, rejicit, reformīdat tua hūmānitās longiōrem ōrātiōnem. Plūribus tecum agere nōn dēbeo, ne importūnus videar, aut tuam nescīre hūmānitātem. Cf. Breviter. Usus: Ōrātiōnis flōs, cōpia, lūmen, facultās. Ōrātiōnem habēre, dicere, īnstituere. Ōrātiō hūc dēlābitur. Hic tandem cōnsistit ōrātiō. (Ōrātiō, Vulg.), prière, oraison. Latīne: Precātiō. (Ōrātiō mentālis, Vulg.), oraison mentale, méditation. Latīne: Tacita, vel mente concepta precātiō."}
+{"id":"html:ORATIUNCULA","headword":"ŌRĀTĬUNCŬLA","text":"ŌRĀTĬUNCŬLA, æ, f. Petit discours. Syn. Ōrātiō. Epith. Aureola."}

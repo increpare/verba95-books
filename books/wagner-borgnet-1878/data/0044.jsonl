@@ -1,450 +1,201 @@
-{"id":"gallico:6605","headword":"PIEU","text":"PIEU, Palus."}
-{"id":"gallico:6606","headword":"PILER","text":"PILER, Pīnsō."}
-{"id":"gallico:6607","headword":"PILLAGE","text":"PILLAGE, Expīlātiō, dīreptiō, spoliātiō."}
-{"id":"gallico:6608","headword":"Piller","text":"Piller, Dīripiō, prædor, auferō, rapiō, spoliō, dētrahō, ēripiō."}
-{"id":"gallico:6609","headword":"Pillard","text":"Pillard, Prædō, prædātor, dīreptor, spoliātor."}
-{"id":"gallico:6610","headword":"PILOTE","text":"PILOTE, Nauta, nāviculārius, rēmex."}
-{"id":"gallico:6611","headword":"PILOTIS","text":"PILOTIS, Sublica."}
-{"id":"gallico:6612","headword":"Pont sur pilotis","text":"Pont sur pilotis, Pōns sublicius."}
-{"id":"gallico:6613","headword":"PINCEAU","text":"PINCEAU, Pēnicillum."}
-{"id":"gallico:6614","headword":"PIQUER","text":"PIQUER, Pungō, molestiam afferō, mordeō, stimulō, fīgō, carpō."}
-{"id":"gallico:6615","headword":"Piquant","text":"Piquant, Aculeātus."}
-{"id":"gallico:6616","headword":"PIRATERIE","text":"PIRATERIE, Pīrātica."}
-{"id":"gallico:6617","headword":"Pirate","text":"Pirate, Pīrāta, prædō."}
-{"id":"gallico:6618","headword":"De pirate","text":"De pirate, Pīrāticus."}
-{"id":"gallico:6619","headword":"PIRE","text":"PIRE, Dēterior, pejor, nēquissimus."}
-{"id":"gallico:6620","headword":"Pis","text":"Pis, Dēterius."}
-{"id":"gallico:6621","headword":"PISCĪNE","text":"PISCINE, Piscīna."}
-{"id":"gallico:6622","headword":"PITIÉ","text":"PITIÉ, Compassiō, commiserātiō, misericordia."}
-{"id":"gallico:6623","headword":"J’ai pitié de vos malheurs","text":"J’ai pitié de vos malheurs, Commiseror fortūnam tuam; cāsū tuō vehementer commoveor."}
-{"id":"gallico:6624","headword":"Implōrer la pitié","text":"Implorer la pitié, Misericordiam expōnō."}
-{"id":"gallico:6625","headword":"Exciter la pitié","text":"Exciter la pitié, Misericordiam commoveō."}
-{"id":"gallico:6626","headword":"Être touché de pitié","text":"Être touché de pitié, Misericordia moveor."}
-{"id":"gallico:6627","headword":"Digne de pitié","text":"Digne de pitié, Miserābilis, miserandus."}
-{"id":"gallico:6628","headword":"PITUITE","text":"PITUITE, Pītuīta."}
-{"id":"gallico:6629","headword":"Pituiteux","text":"Pituiteux, Pituitus."}
-{"id":"gallico:6630","headword":"PLACĒ fortifiée","text":"PLACE fortifiée, Locus mūnītus."}
-{"id":"gallico:6631","headword":"PLACĒ pūblīque","text":"PLACE publique, Forum, platea."}
-{"id":"gallico:6632","headword":"Placē (placement)","text":"Place (placement), Locus, locātiō."}
-{"id":"gallico:6633","headword":"A la placē de","text":"A la place de, Locō, vice."}
-{"id":"gallico:6634","headword":"Perdre sa placē","text":"Perdre sa place, De gradū dējicior."}
-{"id":"gallico:6635","headword":"Arriver à la placē ambitionnée","text":"Arriver à la place ambitionnée, Ad eum quem volēbam, locum ascendō."}
-{"id":"gallico:6636","headword":"Plācer","text":"Placer, Pōno, adjiciō, locō, repōnō, collocō."}
-{"id":"gallico:6637","headword":"Plācer auprès","text":"Placer auprès, Astituō, juxtā collocō, admoveō."}
-{"id":"gallico:6638","headword":"Plācer devant","text":"Placer devant, Objiciō, oppōno."}
-{"id":"gallico:6639","headword":"Placé̄","text":"Placé, Situs, positus, locātus."}
-{"id":"gallico:6640","headword":"Être placé̄ sous","text":"Être placé sous, Subsum."}
-{"id":"gallico:6641","headword":"Être placé̄ entre","text":"Être placé entre, Intersum, intercēdō."}
-{"id":"gallico:6642","headword":"PLAFOND","text":"PLAFOND, Lacūnar, laqueāre."}
-{"id":"gallico:6643","headword":"PLAGIAT","text":"PLAGIAT, Plagium."}
-{"id":"gallico:6644","headword":"Plagiaire","text":"Plagiaire, Plagiārius."}
-{"id":"gallico:6645","headword":"PLAIDOIRIE","text":"PLAIDOIRIE, Advocātio, patrōcinium, advocātī mūnus."}
-{"id":"gallico:6646","headword":"Plaider","text":"Plaider, Jurgō, rixor."}
-{"id":"gallico:6647","headword":"Plaider ūne cause","text":"Plaider une cause, Causam agō, dēfendō, sustineō."}
-{"id":"gallico:6648","headword":"Plaideur","text":"Plaideur, Lītigātor."}
-{"id":"gallico:6649","headword":"PLAIE","text":"PLAIE, Vulnus, plaga."}
-{"id":"gallico:6650","headword":"PLAINE","text":"PLAINE, Plānities, æquor."}
-{"id":"gallico:6651","headword":"Plaine fermée","text":"Plaine fermée, Convallis."}
-{"id":"gallico:6652","headword":"PLAINTE","text":"PLAINTE, Querēla, querimōnia, lāmentātiō, questus, conquestiō."}
-{"id":"gallico:6653","headword":"Plaindre (se)","text":"Plaindre (se), Queror, querēlam habeō, conqueror, dēplōrō, gemō, ingemīscō, expōnō."}
-{"id":"gallico:6654","headword":"Qui est à plaindre","text":"Qui est à plaindre, Miserandus, miserābilis."}
-{"id":"gallico:6655","headword":"PLAIRE","text":"PLAIRE, Placeō, nōn displiceō, arrīdeō, dēlectō, oblectō; dēlectātiōnem habeō, afferō."}
-{"id":"gallico:6656","headword":"L’étude me plaît beaucoup","text":"L’étude me plaît beaucoup, Librīs dēlector magnopere; librī mihi voluptātī sunt."}
-{"id":"gallico:6657","headword":"Il plaît","text":"Il plaît, Collibet, libet, placet, dēlectat, juvat."}
-{"id":"gallico:6658","headword":"Si cēlā vous plaît","text":"Si cela vous plaît, Si collibitum est, si cordī est."}
-{"id":"gallico:6659","headword":"Plaise ou plût à DIEU que!","text":"Plaise ou plût à DIEU que! Utinam!"}
-{"id":"gallico:6660","headword":"PLAISANTERIE","text":"PLAISANTERIE, Cavillātio, lūdibrium, lūdificātiō, nūgæ, jocātio, jocus, facētiæ, lepor, salēs."}
-{"id":"gallico:6661","headword":"Plaisanter","text":"Plaisanter, Nugor, nūgāx sum, nūgas agō, lūdificō, illūdō, jocor, cavillor, jocōse lūdō, jocor."}
-{"id":"gallico:6662","headword":"Cessez de plaisanter","text":"Cessez de plaisanter, Omitte nūgas."}
-{"id":"gallico:6663","headword":"En plaisantant","text":"En plaisantant, Jocōse, urbāne, facēte, concinne, venuste, rīdicule, salse."}
-{"id":"gallico:6664","headword":"PLAISANT","text":"PLAISANT, Joculātor, nūgātor."}
-{"id":"gallico:6665","headword":"PLAISANT (adj.)","text":"PLAISANT (adj.), Joculāris, joculātōrius, jocōsus, festīvus."}
-{"id":"gallico:6666","headword":"PLAISIR","text":"PLAISIR, Jūcunditās, oblectāmentum, dēlectātiō, oblectātiō, voluptās."}
-{"id":"gallico:6667","headword":"Bon plaisir","text":"Bon plaisir, Arbitrium, arbitrātus, libīdō."}
-{"id":"gallico:6668","headword":"Faire plaisir à","text":"Faire plaisir à, Alicui grātificor, commodīs serviō, placeō."}
-{"id":"gallico:6669","headword":"S’abandonner au plaisir","text":"S’abandonner au plaisir, Voluptātibus me permittō."}
-{"id":"gallico:6670","headword":"Avec plaisir","text":"Avec plaisir, Grāte, animō grātō."}
-{"id":"gallico:6671","headword":"PLAN","text":"PLAN, Prōpositiō, mēns, cōnsilium, īnstitūtum."}
-{"id":"gallico:6672","headword":"Changer de plan","text":"Changer de plan, Muto īnstitūtum."}
-{"id":"gallico:6673","headword":"PLAN (adj.)","text":"PLAN (adj.), Planus."}
-{"id":"gallico:6674","headword":"PLANCHE","text":"PLANCHE, Tabula."}
-{"id":"gallico:6675","headword":"Couvrir en planches","text":"Couvrir en planches, Contabulō."}
-{"id":"gallico:6676","headword":"Plancher","text":"Plancher, Contabulātiō, tabulātum."}
-{"id":"gallico:6677","headword":"PLANÈ̄TE","text":"PLANÈTE, Planēta."}
-{"id":"gallico:6678","headword":"PLANT","text":"PLANT, Planta."}
-{"id":"gallico:6679","headword":"PLANTE","text":"PLANTE, Stirps, planta."}
-{"id":"gallico:6680","headword":"Plantation","text":"Plantation, Cōnsitiō, satiō."}
-{"id":"gallico:6681","headword":"PLAQUE","text":"PLAQUE, Lāmina."}
-{"id":"gallico:6682","headword":"PLASTRON (être lē)","text":"PLASTRON (être le), Māteria sum jocōrum."}
-{"id":"gallico:6683","headword":"PLAT","text":"PLAT, Lanx, patina, catīnum."}
-{"id":"gallico:6684","headword":"Plat (mets)","text":"Plat (mets), Ferculum."}
-{"id":"gallico:6685","headword":"PLAT (adj.)","text":"PLAT (adj.), Planus."}
-{"id":"gallico:6686","headword":"PLATANE","text":"PLATANE, Platanus."}
-{"id":"gallico:6687","headword":"PLÂTRÉ","text":"PLÂTRÉ, Gypsātus."}
-{"id":"gallico:6688","headword":"PLAUSIBLE (donner un motif)","text":"PLAUSIBLE (donner un motif), Probābilem factī ratiōnem reddō."}
-{"id":"gallico:6689","headword":"PLÈ̄BE","text":"PLÈBE, Plēbēcula, plēbs, vulgus."}
-{"id":"gallico:6690","headword":"Plébéien","text":"Plébéien, Plēbeius."}
-{"id":"gallico:6691","headword":"PLÉBISCITE","text":"PLÉBISCITE, Plēbiscītum, populī scītum, tribūnitia rogātiō."}
-{"id":"gallico:6692","headword":"PLÉNITUDE","text":"PLÉNITUDE, Plēnitūdō."}
-{"id":"gallico:6693","headword":"Plein","text":"Plein, Plēnus, refertus, confertus, cumulātus, redundans, integer."}
-{"id":"gallico:6694","headword":"Pleinement","text":"Pleinement, Plane, plēne, perfecte, cumulāte, abundanter."}
-{"id":"gallico:6695","headword":"PLEURS","text":"PLEURS, Lacrima, flētus, ejulātus, plōrātus, plānctus."}
-{"id":"gallico:6696","headword":"Pleurer","text":"Pleurer, Dēfleō, dēplōrō, fleō, plōrō, lāmentor, lacrimō, illacrimor, lūgeō, squāleō, mœreō."}
-{"id":"gallico:6697","headword":"Pleurer la mort de","text":"Pleurer la mort de, Fleō de morte alicujus."}
-{"id":"gallico:6698","headword":"PLIER","text":"PLIER, Complicō, involvō, claudo."}
-{"id":"gallico:6699","headword":"Se plier à","text":"Se plier à, Me cōnfōrmō."}
-{"id":"gallico:6700","headword":"PLOMB","text":"PLOMB, Plumbum."}
-{"id":"gallico:6701","headword":"De plomb","text":"De plomb, Plumbeus."}
-{"id":"gallico:6702","headword":"PLONGER dāns","text":"PLONGER dans, Immergō, dēmergō, ingurgitō."}
-{"id":"gallico:6703","headword":"PLOYER","text":"PLOYER, Incurvēscō, incurvō."}
-{"id":"gallico:6704","headword":"PLUIE","text":"PLUIE, Pluvia, imber, cœlestēs aquæ."}
-{"id":"gallico:6705","headword":"Pleuvoir","text":"Pleuvoir, Pluit; imber effluit, funditur."}
-{"id":"gallico:6706","headword":"Pleuvoir à travers","text":"Pleuvoir à travers, Perfluō."}
-{"id":"gallico:6707","headword":"PLUVIEUX","text":"PLUVIEUX, Nimbōsus."}
-{"id":"gallico:6708","headword":"PLUME","text":"PLUME, Pinna, penna, plūma."}
-{"id":"gallico:6709","headword":"Emplumé","text":"Emplumé, Plūmātus, pinnātus, penniger."}
-{"id":"gallico:6710","headword":"Qui n’a pas de plūmēs","text":"Qui n’a pas de plumes, Implūmis."}
-{"id":"gallico:6711","headword":"PLUPART la","text":"PLUPART la, Plērīque, major pars."}
-{"id":"gallico:6712","headword":"La plupart du temps","text":"La plupart du temps, Plērumque, persæpe, fere, ex majōrī parte."}
-{"id":"gallico:6713","headword":"PLŪS","text":"PLUS, Plūs, magis, amplius, ultra, præter."}
-{"id":"gallico:6714","headword":"Plūs.... Plūs","text":"Plus.... Plus, Quō... (avec comparatif) hoc..., ut... ita."}
-{"id":"gallico:6715","headword":"Plūs que","text":"Plus que, Plūs quam, suprā quam, ultra quam, amplius."}
-{"id":"gallico:6716","headword":"Faire plūs que vous n’attendez","text":"Faire plus que vous n’attendez, Exspectātiōnem tuam mea dīligentia vincō."}
-{"id":"gallico:6717","headword":"Plūs que personne au monde","text":"Plus que personne au monde, Si quisquam alius."}
-{"id":"gallico:6718","headword":"Bien plūs","text":"Bien plus, Quīn etiam, quīn immo."}
-{"id":"gallico:6719","headword":"De plūs","text":"De plus, Prætereā, tum etiam, īnsuper, ad hoc."}
-{"id":"gallico:6720","headword":"De plūs en plūs","text":"De plus en plus, Etiam atque etiam, magis ac magis, magis magisque."}
-{"id":"gallico:6721","headword":"Lē plūs possible","text":"Le plus possible, Maxime, potissimum, magnopere."}
-{"id":"gallico:6722","headword":"Lē plūs tôt possible","text":"Le plus tôt possible, Quamprīmum."}
-{"id":"gallico:6723","headword":"PLUTÔT","text":"PLUTÔT, Potius, vērius, magis, aptius."}
-{"id":"gallico:6724","headword":"POÈME (poésie)","text":"POÈME (poésie), Poesis, poētica, poēma, carmen."}
-{"id":"gallico:6725","headword":"Poète","text":"Poète, Poēta, poēticæ peritus, conditor carminum."}
-{"id":"gallico:6726","headword":"Poétique","text":"Poétique, Poeticus."}
-{"id":"gallico:6727","headword":"Poétiquement","text":"Poétiquement, Poētice."}
-{"id":"gallico:6728","headword":"POIDS","text":"POIDS, Lībrāmentum, pēnsiō."}
-{"id":"gallico:6729","headword":"POIDS (Fardeau)","text":"— (Fardeau), Onus, pondus."}
-{"id":"gallico:6730","headword":"Au poids","text":"Au poids, Pondō."}
-{"id":"gallico:6731","headword":"Avoir peu de poids","text":"Avoir peu de poids, Parum valeō."}
-{"id":"gallico:6732","headword":"Peser","text":"Peser, Librō, ponderō, pendō."}
-{"id":"gallico:6733","headword":"Peser (Estimer)","text":"— (Estimer), Æstimō, exāminō."}
-{"id":"gallico:6734","headword":"POIGNARD","text":"POIGNARD, Sīca, gladius, pugiō."}
-{"id":"gallico:6735","headword":"Poil","text":"Poil, Pilus, villus."}
-{"id":"gallico:6736","headword":"Couvert de poil","text":"Couvert de poil, Pilōsus."}
-{"id":"gallico:6737","headword":"POING","text":"POING, Pugnus."}
-{"id":"gallico:6738","headword":"POINT","text":"POINT, Punctum."}
-{"id":"gallico:6739","headword":"C’est là lē point important","text":"C’est là le point important, In eo cardō reī vertitur."}
-{"id":"gallico:6740","headword":"A tel point","text":"A tel point, Usque adeo."}
-{"id":"gallico:6741","headword":"Point (au)","text":"Point (au), Eo, idcircō, usque eo."}
-{"id":"gallico:6742","headword":"L’affaire en est venue à ce point","text":"L’affaire en est venue à ce point, In eum locum rēs adducta est."}
-{"id":"gallico:6743","headword":"De tout point","text":"De tout point, Ex omnibus partibus."}
-{"id":"gallico:6744","headword":"POINTE","text":"POINTE, Cuspis."}
-{"id":"gallico:6745","headword":"É̄lever en pointe","text":"Élever en pointe, Fastīgō, in fastīgium ērigō."}
-{"id":"gallico:6746","headword":"En piquant de la pointe","text":"En piquant de la pointe, Pūnctim."}
-{"id":"gallico:6747","headword":"POIS chiche","text":"POIS chiche, Cicer."}
-{"id":"gallico:6748","headword":"POISON","text":"POISON, Venēnum, virus."}
-{"id":"gallico:6749","headword":"Prendre du poison","text":"Prendre du poison, Venēnum hauriō."}
-{"id":"gallico:6750","headword":"POISSON","text":"POISSON, Piscis."}
-{"id":"gallico:6751","headword":"Poissonneux","text":"Poissonneux, Pisculentus."}
-{"id":"gallico:6752","headword":"POITRINE","text":"POITRINE, Pectus."}
-{"id":"gallico:6753","headword":"POIX","text":"POIX, Pix."}
-{"id":"gallico:6754","headword":"PÔLE","text":"PÔLE, Polus, vertex."}
-{"id":"gallico:6755","headword":"POLITESSE","text":"POLITESSE, Hūmānitās, urbānitās, morum lepos, mānsuētūdō, comitās."}
-{"id":"gallico:6756","headword":"Vous avez fait cēlā pār politesse","text":"Vous avez fait cela par politesse, Ēgistī hoc hūmānitāte incitātus."}
-{"id":"gallico:6757","headword":"Polī","text":"Poli, Comis, facētus, urbānus, ēlegāns mōribus."}
-{"id":"gallico:6758","headword":"Poliment","text":"Poliment, Urbāne."}
-{"id":"gallico:6759","headword":"POLIR","text":"POLIR, Polio, limō, expoliō, perpoliō."}
-{"id":"gallico:6760","headword":"Polir et repolir dēs vers","text":"Polir et repolir des vers, Ad unguem castīgō carmen."}
-{"id":"gallico:6761","headword":"POLĪTĪQUE","text":"POLITIQUE, Polīticus."}
-{"id":"gallico:6762","headword":"Organisation polītīque","text":"Organisation politique, Polītīa."}
-{"id":"gallico:6763","headword":"POLLUX (pār)","text":"POLLUX (par), Ædepol."}
-{"id":"gallico:6764","headword":"POMME","text":"POMME, Malum, pōmum."}
-{"id":"gallico:6765","headword":"POMPEUX","text":"POMPEUX, Magnificus, lautus, splendidus."}
-{"id":"gallico:6766","headword":"Pompeusement","text":"Pompeusement, Sublāte."}
-{"id":"gallico:6767","headword":"PONCTUATION","text":"PONCTUATION, Interpunctum, interductus, interpūnctiō."}
-{"id":"gallico:6768","headword":"PONDRE","text":"PONDRE, Ova pāreō."}
-{"id":"gallico:6769","headword":"PONT","text":"PONT, Pōns."}
-{"id":"gallico:6770","headword":"Établir un pont","text":"Établir un pont, Fluvium ponte jungō."}
-{"id":"gallico:6771","headword":"Couper un pont","text":"Couper un pont, Pontem rescindō."}
-{"id":"gallico:6772","headword":"PONTIFE","text":"PONTIFE, Pontifex, antistes sacrōrum, præsul."}
-{"id":"gallico:6773","headword":"Souverain pontife","text":"Souverain pontife, Summus DEĪ in terrīs Vicārius."}
-{"id":"gallico:6774","headword":"Pontifical","text":"Pontifical, Pontificālis, pontificius."}
-{"id":"gallico:6775","headword":"Pontifical","text":"Pontifical, Pontificālis, summī pontificis dignitās."}
-{"id":"gallico:6776","headword":"POPULACE","text":"POPULACE, Vulgus, turba, multitūdō."}
-{"id":"gallico:6777","headword":"PORC","text":"PORC, Porcus, sūs."}
-{"id":"gallico:6778","headword":"De porc","text":"De porc, Suīllus."}
-{"id":"gallico:6779","headword":"Quartier de porc","text":"Quartier de porc, Succīdia."}
-{"id":"gallico:6780","headword":"PORT","text":"PORT, Portus."}
-{"id":"gallico:6781","headword":"Entrée du port","text":"Entrée du port, Portus ōstium."}
-{"id":"gallico:6782","headword":"Rester dāns lē port","text":"Rester dans le port, Portum teneō."}
-{"id":"gallico:6783","headword":"Quitter lē port","text":"Quitter le port, Ex portū prōgredior, nāvim solvō."}
-{"id":"gallico:6784","headword":"Arriver à bon port","text":"Arriver à bon port, Portum teneō."}
-{"id":"gallico:6785","headword":"Qui a dēs ports","text":"Qui a des ports, Portuōsus."}
-{"id":"gallico:6786","headword":"PORTE","text":"PORTE, Jānua, ōstium, forēs, aditus, porta."}
-{"id":"gallico:6787","headword":"Fermer la porte","text":"Fermer la porte, Forēs addūcō."}
-{"id":"gallico:6788","headword":"Attendre à la porte","text":"Attendre à la porte, Assisto ad forēs."}
-{"id":"gallico:6789","headword":"De porte en porte","text":"De porte en porte, Ostiātim."}
-{"id":"gallico:6790","headword":"Portier","text":"Portier, Jānitor."}
-{"id":"gallico:6791","headword":"PORTÉ à","text":"PORTÉ à, Prōpensus, prōclīvis."}
-{"id":"gallico:6792","headword":"PORTÉE (cēlā dépasse la) de mon esprit","text":"PORTÉE (cela dépasse la) de mon esprit, Hoc ingeniī facultātem excēdit."}
-{"id":"gallico:6793","headword":"PORTE-ENSEIGNE","text":"PORTE-ENSEIGNE, Signifer."}
-{"id":"gallico:6794","headword":"PORTEFAIX","text":"PORTEFAIX, Bajulus."}
-{"id":"gallico:6795","headword":"Porter","text":"Porter, Bajulō, portō, ferō, gero, sustineō."}
-{"id":"gallico:6796","headword":"Porter dāns","text":"Porter dans, Importō, indūcō."}
-{"id":"gallico:6797","headword":"Se bien porter","text":"Se bien porter, Stō pulcherrime."}
-{"id":"gallico:6798","headword":"Être bien portant","text":"Être bien portant, Valeō."}
-{"id":"gallico:6799","headword":"PORTION","text":"PORTION, Pars, portiō, membrum."}
-{"id":"gallico:6800","headword":"PORTIQUE","text":"PORTIQUE, Porticus, ambulātiō, xystus."}
-{"id":"gallico:6801","headword":"PORTRAIT","text":"PORTRAIT, Effigies, species, imāgō, simulācrum."}
-{"id":"gallico:6802","headword":"Faire un portrait","text":"Faire un portrait, Effingō, exprimō."}
-{"id":"gallico:6803","headword":"POSITION","text":"POSITION, Situs, positiō, nātūra locī."}
-{"id":"gallico:6804","headword":"POSITION (État)","text":"— (État), Status."}
-{"id":"gallico:6805","headword":"Position défavorable","text":"Position défavorable, Inīquus locus."}
-{"id":"gallico:6806","headword":"Poser","text":"Poser, Pōno, prōpōnō."}
-{"id":"gallico:6807","headword":"Poser en principe","text":"Poser en principe, Prō certō, prō compertō sūmō."}
-{"id":"gallico:6808","headword":"POSSESSION","text":"POSSESSION, Possessiō."}
-{"id":"gallico:6809","headword":"En la possession de","text":"En la possession de, Penes, in manu, in potestāte."}
-{"id":"gallico:6810","headword":"Être en possession de soi","text":"Être en possession de soi, Compos sum, mihi præsens sum."}
-{"id":"gallico:6811","headword":"Entrer en possession","text":"Entrer en possession, In possessiōnem eo."}
-{"id":"gallico:6812","headword":"Posséder","text":"Posséder, Habeō, possideō, teneō."}
-{"id":"gallico:6813","headword":"Possesseur","text":"Possesseur, Possessor."}
-{"id":"gallico:6814","headword":"POSSIBLE, (je ferai tout mon)","text":"POSSIBLE, (je ferai tout mon), Quoad fierī poterit, contendam."}
-{"id":"gallico:6815","headword":"POSTE","text":"POSTE, Statiō."}
-{"id":"gallico:6816","headword":"POSTÉRIEUR","text":"POSTÉRIEUR, Postīcus."}
-{"id":"gallico:6817","headword":"POSTÉRITÉ","text":"POSTÉRITÉ, Posteri, posteritās."}
-{"id":"gallico:6818","headword":"Passer à la postérité","text":"Passer à la postérité, Ad posteritātem perveniō."}
-{"id":"gallico:6819","headword":"POST-SCRIPTUM","text":"POST-SCRIPTUM, In extrēmīs litterārum."}
-{"id":"gallico:6820","headword":"POTABLE","text":"POTABLE, Pōculentus."}
-{"id":"gallico:6821","headword":"POTION","text":"POTION, Potiō, pōtus."}
-{"id":"gallico:6822","headword":"POUCE","text":"POUCE, Pollex."}
-{"id":"gallico:6823","headword":"POUDRE Jeter de la..... aux yeux","text":"POUDRE Jeter de la..... aux yeux, Oculōs aurī splendōre perstringō."}
-{"id":"gallico:6824","headword":"POULE","text":"POULE, Gallīna."}
-{"id":"gallico:6825","headword":"De poule","text":"De poule, Gallīnāceus."}
-{"id":"gallico:6826","headword":"Poulailler","text":"Poulailler, Gallīnārius."}
-{"id":"gallico:6827","headword":"Poulet","text":"Poulet, Pullus."}
-{"id":"gallico:6828","headword":"POULAIN","text":"POULAIN, Equuleus, equulus."}
-{"id":"gallico:6829","headword":"POUMON","text":"POUMON, Pulmō."}
-{"id":"gallico:6830","headword":"POUPE","text":"POUPE, Puppis."}
-{"id":"gallico:6831","headword":"POUR","text":"POUR, Propter, ob, prō, locō."}
-{"id":"gallico:6832","headword":"Pour la troisième fois","text":"Pour la troisième fois, Tertio."}
-{"id":"gallico:6833","headword":"Pour lē moins","text":"Pour le moins, Nihilōminus."}
-{"id":"gallico:6834","headword":"Pour peu que","text":"Pour peu que, Si."}
-{"id":"gallico:6835","headword":"POURCHASSER","text":"POURCHASSER, Prōturbō, repellō."}
-{"id":"gallico:6836","headword":"POURPRE","text":"POURPRE, Purpura."}
-{"id":"gallico:6837","headword":"Se colōrer en pourpre","text":"Se colorer en pourpre, Purpurāscō."}
-{"id":"gallico:6838","headword":"Vêtu de pourpre","text":"Vêtu de pourpre, Purpurātus."}
-{"id":"gallico:6839","headword":"De couleur pourpre","text":"De couleur pourpre, Purpureus."}
-{"id":"gallico:6840","headword":"POURQUOI?","text":"POURQUOI? Cūr, quārē, quamobrem, quid est quod, qua ratiōne, quid est."}
-{"id":"gallico:6841","headword":"Pourquoi?","text":"Pourquoi? Quārē, cūr, quid."}
-{"id":"gallico:6842","headword":"C’est pourquoi","text":"C’est pourquoi, Quapropter, quārē, quamobrem, quōcircā, itaque, idcircō, ideō."}
-{"id":"gallico:6843","headword":"POURRITURE","text":"POURRITURE, Caries."}
-{"id":"gallico:6844","headword":"Pourrir","text":"Pourrir, Putrefaciō, corrumpō, dissolvō."}
-{"id":"gallico:6845","headword":"Se pourrir","text":"Se pourrir, Putrēscō."}
-{"id":"gallico:6846","headword":"Pourri","text":"Pourri, Putridus."}
-{"id":"gallico:6847","headword":"POURSUITE","text":"POURSUITE, Incitātiō."}
-{"id":"gallico:6848","headword":"Poursuite judiciaire","text":"Poursuite judiciaire, Exsecūtiō, persecūtiō."}
-{"id":"gallico:6849","headword":"Poursuivre","text":"Poursuivre, Prōsequor, persequor, īnsector, quærō, sequor."}
-{"id":"gallico:6850","headword":"Poursuivre (Continuer)","text":"— (Continuer), Continuō, pergō."}
-{"id":"gallico:6851","headword":"Poursuivre (En justice)","text":"— (En justice), Postulō, accūsō."}
-{"id":"gallico:6852","headword":"POURVOIR à","text":"POURVOIR à, Prōvidō."}
-{"id":"gallico:6853","headword":"Pourvu de","text":"Pourvu de, Præditus, ornātus, instructus."}
-{"id":"gallico:6854","headword":"POURVU QUE","text":"POURVU QUE, Dummodo, dum, dum tamen, sīmodo, dum ut, modo ut."}
-{"id":"gallico:6855","headword":"POUSSER","text":"POUSSER, Adigō, vī impellō, vī cōgō, compellō, īnstīgō."}
-{"id":"gallico:6856","headword":"POUSSER (Presser)","text":"— (Presser), Urgeo, impellō, incitō."}
-{"id":"gallico:6857","headword":"Pousser à","text":"Pousser à, Animōs do ad."}
-{"id":"gallico:6858","headword":"Pousser en avant","text":"Pousser en avant, Prōmoveō, prōvehō, perdūcō."}
-{"id":"gallico:6859","headword":"Pousser hors de","text":"Pousser hors de, Expellō, ejicio, āmoveō, submoveō, locō moveō."}
-{"id":"gallico:6860","headword":"POUSSIÈRE","text":"POUSSIÈRE, Pulvis."}
-{"id":"gallico:6861","headword":"Poudreux","text":"Poudreux, couvert de poussière, Pulverulentus."}
-{"id":"gallico:6862","headword":"POUTRE","text":"POUTRE, Trabs."}
-{"id":"gallico:6863","headword":"POUVOIR","text":"POUVOIR, Potentia, potestās, jūs, jūrisdictio."}
-{"id":"gallico:6864","headword":"Pouvoir souverain","text":"Pouvoir souverain, Summus magistrātus."}
-{"id":"gallico:6865","headword":"Au pouvoir de","text":"Au pouvoir de, Penes, in manu, in potestāte."}
-{"id":"gallico:6866","headword":"Cēlā est en votre pouvoir","text":"Cela est en votre pouvoir, Per te stat quōminus, etc.; in tua voluntāte id totum vertitur, tua in manu est."}
-{"id":"gallico:6867","headword":"Il est en mon pouvoir","text":"Il est en mon pouvoir, In mea illum potestāte habeō, teneō, contineō."}
-{"id":"gallico:6868","headword":"Ôter lē pouvoir de","text":"Ôter le pouvoir de, Postestate nocendī exuō."}
-{"id":"gallico:6869","headword":"PRAIRIE","text":"PRAIRIE, Prātum."}
-{"id":"gallico:6870","headword":"PRĀTĪQUE","text":"PRATIQUE, Tractātus, tractātiō."}
-{"id":"gallico:6871","headword":"Pratiquer","text":"Pratiquer, Factitō, exerceō, ūsūrpō."}
-{"id":"gallico:6872","headword":"Praticable","text":"Praticable, Pervius, apertus."}
-{"id":"gallico:6873","headword":"PRÉ̄","text":"PRÉ, Prātum."}
-{"id":"gallico:6874","headword":"PRÉCAIRE","text":"PRÉCAIRE, Precārius."}
-{"id":"gallico:6875","headword":"PRÉCAUTION","text":"PRÉCAUTION, Cautiō, prōvīsio."}
-{"id":"gallico:6876","headword":"Précautionner (se)","text":"Précautionner (se), Præcaveō."}
-{"id":"gallico:6877","headword":"PRÉCÉDER","text":"PRÉCÉDER, Præcēdō, præeō, præcurrō, prægredior, antecēdō, anteeō, prōgredior."}
-{"id":"gallico:6878","headword":"Précédent","text":"Précédent, Prior, prīmus."}
-{"id":"gallico:6879","headword":"Précédemment","text":"Précédemment, Suprā."}
-{"id":"gallico:6880","headword":"PRÉCEPTE","text":"PRÉCEPTE, Præscrīptiō, præscriptum."}
-{"id":"gallico:6881","headword":"Précepteur","text":"Précepteur, Præceptor, doctor, magister, pædagōgus."}
-{"id":"gallico:6882","headword":"PRÉCIPITATION","text":"PRÉCIPITATION, Properantia, properātiō, festīnātiō, immātūritās."}
-{"id":"gallico:6883","headword":"Précipiter","text":"Précipiter, Præcipitō, præcipitem agō, dētrūdō, dēturbō, expellō."}
-{"id":"gallico:6884","headword":"Précipiter (se)","text":"Précipiter (se), Ruō, cadō, irrumpō, irruō, invādō."}
-{"id":"gallico:6885","headword":"Précipité","text":"Précipité, Præproperus, præmātūrus, celer, præceps, tumultuārius."}
-{"id":"gallico:6886","headword":"Précipitamment","text":"Précipitamment, Incitāte."}
-{"id":"gallico:6887","headword":"PRÉCISE (d’ūne façon)","text":"PRÉCISE (d’une façon), Circumscripte, paucīs, dēfīnīte, breviter."}
-{"id":"gallico:6888","headword":"PRÉCOCE","text":"PRÉCOCE, Præcox, præmātūrus."}
-{"id":"gallico:6889","headword":"PRÉCONÇU","text":"PRÉCONÇU, Antecaptus, anteconceptus, præjūdicātus."}
-{"id":"gallico:6890","headword":"PRÉCURSEUR","text":"PRÉCURSEUR, Prænuntius, prævius."}
-{"id":"gallico:6891","headword":"PRÊCHER","text":"PRÊCHER, De rēbus dīvīnīs dicō; de rēbus dīvīnīs verba faciō, sermōnem habeō."}
-{"id":"gallico:6892","headword":"Prédicateur","text":"Prédicateur, Concionātor, ōrātor sacer, præcō verbī dīvīnī."}
-{"id":"gallico:6893","headword":"PRÉDICTION","text":"PRÉDICTION, Prædictiō, prædictum, dīvīnātio, vāticinātio, ōrāculum."}
-{"id":"gallico:6894","headword":"Prédire","text":"Prédire, Antedīco, prædicō, dīvīnō, auguror, vāticinor, conjectūra prōspiciō, prædicō, prænuntiō."}
-{"id":"gallico:6895","headword":"PRÉFACE","text":"PRÉFACE, Præfātiō, exōrdium, proœmium."}
-{"id":"gallico:6896","headword":"PRÉFET","text":"PRÉFET, Præfectus, cūrātor, prōcūrātor."}
-{"id":"gallico:6897","headword":"PRÉFÉRENCE (donner la)","text":"PRÉFÉRENCE (donner la), Præpōnō, anteferō; antīquior, potior mihi est."}
-{"id":"gallico:6898","headword":"De préférence","text":"De préférence, Potissimum, maxime, quam maxime, præcipue."}
-{"id":"gallico:6899","headword":"Préférer","text":"Préférer, Malō, præferō, antepōnō, anteferō, præpōnō, præoptō."}
-{"id":"gallico:6900","headword":"Préférable","text":"Préférable, Potior, antīquior, cārior, melior, prior."}
-{"id":"gallico:6901","headword":"PRÉJUDICE","text":"PRÉJUDICE, Noxa, culpa, noxia."}
-{"id":"gallico:6902","headword":"Porter préjudice","text":"Porter préjudice, Afficiō incommodīs."}
-{"id":"gallico:6903","headword":"PRÉJUGÉ","text":"PRÉJUGÉ, Præjūdicium."}
-{"id":"gallico:6904","headword":"Préjuger","text":"Préjuger, Præjūdicō, præjūdicium faciō."}
-{"id":"gallico:6905","headword":"PRÉLUDE","text":"PRÉLUDE, Prōlūsio, prælūdium, præcentiō."}
-{"id":"gallico:6906","headword":"Préluder","text":"Préluder, Prōlūdō."}
-{"id":"gallico:6907","headword":"PRÉMATURÉ","text":"PRÉMATURÉ, Præmātūrus, præproperus, immātūrus, intempestīvus."}
-{"id":"gallico:6908","headword":"PRÉMÉDITATION","text":"PRÉMÉDITATION, Præmeditātio, meditātiō, prævīsiō."}
-{"id":"gallico:6909","headword":"Préméditer","text":"Préméditer, Præmeditor, meditor, cōgitō, paro, præparō."}
-{"id":"gallico:6910","headword":"PREMIER","text":"PREMIER, Prīmus, prīmārius, princeps, prīncipālis."}
-{"id":"gallico:6911","headword":"Lē premier","text":"Le premier, Præcipuus."}
-{"id":"gallico:6912","headword":"Qui est dēs premiers","text":"Qui est des premiers, Prīmārius."}
-{"id":"gallico:6913","headword":"Premièrement","text":"Premièrement, Prīmum, prīmō."}
-{"id":"gallico:6914","headword":"PRÉMUNIR","text":"PRÉMUNIR, Præmūniō, præparō."}
-{"id":"gallico:6915","headword":"PRÉNOM","text":"PRÉNOM, Prænōmen."}
-{"id":"gallico:6916","headword":"PRESSION","text":"PRESSION, Pressus, compressiō."}
-{"id":"gallico:6917","headword":"PRÉOCCUPATION","text":"PRÉOCCUPATION, Trepidātio."}
-{"id":"gallico:6918","headword":"PRÉPARATION","text":"PRÉPARATION, Præparātiō, præmeditātio, præmūnītio."}
-{"id":"gallico:6919","headword":"Préparer","text":"Préparer, Præparō, præparātiōnem adhibeō, paro, comparō, instruo, apparō, accingō."}
-{"id":"gallico:6920","headword":"Avec préparation","text":"Avec préparation, Parāte."}
-{"id":"gallico:6921","headword":"PRÉPONDÉRANCE (avoir la)","text":"PRÉPONDÉRANCE (avoir la), Prōpendeō."}
-{"id":"gallico:6922","headword":"PRÉPOSITION","text":"PRÉPOSITION, Præpositiō."}
-{"id":"gallico:6923","headword":"Préposer","text":"Préposer, Præficiō, præpōnō."}
-{"id":"gallico:6924","headword":"Préposé","text":"Préposé, Præpositus, præfectus."}
-{"id":"gallico:6925","headword":"PRÈS","text":"PRÈS, Prope, propter, juxtā."}
-{"id":"gallico:6926","headword":"Près de","text":"Près de, Cominus, proprius, de propinquō locō."}
-{"id":"gallico:6927","headword":"A peu près","text":"A peu près, Fere, ad."}
-{"id":"gallico:6928","headword":"PRÉSAGE","text":"PRÉSAGE, Ōmen."}
-{"id":"gallico:6929","headword":"Présager","text":"Présager, Ōminor, auguror, præsāgiō, præsentiō."}
-{"id":"gallico:6930","headword":"PRESCRIPTION","text":"PRESCRIPTION, Ūsūcapiō."}
-{"id":"gallico:6931","headword":"Acquérir pār prescription","text":"Acquérir par prescription, Ūsūcapiō (verb.)."}
-{"id":"gallico:6932","headword":"PRESCRIPTION (ordre)","text":"PRESCRIPTION (ordre), Præceptiō, præceptus, monita, admonitiō, jussum, præscrīptiō."}
-{"id":"gallico:6933","headword":"Prescrire","text":"Prescrire, Mandō, præcipiō, præscrībō."}
-{"id":"gallico:6934","headword":"Prescrire à l’avance","text":"Prescrire à l’avance, Præmandō ut."}
-{"id":"gallico:6935","headword":"PRÉSENCE","text":"PRÉSENCE, Præsentia, conspectus, aspectus."}
-{"id":"gallico:6936","headword":"PRÉSENCE (D’esprit)","text":"— (D’esprit), Præsentia animī."}
-{"id":"gallico:6937","headword":"En ma présence","text":"En ma présence, Me præsente, sub oculīs meis, ante oculōs, ante pedes meos, me teste."}
-{"id":"gallico:6938","headword":"Présenter à (se)","text":"Présenter à (se), Occurro."}
-{"id":"gallico:6939","headword":"Se présenter a l’esprit","text":"Se présenter a l’esprit, In mentem venit."}
-{"id":"gallico:6940","headword":"Présent","text":"Présent, Præsens."}
-{"id":"gallico:6941","headword":"Présent (être)","text":"Présent (être), Suppetō, sum, supersum, adsum, præstō sum, intersum, adsum."}
-{"id":"gallico:6942","headword":"PRÉSENT","text":"PRÉSENT, Mūnus, dōnum, beneficium, largītiō."}
-{"id":"gallico:6943","headword":"Donner en présent","text":"Donner en présent, Mūneror."}
-{"id":"gallico:6944","headword":"Faire dēs présents","text":"Faire des présents, Dōnō, dōnum afferō, mūneribus ornō."}
-{"id":"gallico:6945","headword":"PRÉSERVER","text":"PRÉSERVER, Arceō, submoveō, repellō, servō, tueor."}
-{"id":"gallico:6946","headword":"PRÉSIDER","text":"PRÉSIDER, Præsum, præsideō, præses sum."}
-{"id":"gallico:6947","headword":"Président","text":"Président, Præses, antistes."}
-{"id":"gallico:6948","headword":"PRÉSOMPTION (avoir la)","text":"PRÉSOMPTION (avoir la), Mihi tantum sūmō, ut."}
-{"id":"gallico:6949","headword":"Présumer","text":"Présumer, Opīnor, opīniōnem habeō, in opīniōne sum."}
-{"id":"gallico:6950","headword":"Présomptueux","text":"Présomptueux, Præfīdens."}
-{"id":"gallico:6951","headword":"Présumé","text":"Présumé, Opīnābilis."}
-{"id":"gallico:6952","headword":"PRESQUE","text":"PRESQUE, Fere, fermē, propemodum, prope, pene."}
-{"id":"gallico:6953","headword":"Presque tous","text":"Presque tous, Plērīque omnes."}
-{"id":"gallico:6954","headword":"PRESSENTIMENT","text":"PRESSENTIMENT, Præsēnsiō, præsāgītio."}
-{"id":"gallico:6955","headword":"Pressentir","text":"Pressentir, Præsentiō, præsāgiō, prænōscō, præcognosco, suspicor."}
-{"id":"gallico:6956","headword":"PRESSER","text":"PRESSER, Urgeo, impellō, incitō, premō, īnstō."}
-{"id":"gallico:6957","headword":"Sans se presser","text":"Sans se presser, Ōtiōse, solūtō animō."}
-{"id":"gallico:6958","headword":"PRESTIGES","text":"PRESTIGES, Præstigiæ."}
-{"id":"gallico:6959","headword":"PRÉSURE","text":"PRÉSURE, Coāgulum."}
-{"id":"gallico:6960","headword":"PRÊT","text":"PRÊT, Parātus, instructus, qui præstō est."}
-{"id":"gallico:6961","headword":"Tout prêt","text":"Tout prêt, Expedītus, promptus, parātus, nulla re implicātus."}
-{"id":"gallico:6962","headword":"Se tenir prêt pour","text":"Se tenir prêt pour, Præstōlor, exspectō."}
-{"id":"gallico:6963","headword":"Prêt à","text":"Prêt à, Parātus ad."}
-{"id":"gallico:6964","headword":"PRÉTENTION","text":"PRÉTENTION, Postulāta."}
-{"id":"gallico:6965","headword":"Transmettre lēs prétentions de qqn","text":"Transmettre les prétentions de qqn, Postulāta ad aliquem dēferō."}
-{"id":"gallico:6966","headword":"Prétendre","text":"Prétendre, Autumō, opīnor, cēnseo."}
-{"id":"gallico:6967","headword":"On prétend","text":"On prétend, Aiunt, dīcitur, fertur, fāma est."}
-{"id":"gallico:6968","headword":"PRÊ̄TER","text":"PRÊTER, Pecūniam do mūtuam."}
-{"id":"gallico:6969","headword":"Prê̄ter à (se) Obsecundō.","text":"Prêter à (se) Obsecundo."}
-{"id":"gallico:6970","headword":"Prêté","text":"Prêté, Expēnsus, mūtuus."}
-{"id":"gallico:6971","headword":"PRÉTEXTER","text":"PRÉTEXTER, Prætexō, prætendō."}
-{"id":"gallico:6972","headword":"PRÉTOIRE","text":"PRÉTOIRE, Prætōrium."}
-{"id":"gallico:6973","headword":"Préteur","text":"Préteur, Prætor."}
-{"id":"gallico:6974","headword":"Prétorien","text":"Prétorien, Prætōrius."}
-{"id":"gallico:6975","headword":"PRÊTRE","text":"PRÊTRE, Sacerdos."}
-{"id":"gallico:6976","headword":"PREUVE","text":"PREUVE, Experīmentum, argūmentum, specimen, indicium."}
-{"id":"gallico:6977","headword":"Faire preuve de","text":"Faire preuve de, Præstō."}
-{"id":"gallico:6978","headword":"Juger sur preuves","text":"Juger sur preuves, Litem do secundum tabulās."}
-{"id":"gallico:6979","headword":"Prouver","text":"Prouver, Probō, argūmentīs tueor."}
-{"id":"gallico:6980","headword":"PRÉVARICATION","text":"PRÉVARICATION, Prævāricātio."}
-{"id":"gallico:6981","headword":"Prévaricateur","text":"Prévaricateur, Prævāricātor."}
-{"id":"gallico:6982","headword":"PRÉVENANCES","text":"PRÉVENANCES, Occursātiō."}
-{"id":"gallico:6983","headword":"Prévenir","text":"Prévenir, Prævertō, prælābor, præsentiō, præcurrō."}
-{"id":"gallico:6984","headword":"Il faut prévenir lē mal","text":"Il faut prévenir le mal, Malum prævertere convenit."}
-{"id":"gallico:6985","headword":"PRÉVISION","text":"PRÉVISION, Præmeditātio, prævīsiō, prōvidentia, præsāgītio."}
-{"id":"gallico:6986","headword":"Prévoir","text":"Prévoir, Prævideō, prōspiciō, præcaveō, præsentiō."}
-{"id":"gallico:6987","headword":"Prévoyant","text":"Prévoyant, Prōvidus, prōvidens, prōspiciens."}
-{"id":"gallico:6988","headword":"Avec prévoyance","text":"Avec prévoyance, Prōvidenter."}
-{"id":"gallico:6989","headword":"PRIÈRE","text":"PRIÈRE, Precātiō, obsecrātiō, rogātus, dēprecātiō, rogātiō, implōrātiō, preces."}
-{"id":"gallico:6990","headword":"Prières publiques","text":"Prières publiques, Supplicātiō, comprecātiō."}
-{"id":"gallico:6991","headword":"Prier","text":"Prier, Precor, precibus petō, ōrō, obsecrō, rogō, obtestor."}
-{"id":"gallico:6992","headword":"Prier avec instance","text":"Prier avec instance, Exōrō."}
-{"id":"gallico:6993","headword":"PRIMAUTÉ","text":"PRIMAUTÉ, Principātus, dominātus."}
-{"id":"gallico:6994","headword":"Primitif","text":"Primitif, Prīmigenius."}
-{"id":"gallico:6995","headword":"Primitivement","text":"Primitivement, Principiō, prīmō, initiō."}
-{"id":"gallico:6996","headword":"Primordial","text":"Primordial, Prīmigenius."}
-{"id":"gallico:6997","headword":"PRINCE","text":"PRINCE, Princeps."}
-{"id":"gallico:6998","headword":"Prince héritier","text":"Prince héritier, In spem imperiī genitus."}
-{"id":"gallico:6999","headword":"PRINCIPE","text":"PRINCIPE, Initium, principium, fundāmentum, elementum, orīgō."}
-{"id":"gallico:7000","headword":"Dāns lē principe","text":"Dans le principe, Principiō, prīmō, initiō."}
-{"id":"gallico:7001","headword":"Principal","text":"Principal, Præcipuus, pecūliāris, proprius, prīncipālis."}
-{"id":"gallico:7002","headword":"Principalement","text":"Principalement, Præcipue, potissimum, maxime."}
-{"id":"gallico:7003","headword":"PRINTEMPS","text":"PRINTEMPS, Vēr, vernum tempus."}
-{"id":"gallico:7004","headword":"PRISE à (donner)","text":"PRISE à (donner), Præbeō ānsam."}
-{"id":"gallico:7005","headword":"Prise d’assaut","text":"Prise d’assaut, Expugnātiō."}
-{"id":"gallico:7006","headword":"Prise de corps","text":"Prise de corps, Nexus."}
-{"id":"gallico:7007","headword":"Prendre","text":"Prendre, Assūmō, sūmō, capiō, prehendō, prensō, accipiō."}
-{"id":"gallico:7008","headword":"Prendre d’assaut","text":"Prendre d’assaut, Expugnō, vī capiō."}
-{"id":"gallico:7009","headword":"Prendre pār force","text":"Prendre par force, Rapiō, auferō, prædor, furor, impellō."}
-{"id":"gallico:7010","headword":"Prendre garde","text":"Prendre garde, Caveō, cautiōnem adhibeō."}
-{"id":"gallico:7011","headword":"Prendre l’air","text":"Prendre l’air, Captō auram."}
-{"id":"gallico:7012","headword":"Prendre sur soi","text":"Prendre sur soi, In me recipiō, in me transmoveo."}
-{"id":"gallico:7013","headword":"Pris","text":"Pris, Captus."}
-{"id":"gallico:7014","headword":"Pris à la guerre","text":"Pris à la guerre, Bellō captus, jūre bellī captus."}
-{"id":"gallico:7015","headword":"Prison","text":"Prison, Carcer, custōdia, vincula."}
-{"id":"gallico:7016","headword":"Mettre en prison","text":"Mettre en prison, In custōdiam trādō."}
-{"id":"gallico:7017","headword":"Relâcher de prison","text":"Relâcher de prison, Vinculīs levō."}
-{"id":"gallico:7018","headword":"Être en prison","text":"Être en prison, In custōdiīs habeor."}
-{"id":"gallico:7019","headword":"Être mis en prison","text":"Être mis en prison, In carcerem mittor, in carcerem dūcor, conjicior."}
-{"id":"gallico:7020","headword":"Retenir en prison","text":"Retenir en prison, In carcere asservō."}
-{"id":"gallico:7021","headword":"PRIVATION","text":"PRIVATION, Prīvātio, viduitas."}
-{"id":"gallico:7022","headword":"Prīver","text":"Priver, Prīvō, orbō, spoliō, exuō, exspoliō."}
-{"id":"gallico:7023","headword":"Prīvé","text":"Privé, Expers, vacuus, inānis, cassus, viduus, orbus."}
-{"id":"gallico:7024","headword":"Prīvé (Apprivoisé)","text":"— (Apprivoisé), Prīvātus, domesticus."}
-{"id":"gallico:7025","headword":"PRIVILÉGE","text":"PRIVILÉGE, Præmium, beneficium."}
-{"id":"gallico:7026","headword":"PRIX","text":"PRIX, Pretium, merces, præmium."}
-{"id":"gallico:7027","headword":"Mis à prix (être)","text":"Mis à prix (être), Liceo, æstimor."}
-{"id":"gallico:7028","headword":"Au prix de","text":"Au prix de, Præ."}
-{"id":"gallico:7029","headword":"Au prix de la viē","text":"Au prix de la vie, Dēvōtiōne capitis."}
-{"id":"gallico:7030","headword":"Priser","text":"Priser, Parvī vel magnī faciō, æstimō."}
-{"id":"gallico:7031","headword":"Précieux","text":"Précieux, Pretiōsus, magnī pretiī."}
-{"id":"gallico:7032","headword":"PROBABILITÉ","text":"PROBABILITÉ, Probābilitās, vērisimilitūdō."}
-{"id":"gallico:7033","headword":"Probable","text":"Probable, Probābilis, vērisimilis, crēdibilis."}
-{"id":"gallico:7034","headword":"Il est probable que","text":"Il est probable que, Pār est crēdere, a ratiōne haud aliēnum est."}
-{"id":"gallico:7035","headword":"Probablement","text":"Probablement, Crēdibiliter, probābiliter."}
-{"id":"gallico:7036","headword":"PRŌBĪTÉ","text":"PROBITÉ, Honestās, dignitās, decus, laus, sānctimōnia, sānctitās, virtūs."}
-{"id":"gallico:7037","headword":"PRŌCÉ̄DÉ̄S envers qqn (ūser de mauvais)","text":"PROCÉDÉS envers qqn (user de mauvais), Male cōnsulō in aliquem."}
-{"id":"gallico:7038","headword":"PROCÈ̄S","text":"PROCÈS, Actiō, actus, factum, līs, causa, prōcūrātiō, negōtium, concertātiō, disceptātiō, sacrāmentum."}
-{"id":"gallico:7039","headword":"Intenter un procè̄s","text":"Intenter un procès, Sacrāmentō cum aliquō contendere."}
-{"id":"gallico:7040","headword":"S’engager dāns un procè̄s","text":"S’engager dans un procès, In causam dēscendō."}
-{"id":"gallico:7041","headword":"Commencer un procè̄s","text":"Commencer un procès, Incipiō causam, in causam me dīmittō, in causam dēscendō."}
-{"id":"gallico:7042","headword":"Être en procè̄s","text":"Être en procès, Jurgō."}
-{"id":"gallico:7043","headword":"Lē procè̄s est terminé","text":"Le procès est terminé, Contrōversia sēdāta, dirēmpta, dijūdicāta est."}
-{"id":"gallico:7044","headword":"Perdre un procè̄s","text":"Perdre un procès, Causam perdō, āmittō; causa cadō."}
-{"id":"gallico:7045","headword":"Gagner son procè̄s","text":"Gagner son procès, Causam obtineō, teneō, causa mihi adjūdicāta est."}
-{"id":"gallico:7046","headword":"S’occuper peu d’un procè̄s","text":"S’occuper peu d’un procès, Causam negligenter tractō, indormiō causæ meæ."}
-{"id":"gallico:7047","headword":"Abandonner un procè̄s","text":"Abandonner un procès, Causam relinquō."}
-{"id":"gallico:7048","headword":"Qui aime lēs procè̄s","text":"Qui aime les procès, Lītigiōsus."}
-{"id":"gallico:7049","headword":"PROCESSION","text":"PROCESSION, Pompa."}
-{"id":"gallico:7050","headword":"PROCHAIN","text":"PROCHAIN, Vīcīnus."}
-{"id":"gallico:7051","headword":"PROCHAINEMENT","text":"PROCHAINEMENT, Propediem, brevī."}
-{"id":"gallico:7052","headword":"PROCHE","text":"PROCHE, Propinquus, vīcīnus, proximus, junctus, adjūnctus, affixus, conjunctus, proximus, nōn interruptus."}
-{"id":"gallico:7053","headword":"Parent","text":"Parent, Cognātus, necessārius."}
-{"id":"gallico:7054","headword":"Être proche","text":"Être proche, Contingō, attingō, tangō."}
+{"id":"html:PERICULUM","headword":"PĔRĪCŬLUM","text":"PĔRĪCŬLUM, i, n. Danger, péril. Syn. Discrīmen, dīmicātiō; experīmentum. Epith. Aliēnum, certum, commūne, incertum, domesticum, extrēmum, gravius, honestissimum, nōn lēgitimum, magnum, minimum, perspicuum, præsens, proprium, pūblicum, perpetuum, simile, sordidissimum, summum, tantum. Perīcula asperrima, dubia, vītæ gravissima, integerrima et maxima, levia, magna et imprūdentia, minōra, multa, plūra, præcipua, propria, quotīdiāna, recentia, repentīna, subita, summa, tanta tamque imprōvīsa. Phras. 1. In summum perīculum me conjēcit, il m’a jeté dans le plus grand danger. In capitis perīculum me vocāvit, addūxit, arcessīvit; perīculum mihi comparāvit, creāvit, strūxit, cōnflāvit, molitus est maximum; perīculum ea rēs mihi ingēns prōcreāvit, injēcit, attulit, intulit, intendit; ingēns me in discrīmen vocāvit; ad casum extrēmum rēs meās addūxit; in summum perīculum rem dēdūxit. 2. In summō perīculō rēs nostræ sunt, nos affaires sont en grand péril, réduites à un état désespéré. Rēbus nostrīs perīculum est; rēs in discrīmine est; prope exitium rēs venit; propius metum rēs nostra est; ad ultimam dīmicātiōnem rēs venit; omne discrīmen adest; ultima vis parātur. Rēs in summum discrīmen adducta est; in summō discrīmine versātur; rēs nostræ in præcipitī stant et lūbricō; in perīculō hærent. 3. Undique perīcula impendent nōbīs, de tous côtés des dangers nous menacent. Perīculīs undique cingimur, premimur, inclūdimur; īnstant ab omnī parte; impendent, imminent nova perīcula; nōn ūnum certāmen, nōn ūna dīmicātiō adest; perīculī plūs satis contractum est, ut in singulās horās capite dīmicandum sit nostrō; inter tantās fortūnæ minās quotīdiē de vīta dīmicandum est. 4. Quid timēs objicere te perīculō? Que craignez-vous de vous exposer au danger? Ecquid nōn semel rem fortūnæ inclīnandam dās? quid dubitās in incertam ire aleam? tendere in quemcumque casum? rem in casum ancipitis ēventus committere? aleam jacere? ad casum rēs tuās fortūnāsque objicere? in casum dēmittere? in discrīmen te offerre? perīculum summæ rērum facere? tempestātem hanc, hanc dīmicātiōnem fortī animō subīre? perīculō corpus offerre? caput perīculīs objicere? in perīculum te conjicere; perīculum adīre? in media te perīcula immittere, īnferre? perīculum fortūnæ facere? casum subīre; rēs fortūnāsque in casum dare? 5. Nōn est sapientis Ducis cōpiās temere perīculō expōnere, un sage général ne doit pas exposer témérairement ses soldats. Discrīminī bellōrum ūniversās vires offerre; sub ūnum fortūnæ ictum omnia cadere nōn patitur sapiens imperātor; nōn est sapientis ducis, sēsē fortūnāsque suās in dubium dēvocāre; ruere cæcum in certāmina perīculō ingentī, frūctū nullō. Sapiens imperātor nōn dēbet temere cōpiās in tam præcipitem locum committere, ut de vīta salūteque tot rēgnōrum dēcernendum sit et summa rērum in perīculum veniat. Sapientis imperātōris nōn est committere in aleam incertī casus ūniversum exercitum. Nōn committendum sapientī ducī, ut in aleam casus ancipitis se rēgnumque det. 6. In magnum perīculum incidī, j’ai couru un grand danger. Ingēns perīculum, discrīmen adiī; incurrī in magnam difficultātem; in ipsam flammam venī; in perīculum venī, dēvenī, incidī; oblāta mihi est tempestās formīdolōsissimī temporis. 7. Nondum es extrā perīculum, vous n’êtes pas encore hors de danger. Perīculō nondum es dēfunctus; nondum abes a perīculō; summum discrīmen nondum effūgistī; perīculum nondum a capite prōpulsāstī, dēpulistī; nondum vacuus es a perīculō; nondum expers es perīculī; nondum in vadō nāvis est; nondum in portū nāvigās; nōn dēsunt scopulī, ad quōs offendās. 8. In perīculīs est intrepidus, il est intrépide dans le danger. Perīcula adit nōn dubitanter, in extrēmo discrīmine et dīmicātiōne fortūnæ, in quotīdiānīs capitis īnsidiīs, in maximīs difficultātibus sui perinde similis, in locum quemvīs præcipitem nōn dubitat se committere. De vīta et ōrnāmentīs suis fortissime dēcernit; in quemcumque casum tendit alacer, omnem perīculī procellam in se ūnum āvertit. Nōn equidem cæcus ruit in certāmina, nec rērum summam in perīculum frūctū nullō revocat, aut in incertī casus aleam committit, quidquid tamen urget perīculī, minime exhorrēscit. Cf. Perīclitor, Discrīmen. Usus: 1. Maximum ab ūniversō naufragiō perīculum est. Perīculum dūdum dēnuntiātum. Negligere suum perīculum. Perīculum dēclīnāre, dēfugere, subterfugere. A perīculō prohibēre; e perīculō ēripere, extrahere, perīculīs līberāre. Partem perīculī sustinēre. Meō, tuō, suō perīculō sūmptūque rem exsequī. Meō perīculō respublica vīvit. 2. Experīmentum, essai, expérience, tentative. Facere perīculum innocentiæ alicujus."}
+{"id":"html:PERIDONEUS","headword":"PĔRĬDŌNĔUS","text":"PĔRĬDŌNĔUS, a, um, Très habile, très propre à. Syn. Valdē commodus, opportūnus. Usus: Locus castrīs peridōneus."}
+{"id":"html:PERIMO","headword":"PĔRĬMŌ","text":"PĔRĬMŌ, is, ēmī, emptum, ere, a. Anéantir, détruire, renverser. Syn. Interimō, dēleō. Usus: Si qua vis meum reditum, honōrem perēmisset. Alicuius cōnsilium, cūrās perimere. Cf. Interficiō."}
+{"id":"html:PERINDE","headword":"PĔRINDE","text":"PĔRINDE, Pareillement, de même, également. Syn. Similiter, juxtā, eo locō. Usus: Perinde est, ut putās. Perinde ac si jam vīcerint, triumphant, de même que si, comme si. Quod ego perinde rebar ac si vel quasi jam perāctum. Atque hæc perinde loquor, quasi dēbueris aut potueris, je parle comme si tu avais dû ou pu. Cf. Similiter."}
+{"id":"html:PERIOCHA","headword":"PĔRĬŎCHA","text":"PĔRĬŎCHA, æ, f. * Sommaire. Syn. Argūmentum, brevis tōtius reī summa ac complexiō."}
+{"id":"html:PERIODUS","headword":"PĔRĬŎDUS","text":"PĔRĬŎDUS, i, f. Période, phrase où sont enclavées et coordonnées plusieurs propositions. Syn. Ambitus, circuitus. Usus: Circuitus ōrātiōnis, quem Græcī περίοδον, nōs ambitum, comprehensiōnem, continuātiōnem, circumscriptiōnem dīcimus."}
+{"id":"html:PERIPATETICI","headword":"PĔRĬPĂTĒTĬCĪ","text":"PĔRĬPĂTĒTĬCĪ, ōrum, m. pl. Péripatéticiens, philosophes de l’école d’Aristote. Syn. Lycæī studiōsus."}
+{"id":"html:PERIPETASMATA","headword":"PĔRĬPĔTASMĂTA","text":"PĔRĬPĔTASMĂTA, um, n. pl. Tapisserie, tapis, tenture. Syn. Peristrōma, strāgulum, strāgula vestis, aulæum."}
+{"id":"html:PERISTROMA","headword":"PĔRISTRŌMA","text":"PĔRISTRŌMA, ătis, n. Couverture, tapis. Usus: Peristrōmata conchȳliāta."}
+{"id":"html:PERISTYLIUM","headword":"PĔRISTȲLĬUM","text":"PĔRISTȲLĬUM, ĭi, n. Péristyle, espace entouré de colonnes. Syn. Locus columnīs undique clausus et ornātus. Epith. Amplissimum."}
+{"id":"html:PERITE","headword":"PĔRĪTĒ","text":"PĔRĪTĒ, Habilement, adroitement, avec art. Syn. Scienter, callide."}
+{"id":"html:PERITUS","headword":"PĔRĪTUS","text":"PĔRĪTUS, a, um, Expérimenté, habile. Syn. Sciens, gnārus, exercitātus, intelligēns, in aliqua re artifex. )( Imperītus. Adv. Bene jūris, antīquitātis, litterārum, scriptōrum veterum, sane, valdē, litterāte. Phras. Est reī mīlitāris peritus, il est habile dans l’art militaire. In bellicīs rēbus summō studiō et intelligentia; a nātūra ūsūque callidus et acūtus; magnam habet reī bellicæ prūdentiam; mīlitiæ scientissimus; cui in bellō nihil novum, peregrīnum, imprōvīsum accidere possit; nihil, quod nōn ūsū diū ac multa perīclitātiōne didicisset; reī mīlitāris prudentissimus. Quis hoc homine mīlitāris reī scientior, qui e lūdō atque pueritiæ disciplīna bellō maximō atque ācerrimīs hostibus in mīlitiæ disciplīnam profectus est; qui ab ineunte adolēscentia mīles fuit summī Imperātōris, cujus adolēscentia ad scientiam reī mīlitāris nōn aliēnīs præceptīs, sed suis imperiīs; nōn offensiōnibus bellī, sed victōriīs est trāducta? Nulla rēs est in ūsū mīlitārī posita, quæ hujus virī scientiam fugere possit, quando genus nullum bellī est; in quō illum nōn exercuerit fortūna. Usus: Peritus ad ūsum et disciplīnam bellī, jūris, lēgum, antīquitātis; bellī gerendī perītissimus. Doctus et ūsū peritus. Cf. Doctus, Sciō, Intelligo."}
+{"id":"html:PERJURIUM","headword":"PERJŪRĬUM","text":"PERJŪRĬUM, ĭi, m. Faux serment, parjure. Syn. Perfidia. Epith. Illustre atque īnsigne, manifestum, nimium. Usus: Perjūriī pœna dīvīna exitium, hūmāna dēdecus contre le parjure, la peine des dieux est la mort, celle des hommes, le déshonneur. In perjūriō fides, et jusjūrandum negligitur. Cf. Jūrō."}
+{"id":"html:PERJURUS","headword":"PERJŪRUS","text":"PERJŪRUS, a, um, Qui viole son serment, qui se parjure. Syn. Qui fidem et jusjūrandum violat, negligit; perfidus, qui Sacrāmentī religiōnem negligit. Usus: Quid interest inter perjūrum et mendācem? Quelle différence y a-t-il entre le parjure et le menteur? Cf. Īnfidēlis."}
+{"id":"html:PERLABOR","headword":"PERLĀBOR","text":"PERLĀBOR, ĕris, lapsus sum, labi, d. Glisser, passer à travers, pénétrer. Usus: Perlāpsus est ad nōs Hercules."}
+{"id":"html:PERLEGO","headword":"PERLĔGŌ","text":"PERLĔGŌ, is, lēgī, lectum, ere, a. Lire entièrement, d’un bout à l’autre. Usus: Perlegī tuum librum. Cf. Legō."}
+{"id":"html:PERLUCEO","headword":"PERLŪCĔŌ","text":"PERLŪCĔŌ (pell.), es, xi, ere, n. Être transparent, diaphane. Syn. Ēlūceō."}
+{"id":"html:PERLUCIDUS","headword":"PERLUCĬDUS","text":"PERLUCĬDUS (pell.), a, um, Transparent, diaphane. Syn. Pellūcidus, illūstris. Adv. Maxime. Usus: Membrānæ oculōrum perlucidæ."}
+{"id":"html:PERLUSTRO","headword":"PERLŪSTRŌ","text":"PERLŪSTRŌ, as, avi, atum, are, a. Parcourir des yeux, examiner avec soin. Syn. Dīligenter et attente lustrō. Usus: Oculīs, animō perlūstrāre omnia. Cf. Lustrō."}
+{"id":"html:PERMANEO","headword":"PERMĂNĔŌ","text":"PERMĂNĔŌ, es, mansi, mansum, ere, n. Demeurer jusqu’à la fin, rester, persister. Syn. Cōnstō, maneō. Adv. Cōnstanter, parum in causa. Usus: In mea ergā te voluntāte, in mea sententia pristina stabilis et firmus permaneō. Optō ut tua fortūna semper flōrentissima permaneat. Cf. Maneō."}
+{"id":"html:PERMANO","headword":"PERMĀNŌ","text":"PERMĀNŌ, as, avi, atum, are, n. Couler, pénétrer qque part, y arriver. Syn. Mānō, perveniō, penetrō, permeō. Adv. Latentius in vēnam, usque eo in animum. Usus: Permānārunt hī sermōnēs ad aurēs nostras. Dicta tua ad animōs, ad permovendās mentēs nōn permānant. Venēnum pōtum permānat in vēnās. Cf. Mānō, Penetrō."}
+{"id":"html:PERMANSIO","headword":"PERMĀNSĬŌ","text":"PERMĀNSĬŌ, ōnis, f. Constance, persévérance. Epith. Perpetua, stabilis. Usus: Permānsiō perpetua in eadem sententia."}
+{"id":"html:PERMEO","headword":"PERMĔŌ","text":"PERMĔŌ, as, avi, atum, are, a. Pénétrer. Syn. Permānō, penetrō. Usus: Intelligentia per omnia permeat et trānsit."}
+{"id":"html:PERMETIOR","headword":"PERMĒTĬOR","text":"PERMĒTĬOR, īris, mensus sum, iri, d. a. Mesurer d’un bout à l’autre. Syn. Dīmētior. Usus: Solis magnitūdinem quasi decempeda permēnsus est. Cf. Mētior."}
+{"id":"html:PERMISCEO","headword":"PERMISCĔŌ","text":"PERMISCĔŌ, es, scŭl, stum et xtum, ere, a. Mêler, mélanger, confondre. Syn. Commisceō, cōnfundō aliud aliō, in ūnum cōnfundō. Usus: Ne tuās sordēs cum clārissimōrum virōrum laudibus permisceās, ne mêle pas tes turpitudes avec la gloire des plus illustres citoyens. Nōn modo illa permiscuit, sed in hīs etiam turbāvit. Implicāta et mista ōrātiō. Permistī tot populī in ūnum corpus coaluēre, tant de peuples confondus. Cf. Misceō."}
+{"id":"html:PERMISSIO","headword":"PERMISSĬŌ","text":"PERMISSĬŌ, ōnis, f. Permission. Syn. Permissus, concessus. Epith. Grāta. Usus: Quod tibi mea permissiō tuæ mansiōnis grāta sit, gaudeō, mon consentement à ce que ton éloignement se prolonge. Cf. Venia."}
+{"id":"html:PERMISSUS","headword":"PERMISSŬS","text":"PERMISSŬS, ūs, m. Permission, autorisation. Syn. Permissiō. Usus: Meō permissū abiit."}
+{"id":"html:PERMISTE","headword":"PERMISTE (permixte)","text":"PERMISTE (permixte), Pêle-mêle, confusément. Syn. Confūse. )( Sēparātim."}
+{"id":"html:PERMISTIO","headword":"PERMISTĬO (permixtio)","text":"PERMISTĬO (permixtio), ōnis, f. Mélange, confusion. Syn. Admistiō, cōnfūsiō. Epith. Superior."}
+{"id":"html:PERMITTO","headword":"PERMITTŌ","text":"PERMITTŌ, is, mīsī, missum, ere, a. Permettre, accorder, autoriser à; pardonner. Syn. Concēdō, sinō, patior, potestātem faciō vel concēdō, do. )( Vetō. Adv. In posterum potestātem. Phras. Permissum hominī ut in patriam redīret, on permit à cet homme de retourner dans sa patrie. Facultās oblāta, concessa, data est hominī in patriam redeundī; repetendæ patriæ facultās fuit; facultātem adeptus, cōnsecūtus, assecūtus est, habuit patriæ repetendæ. Datum id hominī, tribūtum, concessum, remissum ut patriam repeteret suam, id quoque hominī largitus est Princeps; hanc illī facultātem largitus est ut suōs in patria invīseret. Facta hominī cōpia, potestās suōs revīsendī. Principis permissū, concessū, repetendæ patriæ cōpia fuit. Cf. Concēdō, Facultās. Usus: Totum ei negōtium permīsī, meque in ejus potestāte fore, dīxī. Jūdicis potestātī rem permīsī. Permittō aliquid īrācundiæ tuæ, do adolescentiæ, cedo amīcitiæ, tribuō parentī. Inimīcitiās tecum susceptās reīpūblicæ permittō, je fais à la république le sacrifice de mes rancunes contre vous. Hostibus se, vītam reī jūdicum sententiīs permittere. Cf. Concēdō."}
+{"id":"html:PERMOTIO","headword":"PERMŌTĬO","text":"PERMŌTĬO, ōnis, f. Vive émotion, trouble de l’âme. Syn. Mōtus, perturbātiō. Epith. Dīvīna, intima. Usus: Permōtio animī. Quæ permōtiōne mentis maxima sentīmus. Cf. Perturbātiō."}
+{"id":"html:PERMOVEO","headword":"PERMOVĔŌ","text":"PERMOVĔŌ, es, mōvī, mōtum, ere, a. Ébranler, émouvoir, toucher. Syn. Commoveō, perturbō, perpellō. Adv. Quam maxime mentēs, vehementer. Phras. Ad hoc me hūmānitās tua permōvit, votre bonté m’a poussé à cela. Ad hoc me nōn ūtilitātis spes aliqua, sed tua hūmānitās addūxit; adductus sum multīs officiīs tuīs, nulla spē commodōrum; hōs mihi stimulōs tua hūmānitās admōvit; hīs me stimulīs multa tua in me officia concitārunt; agō hoc nōn spē præmiī impulsus, sed tua incitātus hūmānitāte; debes hoc, quidquid est, hūmānitātī tuæ; debes hoc, quantulumcumque est, acceptum referre totum hūmānitātī tuæ. Usus: Si quem hæ calamitātēs permovent. Cf. Moveō, Persuadeo."}
+{"id":"html:PERMULCEO","headword":"PERMULCĔŌ","text":"PERMULCĔŌ, es, si, ctum (sum), ere, a. Caresser, flatter. Syn. Mulceō, dēlīniō, mītigō. Usus: Animum voluptāte, aurēs lenī sonō, senectūtis tædia consōlātiōne aliqua permulcēre."}
+{"id":"html:PERMULTUS","headword":"PERMULTUS","text":"PERMULTUS, a, um, Qui est en grand nombre, en grande quantité. Usus: Permultī imitātōrēs Principum. Cf. Multus."}
+{"id":"html:PERMUNIO","headword":"PERMŪNĬŌ","text":"PERMŪNĬŌ, is, īvī vel ĭi, itum, ire, a. * Fortifier entièrement. Syn. Munio."}
+{"id":"html:PERMUTATIO","headword":"PERMŪTĀTĬŌ","text":"PERMŪTĀTĬŌ, ōnis, f. Changement, modification. Syn. Mūtātiō. Epith. Magna, pūblica, quadrantāria. Usus: Virtūs nec temporum, nec tempestātum permūtātiōne permūtātur. Cf. Mūtātiō."}
+{"id":"html:PERMUTO","headword":"PERMŪTŌ","text":"PERMŪTŌ, as, avi, atum, are, a. Changer, modifier complètement; échanger, faire le change. Syn. Muto. Usus: Sententiam permūtāre. Permūtātum solvere cum quæstū. Permūtāre pecūniam. Vereor, ne id quod tecum permūtāvī, versūra solvendum mihi sit, je crains que pour te payer ce que tu m’as donné par échange, c. à d., contre un titre émané de moi, contre ma signature, il ne me faille emprunter. Cf. Muto."}
+{"id":"html:PERNA","headword":"PERNA","text":"PERNA, æ, f. * Cuisse; jambon. Epith. Fūmōsa."}
+{"id":"html:PERNEGO","headword":"PERNĔGŌ","text":"PERNĔGŌ, as, avi, atum, are, a. Nier obstinément, absolument. Syn. Prōrsus negō. Cf. Negō."}
+{"id":"html:PERNICIES","headword":"PERNĬCĬES","text":"PERNĬCĬES, ēi, Perte, ruine, malheur. Syn. Exitium, labēs, pestis, calamitās. )( Salūs. Epith. Aperta, commūnis, conjuncta cum magna calamitāte reip., intestīna, major. Usus: Reīpūblicæ perniciem mōlīrī, comparāre, préparer des fléaux à la république. In perniciem alicujus incumbere, ne songer qu’à perdre qqn. In perniciem ipse suam incurrit, il court à sa perte. Commūnī perniciē oppressus est, il fut entraîné dans le malheur commun. Perniciem a capitibus omnium dēpellere, détourner les malheurs de la tête de tous. Cf. Ruīna, Calamitās, Exitium."}
+{"id":"html:PERNICIOSE","headword":"PERNĬCĬŌSĒ","text":"PERNĬCĬŌSĒ, D’une manière funeste, nuisible. Syn. Pestifere. Usus: Quam dissolūte, quam turpiter et perniciōse."}
+{"id":"html:PERNICIOSUS","headword":"PERNĬCĬŌSUS","text":"PERNĬCĬŌSUS, a, um, Pernicieux, funeste, dangereux. Syn. Exitiōsus, pestifer, noxius. Phras. Perniciōsus patriæ cīvis, citoyen dangereux pour sa patrie. Qui semper stat adversus patriæ commoda, perniciēī est cīvibus, nihil nōn cōnfert ad perniciem cīvitātis; qui perniciem patriæ nōn obscūre comparat, molitur; qui in patriæ perniciem ubique incumbit, qui pestem patriæ nefārie molitur. Cf. Noxius, Noceō. Usus: Cōnsilium nōn modo inūtile, sed etiam perniciōsum reip."}
+{"id":"html:PERNICITAS","headword":"PERNĪCĬTAS","text":"PERNĪCĬTAS, ātis, f. Vitesse, rapidité, légèreté. Syn. Magna celeritās, vēlōcitās."}
+{"id":"html:PERNIX","headword":"PERNĪX","text":"PERNĪX, īcis, omn. gen. Prompt, léger, rapide. Usus: Canis pernīx. Cf. Celer."}
+{"id":"html:PERNOCTO","headword":"PERNOCTŌ","text":"PERNOCTŌ, as, avi, are, n. Passer la nuit. Syn. Noctem agō, trādūco. Usus: Pernoctant vēnātōrēs in nive. Amœniōra studia pernoctant nōbiscum et rūsticantur, elles (les lettres) veillent avec nous, etc."}
+{"id":"html:PERNOSCO","headword":"PERNŌSCŌ","text":"PERNŌSCŌ, is, nōvi, nōtum, ere, a. Étudier à fond, approfondir. Usus: Mōtus animōrum sunt penitus ōrātōrī pernōscendī, l’orateur doit connaître à fond les mouvements du cœur humain. Cf. Nōscō."}
+{"id":"html:PERNOX","headword":"PERNOX","text":"PERNOX, noctis, omn. gen. * Qui dure toute la nuit. Syn. Noctem totam vigilans. Usus: Pernox lūna erat."}
+{"id":"html:PERORO","headword":"PĔRŌRŌ","text":"PĔRŌRŌ, as, avi, atum, are, a. Développer entièrement, expliquer; clore, terminer. Syn. Perōrātiōnem habeō; conclūdō. Adv. Brevī, vehementius, graviter, ornāte. Usus: Odio et strepitū senātus coactus est aliquando perōrāre, il fut obligé par la malveillance et le bruit du sénat de clore son discours. Perōrāre causam. Totum hoc crīmen decumānum perōrābō."}
+{"id":"html:PEROSUS","headword":"PĔRŌSUS","text":"PĔRŌSUS, a, um, Odieux, détesté. Usus: Plēbs cōnsulum nomen perōsa, le nom de consul était odieux au peuple. Cf. Odium."}
+{"id":"html:PERPELLO","headword":"PERPELLŌ","text":"PERPELLŌ, is, pŭli, pulsum, ere, a. Pousser, ébranler, émouvoir, déterminer. Syn. Impellō, permoveō. Usus: Vultus ejus oculīque te perpulērunt. Cf. Impellō."}
+{"id":"html:PERPENDICULUM","headword":"PERPENDĬCŬLUM","text":"PERPENDĬCŬLUM, i, n. Niveau, fil à plomb. Usus: Si id crēderēmus, nōn egerēmus perpendiculīs, nōn rēgulīs, nōn normīs, si nous croyions cela, nous n’aurions besoin ni de fils à plomb, ni de règles. Columnās exigere ad perpendiculum. Ferrī suō pondere deorsum ad līneam."}
+{"id":"html:PERPENDO","headword":"PERPENDŌ","text":"PERPENDŌ, is, pendi, pensum, ere, a. Peser attentivement, considérer, juger. Syn. Expendō, dīrigo, cōgitō, exāminō. Adv. Dīligentissime. Phras. Perpende, quæsō, quam vāna sint ista et inānia, considérez, je vous en prie, la vanité et le néant de ces choses. Attende, quæsō, intentōque animō intuere; mente animōque cōnsīderā; animum tantīsper adverte; animō cōgitātiōneque percurre ista ac vidē quam vāna sint ista et inānia. Cūrās tuās ac cōgitātiōnēs, punctum temporis in hoc dēfīge, ut, quam vāna sint ista ac inānia, dispiciās. Ad animum, quæsō, paulisper refer; animō cōgitātiōneque dēpinge, istārum rērum vānitātem; expende, quæsō, suisque ponderibus exāmina inānitātem rērum omnium. Temporis partem aliquam in attenta istārum rērum cōgitātiōne pōne, justīsque ratiōnum mōmentīs expende, quam vāna hæc sint et inānia. Seriam paulisper cōgitātiōnem suscipe, et quam inānia hæc sint, cum animō reputā. Cf. Cōnsīderō. Usus: Hæc si ad ūtilitātem dīrigās, recta sunt, si ad honestātem perpendās, prāvissima, cette conduite, envisagée d’après l’utilité, n’à rien de blâmable, mais elle est criminelle, si vous la jugez d’après l’honnêteté. Amīcitia vēritāte perpenditur."}
+{"id":"html:PERPERAM","headword":"PERPĔRAM","text":"PERPĔRAM, De travers, mal, à une manière vicieuse, fausse. Syn. Male, prāve, perverse, præpostere, nēquiter, vitiō. Usus: Seu recte, seu perperam agās. Perperam cōnsulēs dīcuntur, qui vitiō creātī sunt."}
+{"id":"html:PERPESSIO","headword":"PERPESSĬŌ","text":"PERPESSĬŌ, ōnis, f. Résignation, fermeté, constance. Syn. Perpessus. Epith. Consīderāta labōrum, facilior, indigna homine līberō, voluntāria, diuturna. Usus: Dolōrum, labōrum perpessiō. Dolor difficilis perpessū."}
+{"id":"html:PERPETIOR","headword":"PERPĔTĬOR","text":"PERPĔTĬOR, ĕris, pessus sum, peti, d., n. et a. Supporter, souffrir avec constance, se résigner à. Syn. Sufferō, patior, ferō, tolerō. Usus: Dolōrem fortiter perpetī. Cf. Patior."}
+{"id":"html:PERPETRO","headword":"PERPĔTRŌ","text":"PERPĔTRŌ, as, avi, atum, are, a. * Exécuter, achever complètement. Syn. Patrō, perficiō. Usus: Perpetrāre cædem, commettre un meurtre. Bellō, pugna, sacrificiō perpetrātō. Cf. Perficiō."}
+{"id":"html:PERPETUITAS","headword":"PERPĔTŬĬTĀS","text":"PERPĔTŬĬTĀS, ātis, f. Continuité, suite; intégrité. Syn. Perennitas, continuātiō, diūturnitās. Usus: Amīcitia ad perpetuitātem fidēlis est et constans. Sibi ipsī in vītæ perpetuitāte cōnstāre, dans l’ensemble de la vie. Perpetuitās sermōnis, ōrātiōnis, suite du discours."}
+{"id":"html:PERPETUO_1","headword":"PERPĔTŬŌ","text":"PERPĔTŬŌ, Constamment, sans interruption; éternellement. Syn. In perpetuum. Cf. Semper."}
+{"id":"html:PERPETUO_2","headword":"PERPĔTŬŌ","text":"PERPĔTŬŌ, as, avi, atum, are, a. Rendre continu, durable, faire durer. Syn. Continuō. )( Mītigō. Usus: Magistrātuum potestās perpetuanda vidētur, il semble qu’il faille rendre les magistratures inamovibles."}
+{"id":"html:PERPETUUS","headword":"PERPĔTŬUS","text":"PERPĔTŬUS, a, um, Continu, sans interruption; entier; éternel. Syn. Perennis, constans, æternus, sempiternus, ūniversus, continens. Usus: Hilaritātem illam in perpetuum amīsī. Perpetuīs et contextīs voluptātibus fruitur. Ōrātiō, historia, disputātiō perpetua. Agmen perpetuum, nunquam interruptum."}
+{"id":"html:PERPLACEO","headword":"PERPLĂCĔŌ","text":"PERPLĂCĔŌ, es, cere, n. Plaire beaucoup. Usus: Ea lēx mihi perplacet. Cf. Placeō."}
+{"id":"html:PERPLEXE","headword":"PERPLEXĒ","text":"PERPLEXĒ, * D’une manière obscure, embarrassée. Usus: Perplexe agere, respondere."}
+{"id":"html:PERPLEXUS","headword":"PERPLEXUS","text":"PERPLEXUS, a, um, * Tortueux, embrouillé, obscur. Syn. Intrīcātus, implicātus, tortuōsus. Usus: Responsum perplexum. Dubiī, ambiguī, perplexī sermōnēs. Cf. Implicō."}
+{"id":"html:PERPLUO","headword":"PERPLŬŌ","text":"PERPLŬŌ, is, ere, n. et a. 1. n. Pleuvoir à travers, laisser passer la pluie. 2. a. Faire pleuvoir qqche dans qqche. Usus: Amor in pectus perpluit meum."}
+{"id":"html:PERPOLIO","headword":"PERPŎLĬŌ","text":"PERPŎLĬŌ, is, īvī, itum, ire, a. Polir, limer, corriger. Syn. Expoliō. Usus: Opus imperfectum perpolīre et absolvere. Extrēmum perpoliendī operis labōrem adhibēre."}
+{"id":"html:PERPOLITIO","headword":"PERPŎLĪTĬO","text":"PERPŎLĪTĬO, ōnis, f. Le fini, la dernière main. Syn. Expolītiō."}
+{"id":"html:PERPOTATIO","headword":"PERPŌTĀTĬŌ","text":"PERPŌTĀTĬŌ, ōnis, f. Banquet, festin, orgie. Epith. Intemperantissima. Usus: Intemperantissimæ perpōtātiōnēs. Cf. Bibo."}
+{"id":"html:PERPOTO","headword":"PERPŌTŌ","text":"PERPŌTŌ, as, avi, are, a. Boire tout le temps, c. à d., avec excès. Adv. Similiter. Usus: Totōs dies perpōtāre. Cf. Bibo."}
+{"id":"html:PERPURGO","headword":"PERPŪRGŌ","text":"PERPŪRGŌ, as, avi, atum, are, a. Nettoyer entièrement; traiter, examiner à fond. Usus: Nunc illud crīmen mihi perpūrgandum est. Cf. Pūrgō."}
+{"id":"html:PERQUAM","headword":"PERQUAM","text":"PERQUAM, Très. Syn. Valdē. Usus: Illud perquam puerīle, rīdiculum, ineptum. Cf. Valdē."}
+{"id":"html:PERQUIRO","headword":"PERQUĪRŌ","text":"PERQUĪRŌ, is, sīvī, situm, ere, a. Approfondir, sonder. Syn. Exquīrō, inquīrō. Usus: Rēs occultās perquīrere ab aliquō. Cf. Quærō, Indāgō."}
+{"id":"html:PERQUISITE","headword":"PERQUĪSĪTE","text":"PERQUĪSĪTE, Exactement, avec soin. Syn. Exquīsīte, dīligenter."}
+{"id":"html:PERQUISITOR","headword":"PERQUĪSĪTOR","text":"PERQUĪSĪTOR, ōris, m. Celui qui recherche, qui s’enquiert. Usus: Malevolī actiōnum perquīsītōrēs."}
+{"id":"html:PERRUMPO","headword":"PERRUMPŌ","text":"PERRUMPŌ, is, rūpī, ruptum, ere, a. Passer à travers en brisant; rompre, briser, forcer. Syn. Disrumpo, perfringō, vī aperiō, persecō. Phras. 1. Ipsās Alpes perrūpit Hannibal, Annibal se fraya une route à travers les Alpes elles-mêmes. Cupiditāte ac furōre invādendæ Italiæ, omnia claustra Alpium refrēgit; objectās montium altitūdinēs vī ac virtūte perfrēgit; cum tot tamque difficilēs viæ ēluctandæ essent, per inviās Alpes audācissime penetrāvit. Hannibale duce, corporibus armīsque nīxī Pœnī cuneō viam rūpēre. 2. Rōmānus mīles hostium aciem perrūpit, le soldat romain se fraya un passage à travers les bataillons ennemis. Ferrō atque audācia per confertōs hostēs sibi viam fēcit; se inter tēla volantia intulit īnfestamque aciem dirēmit; perfrēgit hostium cuneōs et disjēcit; per mediōs hostēs audācissime perrūpit; objectōs hostium cuneōs vī ac virtūte perfrēgit. Usus: Īnsidiās, lēgum pœnam perrumpere, violer les lois. Cf. Perfringō."}
+{"id":"html:PERSÆPE","headword":"PERSÆPE","text":"PERSÆPE, Très souvent. Usus: De hoc genere persæpe senātus consulta fīunt. Cf. Sæpe."}
+{"id":"html:PERSALUTATIO","headword":"PERSĂLŪTĀTĬŌ","text":"PERSĂLŪTĀTĬŌ, ōnis, f. Salutations (à tout le monde), humble salutation. Syn. Salūtātiō."}
+{"id":"html:PERSALUTO","headword":"PERSĂLŪTŌ","text":"PERSĂLŪTŌ, as, avi, atum, are, a. Saluer successivement tout le monde. Syn. Salūtō. Cf. Salūtō."}
+{"id":"html:PERSCINDO","headword":"PERSCINDŌ","text":"PERSCINDŌ, is, scĭdī, scissum, ere, a. Déchirer; ouvrir, briser. Usus: Omnia perscindente ventō."}
+{"id":"html:PERSCRIBO","headword":"PERSCRĪBŌ","text":"PERSCRĪBŌ, is, scripsi, scriptum, ere, a. Écrire complètement, en toutes lettres. Syn. Scrībō; in tabulās refero. Adv. Accūrāte omnia, aperte, caute, dīligentissime, ēnucleāte, īnfrā, nōminātim, parcius, plane, spurcissime, summātim, vere, cōpiōse, recte, sēparātim, dīvīnitus; litterāte, scite, sānctissime, honōrificentius triumphum. Usus: Tū ad me explōrāta omnia perscrībās. Falsum nomen perscrībere, inscrire une fausse dette. Pecūniam ad ædem sacram reficiendam perscrīpsī, j’ai destiné cet argent à la restauration du temple. Cf. Scrībō."}
+{"id":"html:PERSCRIPTIO","headword":"PERSCRĪPTĬŌ","text":"PERSCRĪPTĬŌ, ōnis, f. Livre, registre, brouillon. Usus: Suārum perscriptiōnum adversāria prōferre, produire des brouillons. Contrōversia de tabulīs et perscriptiōnibus, examen de la teneur d’un contrat, ou de simples écritures."}
+{"id":"html:PERSCRIPTOR","headword":"PERSCRIPTOR","text":"PERSCRIPTOR, ōris, m. Celui qui met en écrit. Usus: Perscriptor fenerationis."}
+{"id":"html:PERSCRUTOR","headword":"PERSCRŪTOR","text":"PERSCRŪTOR, aris, atus sum, ari, d. Fouiller, visiter avec soin. Syn. Exquīrō, inquīrō, indāgō, explōrō. Adv. Penitus. Usus: Speculārī, investīgāre, perscrūtārī omnia. Cf. Indāgō, Inquīrō, Quærō."}
+{"id":"html:PERSECO","headword":"PERSĔCŌ","text":"PERSĔCŌ, as, cui, sectum, are, a. Couper entièrement. Usus: Ecquid nātūrās rērum persecāre, aperīre, dīvidere possumus?"}
+{"id":"html:PERSECUTIO","headword":"PERSĔCŪTĬŌ","text":"PERSĔCŪTĬŌ, ōnis, f. Poursuite; souvent: Poursuite judiciaire. Syn. Extraōrdināria jūris actiō. Usus: Persecūtiōnum cautiōnumque præceptiō in Jūre Cīvīlī. (Persecūtiō, Persecūtor, persécution, persécuteur, vulg. sunt.) Latīne rēctius: Vexātio, vexātor et hostis nōminis Christiānī."}
+{"id":"html:PERSENTISCO","headword":"PERSENTISCŌ","text":"PERSENTISCŌ, is, ere, a. S’apercevoir de, remarquer. Usus: Nisi essem lapis, hæc persentiscere dēbuī. Cf. Sentiō."}
+{"id":"html:PERSEQUOR","headword":"PERSĔQUOR","text":"PERSĔQUOR, ēris, ĕcūtus sum, sequi, d. a. Poursuivre; prendre comme guide, comme modèle; exécuter, faire, accomplir; expliquer. Syn. Sequor, īnsequor, īnsector; colō, imitor; prōsequor, exsequor. Adv. Ācriter, commodissime rēs aliquās, crūdēlissime, cupidissime, temere, deinceps reliqua, digne injūriam, dīligenter mandāta, dīligentissime, gravissime versibus, nōminātim, pūblice bellō, sapienter extrēma, sevēre, studiōsissime, subtīliter, subtīlissime, vehementissime injūriās, usque eo ducem. Phras. 1. Hostem fugientem persequī, poursuivre un ennemi qui fuit. Īnsectārī, in tergis fugientium hærēre; fūsōs agere hostēs; extrēmōs agminis carpere et morārī; novissimōs carpere et premere, vestīgiīs cēdentium īnsistere; hostibus īnstāre, nec sui colligendī spatium dare; ācerrimō impetū in fugientēs hostēs invehī. Cf. Fugō. 2. Nōn cessat me persequī, il s’acharne à me poursuivre. Vexandī, oppugnandī, exagitandī omnīque me injūria lacessendī fīnem nullum facit. Īnfēnsum, gravem, īnfestum mihi adversārium etiamnum experior; nusquam dēsinit mihi adversārī, perniciem mōlīrī, māchinārī exitium, ad perniciem nostram incumbere; nusquam me cōnsistere patitur; incitandī me ac premendī, in me grassandī fīnem nōn faciet, dōnec odium suum meō sanguine satiārit, explēverit. Cf. Adversor, Odium, Inimīcus. Usus: 1. Sectam Acadēmicam, mōrēs patris persequitur. Eo pervēnistī, quō ego persequī ægrē poterō. Dīverticula, sōlitūdinēs, flexiōnēs persequī. 2. Tueor, poursuivre, revendiquer. Persequī jūs suum. Bona sua lite et jūdiciō persequī, repetere. 3. Exsequor, exécuter, accomplir. Tua mandāta persequor dīligenter. 4. Ulcīscor, venger, punir par vengeance. Inimīcitiās suās, injūriās persequī et ulcīscī. Aliquem bellō persequī. 5. Complector, comprehendō, traiter, exposer, raconter. Rem totam pūblicīs jam litterīs est persecūtus. Pharsāliam versibus est persecūtus Lūcānus. Nec reliquōrum ætātēs scrupulosius persequāmur. Cf. Sequor."}
+{"id":"html:PERSEVERANTER","headword":"PERSĔVĒRANTER","text":"PERSĔVĒRANTER, * Avec persévérance. Syn. Cōnstanter."}
+{"id":"html:PERSEVERANTIA","headword":"PERSĔVĒRANTĬA","text":"PERSĔVĒRANTĬA, æ, f. Persévérance, constance. Syn. Assiduitās, constantia. Epith. Grāta alicui et jūcunda, nimia, stabilis et perpetua. Usus: Retinenda igitur vōbīs est constantia, gravitās, persevērantia. Cf. Constantia."}
+{"id":"html:PERSEVERO","headword":"PERSĔVĒRŌ","text":"PERSĔVĒRŌ, as, avi, atum, are, n. et a. Persister, persévérer dans, demeurer ferme, inébranlable. Syn. Perstō, persistō, permaneō, obfirmō animum in aliqua re. Adv. Fortissime, stulte et diū in parum cognitō. Usus: 1. In sententia, in vitiīs persevērāre. Cujusvis est errāre, nonnisi insipientis persevērāre in errōre. 2. Absolvō, exsequor, continuer, ne pas cesser. Quod turpiter suscēperās, persevērāre et trānsigere nōn dēbuistī, continuer et achever ce que tu avais entrepris. Cf. Maneō."}
+{"id":"html:PERSISTO","headword":"PERSISTŌ","text":"PERSISTŌ, is, stĭtī, ere, n. Persister, persévérer dans qqche. Syn. Perstō, persevērō, in eōdem vestīgiō hæreō. Usus: In eo perstitistī. Cf. Persevērō."}
+{"id":"html:PERSOLVO","headword":"PERSOLVŌ","text":"PERSOLVŌ, is, solvi, sŏlūtum, ere, a. Payer entièrement. Syn. Solvō. Adv. Cumulāte. Usus: 1. Persolvī quod dēbuī. Prōmissa cumulāte persolvere. 2. Præstō, compter, donner, rendre. Persolvere officium, grātiam, ratiōnem officiī sui. Persolvere pœnās jūdiciō, être puni. Cf. Solvō."}
+{"id":"html:PERSONA","headword":"PERSŌNA","text":"PERSŌNA, æ, f. Rôle, caractère, personnage; masque. Syn. Partēs, mūnus, officium; larva. Epith. Aliēna, apta, aptior, certa, commūnis; extrēma, fœda, gravis, magnifica, præstans, tam gravis, tam sevēra, gravissima, idōnea, improba, impūrissima, levis, lūculenta, mūta, pācifica, quæstōria, stultissima, turpissima, vehemēns et acris. Personæ antīquæ, difficillimæ, dissimillimæ, fictæ, hērōicæ, gravēs, innumerābilēs, obscūræ, propriæ. Usus: 1. Personam Principis ēgregie sustinuit, gessit, tenuit, tuitus est, il s’acquitta très bien de son rôle de chef d’État. Magistrātus gerit personam cīvitātis. Personam magistrātus alicui impōnere vel dētrahere. Nōn capiunt angustiæ pectoris tui personam. Cōnsulis tam gravem, tam severam. 2. Hominis conditio, personne. Cæsar Pompeium nunquam nisi honōrificentissime appellat; at in ejus personam multa facit asperius. Mūsica a Principis persona abest. Ea age quæ digna sunt persona tua. 3. In Cōmœdiīs et Tragœdiīs, le rôle, le caractère, le personnage que l’auteur représente. Mēdēa et Atreus hērōicæ personæ. 4. Larva, facies ficta, histriōnica, masque que portaient les acteurs. Ex persona mihi ārdēre oculī histriōnis vidēbantur. Personam tragicam forte vulpēs vīderat. (Vulg. tamen est: Quinque personæ in nāvī fuēre, etc., il y avait cinq personnes dans le navire.) Latīne rēctius dīxeris: Hominēs quinque in nāvī erant. In Dīvīnīs Mystēriīs sānctitās et necessitās hanc vocem approbāvit."}
+{"id":"html:PERSONATUS","headword":"PERSŌNĀTUS","text":"PERSŌNĀTUS, a, um, Masqué, qui a un masque. Syn. Qui gestum vultumque alium capit. Usus: Ne Roscium quidem personātum laudant senēs nostrī. Personātus cūr ambulem? Pourquoi porterais-je un masque? parumne fœda persona est ipsius senectūtis?"}
+{"id":"html:PERSONO","headword":"PERSŎNŌ","text":"PERSŎNŌ, as, nŭī, ĭtum, are, n. et a. Résonner, retentir. Adv. Acerbissime. Usus: Tota vīcīnia cantibus personābat. Aurēs nostræ vōcibus adhucdum illīs personant."}
+{"id":"html:PERSPECTUS","headword":"PERSPECTUS","text":"PERSPECTUS, a, um, Examiné à fond, reconnu, éprouvé, manifeste. Syn. Cognitus, explōrātus, pertractātus, certus. Usus: Quōrum vīta perspecta est in magnīs rēbus. Homo perspectæ virtūtis. Tua in me perspecta benevolentia. Cf. Notus."}
+{"id":"html:PERSPERGO","headword":"PERSPERGŌ","text":"PERSPERGŌ, is, ere, a. Assaisonner. Usus: Respergo, aspergō."}
+{"id":"html:PERSPICACITAS","headword":"PERSPĬCĀCĬTĀS","text":"PERSPĬCĀCĬTĀS, ātis, f. Perspicacité, pénétration, discernement. Syn. Acūmen, sōlertia. Usus: Qua es perspicācitāte, facile hæc intelligēs. Cf. Aciēs, Ingenium, Acūmen, Perspiciō."}
+{"id":"html:PERSPICAX","headword":"PERSPĬCĀX","text":"PERSPĬCĀX, ācis, omn. gen. Perspicace, clairvoyant, plein de pénétration. Syn. Sōlers, acūtus, ingeniōsus. Usus: Homo nātūra perspicāx et acūtus. Cf. Ingeniōsus, Sagāx."}
+{"id":"html:PERSPICIENTIA","headword":"PERSPĬCĬENTĬA","text":"PERSPĬCĬENTĬA, æ, f. Connaissance parfaite, exacte de qqche. Syn. Cōnsīderātiō, contemplātiō, cognitiō, intelligentia. Usus: Quod honestum est in perspicientia et sōlertia verī versātur."}
+{"id":"html:PERSPICIO","headword":"PERSPĬCĬŌ","text":"PERSPĬCĬŌ, is, spexi, spectum, ere, a. Examiner avec soin, voir, apercevoir, distinguer. Syn. Animadvertō, animō comprehendō, mente comprehendō, mente cōnsequor, cōgitātiōne complector. Adv. Acūtissime, altius, dīlūcide; etiam atque etiam, optime, plane, penitus, præclāre, sōlertissime, studiōse, maxime, facile, plane. Usus: Rem cum cōnsiliō et cūra perspicere nōn potuī. Perspicere quid in quaque re verum sit; perspicere rērum nātūram. Cf. Advertō, Intelligo, Cognōscō."}
+{"id":"html:PERSPICUE","headword":"PERSPĬCŬĒ","text":"PERSPĬCŬĒ, Clairement, nettement. Syn. Manifeste, aperte, dīlūcide. Usus: Rēs perspicue falsa, turpis, chose évidemment fausse, honteuse."}
+{"id":"html:PERSPICUITAS","headword":"PERSPĬCŬĬTĀS","text":"PERSPĬCŬĬTĀS, ātis, f. Évidence. Syn. Ēvidentia."}
+{"id":"html:PERSPICUUS","headword":"PERSPĬCŬUS","text":"PERSPĬCŬUS, a, um, Évident, clair, manifeste. Syn. Clārus, ēvidens, apertus, manifestus, minime dubius. Phras. Doctrīna hæc nōn satis est perspicua, cette doctrine n’est pas assez claire. Rēs istæ nōn ita sunt in mediō positæ, sed a vulgī sēnsū intelligentiaque disjunctæ. Doctrīna paulō magis est recondita et puerīlī ingeniō nōn satis æqua; abhorrent ista ab adolescentum intelligentia neque satis sunt obvia. Cf. Obscūrus. Usus: Hoc perspicuum est constatque inter omnes. Rem suspiciōsam, perspicuam facere. Īvit ad perspicuam mortem. Cf. Ēvidens."}
+{"id":"html:PERSTO","headword":"PERSTŌ","text":"PERSTŌ, as, stĭtī, stătum, are, n. Persévérer, persister, demeurer ferme. Syn. Persistō, persevērō. Usus: Perstat in sententia, in cōnsiliō. Cf. Dūrō."}
+{"id":"html:PERSTREPO","headword":"PERSTRĔPŌ","text":"PERSTRĔPŌ, is, pŭi, ĭtum, ere, n. et a. * Faire grand bruit, faire du vacarme."}
+{"id":"html:PERSTRINGO","headword":"PERSTRINGŌ","text":"PERSTRINGŌ, is, strinxi, strictum, ere, a. Lier, attacher; effleurer, toucher, saisir. Vincio, percurro, leviter tango, strictim attingo, breviter strictimque dico, delibo, non longius persequor. Adv. Breviter, celeriter, leviter, impūne, perquam breviter. Usus: 1. In animō est, trānsīre celeriter, breviter perstringere rem ūnamquamque. 2. Carpō, pungō, reprehendō, piquer, blesser par un blâme, par des plaisanteries, reprendre. Summa lībertāte, verbīs asperiōribus, nec sine contumēlia aliquem perstringere. 3. Obcæcō, éblouir. Voluntās ratiōnī inimīca mentis oculōs perstringit. Dignitās mea et splendor perstringit aciem oculōrum tuōrum. Oculōs omnium aurī splendōre perstringit, il éblouit tous les yeux par l’éclat de l’or (fam. jette de la poudre aux yeux). 4. Sulcō, sillonner, labourer. Terram arātrō perstringere. Cf. Reprehendō."}
+{"id":"html:PERSUADEO","headword":"PERSUĀDĔŌ","text":"PERSUĀDĔŌ, es, si, sum, ere, a. Persuader, convaincre, amener à croire; engager, déterminer à, conseiller de. Syn. Fidem faciō; probō, ad crēdendum dūcō. Adv. Penitus, prōrsus, plane, temere quidquam. Phras. 1. Philosophiæ studium mihi persuāsistī, vous m’avez conseillé l’étude de la philosophie. Tuō suāsū et īnstīnctū, te auctōre, duce et cōnsuāsōre adductus, ad philosophiam me contulī; tuīs cōnsiliīs ac hortātibus animum ad philosophiæ studium adjūnxī, adjēcī, applicuī; tuæ vis ōrātiōnis animum meum ab omnī alia cōgitātiōne ad philosophiæ studium trādūxit; illa ex intimīs animīs illum philosophiæ horrōrem ēvellit. In Acadēmiam me totum compulistī. 2. Nōn possum mihi persuādēre ut hominem alloquar, je ne puis me résigner à parler à cet homme. Indūcere animum nōn possum; addūcī nōn possum; in animum indūcere nōn possum; imperāre mihi nōn possum; impetrāre a me nōn possum; īnferre vim anime eam nōn possum, ut cum illō sermōnem jungam; ut vultum ejus subeam sermōnemque cōnferam, neque addūcī mea sponte, neque ulla impellī, perpellī ratiōne possum. 3. Suam sententiam nunquam mihi persuādēbit, jamais il ne m’amènera à son sentiment. In suam sententiam nunquam me addūcet, perdūcet; sibi ut assentiar, nunquam me addūcet; hujus persuāsū et inductū ad aliam sententiam nunquam dēdūcar; in istam sententiam nunquam me trahet, flectet; de mea sententia nunquam me dēdūcet. Cf. Moveō, Indūcō. Usus: Hoc persuāsum sit omnibus. Persuāsus est animus auditōrum. De paupertāte nunquam persuādēbis."}
+{"id":"html:PERSUASIO","headword":"PERSUĀSĬŌ","text":"PERSUĀSĬŌ, ōnis, f. Action de persuader, persuasion. Syn. Persuāsus. Usus: Dicere apposite ad persuāsiōnem, parler de manière à opérer la persuasion, à persuader."}
+{"id":"html:PERSUASUS","headword":"PERSUĀSŬS","text":"PERSUĀSŬS, ūs, m. Persuasion, conseil, instigation. Syn. Persuāsiō."}
+{"id":"html:PERSULTO","headword":"PERSULTŌ","text":"PERSULTŌ, as, avi, atum, are, a. et n. * Sauter, bondir. Usus: Memorēs quotiēs hostis ipsōrum agrum persultāsset, avait fait incursion sur leur territoire."}
+{"id":"html:PERTÆDET","headword":"PERTÆDET","text":"PERTÆDET, tæsum est, imp. et n. S’ennuyer fort; être dégoûté, fatigué. Usus: Illum pertæsum est levitātis Græcōrum."}
+{"id":"html:PERTÆSUS","headword":"PERTÆSUS","text":"PERTÆSUS, a, um, Ennuyé, las. Usus: Pertæsus sum sermōnis vel sermōnem."}
+{"id":"html:PERTENDO","headword":"PERTENDŌ","text":"PERTENDŌ, is, di, sum, ere, n. et a. 1. a. Terminer. 2. n. Tendre vers un but, s’efforcer d’arriver à. Syn. Contendō. Cf. Contendō."}
+{"id":"html:PERTENTO","headword":"PERTENTŌ","text":"PERTENTŌ, as, avi, atum, are, a. Essayer, éprouver. Syn. Tentō, explōrō, attentō. Cf. Tentō, Perīclitor."}
+{"id":"html:PERTEREBRO","headword":"PERTĔRĔBRŌ","text":"PERTĔRĔBRŌ, as, avi, atum, are, a. Percer, trouer, transpercer. Syn. Exterebro, perforō."}
+{"id":"html:PERTERREFACIO","headword":"PERTERRĔFACĬŌ","text":"PERTERRĔFACĬŌ, is, fēcī, factum, ere, a. Épouvanter, terrifier. Syn. Perterreō. Cf. Terreō."}
+{"id":"html:PERTERREO","headword":"PERTERRĔŌ","text":"PERTERRĔŌ, es, ŭī, ĭtum, ere, a. Épouvanter, frapper de terreur. Syn. Terreō, conterreō, exterreō, perterrefaciō, exanimō, metum afferō, obstupefaciō. Adv. Vehementius, subitō. Usus: Vultū alicujus perterrērī. Cf. Terreō."}
+{"id":"html:PERTEXO","headword":"PERTEXŌ","text":"PERTEXŌ, is, xŭi, textum, ere, a. Achever, terminer. Syn. Perficiō. Adv. Graviter, valdē graviter. Usus: Pertexe modo quod exorsus es, achève de dire ce que tu as commencé."}
+{"id":"html:PERTICA","headword":"PERTĬCA","text":"PERTĬCA, æ, f. Perche."}
+{"id":"html:PERTIMESCO","headword":"PERTĬMĒSCŌ","text":"PERTĬMĒSCŌ, is, mŭi, escere, n. Craindre, redouter foi. Syn. Perhorrēscō. Adv. Graviter, magnopere, nōn mediocriter, vehementius invidiam, incrēdibiliter. Usus: Pertimēscere de honōre et fāma. Cf. Timeō."}
+{"id":"html:PERTINACIA","headword":"PERTĬNĀCĬA","text":"PERTĬNĀCĬA, æ, f. Opiniâtreté, obstination; constance, fermeté. Syn. Pervicācia, obstinātiō. Epith. Nefāria, persevērantiæ fīnitima. Usus: Nec pertinācia, nec cum īrācundia disputārī recte potest. Lībertas nōn in pertinācia, sed moderātiōne sita est. Cf. Obstinātiō."}
+{"id":"html:PERTINACITER","headword":"PERTĬNĀCĬTER","text":"PERTĬNĀCĬTER, Avec opiniâtreté, constance, acharnement. Syn. Cum pertinācia, parva animī contentiōne. Usus: Pertināciter illī īnfēnsus est, il est son mortel ennemi."}
+{"id":"html:PERTINAX","headword":"PERTĬNAX","text":"PERTĬNAX, ācis, omn. gen. Obstiné, opiniâtre, entêté; ferme, constant. Syn. Obstinātus, obfirmātus, pervicāx. Adv. Valdē. Phras. Pertinax est in sententia, il est obstiné dans son sentiment. Ille, ut præceps sortītus ingenium, pertināciter adversus ista tendit; prāva animī contentiōne prōvectus, negat sibi integrum de sententia dēcēdere; obstinātō ūnus animō resistit; contumāx ille et ad repugnandum obstinātus perstat in sententia; pervicācis ad omnia, quæ agitat, animī nimiumque sui jūris ac sententiæ est; obstinātiōne quādam sententiæ cum aliīs pugnāciter certat; a sententia dēducī nūllius persuāsū ac inductū potest. Cf. Obstinātus. Usus: Sermō lēnis, nōn pertinax. Vīcit tamen omnia pertinax virtūs, sa vertu persévérante triompha pourtant de tout."}
+{"id":"html:PERTINEO","headword":"PERTĬNĔŌ","text":"PERTĬNĔŌ, es, ŭī, ere, a. S’étendre, se répandre, appartenir à; se rapporter à, aboutir à. Syn. Permānō, permeō, penetrō. Adv. Magnopere ad dīcendum, omnīnō nihil ad se, nunc certe, pūblice ad cīvitātem, valdē ad rem, vehementer. Usus: Vis cœlestium corporum ad plantās pertinet. Vis per totum corpus pertinēns. Nervī totō corpore pertinentēs. DEUS pertinēns per omnes nātūrās, per terrās, per mare. Rōmānī Imperiī ditio ad Rhēnum pertinet. Silva pertinet a flūmine ad summas Alpes. Ad montēs usque ea plānities pertinet, s’étendre. Vulgō pertingit."}
+{"id":"html:PERTINET","headword":"PERTĬNET","text":"PERTĬNET, ŭit, ere, Concerner, regarder; appartenir. Syn. Attinet, spectat, attingit; partēs meæ sunt, officium hoc præcipue meum est. Phras. Hoc ad me nōn pertinet, cela ne me regarde pas. Mea causa nihil eo factō contingitur; ejus reī culpa aut īnfāmia me nōn attingit. Nihil istud ad me; mea rēs hic nōn agitur; mihi isthic neque seritur neque metitur. Usus: Intelligere quō quidvīs pertineat. Summa illuc pertinet ut sciātis. Ea opīniō eōdem pertinet, recidit, revolvitur, cela revient au même. Pertinet hoc nōn modo ad dignitātem, sed ad salūtem, cela concerne non seulement votre dignité, mais encore votre vie. Hoc ad me pertinet, cela m’appartient. Cf. Attinet, Mūnus, Officium."}
+{"id":"html:PERTRACTATIO","headword":"PERTRACTĀTĬO","text":"PERTRACTĀTĬO, ōnis, f. Action de s’occuper de qqche, gouvernement, administration. Syn. Ūsus, ēvolūtio. Epith. Multa rērum pūblicārum. Usus: Multārum rērum pertractātiōne multa dī cīmus. Dīligens Poētārum pertractātio, étude assidue des poètes."}
+{"id":"html:PERTRACTO","headword":"PERTRACTŌ","text":"PERTRACTŌ, as, avi, atum, are, a. Toucher, palper; appliquer son esprit, observer, étudier. Syn. Tractō, versō, pervolvō. Adv. Dīligenter narrātiōnem, mollius, penitus. Usus: Ōrātor sēnsus mentēsque hominum pertractāre dēbet. Gestī negōtiī ratiōnem dīligenter et sæpe pertractāre. Pertractāre ea quæ rem continent, s’occuper de ce qui se rapporte au sujet. Cf. Tractō."}
+{"id":"html:PERTUNDO","headword":"PERTUNDŌ","text":"PERTUNDŌ, is, tudī, tūsum, ere, a. Percer, trouer, creuser. Usus: Cave, ne quis crumēnam pertundat, prends garde que quelque filou ne coupe ta bourse."}
+{"id":"html:PERTURBATE","headword":"PERTURBĀTĒ","text":"PERTURBĀTĒ, Confusément, pêle-mêle, sans ordre. Syn. Confūse."}
+{"id":"html:PERTURBATIO","headword":"PERTURBĀTĬŌ","text":"PERTURBĀTĬŌ, ōnis, f. Trouble, désordre, confusion; passion, trouble de l’âme. Syn. Mōtus animī turbidus, affectiō animī, cōnfūsiō, flūctuātiō animōrum. )( Serēnitās, cōnsilium, jūdicium. Epith. Brevis animī, diuturna, fœda, gravis ægritūdinis, magna animī, opīnābilis, tanta, vehementior, vitiōsa, ūniversa, voluntāria. Perturbātiōnēs cœlestēs et maritimæ et terrēnæ, hilariōrēs, magnæ animī, moderātæ, nātūrālēs, ratiōnis expertēs, novæ, pestiferæ, tābificæ mentis, vitiōsæ, voluntāriæ. Phras. 1. Perturbātiōnēs animī compescendæ sunt, il faut réprimer ses passions. Opera danda, ut mēns turbidō animī mōtū semper vacet; ne condolēscat, concupīscat, extimēscat, efferātur lætitia; ne voluptāte, libīdine, metū, aut quāvīs alia animī ægrōtātiōne jactētur; absint tābificæ mentis perturbātiōnēs, mōtus turbulentī jactātiōnēsque animōrum incitātæ et impetū incōnsīderātō elatæ, ratiōnem omnem repellentēs. Sit animus vacuus, liber, solūtus a gravibus illīs concitātiōnibus, tam inter se dissentientibus atque distractīs. Frangendī sunt ac comprimendī mōtus illī turbidī īræ, cupiditātis, etc., contrāriī inimīcīque ratiōnis. Fervor ille concitātiōque animī ac commōtiō, mōtus dēnique omnes ratiōnī nōn obtemperantēs coercendī ac reprimendī. Cf. Mōtus. 2. Magna est perturbātiō temporum rērumque, les temps sont agités, tout est en révolution. Impedītissima sunt reīpūblicæ tempora; omnia sunt tumultus, timōris, fugæ plēna; omnia dīvīna hūmānaque jūra permiscentur; magnō in mōtū temporum, magna conversiōne rērum, magna confūsiōne et perturbātiōne versāmur. Quis est, qui nōn misceat in rēpublicā aliquid? qui hās temporum inclīnātiōnēs suis cōnsiliīs opportūnās nōn ad patriæ perniciem convertat? Usus: 1. Perturbātiōnēs sunt turbidī animōrum mōtus, āversī a ratiōne, inimīcī mentis vītæque tranquillæ. Nullī perturbātiōnī animī aut fortūnæ succumbere. Cavendum, ne in perturbātiōnēs exanimātiōnēsque incidāmus. In maxima perturbātiōne sum, versor, jaceō. Magna perturbātiōne commōtus sum. Impetū quōdam animī et perturbātiōne potius quam cōnsiliō regī, incitārī, obéir plutôt à un élan désordonné de l’âme qu’au jugement et à la raison. Sapiens omnī perturbātiōne vacat. 2. Cōnfūsiō, trouble, révolution. Quid est tumultus, nisi perturbātiō reīpūblicæ? Cf. Turbidus."}
+{"id":"html:PERTURBATRIX","headword":"PERTURBĀTRIX","text":"PERTURBĀTRIX, trīcīs, f. Celle qui trouble, perturbatrice."}
+{"id":"html:PERTURBO","headword":"PERTURBŌ","text":"PERTURBŌ, as, avi, atum, are, a. Troubler, bouleverser. Syn. Turbō, perturbātiōnem afferō, concitō; misceō, permisceō, cōnfundō. Adv. Valdē, vehementius. Phras. Perturbātus est animō, il a l’esprit bouleversé. Confūsus ex recentī morsū animī, nec lingua, nec mente cōnsistit. Metū lūctūque aliēnātus animus perturbātiōne succumbit; in maxima perturbātiōne est, versātur, jacet. Cf. Turbidus. Usus: Nōn me clāmor tuus iste commovet aut perturbat. Cīvitas sēditiōnibus perturbāta. Perturbātō ōrdine ætātum seu confūsō, l’ordre des temps étant confondu, interverti. Cf. Turbō."}
+{"id":"html:PERUNGO","headword":"PĔRUNGŌ","text":"PĔRUNGŌ, is, nxi, nctum, ere, a. Enduire entièrement, frotter. Syn. Ungō. Usus: Corpora oleō perūnxērunt, ils frottèrent d’huile tout le corps."}
+{"id":"html:PERURO","headword":"PĔRŪRŌ","text":"PĔRŪRŌ, is, ussi, ustum, ere, a. Brûler entièrement. Usus: Hominem perustum glōria magis magisque incendere, dévoré de l’amour de la gloire."}
+{"id":"html:PERVADO","headword":"PERVĀDŌ","text":"PERVĀDŌ, is, si, sum, ere, n. Arriver, venir; pénétrer, se répandre. Syn. Perveniō, permānō. Usus: Ne quid in aurēs, quod noceat, possit pervādere. Rumor, fāma, clāmor urbem vel per urbem pervāsit. Incendium per sata, tempestās per vīnēta pervāsit. Ea opīniō, is pavor omnium animōs pervādit. Quāquā iter faceret, calamitās quædam pervādere vidēbātur."}
+{"id":"html:PERVAGATUS","headword":"PERVĂGĀTUS","text":"PERVĂGĀTUS, a, um, Très répandu, très connu. Syn. Dīvulgātus, pervulgātus, vulgāris. Usus: In re tam clāra, tam testāta, tam illūstrī et pervagāta. Vulgāre, quotīdiānum, pervagātum. Rēs est nōtissima et pervagāta. Cf. Notus, Rumor."}
+{"id":"html:PERVAGOR","headword":"PERVĂGOR","text":"PERVĂGOR, aris, atus sum, ari, d. Aller çà et là, errer; s’étendre, se répandre. Syn. Errō. Adv. Similiter, longe et late. Usus: Lætitiæ, timōrēs animōs hominum pervagantur. Cf. Vagor."}
+{"id":"html:PERVEHO","headword":"PERVĔHŌ","text":"PERVĔHŌ, is, xi, ctum, ere, a. Voiturer, transporter. Syn. Perdūcō, ēvehō. Cf. Vehō."}
+{"id":"html:PERVELLO","headword":"PERVELLŌ","text":"PERVELLŌ, is, velli, ere, a. Molester, tourmenter. Syn. Vellō, vellicō."}
+{"id":"html:PERVENIO","headword":"PERVĔNĬŌ","text":"PERVĔNĬŌ, is, vēnī, ventum, ire, n., nonnunquam a. Arriver à, parvenir à; atteindre, gagner. Syn. Dēveniō; pertineō, mānō, permānō, perdūcor, accēdō. Adv. Commodius ad exitum, gradātim, mātūre, occulte ad, ōcius ad suum, penitus in disputātiōnem, prōclīvius in laudem, spisse, tum, tardius ad fructum labōrum, volubiliter ad extrēmum. Usus: Nōn potuī, quō contendēbam, pervenīre. Jacta in me convītia ad animum meum nōn pervēnerunt. Sēnsus reī ad omnes nōn pertinuit, pervenit. Ad paucōs licentia, culpa, īnfāmia, pœna, pecūnia pervenit. Virtūs sine fortūnæ præsidiīs, labōre et constantia, quō vult, pervenit. In laudem, ad exitum, ad fructum labōrum pervenit. Cf. Veniō."}
+{"id":"html:PERVERSE","headword":"PERVERSĒ","text":"PERVERSĒ, De travers; d’une manière vicieuse. Syn. Præpostere, perperam. Usus: Perverse beneficiō, re aliqua abūtī."}
+{"id":"html:PERVERSITAS","headword":"PERVERSĬTĀS","text":"PERVERSĬTĀS, ātis, f. Renversement; dépravation, perversité, dérèglement. Syn. Prāvitās, improbitas. Epith. Incrēdibilis hominum, magna, summa opīniōnum, tanta. Usus: Est incrēdibilis hominum perversitās, improbitas, āmentia. Summa opīniōnum perversitās. Cf. Malitia."}
+{"id":"html:PERVERSUS","headword":"PERVERSUS","text":"PERVERSUS, a, um, Pervers, dépravé, vicieux. Syn. Prāvus, improbus, præposterus. Usus: Strabōnum perversī oculī. Perversa sapientia. Lūdī contāminātī, perversī, dēformātī. Cf. Malus, Improbus, Prāvus."}
+{"id":"html:PERVERTO","headword":"PERVERTŌ","text":"PERVERTŌ, is, ti, sum, ere, a. Renverser, bouleverser, détruire. Syn. Invertō, subvertō. Usus: Jūra omnia dīvīna et hūmāna labefactāre et pervertere. Omnia rapīnīs, incendiīs, sacra inexpiābilī scelere pervertere. Nunquam illō me opprimet cōnsiliō, nunquam artificiō pervertet."}
+{"id":"html:PERVESTIGATIO","headword":"PERVESTĪGĀTĬO","text":"PERVESTĪGĀTĬO, ōnis, f. Investigation, recherche minutieuse. Syn. Inquīsītiō. Epith. Dīligentissima."}
+{"id":"html:PERVESTIGO","headword":"PERVESTĪGŌ","text":"PERVESTĪGŌ, as, avi, atum, are, a. Chercher, épier, explorer. Syn. Inveniō, reperio. Cf. Quærō."}
+{"id":"html:PERVICACIA","headword":"PERVĬCĀCĬA","text":"PERVĬCĀCĬA, æ, f. Opiniâtreté, entêtement. Syn. Pertinācia."}
+{"id":"html:PERVICAX","headword":"PERVĬCĀX","text":"PERVĬCĀX, cācīs, omn. gen. Ferme, obstiné; entêté. Syn. Dūrus, contentiōsus, nullī cēdēns, contumāx. Cf. Pertinax, Obstinātus."}
+{"id":"html:PERVIDEO","headword":"PERVĬDĔŌ","text":"PERVĬDĔŌ, es, vidi, vīsum, ere, a. Voir distinctement, voir tout. Syn. Videō. Adv. Penitus."}
+{"id":"html:PERVIGILATIO","headword":"PERVĬGĬLĀTĬO","text":"PERVĬGĬLĀTĬO, ōnis, f. Veillée religieuse. Syn. Vigilia. Epith. Nocturna."}
+{"id":"html:PERVIGILO","headword":"PERVĬGĬLŌ","text":"PERVĬGĬLŌ, as, avi, atum, are, n. Veiller toute la nuit, passer la nuit blanche. Syn. Pernoctō. Cf. Vigilō."}
+{"id":"html:PERVINCO","headword":"PERVINCŌ","text":"PERVINCŌ, is, vīci, victum, ere, n. et a. Vaincre complètement. Syn. Vincō."}
+{"id":"html:PERVIUS","headword":"PERVĬUS","text":"PERVĬUS, a, um, Accessible, praticable, ouvert. Syn. Apertus. Usus: Transitiōnēs perviæ, passages ouverts."}
+{"id":"html:PERVOLO","headword":"PERVŎLŌ","text":"PERVŎLŌ, as, avi, atum, are, n. Traverser en volant, parcourir rapidement. Adv. Vēlōcius. Usus: Decem horīs nocturnīs sex et quinquāginta mīllia passuum cisiīs pervolāvit, pendant la nuit, en dix heures, il a fait en voiture une course de cinquante six milles."}
+{"id":"html:PERVOLVO","headword":"PERVOLVŌ","text":"PERVOLVŌ, is, volvi, vŏlūtum, ere, a. Rouler, tourner; feuilleter, lire. Syn. Versō. Usus: Transl. Deinde ut in iis locīs pervolvātur animus, se familiariser avec ces lieux communs, les étudier. Cf. Legō."}
+{"id":"html:PERVOLUTO","headword":"PERVŎLŪTŌ","text":"PERVŎLŪTŌ, as, avi, atum, are, a. Feuilleter, lire assidûment des livres. Syn. Pertractō, ēvolvō, volūtō. Cf. Legō."}
+{"id":"html:PERVULGATUS","headword":"PERVULGĀTUS","text":"PERVULGĀTUS, a, um, Très ordinaire, très commun, banal; connu. Syn. Jactātus, pervagātus, vulgāris. Usus: Clarum, notum apud omnes, testātum, pervulgātum est. Cf. Notus."}
+{"id":"html:PERVULGO","headword":"PERVULGŌ","text":"PERVULGŌ, as, avi, atum, are, a. Communiquer au public, répandre, publier. Syn. Dīvulgō. Usus: Librum pervulgāre, edere. In re tam clāra, tam testāta, tam abs te ipsō pervulgāta, à l’occasion d’un fait si clair, si attesté, si divulgué par vous-même."}
+{"id":"html:PES","headword":"PĒS","text":"PĒS, pĕdis, m. Pied. Epith. Dexter, sinister, extrēmus. Pedes contāminātī, dūrissimī, extrēmī, hērōicī, līberiōrēs, mediī, minūtī, rudēs, posteriōrēs, prīmī et postrēmī. Usus: Pedibus iter facere, cōnficere, ingredī, ire, revertī, venīre, aller, marcher à pied. Pedibus merēre, stīpendia facere, servir dans l’infanterie. Ad pedes dēsilīre, se dare, mettre pied à terre, en parl. de la cavalerie. Ad pedes alicujus supplicem accēdere, jacere, volūtārī, se abjicere, prōjicere, sternere, se jeter aux pieds de qqn. Pedibus flūmen trānsmittere, passer une rivière à gué. Pedem cōnferre ac propius accēdere, s’approcher. Pedem referre, reculer. Pedem in aliēnō solo pōnere, se mêler de ce qui ne nous regarde pas. Trahantur per me pedibus ista, on peut bien, si l’on veut, traîner cela par les pieds, c. à d., qu’on bouleverse tout, je m’en soucie fort peu. Pede terram percutere, supplōdere, frapper du pied la terre. Ex pedibus labōrāre, avoir la goutte. Pedum officiō carere, être privé de l’usage des pieds. Pedem in Italia nullum videō, qui nōn sit in illius potestāte, il n’y a pas en Italie un pouce de terrain qui ne soit en son pouvoir. Pedem a te discessī nunquam, je ne vous ai jamais quitté. Hoc negōtium, hæc ōrātiō nec caput, nec pedes habet, cela n’a ni queue ni tête."}
+{"id":"html:PESSULUS","headword":"PESSŬLUS","text":"PESSŬLUS, i, m. Verrou, barre. Usus: Foribus obdere pessulum."}
+{"id":"html:PESSUMDO","headword":"PESSUMDO","text":"PESSUMDO, as, dĕdī, dătum, dăre, a. Ruiner, détruire, anéantir. Syn. Prōterō, conculcō. Cf. Perdō, Dēstruō, Ēvertō."}
+{"id":"html:PESTIFER","headword":"PESTĬFER","text":"PESTĬFER, ĕra, ĕrum, Pestilentiel. Syn. Perniciōsus. )( Salūtāris. Usus: A pestiferīs, nocentibus, fūnestīs rēbus refugere."}
+{"id":"html:PESTIFERE","headword":"PESTĬFĔRE","text":"PESTĬFĔRE, D’une manière ruineuse, désastreuse. Syn. Perniciōse."}
+{"id":"html:PESTILENS","headword":"PESTĬLĒNS","text":"PESTĬLĒNS, entis, omn. gen. Empesté, insalubre, malsain. Syn. Pestifer. )( Salūbris. Usus: Locus pestilēns cœlōque calamitōsus. Annus pestilentissimus."}
+{"id":"html:PESTILENTIA","headword":"PESTĬLENTĬA","text":"PESTĬLENTĬA, æ, f. Peste, contagion, épidémie. )( Salūbritās. Phras. Pestilentia tum gravissime sæviēbat, la peste sévissait alors d’une manière affreuse. Grave tempus, annusque pestilēns erat urbī agrīsque; pestilentia gravissime labōrātum erat; annus erat gravissimus, ac pestilentissimus; annus erat fœdus intemperiē cœlī maximeque pestifer; sæviēbat tum pestilentiæ vis maxime; gravis eo anno inciderat pestilentia; multiplicī clāde fœdātus erat annus, urbem agrōsque ūrente pestilentia, exorta pestilentia fœda hominī, fœda pecorī; contāgiō vulgābat morbōs, urbs assiduīs exhausta fūneribus, multæ et clāræ lūgubrēs domus; urbs tota gravī pestilentia cōnflīctābātur; flagrābat pestilentia urbs tota; annum illum pestilentia īnfāmem mors multōrum fēcerat; vis pestilentiæ ingēns urbem dēpāsta, dēpopulāta erat; multus eo anno mortālēs pestilentia absūmpsit, cōnsūmpsit. Usus: Abiit de locō pestilentia, sed me nōn attigit. Ager propter pestilentiam vāstus atque dēsertus."}
+{"id":"html:PESTIS","headword":"PESTIS","text":"PESTIS, is, f. Fléau, peste, ruine, malheur. Syn. Pernicies. Epith. Adulta, calamitōsa, capitālis, commūnis, dētestābilis, fūnesta reipubl., immānis, importūna, magna, mala, miserrima, nefāria, perniciōsa, præsens, tētra, horribilis et īnfesta. Pestēs anxiæ, nātūrālēs, nefāriæ, pūblicæ sociōrum, reliquæ. Usus: Nulla tam dētestābilis pestis est, quæ nōn hominī ab homine nāscātur. Pestem alicui ac perniciem māchinārī, afferre, importāre, préparer la perte de qqn. Pestem a rēpublicā dēpellere, āvertere, éloigner un fléau de la république. Pestem eam cīvitātis comprimere, reprimere, exsecāre, exstinguere, arrêter, empêcher les fléaux qui menacent l’État. Pestis ac pernicies cīvitātis; fūnesta reīpūblicæ pestis; illa furia ac pestis patriæ, furie, fléau de la patrie. Pestēs hominum laude aliēna dolentium, personnes fort dangereuses que le mérite d’autrui afflige."}
+{"id":"html:PETASATUS","headword":"PĔTĂSĀTUS","text":"PĔTĂSĀTUS, a, um, Coiffé d’un pétase. Syn. Petasō tectus."}
+{"id":"html:PETASUS","headword":"PĔTĂSUS","text":"PĔTĂSUS, i, m. Pétase, chapeau à larges bords pour les voyages. Syn. Latus pīleus, capitis tegmen."}
+{"id":"html:PETITIO","headword":"PĔTĪTĬŌ","text":"PĔTĪTĬŌ, ōnis, f. Demande, brigue, candidature. Syn. Rogātiō, rogātus, preces. Epith. Aliēna, angusta, apta, extraōrdināria, integra, plēna pompæ, illūstris, splendida, populāris, tota. Usus: 1. Petītiōnem cōnsulātus adōrnāre. Petītiōnem alicujus oppugnāre. 2. Percussiō, ictus, conjectio tēli, attaque, assaut, coup. Hās petītiōnēs ita conjectās, ut vītārī nōn posse vidērentur, parva corporis dēclīnātiōne effugī, ēlūsī, ces coups, dirigés de telle sorte qu’il paraissait impossible de les éviter, je les ai esquivés par un léger mouvement."}
+{"id":"html:PETITOR","headword":"PĔTĪTOR","text":"PĔTĪTOR, ŏris, m. Candidat; demandeur. Syn. Āctor, ambiens. Epith. Bonus. Usus: Personam petītōris suscipere, accūsātōris dēpōnere, prendre le rôle de plaignant (au civil), et quitter celui d’accusateur (au criminel)."}
+{"id":"html:PETO","headword":"PĔTŌ","text":"PĔTŌ, is, īvī vel ĭi, itum, ere, a. Demander, réclamer. Syn. Poscō, postulō, contendō, exposcō, flāgitō, implōrō. Adv. Æque, aliunde cōpiam dīcendī, alte proœmium, altius initium reī, amantissime, aperte exercitum, assidue, dīligenter, audācter, blandius, breviter, contrā, deinceps magistrātum, dīligentius quid, etiam atque etiam, majōrem in modum petō et contendō. Jam prīdem, imprūdenter, magnopere, maximō opere, necessāriō, negligenter ædīlitātem, nōminātim tribūnātum, ōrdinātim honōrēs, paulō quidem post, perspicue pācem, proxime cōnsilium, prūdentissime, similiter quid, summopere sapientiam, tamdiū nihil, valdē, vehementer. Usus: 1. Singulārī studiō, majōrem in modum a me petēbat. A philosophia consōlātiōnem petō. Veniam, honōrem petere. 2. Appeto, invādō, attaquer, assaillir. Contumēliīs, lapidibus, fraude, īnsidiīs petere. Jugulum, sanguinem, vītam alicujus petere. 3. Quærō, prendre, chercher. Fugam petere. Fuga salūtem petere. 4. Aliquō proficīscī, prendre, choisir, (partir pour qqe lieu). Rōmam petere. Loca calidiōra petere. Cf. Rogō."}
+{"id":"html:PETRA","headword":"PĔTRA","text":"PĔTRA, æ, f. * Pierre, rocher. Syn. Rūpēs."}
+{"id":"html:PETULANS","headword":"PĔTŬLĀNS","text":"PĔTŬLĀNS, antis, omn. gen. Gai; impertinent, pétulant. Syn. Protervus, audāx. Adv. Effūse. Phras. Nihil illō juvene petulantius, ce jeune homme est rempli d’impudence. Nihil immodestius aut minus ingenuum; temerāriī ac procācis adolēscentis furor et protervitas frangī satis nōn potest. Effrēnāta juvenis licentia in gȳrum ratiōnis ducī nōn potest; nōn minīs, nōn blanditiīs ad officium redigī se patitur. Usus: Petulāns et furiōsum dīcendī genus, éloquence emportée, furibonde. Jocus illīberālis; petulāns, obscœnus. Homo petulāns et plane īnsānus. Cf. Audāx."}
+{"id":"html:PETULANTER","headword":"PĔTŬLANTER","text":"PĔTŬLANTER, Sans retenue, impudemment. Syn. Licenter. Usus: Petulanter in aliquem invehī."}
+{"id":"html:PETULANTIA","headword":"PĔTŬLANTĬA","text":"PĔTŬLANTĬA, æ, f. Audace, impudence. Syn. Procācitās, protervitas. )( Modestia, pudor. Epith. Aperta, tolerābilis, inimīcissima. Usus: Hinc pudor pugnat, inde petulantia et furor. In petulantiam incidere. Petulantiam alicujus frangere."}
+{"id":"html:PETULCUS","headword":"PĔTULCUS","text":"PĔTULCUS, a, um, Effronté. Syn. Lascīvus."}
+{"id":"html:PHALANX","headword":"PHĂLANX","text":"PHĂLANX, gis, f. Phalange (corps de troupes disposées en carré et qui combattaient sur cinquante de front et seize de profondeur; en parl. phalange macédonienne). Syn. Agmen mīlitāre Macedonicum."}
+{"id":"html:PHALERÆ","headword":"PHĂLĔRÆ","text":"PHĂLĔRÆ, arum, f. pl. Ornement, colliers. Syn. Equōrum ōrnāmenta. Epith. Nōbilēs."}
+{"id":"html:PHALERATUS","headword":"PHĂLĔRĀTUS","text":"PHĂLĔRĀTUS, a, um, Orné de phalères. Syn. Phaleris ornātus."}
+{"id":"html:PHANTASIA","headword":"PHANTĂSĬA","text":"PHANTĂSĬA, æ, f. Idée, pensée, conception. Usus: Ex impulsiōne extrīnsecus oblāta, quam phantasiam vocāmus."}
+{"id":"html:PHARETRA","headword":"PHĂRĔTRA","text":"PHĂRĔTRA, æ, f. * Carquois."}
+{"id":"html:PHARMACOPOLA","headword":"PHARMĂCŎPŌLA","text":"PHARMĂCŎPŌLA, æ, m. Pharmacien; charlatan. Syn. Unguentārius. Epith. Circumforāneus."}
+{"id":"html:PHASELUS","headword":"PHĂSĒLUS","text":"PHĂSĒLUS, i, m. et f. Faséole. Transl. Barque légère. Syn. Myoparō."}
+{"id":"html:PHILOLOGIA","headword":"PHĬLŎLŎGĬA","text":"PHĬLŎLŎGĬA, æ, f. Passion pour les recherches et les travaux d’érudition. Syn. Studium vel amor sermōnis."}
+{"id":"html:PHILOLOGUS","headword":"PHĬLŎLŎGUS","text":"PHĬLŎLŎGUS, i, m. Érudit, savant, littérateur. Usus: Hominēs nōbilēs, sed nullō modo philologī."}
+{"id":"html:PHILOSOPHIA","headword":"PHĬLŎSŎPHĬA","text":"PHĬLŎSŎPHĬA, æ, f. La philosophie. Syn. Studium vel amor sapientiæ. Epith. Acūtior, antīqua, antīquissima nōbilissimaque ars vītæ, commentātiō mortis, cultūra animī, frūgifera et frūctuōsa, intima, magna, media, medicīna animī, molesta, orba, patria et avīta, referta, quædam prōcreātrix et quasi parens laudātārum artium, præpotens et glōriōsa, similis alicujus, tota, vēra, vēra et antīqua, vērissima, ēlegāns, vetus, ūniversa. Phras. 1. Velim philosophiæ studeās, je voudrais bien vous voir étudier la philosophie. Velim ad philosophiam animum adjungās; studium tuum applicēs, te cōnferās, philosophiæ operam dēs; studium dicēs. Velim, rērum hūmānārum atque etiam dīvīnārum cognitiōnem studiōse colās, totō pectore complectāris. Velim, te ad ejus studium scientiæ adjungās, unde nāscitur atque alitur moderātiō vītæ; unde omnis ōrdō ac tota recte vīvendī ratiō mānat. Tū velim jūris ac honestātis omnis parentem philosophiam, quantō poteris studiō, complectāre. Tū velim omnes animī vires ad sapientiæ studium cōnferās. 2. Philosophia ūtilissima ad rēs hūmānās scientia, la philosophie est une science très utile aux choses humaines. Philosophia omnium māter artium, dōnum et inventum deōrum; laudandārum omnium artium parens et prōcreātrix; ars vītæ, māter omnium bene factōrum ac dictōrum; medicīna animī, cultūra animī, quæ vitia extrahit rādīcitus; officiī et bene vīvendī disciplīna; commentātiō mortis, miseriārum portus, quō bonō nullum optābilius, neque præstantius datum est hominibus deōrum mūnere et concessū. Usus: Triplex philosophia Platōnis: Mōrālis, Physica, Dialectica. Studium sapientiæ, quæ philosophia dīcitur."}
+{"id":"html:PHILOSOPHICUS","headword":"PHĬLŎSŎPHĬCUS","text":"PHĬLŎSŎPHĬCUS, a, um, Philosophique."}
+{"id":"html:PHILOSOPHOR","headword":"PHĬLŎSŎPHOR","text":"PHĬLŎSŎPHOR, aris, atus sum, ari, d. n. Philosopher, s’occuper de philosophie. Syn. Philosophiam colō. Adv. Ad extrēmum, omnīnō. Usus: Admīrābilī quōdam ad philosophandum studiō concitātus. Quum minime vidēbāmur, tum maxime philosophabamur."}
+{"id":"html:PHILOSOPHUS","headword":"PHĬLŎSŎPHUS","text":"PHĬLŎSŎPHUS, i, m. Philosophe. Syn. Nātūræ interpres, philosophiæ sectātor, sapientiæ studium professus. Epith. Ēlegantissimus omnium et ērudītissimus, gravissimus, nōn ignōbilis, imperiōsus, magnus, mollis et languidus, ēnervātus, nōbilissimus et clārissimus, prudentissimus, optimus, polītissimus et acūtissimus omnium, præstantissimus, sevērus, gravis, summus. Philosophī absolūtī et perfectī, antīquī auctōrēs rērum, nōn fābulārum; nōn contentissimi, sed clarī et acūtī; minime contemnendī, discrepantēs, vulgō imperītī et similēs imperītōrum, nōn ineptī, minime malī, innumerābilēs, satis acūtī, minūtī, nōbilissimī longe atque principēs, perfectī, plēbeiī, præstantissimī, superstitiōsī et pene fānāticī, veterēs, voluptuāriī. Usus: Inventa philosophōrum. Philosophus is est, qui omnium rērum dīvīnārum et hūmānārum causam nātūramque nōscit, omnem bene vīvendī ratiōnem tenet ac persequitur, le philosophe est l’homme qui s’applique à la connaissance des choses divines et humaines, qui raisonne et approfondit les secrets de la nature, qui étudie les principes de la morale et de la vertu."}
+{"id":"html:PHYSICA_1","headword":"PHYSĬCA","text":"PHYSĬCA, æ, vel PHYSICE, es, f. La physique, les sciences naturelles. Syn. Explicātiō nātūræ; investīgātio nātūræ."}
+{"id":"html:PHYSICA_2","headword":"PHYSĬCA","text":"PHYSĬCA, ōrum, n. pl. La physique, les sciences physiques. Syn. Rēs nātūrālēs."}
+{"id":"html:PHYSICE","headword":"PHYSĬCĒ","text":"PHYSĬCĒ, En physicien, à la manière des physiciens. Syn. Acūte, physicōrum more."}
+{"id":"html:PHYSICUS","headword":"PHYSĬCUS","text":"PHYSĬCUS, i, m. Physicien, naturaliste. Syn. Speculātor vēnātorque nātūræ, qui se ad investīgātiōnem nātūræ totum contulit. Epith. Polītior, obscūrus."}
+{"id":"html:PHYSIOGNOMON","headword":"PHYSĬOGNŌMON","text":"PHYSĬOGNŌMON, i, m. Celui qui juge du caractère de qqn d’après sa physionomie. Usus: Physiognōmon profitētur se hominum mōrēs nātūrāsque ex corpore, oculīs, fronte, vultū pernōscere."}
+{"id":"html:PHYSIOLOGIA","headword":"PHYSĬŎLŎGĬA","text":"PHYSĬŎLŎGĬA, æ, f. Les sciences naturelles, la physique. Syn. Nātūræ ratiō. Epith. Tota."}
+{"id":"html:PIACULARIS","headword":"PĬĀCŬLĀRIS","text":"PĬĀCŬLĀRIS, e, gen. com. Expiatoire. Syn. Quod ad expiandum peccātum pertinet. Usus: Sacrificia piāculāria. Egone ob tuam stultitiam piāculāris fīam?"}
+{"id":"html:PIACULUM","headword":"PĬĀCŬLUM","text":"PĬĀCŬLUM, i, n. Sacrifice expiatoire, expiation. Usus: Porcō piāculum patī. Piāculum committere. Aliquem aliēnæ īræ piācula dedere, sacrifier qqn à la colère d’autrui."}
+{"id":"html:PICTOR","headword":"PICTOR","text":"PICTOR, ōris, m. Peintre. Epith. Summus, malus. Usus: Prōtogenes perfectus pictor. Cf. Pingō."}
+{"id":"html:PICTURA","headword":"PICTŪRA","text":"PICTŪRA, æ, f. Tableau, peinture. Syn. Tabula. Epith. Antīquissima, nōn ēgregia, vetustāte ēvānēscēns, nobilis, placidissima, textilis, vetus. Pictūræ ēgregiæ, novæ, veterēs. Usus: In pictūrīs aliōs horrida, inculta, abdita, opāca; aliōs nitida, læta, collustrāta dēlectant."}
+{"id":"html:PIE","headword":"PĬĒ","text":"PĬĒ, Pieusement, religieusement, saintement. Syn. Religiōse, sancte. )( Scelerāte. Usus: Memoriam meī pie inviolāteque servātō."}
+{"id":"html:PIETAS","headword":"PĬĔTAS","text":"PĬĔTAS, ātis, f. Accomplissement des devoirs envers les dieux, les père et mère; piété, affection, religion. Epith. Clāra et in omnibus grāta; commemorābilis, dīvīna, eximia, immūnis, incrēdibilis, īnsignis, jūcunda, magna, mīra, nimia, pār, præsens, singulāris, summa, tacita. Usus: Pietas est justitia ergā DEUM et parentēs, la piété, c’est la justice envers DIEU et les parents. Pietas est, per quam sanguine conjunctīs officium et dīligens tribuitur cultus. Pietas, sānctitās, religiō. Vir summa pietāte. Pietātem præstāre alterī. Pietāte pectora omnium imbuit. Vultū sæpe læditur pietas, souvent un regard suffit pour blesser la piété filiale. Pietas fundāmentum omnium virtūtum, DEUM plācātum efficit. Gravissimum pietātis nomen."}

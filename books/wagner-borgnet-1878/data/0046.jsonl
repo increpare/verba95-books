@@ -1,450 +1,210 @@
-{"id":"gallico:7505","headword":"RENAÎTRE","text":"RENAÎTRE, Renāscor, exorior, renovor."}
-{"id":"gallico:7506","headword":"RENARD","text":"RENARD, Vulpēs."}
-{"id":"gallico:7507","headword":"RENCONTRE","text":"RENCONTRE, Concursiō, concursus, cōnflīctus, effūsiō hominum."}
-{"id":"gallico:7508","headword":"A la rencontre","text":"A la rencontre, Obviam."}
-{"id":"gallico:7509","headword":"Rencontrer","text":"Rencontrer, Reperio, inveniō, occurro."}
-{"id":"gallico:7510","headword":"Rencontrer (se)","text":"Rencontrer (se), Conveniō, coeō, congregor."}
-{"id":"gallico:7511","headword":"RENDRE","text":"RENDRE, Reddō, restituō, refero."}
-{"id":"gallico:7512","headword":"Se rendre au vainqueur","text":"Se rendre au vainqueur, Ditiōnī victōris me permittō; dēdō me victōrī."}
-{"id":"gallico:7513","headword":"Se rendre à, aller vers","text":"Se rendre à, aller vers, Dēveniō, veniō, perveniō."}
-{"id":"gallico:7514","headword":"Se rendre qque part","text":"Se rendre qque part, Proficiscor."}
-{"id":"gallico:7515","headword":"RENFERMER","text":"RENFERMER, Contineō, comprehendō, complector, inclūdō."}
-{"id":"gallico:7516","headword":"RENFORT","text":"RENFORT, Subsidium, auxilium."}
-{"id":"gallico:7517","headword":"RENIER","text":"RENIER, Abnegō, pernegō, retractō, renuō, recūsō."}
-{"id":"gallico:7518","headword":"RENOM","text":"RENOM, Laus, præcōnium, glōria, splendor, celebrātiō, laudātiō."}
-{"id":"gallico:7519","headword":"Renom (mauvais)","text":"Renom (mauvais), Īnfāmia, dēdecus, sinistra fāma, probrum, labēs, ignōminia."}
-{"id":"gallico:7520","headword":"Il s’est acquis pār cette action un renom perpétuel","text":"Il s’est acquis par cette action un renom perpétuel, Eo factō immortālitātem est cōnsecūtus."}
-{"id":"gallico:7521","headword":"RENOMMÉE","text":"RENOMMÉE, Fāma, opīniō, exīstimātiō, nomen, nōminis celebritās, rumor."}
-{"id":"gallico:7522","headword":"Chercher la renommée","text":"Chercher la renommée, Fāmam captō."}
-{"id":"gallico:7523","headword":"Prendre soin de sa renommée","text":"Prendre soin de sa renommée, Fāmæ meæ cōnsulō."}
-{"id":"gallico:7524","headword":"Acquérir de la renommée","text":"Acquérir de la renommée, Fāmam cōnsequor nōnnūllam."}
-{"id":"gallico:7525","headword":"Perdre beaucoup de sa renommée","text":"Perdre beaucoup de sa renommée, Multum de bona fāma āmittō."}
-{"id":"gallico:7526","headword":"RENOUVELLEMENT","text":"RENOUVELLEMENT, Renovātio, redintegrātiō, īnstaurātiō."}
-{"id":"gallico:7527","headword":"Renouveler","text":"Renouveler, Innovō, renovō, novum faciō, redintegrō, īnstaurō, iterō."}
-{"id":"gallico:7528","headword":"Se renouveler","text":"Se renouveler, Refricō."}
-{"id":"gallico:7529","headword":"Renouvelé","text":"Renouvelé, Renovātus."}
-{"id":"gallico:7530","headword":"RENTRER","text":"RENTRER, Remigrō, redeō, remeō."}
-{"id":"gallico:7531","headword":"RENVERSEMENT","text":"RENVERSEMENT, Perversitās."}
-{"id":"gallico:7532","headword":"Renverser","text":"Renverser, Labefaciō, subruo, prōsternō, afflīgō, frangō, labefactō, dissolvō, conquasso, pervertō, subvertō, perimō, dēleō."}
-{"id":"gallico:7533","headword":"RENVOYER","text":"RENVOYER, Remittō."}
-{"id":"gallico:7534","headword":"REPAÎTRE son esprit de choses agréables","text":"REPAÎTRE son esprit de choses agréables, Mente variās voluptātēs contrectō."}
-{"id":"gallico:7535","headword":"RÉPANDRE","text":"RÉPANDRE, Diffundō, dispergō, īnstīllō, effundō, fundō, spargo."}
-{"id":"gallico:7536","headword":"Répandre (autour)","text":"Répandre (autour), Circumfundō, ambiō."}
-{"id":"gallico:7537","headword":"Répandre çà et là","text":"Répandre çà et là, Dispergō, disjicio, dissipo, īnspergō, respergo."}
-{"id":"gallico:7538","headword":"Répandre (se)","text":"Répandre (se), Dīmānō, prōfluō."}
-{"id":"gallico:7539","headword":"Se répandre en injures","text":"Se répandre en injures, Maledicta in aliquem congerō."}
-{"id":"gallico:7540","headword":"Trè̄s répandu","text":"Très répandu, Pervagātus, dīvulgātus."}
-{"id":"gallico:7541","headword":"RÉPARATION (excūse)","text":"RÉPARATION (excuse), Satisfactiō, pūrgātiō."}
-{"id":"gallico:7542","headword":"Réparer","text":"Réparer, Sarciō, reficiō, restituō, obmōlior."}
-{"id":"gallico:7543","headword":"Réparer (Expier)","text":"— (Expier), Expiō."}
-{"id":"gallico:7544","headword":"RÉPARTITION","text":"RÉPARTITION, Partītiō, dīvīsio, tribūtiō."}
-{"id":"gallico:7545","headword":"Répartir","text":"Répartir, Tribuō, partior, dīvidō."}
-{"id":"gallico:7546","headword":"Répartiteur","text":"Répartiteur, Partītor."}
-{"id":"gallico:7547","headword":"RĒPĀS","text":"REPAS, Convīvium, epulæ, accubātio epulāris amīcōrum."}
-{"id":"gallico:7548","headword":"Donner un rēpās","text":"Donner un repas, Convīvor, convīvium agō, epulum do."}
-{"id":"gallico:7549","headword":"REPENTIR","text":"REPENTIR, Pœnitentia, dolor ob admissa peccāta."}
-{"id":"gallico:7550","headword":"SE REPENTIR","text":"SE REPENTIR, Pœnitet, tædet, piget me."}
-{"id":"gallico:7551","headword":"RÉPERCUSSION","text":"RÉPERCUSSION, Repercussiō."}
-{"id":"gallico:7552","headword":"Répercuter","text":"Répercuter, Repercutiō."}
-{"id":"gallico:7553","headword":"RÉPÉTITION","text":"RÉPÉTITION, Repetītiō, iterātiō."}
-{"id":"gallico:7554","headword":"Répéter","text":"Répéter, Repetō."}
-{"id":"gallico:7555","headword":"REPLACER","text":"REPLACER, Repōnō, collocō."}
-{"id":"gallico:7556","headword":"REPLIER","text":"REPLIER, Replicō."}
-{"id":"gallico:7557","headword":"RÉPLQIUER","text":"RÉPLQIUER, Respondeō."}
-{"id":"gallico:7558","headword":"RÉPONSE","text":"RÉPONSE, Respōnsiō, responsum."}
-{"id":"gallico:7559","headword":"Répondre","text":"Répondre, Respondeō, responsum do, refero, rescrībō."}
-{"id":"gallico:7560","headword":"Répondre pār écrit","text":"Répondre par écrit, Rescrībō, litterīs respondeō."}
-{"id":"gallico:7561","headword":"RÉPONDANT","text":"RÉPONDANT, Spōnsor."}
-{"id":"gallico:7562","headword":"REPORTER sur qqn","text":"REPORTER sur qqn, Ad aliquem trānsfundō."}
-{"id":"gallico:7563","headword":"REPOS","text":"REPOS, Requiēs, quiēs, tranquillitās, ōtium, vacātio, vacuum tempus."}
-{"id":"gallico:7564","headword":"Troubler lē repos","text":"Troubler le repos, Ōtium perturbō."}
-{"id":"gallico:7565","headword":"Reposer","text":"Reposer, Relaxō, remittō."}
-{"id":"gallico:7566","headword":"Reposer sur","text":"Reposer sur, Nitor, ēnītor."}
-{"id":"gallico:7567","headword":"Se reposer","text":"Se reposer, Quiēscō, ōtior, requiēscō, consīdo, dēsino."}
-{"id":"gallico:7568","headword":"Se reposer de temps en temps","text":"Se reposer de temps en temps, Interquiēscō."}
-{"id":"gallico:7569","headword":"Qui est en repos","text":"Qui est en repos, Quiētus, tranquillus."}
-{"id":"gallico:7570","headword":"En repos","text":"En repos, Quiēte, tranquille."}
-{"id":"gallico:7571","headword":"REPOUSSER","text":"REPOUSSER, Prōpulsō, repellō, arceō, dēpellō, āmoveō, prōpellō, extrūdō, ejicio, exclūdō, prohibeō, extendō, portās alicui claudo."}
-{"id":"gallico:7572","headword":"Repousser en jūrant","text":"Repousser en jurant, Ējerō, ejūrō."}
-{"id":"gallico:7573","headword":"REPOUSSER (croître de nouveau)","text":"REPOUSSER (croître de nouveau), Renāscor, renovor, recrescō, rūrsum crēscō."}
-{"id":"gallico:7574","headword":"REPRENDRE","text":"REPRENDRE, Recipiō, recuperō, repetō."}
-{"id":"gallico:7575","headword":"REPRENDRE (Réprimander)","text":"— (Réprimander), Reprehendō, vitupero, carpō, objurgo."}
-{"id":"gallico:7576","headword":"REPRÉSENTATION","text":"REPRÉSENTATION, Dēscrīptiō, figūra, dēsignātio."}
-{"id":"gallico:7577","headword":"Représentation (de théâtre)","text":"Représentation (de théâtre), Commissiō."}
-{"id":"gallico:7578","headword":"Représenter (se) dāns l’esprit","text":"Représenter (se) dans l’esprit, Mente mihi aliquid dēpingō, repræsentō."}
-{"id":"gallico:7579","headword":"RÉPRIMANDE","text":"RÉPRIMANDE, Reprehēnsiō, vituperātio, objurgātio, castīgātiō."}
-{"id":"gallico:7580","headword":"Réprimander","text":"Réprimander, Reprehendō, corripiō, objurgo, castīgō."}
-{"id":"gallico:7581","headword":"RÉPRIMER","text":"RÉPRIMER, Reprimō, coerceō, comprimo, cohibeo, refrēnō, contineō, domō."}
-{"id":"gallico:7582","headword":"Qui réprime","text":"Qui réprime, Repressor."}
-{"id":"gallico:7583","headword":"REPRISES (à plusieurs)","text":"REPRISES (à plusieurs), Identidem."}
-{"id":"gallico:7584","headword":"REPROCHE","text":"REPROCHE, Vituperātio, reprehēnsiō, exprobrātiō, nota, dēdecus."}
-{"id":"gallico:7585","headword":"Il a encouru un reproche","text":"Il a encouru un reproche, In dēdecus incurrit."}
-{"id":"gallico:7586","headword":"Je ne lui ai pas adressé lē moindre reproche","text":"Je ne lui ai pas adressé le moindre reproche, Eum ne graviōre quidem verbulo compellāvī."}
-{"id":"gallico:7587","headword":"Il m’a accablé de reproches","text":"Il m’a accablé de reproches, Probrīs omnibus me vexāvit."}
-{"id":"gallico:7588","headword":"REPROCHER","text":"REPROCHER, Exprobo; crīmen in aliquem conjicio, cōnferō."}
-{"id":"gallico:7589","headword":"RÉPROUVER","text":"RÉPROUVER, Reprobo, improbō, rejiciō."}
-{"id":"gallico:7590","headword":"RÉPUBLIQUE","text":"RÉPUBLIQUE, Respublica."}
-{"id":"gallico:7591","headword":"RÉPUTATION","text":"RÉPUTATION, Honor, exīstimātiō, fāma."}
-{"id":"gallico:7592","headword":"Il y va de ma réputation","text":"Il y va de ma réputation, Agitur exīstimātiō."}
-{"id":"gallico:7593","headword":"Nuire à la réputation","text":"Nuire à la réputation, Splendōrī nōminis jactūram afferō."}
-{"id":"gallico:7594","headword":"Détruire la réputation","text":"Détruire la réputation, Laudēs alterius obscūrō."}
-{"id":"gallico:7595","headword":"Veiller à sa réputation","text":"Veiller à sa réputation, Existimātiōnī cōnsulō."}
-{"id":"gallico:7596","headword":"Être en danger de perdre sa réputation","text":"Être en danger de perdre sa réputation, In discrīmen existimātiōnis veniō."}
-{"id":"gallico:7597","headword":"RÉSERVE","text":"RÉSERVE, Exceptiō."}
-{"id":"gallico:7598","headword":"Mettre en réserve","text":"Mettre en réserve, Reservō, servō, cōnservō, recondō."}
-{"id":"gallico:7599","headword":"RÉSERVE (Militaire)","text":"— (Militaire), Mīles, cōpiæ, cohortēs subsidiāriæ."}
-{"id":"gallico:7600","headword":"De la réserve","text":"De la réserve, Subsidiārius."}
-{"id":"gallico:7601","headword":"RÉSERVE (Retenue)","text":"— (Retenue), Temperantia, modestia, moderātiō, continentia, verēcundia, ingenuitās."}
-{"id":"gallico:7602","headword":"Réservé","text":"Réservé, Temperātus, temperans, moderātus, verēcundus, prūdēns."}
-{"id":"gallico:7603","headword":"Avec réserve","text":"Avec réserve, Verēcunde, pudenter."}
-{"id":"gallico:7604","headword":"RÉSIDENCE","text":"RÉSIDENCE, Sedēs, domicilium."}
-{"id":"gallico:7605","headword":"Résider","text":"Résider, Habitō, domicilium habeō."}
-{"id":"gallico:7606","headword":"RÉSIGNATION","text":"RÉSIGNATION, Patientia, tolerantia."}
-{"id":"gallico:7607","headword":"Avec résignation","text":"Avec résignation, Patienter, sēdāte, tranquille, æquō animō."}
-{"id":"gallico:7608","headword":"Résigner","text":"Résigner, Resignō."}
-{"id":"gallico:7609","headword":"Se résigner à","text":"Se résigner à, Mihi persuadeo."}
-{"id":"gallico:7610","headword":"RÉSIPISCENCE (venir à)","text":"RÉSIPISCENCE (venir à), Resipīscō."}
-{"id":"gallico:7611","headword":"RÉSISTANCE","text":"RÉSISTANCE, Retractātiō."}
-{"id":"gallico:7612","headword":"Résister","text":"Résister, Obsistō, resistō, a cōnātū repellō, repugnō, adversor, reluctor."}
-{"id":"gallico:7613","headword":"RÉSOLUTION","text":"RÉSOLUTION, Prōpositum, cōnsilium."}
-{"id":"gallico:7614","headword":"Persister dāns sa résolution","text":"Persister dans sa résolution, Permaneō in prōpositō."}
-{"id":"gallico:7615","headword":"Changer de résolution","text":"Changer de résolution, Dēcēdō de sententia."}
-{"id":"gallico:7616","headword":"Résolu","text":"Résolu, Constans."}
-{"id":"gallico:7617","headword":"Je suis résolu à","text":"Je suis résolu à, Dēcrēvī, me....; certum mihi est, dēcrētum mihi est, animō prōposuī."}
-{"id":"gallico:7618","headword":"Résolûment","text":"Résolûment, Obstināte."}
-{"id":"gallico:7619","headword":"RÉSONNER","text":"RÉSONNER, Sonō, sonum reddō, cōnsonō, personō."}
-{"id":"gallico:7620","headword":"RESPECT","text":"RESPECT, Observantia, venerātio, cultus, reverentia, honor."}
-{"id":"gallico:7621","headword":"Respecter","text":"Respecter, Vereor, observō, colō, revereor."}
-{"id":"gallico:7622","headword":"Respectueux","text":"Respectueux, Venerābundus, perfūsus honōre."}
-{"id":"gallico:7623","headword":"RESPIRATION","text":"RESPIRATION, Anhēlitus, spīritus, respīrātiō, spīrātiō."}
-{"id":"gallico:7624","headword":"Respīrer","text":"Respirer, Anhēlō, spīrō, respīrō."}
-{"id":"gallico:7625","headword":"Respirable","text":"Respirable, Spīrābilis, flābilis."}
-{"id":"gallico:7626","headword":"RESSEMBLANCE","text":"RESSEMBLANCE, Similitūdō."}
-{"id":"gallico:7627","headword":"Ressembler","text":"Ressembler, Similis sum, ad similitūdinem accēdō."}
-{"id":"gallico:7628","headword":"Ils se ressemblent comme deux gouttes d’eau","text":"Ils se ressemblent comme deux gouttes d’eau, Ōvum ovo similius nōn est (Prov.)."}
-{"id":"gallico:7629","headword":"RESSENTIR","text":"RESSENTIR, Sentiō."}
-{"id":"gallico:7630","headword":"RESSERRER","text":"RESSERRER, Cōnstringō, stringō, vexo, arcto, conclūdō, coarctō, cōnstīpō."}
-{"id":"gallico:7631","headword":"Resserré","text":"Resserré, Contractus, brevis, adstrictus."}
-{"id":"gallico:7632","headword":"RESSOURCES","text":"RESSOURCES, Opes, facultātēs, cōpiæ."}
-{"id":"gallico:7633","headword":"RESSOUVENIR","text":"RESSOUVENIR, Recognitio, recēnsiō."}
-{"id":"gallico:7634","headword":"Se ressouvenir","text":"Se ressouvenir, Meminī, commemini."}
-{"id":"gallico:7635","headword":"RESSUSCITER","text":"RESSUSCITER, Revīvisco, in vītam redeō."}
-{"id":"gallico:7636","headword":"RESTAURER","text":"RESTAURER, Reficiō, restituō, recreō."}
-{"id":"gallico:7637","headword":"RESTĒS","text":"RESTES, Reliquiæ, residua."}
-{"id":"gallico:7638","headword":"Du reste","text":"Du reste, Aliōquī, aliōquin, alias, cæteroquin, cæterum."}
-{"id":"gallico:7639","headword":"Rester","text":"Rester, Permaneō, maneō, commoror, restō, stō, resideō."}
-{"id":"gallico:7640","headword":"Rester chez soi","text":"Rester chez soi, Domī me teneō."}
-{"id":"gallico:7641","headword":"Qu’il reste bien entendu","text":"Qu’il reste bien entendu, Illud maneat."}
-{"id":"gallico:7642","headword":"Restant","text":"Restant, Reliquus, residuus, rejectus."}
-{"id":"gallico:7643","headword":"Ce qui reste","text":"Ce qui reste, Subsecīvus."}
-{"id":"gallico:7644","headword":"RESTITUER","text":"RESTITUER, Retribuō, refero, rependō, restituō."}
-{"id":"gallico:7645","headword":"RESTRICTION","text":"RESTRICTION, Exceptiō."}
-{"id":"gallico:7646","headword":"RÉSULTAT","text":"RÉSULTAT, Exitus, fīnis, terminus."}
-{"id":"gallico:7647","headword":"Résulter","text":"Résulter, Prōveniō."}
-{"id":"gallico:7648","headword":"RÉTABLISSEMENT","text":"RÉTABLISSEMENT, Redintegrātiō, restitūtiō, reparātiō, renovātio."}
-{"id":"gallico:7649","headword":"Rétablir","text":"Rétablir, Restituō, repōnō, īnstaurō, reparō, redintegrō, sanciō, reficiō, recreō."}
-{"id":"gallico:7650","headword":"Rétablir (se)","text":"Rétablir (se), Convalēscō, cōnsānēscō, sānus fīō, valentior fīō, ex morbō ēvādō, morbō levor, resurgō."}
-{"id":"gallico:7651","headword":"Rétabli (être)","text":"Rétabli (être), Convalēscere."}
-{"id":"gallico:7652","headword":"RETARD","text":"RETARD, Mora, retardātiō, impedīmentum, cūnctātiō, tarditās, dīlātiō."}
-{"id":"gallico:7653","headword":"Sans retard","text":"Sans retard, Sine mora, abjecta cunctātiōne."}
-{"id":"gallico:7654","headword":"Être en retard","text":"Être en retard, Morās trahō, tardō."}
-{"id":"gallico:7655","headword":"Ne point souffrir de retard","text":"Ne point souffrir de retard, Dīlātiōnem nōn recipiō."}
-{"id":"gallico:7656","headword":"Retarder","text":"Retarder, Retardō, moror, moram afferō, impedīmentum afferō, differō."}
-{"id":"gallico:7657","headword":"RETENTIR","text":"RETENTIR, Resonō, sonum refero, sonō, personō, percrepō, recinō."}
-{"id":"gallico:7658","headword":"Retentissant","text":"Retentissant, Clārisonus, clare sonans, canōrus, horrisonus."}
-{"id":"gallico:7659","headword":"RETENUE","text":"RETENUE, Cf. Réserve."}
-{"id":"gallico:7660","headword":"Avec retenue","text":"Avec retenue, Temperanter."}
-{"id":"gallico:7661","headword":"Qui est sans retenue","text":"Qui est sans retenue, Immodestus, parum modestus, expers modestiæ."}
-{"id":"gallico:7662","headword":"Sans retenue","text":"Sans retenue, Effūse, large, prōlixe."}
-{"id":"gallico:7663","headword":"Avoir de la retenue","text":"Avoir de la retenue, Verēcundor, pudōre dēterreor, ērubēscō."}
-{"id":"gallico:7664","headword":"Retenir","text":"Retenir, Teneō, retineō, moror, inhæreō, inhibeō, cohibeo, coerceō."}
-{"id":"gallico:7665","headword":"Action de retenir","text":"Action de retenir, Inhibitiō."}
-{"id":"gallico:7666","headword":"RETIRER","text":"RETIRER, Retrahō."}
-{"id":"gallico:7667","headword":"Retirer de dessous","text":"Retirer de dessous, Subdūcō, removeō, subtrahō."}
-{"id":"gallico:7668","headword":"Se retirer","text":"Se retirer, Recēdō, abeō, discēdō."}
-{"id":"gallico:7669","headword":"Se retirer chez soi","text":"Se retirer chez soi, Capesso me domum."}
-{"id":"gallico:7670","headword":"Retiré","text":"Retiré, Penetrālis."}
-{"id":"gallico:7671","headword":"RETOMBER","text":"RETOMBER, Recido, redundō."}
-{"id":"gallico:7672","headword":"Faire retomber sur qqn","text":"Faire retomber sur qqn, Trānsferō in aliquem."}
-{"id":"gallico:7673","headword":"RETORS","text":"RETORS, Veterātōrius."}
-{"id":"gallico:7674","headword":"RETOUCHER son discours","text":"RETOUCHER son discours, Ōrātiōnem emendō."}
-{"id":"gallico:7675","headword":"RETOUR","text":"RETOUR, Regressiō, regressus, reditus, reditiō, reversus."}
-{"id":"gallico:7676","headword":"En retour","text":"En retour, Mūtue, mūtuō."}
-{"id":"gallico:7677","headword":"Retourner","text":"Retourner, Redeō, reverto, reveniō."}
-{"id":"gallico:7678","headword":"RÉTRACTER (se)","text":"RÉTRACTER (se), Palinōdiam canō, retexō ōrātiōnem."}
-{"id":"gallico:7679","headword":"RETRAITE","text":"RETRAITE, Latibulum, receptus, perfugium, sēcessus."}
-{"id":"gallico:7680","headword":"RETRAITE (Du combat)","text":"— (Du combat), Āvocātio a pugna."}
-{"id":"gallico:7681","headword":"Couper la retraite aux ennemis","text":"Couper la retraite aux ennemis, Excipiō ex fuga hostem."}
-{"id":"gallico:7682","headword":"Aimer la retraite","text":"Aimer la retraite, Latebrīs me involvō."}
-{"id":"gallico:7683","headword":"RETRANCHEMENT","text":"RETRANCHEMENT, Prōpugnāculum."}
-{"id":"gallico:7684","headword":"Retrancher (fortifier)","text":"Retrancher (fortifier), Obvallō, circumvāllō, munio, firmō."}
-{"id":"gallico:7685","headword":"Retrancher (Soustraire)","text":"— (Soustraire), Dēpāscō, recido, minuō, dētrahō, dēlībō, resecō, dērogō, dēferō, auferō, dēcerpō, amputō."}
-{"id":"gallico:7686","headword":"RÉTRÉCIR","text":"RÉTRÉCIR, Coangustō, coarctō."}
-{"id":"gallico:7687","headword":"RÉTROGRADER","text":"RÉTROGRADER, Regredior, pedem refero."}
-{"id":"gallico:7688","headword":"RETS","text":"RETS, Rēte, laqueus, cassis, casses."}
-{"id":"gallico:7689","headword":"RÉUNION","text":"RÉUNION, Corona, cœtus, societās, sodālitās, collegium, sodālitium, collēctiō, congregātiō."}
-{"id":"gallico:7690","headword":"Réunir","text":"Réunir, Compōnō, conjungō, coagmentō, cōnstruō, conglūtinō, congregō, misceō, colligō."}
-{"id":"gallico:7691","headword":"Réunir (se)","text":"Réunir (se), Colō, conveniō, adjungor, congredior."}
-{"id":"gallico:7692","headword":"REVANCHE (prendre sa)","text":"REVANCHE (prendre sa), Clādem reddō."}
-{"id":"gallico:7693","headword":"RÈVE","text":"RÈVE, Somnium, visio, vīsum."}
-{"id":"gallico:7694","headword":"Rèver","text":"Rèver, Somniō."}
-{"id":"gallico:7695","headword":"Ne rèver que batailles","text":"Ne rèver que batailles, Nihil nisi prœlium cōgitō."}
-{"id":"gallico:7696","headword":"RÉVEILLER","text":"RÉVEILLER, E somnō excitō."}
-{"id":"gallico:7697","headword":"Réveiller (se)","text":"Réveiller (se), Ēvigilō."}
-{"id":"gallico:7698","headword":"Je me suis réveillé plūs tôt que de coutume","text":"Je me suis réveillé plus tôt que de coutume, Mātūrius me somnus relīquit."}
-{"id":"gallico:7699","headword":"RÉVÉ̄LER","text":"RÉVÉLER, Indicō, cōnfiteor, expōnō, patefaciō, in lūcem prōferō, dīvulgō, profiteor."}
-{"id":"gallico:7700","headword":"REVENDICATION","text":"REVENDICATION, Vindiciæ."}
-{"id":"gallico:7701","headword":"Revendiquer","text":"Revendiquer, Vindicō, vindictam sūmō, tueor, repetō, reposco, persequor."}
-{"id":"gallico:7702","headword":"REVENIR","text":"REVENIR, Reverto, revertor, reveniō, redeō."}
-{"id":"gallico:7703","headword":"Revenir à soi","text":"Revenir à soi, Animum colligō."}
-{"id":"gallico:7704","headword":"Revenons aux motifs abandonnés","text":"Revenons aux motifs abandonnés, Revertāmur ad calculōs quōs abjēcimus."}
-{"id":"gallico:7705","headword":"Cēlā revient au mê̄mē","text":"Cela revient au même, Ea opīniō eōdem recidit, revolvitur."}
-{"id":"gallico:7706","headword":"Revenu","text":"Revenu, Reditus."}
-{"id":"gallico:7707","headword":"RÉVÉRER","text":"RÉVÉRER, Revereor, colō, veneror."}
-{"id":"gallico:7708","headword":"REVERS","text":"REVERS, Offēnsiō, incommodum, dētrīmentum, molestia, calamitās."}
-{"id":"gallico:7709","headword":"REVÊTIR","text":"REVÊTIR, Induō, vestiō, indūcō, tegō, ornō."}
-{"id":"gallico:7710","headword":"REVOIR","text":"REVOIR, Retractō, revocō."}
-{"id":"gallico:7711","headword":"RÉVOLTE","text":"RÉVOLTE, Rebelliō, sēditiō, sēcessiō, tumultus, dēfectus, dēfectiō."}
-{"id":"gallico:7712","headword":"RÉVOLUTION","text":"RÉVOLUTION, Tumultus, perturbātiō, cōnfūsiō."}
-{"id":"gallico:7713","headword":"REVUE rapide","text":"REVUE rapide, Percursiō."}
-{"id":"gallico:7714","headword":"Passer en revue","text":"Passer en revue, Percēnseō, recēnseō, percurrō."}
-{"id":"gallico:7715","headword":"Passer la revue","text":"Passer la revue, Exercitum lustrō."}
-{"id":"gallico:7716","headword":"RHÉ̄TORĪQUE","text":"RHÉTORIQUE, Rhētorica."}
-{"id":"gallico:7717","headword":"Rhéteur","text":"Rhéteur, Rhētor."}
-{"id":"gallico:7718","headword":"RHUME de cerveau","text":"RHUME de cerveau, Gravēdō."}
-{"id":"gallico:7719","headword":"Sujet aux rhumes","text":"Sujet aux rhumes, Gravēdinōsus."}
-{"id":"gallico:7720","headword":"RHYTHME (qui a du)","text":"RHYTHME (qui a du), Numerōsus."}
-{"id":"gallico:7721","headword":"RICHESSES","text":"RICHESSES, Dīvitiæ, ampla fortūna, summa cōpia, opes et cōpiæ."}
-{"id":"gallico:7722","headword":"Amasser dēs richesses","text":"Amasser des richesses, Opes cōnsectārī."}
-{"id":"gallico:7723","headword":"Riche","text":"Riche, Dīves, locuples, cōpiōsus, opulentus, pecūniōsus, nummātus, fortūnātus, abundans."}
-{"id":"gallico:7724","headword":"Riche (être)","text":"Riche (être), Opibus abundō."}
-{"id":"gallico:7725","headword":"Riche (Fécond)","text":"— (Fécond), Ūber, fēcundus, fertilis, abundans, cōpiōsus, pinguis."}
-{"id":"gallico:7726","headword":"Richement","text":"Richement, Pretiōse, ēleganter."}
-{"id":"gallico:7727","headword":"RĪDE","text":"RIDE, Rūga."}
-{"id":"gallico:7728","headword":"Rider","text":"Rider, Corrūgo."}
-{"id":"gallico:7729","headword":"Rīdé","text":"Ridé, Rūgōsus."}
-{"id":"gallico:7730","headword":"RIDEAU","text":"RIDEAU, Cortīna."}
-{"id":"gallico:7731","headword":"RĪDICULĒ","text":"RIDICULE, Dērīdiculum, irrīsiō."}
-{"id":"gallico:7732","headword":"Rīdicule (adj.)","text":"Ridicule (adj.), Rīdiculus, joculāris."}
-{"id":"gallico:7733","headword":"Ridiculiser","text":"Ridiculiser, Dērīdeō, irrīdeō."}
-{"id":"gallico:7734","headword":"RIĒN","text":"RIEN, Nihil, nihilum, nīl."}
-{"id":"gallico:7735","headword":"Ne riēn laisser","text":"Ne rien laisser, Ne vestīgium reī est reliquum, ne minimam rem fēcit reliquam."}
-{"id":"gallico:7736","headword":"Ne riēn avoir","text":"Ne rien avoir, Nihil est in manu."}
-{"id":"gallico:7737","headword":"Je n’eûs riēn de plūs pressé que, de plūs à cœur que","text":"Je n’eûs rien de plus pressé que, de plus à cœur que, Nihil mihi potius fuit, quam ut."}
-{"id":"gallico:7738","headword":"Riēn encore","text":"Rien encore, Nihildum, nōn adhūc, nondum quidquam."}
-{"id":"gallico:7739","headword":"Riēn n’est si","text":"Rien n’est si, Nihil tam..... quam."}
-{"id":"gallico:7740","headword":"Il n’est riēn de si","text":"Il n’est rien de si, Nihil tam ... est, cujus...."}
-{"id":"gallico:7741","headword":"Je ne hais riēn tant que","text":"Je ne hais rien tant que, Nihil acerbius odi quam...."}
-{"id":"gallico:7742","headword":"UN RIĒN","text":"UN RIEN, Hilum, naucīs, rēs nihili."}
-{"id":"gallico:7743","headword":"C’était un riēn","text":"C’était un rien, Parva rēs erat."}
-{"id":"gallico:7744","headword":"Pour un riēn","text":"Pour un rien, De nihilo."}
-{"id":"gallico:7745","headword":"Dīre dēs riens","text":"Dire des riens, Nugor, jocor, lūdō, nūgas agō, nūgāx sum."}
-{"id":"gallico:7746","headword":"Diseur de riens","text":"Diseur de riens, Nūgātor, nūgāx."}
-{"id":"gallico:7747","headword":"RIGUEUR","text":"RIGUEUR, Inclēmentia, dūritās."}
-{"id":"gallico:7748","headword":"Rigoureux","text":"Rigoureux, Inclēmēns, asper."}
-{"id":"gallico:7749","headword":"Rigoureusement","text":"Rigoureusement, Inclēmenter, sevēre, austēre, stōice, stricte."}
-{"id":"gallico:7750","headword":"RIRE","text":"RIRE, Cachinnātiō, cachinnus, rīsus."}
-{"id":"gallico:7751","headword":"Exciter lē rire","text":"Exciter le rire, Cachinnum commoveō."}
-{"id":"gallico:7752","headword":"RISÉE (être l’objet de la)","text":"RISÉE (être l’objet de la), Lūdibriō esse aliīs, lūdibriō habērī."}
-{"id":"gallico:7753","headword":"Rire","text":"Rire, Rīdeō, rīsum edo."}
-{"id":"gallico:7754","headword":"Rire aux éclats","text":"Rire aux éclats, Cachinnor, solutius rīdeō."}
-{"id":"gallico:7755","headword":"Risible","text":"Risible, Rīdiculus, joculāris."}
-{"id":"gallico:7756","headword":"D’ūne façon risible","text":"D’une façon risible, Rīdicule."}
-{"id":"gallico:7757","headword":"En riant","text":"En riant, Per jocum, jocī causa."}
-{"id":"gallico:7758","headword":"RISQUES (courir dēs)","text":"RISQUES (courir des), Perīclitor."}
-{"id":"gallico:7759","headword":"Avec risque","text":"Avec risque, Perīculōse, cum perīculō."}
-{"id":"gallico:7760","headword":"RĪTE","text":"RITE, Rītus."}
-{"id":"gallico:7761","headword":"RIVAGE","text":"RIVAGE, Littus, ora, ripa."}
-{"id":"gallico:7762","headword":"De rivage","text":"De rivage, Littoreus."}
-{"id":"gallico:7763","headword":"RIVALITÉ","text":"RIVALITÉ, Rīvālitas, æmulātiō."}
-{"id":"gallico:7764","headword":"Rivaliser","text":"Rivaliser, Æmulor, invideo."}
-{"id":"gallico:7765","headword":"Rival","text":"Rival, Æmulus, competitor."}
-{"id":"gallico:7766","headword":"RĪVE","text":"RIVE, Ripa, littus, ora."}
-{"id":"gallico:7767","headword":"RIVIÈRE","text":"RIVIÈRE, Prōfluens, fluvius, flūmen, torrens."}
-{"id":"gallico:7768","headword":"ROBE","text":"ROBE, Stola."}
-{"id":"gallico:7769","headword":"RŌBUSTĒ","text":"ROBUSTE, Valens, validus, fortis, rōbustus, lacertōsus."}
-{"id":"gallico:7770","headword":"ROCAILLEUX","text":"ROCAILLEUX, Saxōsus."}
-{"id":"gallico:7771","headword":"ROCHE","text":"ROCHE, Petra, rūpēs."}
-{"id":"gallico:7772","headword":"Rocher","text":"Rocher, Saxum, silex, lapis, rūpēs, cautēs."}
-{"id":"gallico:7773","headword":"ROI","text":"ROI, Rēx, princeps."}
-{"id":"gallico:7774","headword":"Être roi","text":"Être roi, Rēgnō, imperō, dominō."}
-{"id":"gallico:7775","headword":"Royal","text":"Royal, Rēgius, rēgālis, basilicus, splendidus, magnificus."}
-{"id":"gallico:7776","headword":"Maison royale","text":"Maison royale, Rēgia, domus rēgia."}
-{"id":"gallico:7777","headword":"Royalement","text":"Royalement, Rēgie, more regiō."}
-{"id":"gallico:7778","headword":"ROYAUME","text":"ROYAUME, Rēgnum."}
-{"id":"gallico:7779","headword":"ROYAUTÉ","text":"ROYAUTÉ, Rēgnum, principātus, dominātus."}
-{"id":"gallico:7780","headword":"ROITELET","text":"ROITELET, Rēgulus."}
-{"id":"gallico:7781","headword":"ROIDE","text":"ROIDE, Rigidus, dūrus, austērus."}
-{"id":"gallico:7782","headword":"Être roide","text":"Être roide, Rigeō, conglacio, congelō."}
-{"id":"gallico:7783","headword":"RÔLE (s’acquitter trè̄s bien de son)","text":"RÔLE (s’acquitter très bien de son), Personam ēgregie gero, tueor."}
-{"id":"gallico:7784","headword":"ROND","text":"ROND, Circulus, orbis, ambitus."}
-{"id":"gallico:7785","headword":"Rond (adj.)","text":"Rond (adj.), Rotundus."}
-{"id":"gallico:7786","headword":"RONFLER","text":"RONFLER, Stertō."}
-{"id":"gallico:7787","headword":"RONGER","text":"RONGER, Arrōdō, ērōdo, peredō."}
-{"id":"gallico:7788","headword":"RŌSE","text":"ROSE, Rosa."}
-{"id":"gallico:7789","headword":"ROSEAU","text":"ROSEAU, Arundō, canna."}
-{"id":"gallico:7790","headword":"Roseau (à écrire)","text":"Roseau (à écrire), Calamus."}
-{"id":"gallico:7791","headword":"ROSÉE","text":"ROSÉE, Rōs."}
-{"id":"gallico:7792","headword":"RÔTI","text":"RÔTI, Assus, torridus, āridus."}
-{"id":"gallico:7793","headword":"ROUE","text":"ROUE, Rota, orbis."}
-{"id":"gallico:7794","headword":"ROUGEUR","text":"ROUGEUR, Rubor."}
-{"id":"gallico:7795","headword":"Rougir","text":"Rougir, Rubeō, ērubēscō."}
-{"id":"gallico:7796","headword":"Rougir (De honte)","text":"— (De honte), Pudet me."}
-{"id":"gallico:7797","headword":"Rouge","text":"Rouge, Ruber, rubens, rutilus."}
-{"id":"gallico:7798","headword":"ROUILLE","text":"ROUILLE, Rūbīgo, ærūgō."}
-{"id":"gallico:7799","headword":"Rouillé","text":"Rouillé, Rūbīginōsus."}
-{"id":"gallico:7800","headword":"ROULER","text":"ROULER, Volvō, convolvō, involvō, vertō, versō."}
-{"id":"gallico:7801","headword":"Faire rouler","text":"Faire rouler, Torqueō, volūtō."}
-{"id":"gallico:7802","headword":"ROUTE","text":"ROUTE, Via, iter, sēmita."}
-{"id":"gallico:7803","headword":"Faire route","text":"Faire route, Iter habeō."}
-{"id":"gallico:7804","headword":"Continuer sa route","text":"Continuer sa route, Pergō iter cœptum."}
-{"id":"gallico:7805","headword":"Se détourner de sa route","text":"Se détourner de sa route, Iter aliō flectō."}
-{"id":"gallico:7806","headword":"Se frayer ūne route","text":"Se frayer une route, Viam mihi aperiō."}
-{"id":"gallico:7807","headword":"ROUVRIR","text":"ROUVRIR, Refricō."}
-{"id":"gallico:7808","headword":"ROUX","text":"ROUX, Fulvus."}
-{"id":"gallico:7809","headword":"RUBICOND","text":"RUBICOND, Rubicundus, rubōre plēnus."}
-{"id":"gallico:7810","headword":"RUCHE","text":"RUCHE, Alveārium."}
-{"id":"gallico:7811","headword":"RUDESSE","text":"RUDESSE, Dūritia, firmitās, asperitās."}
-{"id":"gallico:7812","headword":"Rude","text":"Rude, Asper, scaber, dūrus, habēns aliquid asperitātis."}
-{"id":"gallico:7813","headword":"RUDIMENT","text":"RUDIMENT, Rudīmentum."}
-{"id":"gallico:7814","headword":"RUELLE","text":"RUELLE, Angiportus."}
-{"id":"gallico:7815","headword":"RUER SUR (se)","text":"RUER SUR (se), Me ingurgitō, irruō."}
-{"id":"gallico:7816","headword":"Se ruer sur la fortune","text":"Se ruer sur la fortune, In cōpiās me ingurgitō."}
-{"id":"gallico:7817","headword":"RUGUEUX","text":"RUGUEUX, Rūgōsus."}
-{"id":"gallico:7818","headword":"RUĪNE","text":"RUINE, Ruīna, casus, perinicies, exitium, occāsus, interitus, obitus."}
-{"id":"gallico:7819","headword":"Ruīner","text":"Ruiner, Dēstruō, dirimō, ēvertō, dēmōlior, vāstō, disperdō, dissipo, perdō, exscindō, dēvorō, exhauriō, absūmō, abligūriō."}
-{"id":"gallico:7820","headword":"Ruineux","text":"Ruineux, Ruīnōsus."}
-{"id":"gallico:7821","headword":"Être ruīné","text":"Être ruiné, Perire, concidere."}
-{"id":"gallico:7822","headword":"RUISSEAU","text":"RUISSEAU, Rīvus, rīvulus."}
-{"id":"gallico:7823","headword":"RUMEUR","text":"RUMEUR, Audītiō, rumor, pūblicus sermō, fāma."}
-{"id":"gallico:7824","headword":"RUPTŪRE","text":"RUPTURE, Abruptiō."}
-{"id":"gallico:7825","headword":"Rompre","text":"Rompre, Perrumpō, disrumpo, perfringō, vī aperiō, dēcerpō, frangō, dīvidō, distrahō, īnfringō, effringō, labefactō."}
-{"id":"gallico:7826","headword":"RUSE","text":"RUSE, Dolus, fraus, fallācia, māchina, īnsidiæ, artificium, astus, astūtia."}
-{"id":"gallico:7827","headword":"Rusé","text":"Rusé, Malitiōsus, versūtus, callidus, astūtus, vafer."}
-{"id":"gallico:7828","headword":"Un peu rusé","text":"Un peu rusé, Subdolus."}
-{"id":"gallico:7829","headword":"Avec ruse","text":"Avec ruse, Malitiōse, versūte, vafrē, callide."}
-{"id":"gallico:7830","headword":"RUSTĪQUE","text":"RUSTIQUE, Rūsticānus, rūsticus."}
-{"id":"gallico:7831","headword":"SABLE","text":"SABLE, Arēna."}
-{"id":"gallico:7832","headword":"Sablonneux","text":"Sablonneux, Arēnōsus."}
-{"id":"gallico:7833","headword":"SAC","text":"SAC, Saccus."}
-{"id":"gallico:7834","headword":"SAC (Pillage)","text":"— (Pillage), Dīreptiō, vastātio."}
-{"id":"gallico:7835","headword":"Saccager","text":"Saccager, Dēstruō, dīruō, vāstō, nullum vestīgium relinquō."}
-{"id":"gallico:7836","headword":"SACERDOCE","text":"SACERDOCE, Sacerdōtium, sacerdōtis mūnus."}
-{"id":"gallico:7837","headword":"Sacerdotal","text":"Sacerdotal, Sacerdōtālis."}
-{"id":"gallico:7838","headword":"SACRÉ","text":"SACRÉ, Sacer, religiōsus, cōnsecrātus, religiōnem habēns, sacrātus, dicātus."}
-{"id":"gallico:7839","headword":"SACRIFICE","text":"SACRIFICE, Sacrificium, sacrificātiō."}
-{"id":"gallico:7840","headword":"Sacrifice expiatoire","text":"Sacrifice expiatoire, Piāculum."}
-{"id":"gallico:7841","headword":"Faire un sacrifice","text":"Faire un sacrifice, Rem dīvīnam ad arās faciō."}
-{"id":"gallico:7842","headword":"Offrir un sacrifice en l’honneur dēs morts","text":"Offrir un sacrifice en l’honneur des morts, Parentō, justa solvō."}
-{"id":"gallico:7843","headword":"Se rendre propice pār dēs sacrificēs","text":"Se rendre propice par des sacrifices, Piō, expiō."}
-{"id":"gallico:7844","headword":"Sacrifier","text":"Sacrifier, Sacrificō, sacris operor, sacra faciō, libo, immolō, mactō, necō, interficiō."}
-{"id":"gallico:7845","headword":"Sacrifier","text":"Sacrifier, Prōpōnō, posthabeō, posteriōrem dūcō."}
-{"id":"gallico:7846","headword":"Sacrificateur","text":"Sacrificateur, Immolātor, qui sacra facit."}
-{"id":"gallico:7847","headword":"SACRILÉGĒ","text":"SACRILÉGE, Nefas."}
-{"id":"gallico:7848","headword":"SACRISTIE","text":"SACRISTIE, Sacrārium."}
-{"id":"gallico:7849","headword":"Sacristain","text":"Sacristain, Ædituus."}
-{"id":"gallico:7850","headword":"SAFRAN","text":"SAFRAN, Crocus."}
-{"id":"gallico:7851","headword":"SAGACITÉ","text":"SAGACITÉ, Sagācitās, sōlertia."}
-{"id":"gallico:7852","headword":"Sagāce","text":"Sagace, Sagāx, callidus, acūtus."}
-{"id":"gallico:7853","headword":"SAGESSE","text":"SAGESSE, Prūdentia, cōnsilium, ratiō, sapientia."}
-{"id":"gallico:7854","headword":"Dāns ta sagesse","text":"Dans ta sagesse, Prō tua prūdentia."}
-{"id":"gallico:7855","headword":"Sage","text":"Sage, Moderātus, temperātus, sapiens, prūdēns, magnī cōnsiliī."}
-{"id":"gallico:7856","headword":"Être sage","text":"Être sage, Sapiō, sapientia præditus sum."}
-{"id":"gallico:7857","headword":"Sagement","text":"Sagement, Sapienter, consīderāte, prūdenter."}
-{"id":"gallico:7858","headword":"SAILLIE","text":"SAILLIE, Facētiæ, jocī, salēs."}
-{"id":"gallico:7859","headword":"SAINTETÉ","text":"SAINTETÉ, Sānctimōnia, sānctitās, sānctitūdō."}
-{"id":"gallico:7860","headword":"Saint","text":"Saint, Augustus, religiōsus, sanctus."}
-{"id":"gallico:7861","headword":"Saintement","text":"Saintement, Pie, religiōse, sancte."}
-{"id":"gallico:7862","headword":"SAISIR","text":"SAISIR, Prehendō, prēndō, capiō, prensō, corripiō, comprehendō, teneō, capesso, petō, captō."}
-{"id":"gallico:7863","headword":"Saisir l’occasion","text":"Saisir l’occasion, Captō occāsiōnem, immineō in occāsiōnēs omnes, intentus sum in occāsiōnem."}
-{"id":"gallico:7864","headword":"SALETÉ","text":"SALETÉ, Illuvies, sordēs."}
-{"id":"gallico:7865","headword":"Salir","text":"Salir, Cf. Souiller."}
-{"id":"gallico:7866","headword":"Sale","text":"Sale, Squālidus, impūrus, obscœnus, immundus, illōtus, sordidus, contāminātus."}
-{"id":"gallico:7867","headword":"Être sale","text":"Être sale, Squāleō, sordeō."}
-{"id":"gallico:7868","headword":"Salī","text":"Sali, Illōtus, sordidus."}
-{"id":"gallico:7869","headword":"Salement","text":"Salement, Spurce, obscœne, fœde, turpiter."}
-{"id":"gallico:7870","headword":"SALĪVE","text":"SALIVE, Salīva."}
-{"id":"gallico:7871","headword":"SALLE à manger","text":"SALLE à manger, Cœnāculum, trīclīnium."}
-{"id":"gallico:7872","headword":"SALUBRITÉ","text":"SALUBRITÉ, Salūbritās."}
-{"id":"gallico:7873","headword":"Salūbre","text":"Salubre, Salūbris."}
-{"id":"gallico:7874","headword":"D’ūne façon salūbre","text":"D’une façon salubre, Salūbre, salūbriter."}
-{"id":"gallico:7875","headword":"SALUT","text":"SALUT, Salūs, requiēs."}
-{"id":"gallico:7876","headword":"Salutaire","text":"Salutaire, Salūtāris."}
-{"id":"gallico:7877","headword":"SALUTATIONS","text":"SALUTATIONS, Persalūtātiō, salūtātiō."}
-{"id":"gallico:7878","headword":"Rendre un salut","text":"Rendre un salut, Resalūtō."}
-{"id":"gallico:7879","headword":"Saluer","text":"Saluer, Cōnsalūtō, salūtō."}
-{"id":"gallico:7880","headword":"Qui vient saluer","text":"Qui vient saluer, Salūtātor."}
-{"id":"gallico:7881","headword":"SANCTIFIÉ","text":"SANCTIFIÉ, Sacrātus, sacer."}
-{"id":"gallico:7882","headword":"SANCTION","text":"SANCTION, Sānctiō."}
-{"id":"gallico:7883","headword":"Sanctionner","text":"Sanctionner, Sanciō."}
-{"id":"gallico:7884","headword":"SANCTUAIRE","text":"SANCTUAIRE, Adytum."}
-{"id":"gallico:7885","headword":"SANDALES","text":"SANDALES, Soleæ, crepidæ."}
-{"id":"gallico:7886","headword":"Qui porte dēs sandales","text":"Qui porte des sandales, Crepidātus."}
-{"id":"gallico:7887","headword":"SANG","text":"SANG, Sanguis, cruor."}
-{"id":"gallico:7888","headword":"Saigner","text":"Saigner, Mittō sanguinem alicui."}
-{"id":"gallico:7889","headword":"Sanglant","text":"Sanglant, Sanguineus, sanguinolentus, cruentus."}
-{"id":"gallico:7890","headword":"Sanguinaire","text":"Sanguinaire, Sanguinārius."}
-{"id":"gallico:7891","headword":"SANGLIER","text":"SANGLIER, Aper, sylvestris porcus."}
-{"id":"gallico:7892","headword":"SANGLOT","text":"SANGLOT, Singultus, gemitus."}
-{"id":"gallico:7893","headword":"SANGSUE","text":"SANGSUE, Hirūdō."}
-{"id":"gallico:7894","headword":"SANS","text":"SANS, Absque, sine."}
-{"id":"gallico:7895","headword":"SANTÉ","text":"SANTÉ, Salūs, sānitās, valētūdō."}
-{"id":"gallico:7896","headword":"Mauvaise santé","text":"Mauvaise santé, Invalētūdō, valētūdō īnfirma."}
-{"id":"gallico:7897","headword":"Avoir ūne bonne santé","text":"Avoir une bonne santé, Valeō recte, valētūdine ūtor bona."}
-{"id":"gallico:7898","headword":"Cōnserver en bonne santé","text":"Conserver en bonne santé, Incolumem servō."}
-{"id":"gallico:7899","headword":"Avoir ūne mauvaise santé","text":"Avoir une mauvaise santé, Valētūdine ūtor parum."}
-{"id":"gallico:7900","headword":"Recouvrer la santé","text":"Recouvrer la santé, Āmissam valētūdinem recuperō."}
-{"id":"gallico:7901","headword":"Rendre à la santé","text":"Rendre à la santé, Sānō, cūro; medeor, morbum dēpellō."}
-{"id":"gallico:7902","headword":"Sain","text":"Sain, Salūbris, sānitātem afferēns, sānus, firmus, valens."}
-{"id":"gallico:7903","headword":"Sain et sauf","text":"Sain et sauf, Salvus, incolumis, integer, cōnservātus, sospes."}
-{"id":"gallico:7904","headword":"Qui est en bonne santé","text":"Qui est en bonne santé, Firmus, morbō dēfunctus."}
-{"id":"gallico:7905","headword":"Sainement","text":"Sainement, Sicce."}
-{"id":"gallico:7906","headword":"SAPIN","text":"SAPIN, Abiēs."}
-{"id":"gallico:7907","headword":"SARCLOIR","text":"SARCLOIR, Sarculum."}
-{"id":"gallico:7908","headword":"SARMENT","text":"SARMENT, Sarmentum."}
-{"id":"gallico:7909","headword":"SATELLITE","text":"SATELLITE, Stīpātor, satelles."}
-{"id":"gallico:7910","headword":"SATIÉTÉ","text":"SATIÉTÉ, Satietās, fastīdium."}
-{"id":"gallico:7911","headword":"Prévenir la satiété","text":"Prévenir la satiété, Satietātem relevō."}
-{"id":"gallico:7912","headword":"SATISFACTION","text":"SATISFACTION, Satisfactiō, voluptās, lætitia, jūcunditās."}
-{"id":"gallico:7913","headword":"Satisfaire à","text":"Satisfaire à, Satisfacio, impleō quod dēbeo, solvō."}
-{"id":"gallico:7914","headword":"SAULE","text":"SAULE, Salix."}
-{"id":"gallico:7915","headword":"Sausaie","text":"Sausaie, Salicētum."}
-{"id":"gallico:7916","headword":"SAUPOUDRER","text":"SAUPOUDRER, Īnspergō, aspergō, respergo."}
-{"id":"gallico:7917","headword":"SAUTER","text":"SAUTER, Saltō."}
-{"id":"gallico:7918","headword":"Sauter en bas","text":"Sauter en bas, Dēsiliō."}
-{"id":"gallico:7919","headword":"Sauter (sur)","text":"Sauter (sur), Assiliō, aggredior, invādō, insilio."}
-{"id":"gallico:7920","headword":"SAUVAGE","text":"SAUVAGE, Trux, atrōx, truculentus, immānsuētus, ferus, barbarus, immītis, asper, sævus."}
-{"id":"gallico:7921","headword":"SAUVER","text":"SAUVER, Servō, tueor, custōdiō, salūtem do, ferō, afferō, salvō, sospitō, incolumem servō."}
-{"id":"gallico:7922","headword":"Sauveur","text":"Sauveur, Sōter, servātor, cōnservātor."}
-{"id":"gallico:7923","headword":"SAVEUR","text":"SAVEUR, Sapor."}
-{"id":"gallico:7924","headword":"SAVOIR","text":"SAVOIR, Scientia, doctrīna, ērudītiō, Cf. Science."}
-{"id":"gallico:7925","headword":"SAYON","text":"SAYON, Sagum."}
-{"id":"gallico:7926","headword":"Vêtu d’un sayon","text":"Vêtu d’un sayon, Sagātus."}
-{"id":"gallico:7927","headword":"SCALPEL","text":"SCALPEL, Scalpellum."}
-{"id":"gallico:7928","headword":"SCEAU","text":"SCEAU, Sigillum, signum."}
-{"id":"gallico:7929","headword":"Sceller","text":"Sceller, Obsignō, signō, signum imprimō."}
-{"id":"gallico:7930","headword":"SCÉLÉRAT","text":"SCÉLÉRAT, Nefārius, scelerātus, scelestus."}
-{"id":"gallico:7931","headword":"SCÈNE","text":"SCÈNE, Scēna."}
-{"id":"gallico:7932","headword":"SCEPTRE","text":"SCEPTRE, Scēptrum."}
-{"id":"gallico:7933","headword":"SCIE","text":"SCIE, Serra."}
-{"id":"gallico:7934","headword":"SCIENCE","text":"SCIENCE, Scientia, disciplīna, ērudītiō, doctrīna, īnstitūtiō."}
-{"id":"gallico:7935","headword":"Savoir","text":"Savoir, Sciō, teneō, habeō, cognōscō, nōn sum nescius, scientiam habeō, nōscō."}
-{"id":"gallico:7936","headword":"Savoir à fond","text":"Savoir à fond, Percallescō."}
-{"id":"gallico:7937","headword":"Savoir parfaitement","text":"Savoir parfaitement, Calleō, sciō, teneō."}
-{"id":"gallico:7938","headword":"Ne savoir pas","text":"Ne savoir pas, Ignōrō, sum īnscius, nesciō."}
-{"id":"gallico:7939","headword":"Je ne sais comment il se fait","text":"Je ne sais comment il se fait, Nesciō quō pactō fīat."}
-{"id":"gallico:7940","headword":"Ne savoir que faire","text":"Ne savoir que faire, Quid agam, dubitō."}
-{"id":"gallico:7941","headword":"Savant","text":"Savant, Sciens, ērudītus, doctus, perpolītus, philologus, gnārus, peritus, litterātus."}
-{"id":"gallico:7942","headword":"Qui ne sait pas","text":"Qui ne sait pas, Īnsciēns."}
-{"id":"gallico:7943","headword":"Savamment","text":"Savamment, Scienter, scite, ērudīte, docte, perite, litterāte."}
-{"id":"gallico:7944","headword":"Il l’a fait sciemment","text":"Il l’a fait sciemment, Prūdēns sciensque fēcit."}
-{"id":"gallico:7945","headword":"SCION","text":"SCION, Surculus."}
-{"id":"gallico:7946","headword":"SCRŪPULE","text":"SCRUPULE, Scrūpulus, sollicitūdō, religiō."}
-{"id":"gallico:7947","headword":"Īnspīrer dēs scrupules","text":"Inspirer des scrupules, Religiōnem alicui īnferō."}
-{"id":"gallico:7948","headword":"Se faire scrūpule de","text":"Se faire scrupule de, Aliquid mihi religiōnī dūcō."}
-{"id":"gallico:7949","headword":"Lever lēs scrupules","text":"Lever les scrupules, Aliquem religiōne solvere."}
-{"id":"gallico:7950","headword":"Scrupuleux","text":"Scrupuleux, Scrūpulōsus, religiōne obstrictus."}
-{"id":"gallico:7951","headword":"SCRŪTER","text":"SCRUTER, Excutiō."}
-{"id":"gallico:7952","headword":"Scrutateur","text":"Scrutateur, Diribitor."}
-{"id":"gallico:7953","headword":"SCULPTER","text":"SCULPTER, Scalpō."}
-{"id":"gallico:7954","headword":"Sculpteur","text":"Sculpteur, Fictor."}
+{"id":"html:POTIOR_1","headword":"PŎTĬOR","text":"1. PŎTĬOR, ŏris, gen. com. Préférable, meilleur. Syn. Antīquior, cārior, melior, prior. Phras. Cīvēs potiōrēs esse dēbent peregrīnīs, il faut préférer les citoyens aux étrangers. Cīvium in urbe partēs sunt præcipuæ; cīvēs anteferendī sunt exteris; potior habenda est ratiō cīvium, quam advenārum. Prīmum officium cīvibus, alterum exteris ac peregrīnīs dēbētur. Usus: Mors mihi servitūte semper erit potior. Nihil mihi mea fāma potius, rien ne m’est plus cher que ma renommée. Nihil mihi potius fuit quam ut, je n’eus rien de plus pressé, de plus à cœur que, etc. Cf. Præferō."}
+{"id":"html:POTIOR_2","headword":"PŎTĬOR","text":"2. PŎTĬOR, īris, itus sum, īri, d. n. S’emparer de, conquérir. Syn. Impetrō, teneō, possideō, fruor. )( Careō. Adv. Abunde rēbus. Usus: Rērum, cīvitātis, rēgnī potīrī. Pace potīmur. Cf. Fruor, Habeō, Possideō."}
+{"id":"html:POTISSIMUM","headword":"PŎTISSĬMUM","text":"PŎTISSĬMUM, De préférence, principalement, surtout. Syn. Maxime, quam maxime, præcipue. Usus: Quærentī mihi, quid ad te potissimum scrīberem."}
+{"id":"html:POTIUS","headword":"PŎTĬUS","text":"PŎTĬUS, Plutôt. Syn. Citius, prius, magis. Usus: Magnus homo vel potius summus."}
+{"id":"html:POTO","headword":"PŌTŌ","text":"PŌTŌ, as, avi, atum vel pōtum, are, n. Boire. Syn. Bibo, perpōtō. Cf. Bibo, Potator."}
+{"id":"html:POTOR","headword":"PŌTOR","text":"PŌTOR, ōris, m. * Buveur. Usus: Aquæ pōtōrēs. Cf. Potator."}
+{"id":"html:POTUS","headword":"PŌTŬS","text":"PŌTŬS, ūs, m. Boisson, breuvage. Syn. Potiō. Epith. Immoderātus. Usus: Immoderātō pōtū pāstūque obstupefactus animus, par l’excès du boire et du manger."}
+{"id":"html:PRÆ","headword":"PRÆ","text":"PRÆ, A cause de. Syn. Propter. Usus: 1. Nōn possum præ lacrimīs scrībere. 2. Comparandō, en comparaison de, au prix de, eu égard à. Hominem præ se nēminem putat. Præ nōbīs felix et beātus."}
+{"id":"html:PRÆBEO","headword":"PRÆBĔŌ","text":"PRÆBĔŌ, es, ŭī, ĭtum, ere, a. Fournir, donner, présenter, offrir. Syn. Impertio, do, præstō, exhibeō. Adv. Libenter se crēdulum, minūtātim, perexigue, pūblice victum, vicissim se audītōrem præbēre. Usus: Lēnissimum se, dūriōrem alicui, æquum se jūdicem præbēre. Os suum ad contumēliam præbēre, s’exposer aux affronts."}
+{"id":"html:PRÆBITOR","headword":"PRÆBĬTOR","text":"PRÆBĬTOR, ōris, m. Fournisseur, pourvoyeur. Usus: Macedonēs nōn te rēgem, sed ministrum suum et præbitōrem putant, non leur roi, mais leur serviteur et leur pourvoyeur."}
+{"id":"html:PRÆCAVEO","headword":"PRÆCĂVĔŌ","text":"PRÆCĂVĔŌ, es, cāvī, cautum, ere, a. et n. Prendre garde; se précautionner; éviter. Syn. Dēclīnō, vitō. Adv. Dīligentissime peccāta, difficillime. Usus: Peccāta dīligentissime præcavēre. Cf. Caveō."}
+{"id":"html:PRÆCEDO","headword":"PRÆCĒDŌ","text":"PRÆCĒDŌ, is, cessi, cessum, ere, a. et n. Marcher devant, précéder; surpasser. Syn. Præeō, præcurrō, prægredior, antecēdō. Usus: Agmen præcēdere, aliquem auctōritāte. Cf. Præeō, Antecēdō, Excellō."}
+{"id":"html:PRÆCELLENS","headword":"PRÆCELLENS","text":"PRÆCELLENS, entis, omn. gen. Supérieur, éminent. Syn. Excellens, præstans. Usus: Vir animō, virtūte, rēbus omnibus præcellentissimus. Cf. Ēgregius."}
+{"id":"html:PRÆCENTIO","headword":"PRÆCENTĬŌ","text":"PRÆCENTĬŌ, ōnis, f. Prélude des instruments avant le sacrifice, avant la bataille. Syn. Cantus, qui aliquid præcēdit. Epith. Firma animī, similis, propria, dīversa, tribūnitia."}
+{"id":"html:PRÆCEPS","headword":"PRÆCEPS","text":"PRÆCEPS, cĭpĭtis, omn. gen. Rapide, escarpé; bouillant, inconsidéré. Syn. Incōnsīderātus, perīculōsus. Adv. Jam prīdem ad pœnam. Phras. 1. Locus præceps, lieu escarpé. Rūpēs abscissa undique et abrupta; collis ascēnsū, aditū minime mollī ac clēmentī. 2. Homo præceps, homme trop précipité dans ses entreprises. Vitiō ingeniī vehemēns et impotēns; in omnibus cōnsiliīs præceps et dēvius; ferōx rapidusque in cōnsiliīs, ac lingua immodicus; impotēns īræ, animī; āmentia cæcus et præceps; qui nullō cōnsiliō fertur; qui auferrī se sinit impotentis animī vitiō. Cf. Incōnsīderātus. Usus: Dignus, qui præceps ex urbe exturbētur. In præcipitem se locum ac lūbricum committere. Hominem cōnscientiæ suæ præcipitem agunt pœnæ, il est poursuivi par les remords de sa conscience. Cf. Inquiētus."}
+{"id":"html:PRÆCEPTIO","headword":"PRÆCEPTĬŌ","text":"PRÆCEPTĬŌ, ōnis, f. Prescription, recommandation, doctrine. Syn. Præceptōrum explicātiō, doctrīna. Usus: Propria ea est stōicōrum præceptiō."}
+{"id":"html:PRÆCEPTOR","headword":"PRÆCEPTOR","text":"PRÆCEPTOR, ōris, m. Celui qui enseigne, maître. Syn. Doctor, magister. Epith. Fortis. Usus: Præceptōrem aliquem habēre; præceptōre uti aliquō. Scrībendī præceptōrēs atque dīcendī."}
+{"id":"html:PRÆCEPTUM","headword":"PRÆCEPTUM","text":"PRÆCEPTUM, i, n. Prescription, ordre, commandement, recommandation. Syn. Monita, admonitiō, īnstitūtum, jussum, via, ratiō, præceptiō. Epith. Acūtum, breve, commūne, dissimile, extrēmum, majus, necessārium, bonum, ūtile, vetus. Præcepta certa, contrāria, commūnia, firma, stabilia, conjuncta nātūræ, historica, magna, mortifera, salūtāria, multa, ōrātōria, peracūta, pervulgāta, plūrima, præclāra, propria, reliqua, summa, superiōra, vetera. Usus: Præcepta de re mīlitārī alicui dare, trādere; præceptīs aliquem ērudīre. Hoc præceptum dīligenter nōscendum, discendum, tenendum, servandum. Hīs præceptīs te obtemperāre oportēbit."}
+{"id":"html:PRÆCERPO","headword":"PRÆCERPŌ","text":"PRÆCERPŌ, is, psi, ptum, ere, a. Cueillir avant le temps, prématurément. Syn. Præcipiō. Usus: Nōn præcerpō frūctus officiī tui."}
+{"id":"html:PRÆCERTATIO","headword":"PRÆCERTĀTĬO","text":"PRÆCERTĀTĬO, ōnis, f. Lutte, discussion."}
+{"id":"html:PRÆCIDO","headword":"PRÆCĪDŌ","text":"PRÆCĪDŌ, is, cīdi, cīsum, ere, a. Couper, tailler, trancher. Syn. Incidō, secō, amputō, præclūdō. Adv. Plane aliquid, plane sine ulla exceptiōne. Usus: Amīcitiam magis sēnsim dissuere decet, quam repente præcīdere, il vaut mieux dénouer insensiblement l’amitié que la trancher brusquement. Spem alicui omnem, sibi ipsī licentiam lībertātemque præcīdere. Sermōnem præcīdere et abscindere. Præcīde semel et statue quid velīs, coupe court à tes incertitudes et décide ce que tu veux. Cf. Secō."}
+{"id":"html:PRÆCINGO","headword":"PRÆCINGŌ","text":"PRÆCINGŌ, is, nxi, nctum, ere, a. Ceindre. Syn. Cingō."}
+{"id":"html:PRÆCINO","headword":"PRÆCĬNŌ","text":"PRÆCĬNŌ, is, ŭī, centum, ere, a. Annoncer, prédire. Syn. Prædicō, prænuntiō, antecapiō. Usus: Ea re magnum aliquid dii præmōnstrant et præcinunt."}
+{"id":"html:PRÆCIPIO","headword":"PRÆCĬPĬŌ","text":"PRÆCĬPĬŌ, is, cēpī, ceptum, ere, a. Prendre d’avance, anticiper, prévenir. Syn. Prænōscō, præsentiō. Adv. Accūrātius, amīcissime, bene, commodissime, deinceps, leviter, prō auctōritāte sua, male, recte, sapienter, commūniter, præclāre multa, sēparātim. Usus: 1. Cōgitātiōne præcipere quæ futūra sunt, saisir l’avenir par la pensée, le prévoir. Spem victōriæ tentātō paulātim certāmine præcipere. Præcipere grātiam pūblicī beneficiī. Gaudia animīs præcipere. Pecūniam præcipere, id est, prius capere. 2. Mandō, prescrire, ordonner. Item ille hortātur et præcipit. Cf. Jubeō, Mandō, Imperō."}
+{"id":"html:PRÆCIPITO","headword":"PRÆCĬPĬTŌ","text":"PRÆCĬPĬTŌ, as, avi, atum, are, a. et n. Précipiter; se précipiter. Syn. Præcipitem agō, dejicio, exturbō, dēturbō; item: Ruō, dēscendō. )( Sustineō, jaceō. Phras. 1. E ponte se in fluvium præcipitāvit, il se précipita dans le fleuve du haut du pont. Præcipitī saltū se in prōfluentem immīsit; præcipitem se jactāvit e ponte, e ponte in præceps se dedit. 2. E mœnibus præcipitātus est, il fut précipité du haut des remparts. Ex præcipitī mœnium locō dēvolūtus est; dētrūsus in proclīve; de mūrō dēturbātus, dēvolūtus; in præceps datus est; e mūrō præceps actus est; in præceps dēlātus est. Usus: Hoc quidem præcipitāre est, nōn dēscendere. Sōl, hiems præcipitat. Præcipitantem rempūblicam sustinēre, retinēre. Jacentem nōn ērigere, inofficiōsum est, præcipitantem impellere, inhūmānum, il est inhumain de pousser qqn qui tombe. Ubi Nīlīs in mare præcipitat, où le Nil se jette dans la mer."}
+{"id":"html:PRÆCIPUE","headword":"PRÆCĬPŬĒ","text":"PRÆCĬPŬĒ, Principalement, surtout. Syn. Potissimum, maxime. )( Commūniter. Usus: Omnes Brūtum præcipue observant."}
+{"id":"html:PRÆCIPUUS","headword":"PRÆCĬPŬUS","text":"PRÆCĬPŬUS, a, um, Particulier, propre, spécial; extraordinaire, supérieur, principal. Syn. Pecūliāris, proprius. )( Commūnis. Item: Prīmārius, singulāris. Phras. 1. Præcipuus in aula est, il est le premier à la cour. Princeps est nōbilitātis, aulicæ juventūtis; flōs est aulicæ juventūtis, nōbilitātis; primas partēs habet apud Rēgem. Secundus a Rege est. 2. Præcipuus erat inter Latīnōs, il était le premier, le plus distingué des Romains. Longe tum princeps erat Latinī nōminis. Qui jam dūdum venerat in dignātiōnem principum, tum etiam inter omnes in omnī genere laudis ēminēbat. Prīmus longe Latīnæ juventūtis habitus erat. Principem locum inter Latinī nōminis populōs tenēbat; Latīnōs omnes auctōritāte ac potentia anteībat. 3. Præcipuum illud est inter omnia, voilà ce qu’il y a de principal. Caput est, illud in maximīs rēbus et maxime necessāriīs velim habeās. Illud prīmum ac summum est; labor in hoc præcipue vester sit; nihil prius, quam de illō agendum; id caput et arx est tōtius contrōversiæ; opera vōbīs princeps ac prope omnis in hoc collocanda erit; antīquissimum illud est habendum. Cf. Excellens. Usus: 1. Quod mihi præter cæterōs præcipuum fuit, nunc cum cæterīs est commūne. 2. Īnsignis, extraordinaire, considérable. Præcipuō quōdam dolōre angī; amōre in eum fertur singulārī ac studiō præcipuō."}
+{"id":"html:PRÆCISE","headword":"PRÆCĪSĒ","text":"PRÆCĪSĒ, Brièvement, en peu de mots. Syn. Breviter. )( Plēne, perfecte. Usus: Præcīse alicui negāre aliquid ac sine exceptiōne ulla præcīdere."}
+{"id":"html:PRÆCISIO","headword":"PRÆCĪSĬŌ","text":"PRÆCĪSĬŌ, ōnis, f. Suspension d’une pensée. Figura Rhetorica."}
+{"id":"html:PRÆCLARE","headword":"PRÆCLĀRĒ","text":"PRÆCLĀRĒ, D’une manière distinguée, excellente, très bien. Syn. Recte, probe, optime. Usus: Præclāre nōbiscum actum iri, si populus Rōmānus, etc, que nous devrons nous estimer fort heureux, si, etc. Tibi negōtium datum esse a Cæsare, nōn jūdicium præclāre intelligo, je comprends parfaitement que, etc. Simulācrum præclāre factum e marmore, statue de marbre admirablement travaillée. Præclāre aliquid dicere, facere."}
+{"id":"html:PRÆCLARUS","headword":"PRÆCLĀRUS","text":"PRÆCLĀRUS, a, um, Illustre, distingué, remarquable. Syn. Eximius, ēgregius, commemorandus, rārus, præcipuus, īnsignis. )( Vulgāris. Phras. 1. Vir præclārissimus, homme très illustre. Omnis ætātis, omnis memoriæ clārissimus. Īnsignis ad laudem vir; omnibus rēbus ornātus; in quō summa probitās, summa virtūs, summa doctrīna; genere, honōre, cōpiīs, existimātiōne facile princeps; Reīpūblicæ columen ac sidus; sæculī sui decus ēgregium; vir exemplī rēctissimī domī mīlitiæque; longe ante aliōs ēminens; sanctus, innocēns ac dīvīna quādam virtūte præditus; vir cumprīmis honestus, summō honōre et pudōre, et summō officiō spectātissimus ōrdinis sui. Cf. Ēgregius. Usus: Multī in philosophia præclārī ac nōbilēs. Ēgregia et præclāra indolēs. Cf. Præcipuus, Excellō."}
+{"id":"html:PRÆCLUDO","headword":"PRÆCLŪDŌ","text":"PRÆCLŪDŌ, is, si, sum, ere, a. Fermer qqche pour qqn; défendre, interdire. Syn. Claudo, interclūdō; præcīdō. )( Aperiō. Adv. In perpetuum sibi cūriam, cūriæ aditus præclūsit. Phras. Spem veniæ sua sibi pertinācia præclūsit, par son entêtement, il s’est interdit tout espoir de pardon. Miserātiōnem omnem sua pertinācia exēmit; de spē veniæ sua illum pertinācia dēpulit; spem omnem veniæ sua sibi pertinācia præcīdit, incidit ipse; ut spes veniæ extenuārētur in dies, ut ēvānēsceret, ut spes jam reliqua esset nulla, sua ipse pertinācia effēcit. Usus: Omnem sibi spem dēfensiōnis, omnem exitum ipse præclūsistī. Animus mihi præclūditur ad expōnendam reī indignitātem. Cf. Tollō."}
+{"id":"html:PRÆCO","headword":"PRÆCŌ","text":"PRÆCŌ, ōnis, m. Crieur public, héraut; panégyriste. Syn. Prædicātor, buccinātor, qui præcōnium facit. Epith. Hūmānus, pūblicus, verēcundus. Usus: Alexander ēgregium laudum suārum præcōnem invenit Curtium. Præcōnis vōcī bona alicujus subjicere. Per præcōnem sibi audientiam facere. O fortūnāte adolescēns, qui tuæ virtūtis Homērum præcōnem invēneris, heureux jeune homme, qui avez trouvé Homère pour héraut de votre gloire, pour célébrer vos exploits!"}
+{"id":"html:PRÆCOGNOSCO","headword":"PRÆCOGNOSCO","text":"PRÆCOGNOSCO, is, ĭtum, ere, a. Apprendre d’avance. Syn. Præsentiō."}
+{"id":"html:PRÆCONIUM","headword":"PRÆCŌNĬUM","text":"PRÆCŌNĬUM, ĭi, n. Publication, annonce, proclamation. Syn. Præcōnis actiō. Epith. Acerbum, æternum suōrum labōrum, domesticum, miserum. Usus: 1. Præcōnium facere, alicui dēferre. 2. Laudātiō, éloge, louange. Nōn præcōnium mihi solum tribūtum, sed grave etiam clarī hominis testimōnium impertītum."}
+{"id":"html:PRÆCORDIA","headword":"PRÆCORDĬA","text":"PRÆCORDĬA, ōrum, n. pl. Diaphragme; estomac. Syn. Pectus, intestīna; animus. Usus: 1. Plato īram in pectore, cupiditātem subter præcordia locāvit, a placé le siège de la colère dans le diaphragme, celui de la concupiscence au-dessous. Ānnulus in præcordiīs piscis inventus est, l’anneau fut retrouvé dans l’estomac du poisson. 2. Animus, poitrine, cœur. Cum jam in præcordiīs conceptam mortem continēret."}
+{"id":"html:PRÆCOX","headword":"PRÆCOX","text":"PRÆCOX, ōcis, omn. gen. Mûr avant le temps, hâtif, précoce. Syn. Præmātūrus."}
+{"id":"html:PRÆCURRO","headword":"PRÆCURRŌ","text":"PRÆCURRŌ, is, cŭcurrī (curri), cursum, ere, n. et a. Courir devant, devancer, prévenir. Syn. Anteeō, superō, excellō. Usus: Appetītus ratiōnem præcurrere ac prævertere nōn dēbet. Lingua præcurrit mentem. Sōcratis ætātem præcucurrit. Aliquem ætāte, virtūte, mōribus præcurrere, Cf. Excellō."}
+{"id":"html:PRÆCURSIO","headword":"PRÆCURSĬO","text":"PRÆCURSĬO, ōnis, f. Action de devancer, de précéder. Syn. Antecessiō, prægressio. Usus: Cōnfitentēs nōn fierī assensiōnēs sine præcursiōne vīsōrum, que notre consentement n’a pas lieu sans être précédé de perceptions qui le déterminent."}
+{"id":"html:PRÆCURSOR","headword":"PRÆCURSOR","text":"PRÆCURSOR, ōris, m. Coureur, éclaireur, espion. Syn. Prodromus, ēmissārius, excursor."}
+{"id":"html:PRÆDA","headword":"PRÆDA","text":"PRÆDA, æ, f. Proie, butin, profit, gain. Syn. Rapīna, spolium, manubiæ. Epith. Certissima, commūnis, frūmentāria, ingēns, immānis, integra, magna, mediocris, opīma optima, præclāra, parta, populāris, præsens, prætōria, tanta, ūniversa. Prædæ jūdiciālēs, novæ. Phras. Prædās maximās fēcēre mīlitēs nostrī, nos soldats ont fait immense butin. Prædās egere ingentēs ex agrīs; omnī clāde bellī pervastārunt agrum et dīripuērunt; quidquid ferrī agique potuit, id totum prædæ fuit mīlitibus nostrīs; præda ingentī potitī, locuplētātī sunt ex hostium agrō; prædæ tantum fuit, ut prædantium tot manus iis spoliīs vix sufficerent; aurī argentīque pondus ingēns dīripuēre mīlitēs nostrī; prædæ captum est plūs quam crēdī possit. Cf. Populor, Dīripiō. Usus: Prædās facere, agere, agitāre, faire, conquérir du butin. Prædæ fuēre hostium castra. Prædam captam inter se dīvidere, condōnāre. Mīlitem a præda cohibēre, repellere. Prædæ pars major īra corrupta. Cf. Prædor."}
+{"id":"html:PRÆDAMNO","headword":"PRÆDAMNŌ","text":"PRÆDAMNŌ, as, avi, atum, are, a. * Condamner d’avance. Usus: Prædamnāta spē dīmicant."}
+{"id":"html:PRÆDATOR","headword":"PRÆDĀTOR","text":"PRÆDĀTOR, ōris, m. Brigand, voleur, maraudeur. Syn. Prædō, dīreptor."}
+{"id":"html:PRÆDATORIUS","headword":"PRÆDĀTŌRĬUS","text":"PRÆDĀTŌRĬUS, a, um, Qui pille, qui vole. Usus: Nāvis prædātōria, corsaire, navire armé en course."}
+{"id":"html:PRÆDIATOR","headword":"PRÆDĬĀTOR","text":"PRÆDĬĀTOR, ōris, m. Homme d’affaires, qui sait estimer au juste la valeur des terres. Syn. Jūris prædiātōriī peritus."}
+{"id":"html:PRÆDIATORIUS","headword":"PRÆDĬĀTŌRĬUS","text":"PRÆDĬĀTŌRĬUS, a, um, Relatif aux terres engagées, mises en vente. Syn. Quod ad prædia possessiōnēsque pertinet. Usus: Jūs prædiātōrium."}
+{"id":"html:PRÆDICABILIS","headword":"PRÆDĬCĀBĬLIS","text":"PRÆDĬCĀBĬLIS, e, gen. com. Digne d’éloges, louable. Syn. Prædicandus. Usus: In misera vīta nihil est prædicābile aut glōriandum."}
+{"id":"html:PRÆDICATIO","headword":"PRÆDĬCĀTIŌ","text":"PRÆDĬCĀTIŌ, ōnis, f. Éloge, louange apologie. Syn. Celebrātiō, commemorātiō, laudātiō. Epith. Acerba et lūctuōsa, grāta, nōn grāta potius quam arrogans beneficiōrum; veterēs, furibundæ. Usus: Grāta hæc beneficiōrum prædicātiō de laude alicujus. Philosophōrum est prædicātiōnem fugere. Cf. Laus."}
+{"id":"html:PRÆDICATOR","headword":"PRÆDĬCĀTOR","text":"PRÆDĬCĀTOR, ōris, m. Prôneur, panégyriste. Syn. Laudātor, præcō, buccinātor. Usus: Te ipsō prædicātōre et teste et auctōre factī."}
+{"id":"html:PRÆDICO_1","headword":"PRÆDĬCŌ","text":"1. PRÆDĬCŌ, as, avi, atum, are, a. Publier, vanter, exalter. Syn. Celebrō, commemorō, glōrior, cantō, dēcantō. Adv. Falsō de aliquō, honōrifice, glōriōsius, graviter, ornāte, optime. Phras. Ille ex hoc factō mīre ubique prædicābātur, on faisait partout son éloge à cause de cette action. Ille ex eo factō, magnam glōriam apud omnes gentēs cōnsecūtus est; ejus factī memoria in omnium ōre sermōneque versāta est; rēs ea fāma celebrātissima erat; ejus factī prædicātiōne aurēs omnium tum personābant. Cf. Laudō, Jactō. Usus: Mihi licet ista de me cum vēra glōria prædicāre. Multa de aliquō graviter et honōrifice prædicāre. Omnes de se prædicārī volunt."}
+{"id":"html:PRÆDICO_2","headword":"PRÆDĬCŌ","text":"2. PRÆDĬCŌ, is, xi, ctum, ere, a. Prédire, annoncer d’avance; fixer, déterminer. Syn. Antedīco, canō, præcinō, prænuntiō, dēnūntiō, præsignificō, præmōnstrō; ōrāculum edo; moneō, testificor. Adv. Multō ante dēfectiōnēs solis et lūnæ, nōn obscūre, temere, dīvīne. Usus: Prædicere futūra. Prædicere solis dēfectiōnem. Cf. Dīvīnō, Vātes."}
+{"id":"html:PRÆDICTIO","headword":"PRÆDICTĬŌ","text":"PRÆDICTĬŌ, ōnis, f. Prédiction, prophétie. Syn. Prædictum, dīvīnātio, vāticinātio, præsēnsiō, significātiō. Epith. Dīvīna. Usus: Prædictiōnēs et præsensiōnēs rērum futūrārum dēbent habēre fidem."}
+{"id":"html:PRÆDICTUM","headword":"PRÆDICTUM","text":"PRÆDICTUM, i, n. Prédiction, prophétie. Syn. Prædictiō. Epith. Dīvīnum, nātālītium. Usus: Aliqui Chaldæōrum, Astrologōrum prædicta dēfendunt."}
+{"id":"html:PRÆDIOLUM","headword":"PRÆDĬŎLUM","text":"PRÆDĬŎLUM, i, n. Petite métairie, petit domaine. Usus: Prædiola nostra belle ædificāta sunt."}
+{"id":"html:PRÆDISCO","headword":"PRÆDISCŌ","text":"PRÆDISCŌ, is, ere, a. Apprendre à l’avance, se familiariser à l’avance avec qqche. Usus: Prædiscere et meditārī dīcenda."}
+{"id":"html:PRÆDITUS","headword":"PRÆDĬTUS","text":"PRÆDĬTUS, a, um, (cum abl.), Doué, pourvu de. Syn. Ornātus, decorātus, instructus. Adv. Maxime virtūte. Usus: 1. In laude: Adolescēns optimīs artibus, summa spē ingeniī, auctōritāte, virtūte præditus. 2. In vitiīs: Homo singulārī audācia, scelere, etc., præditus, homme d’une audace, d’une scélératesse sans égale."}
+{"id":"html:PRÆDIUM","headword":"PRÆDĬUM","text":"PRÆDĬUM, ĭi, n. Pièce de terre, propriété, domaine. Epith. Dēterius, pār, parvum, præclārum, propinquum. Prædiæ aliēna, colenda, continentia fundō, dōtālia, immūnia, lībera, mediocria, nōbilissima, paterna, plūrima et pulcherrima, pretiōsa, propria, propinqua, pulchra, frūctuōsa, rustica, urbāna, vacua. Usus: Prædia colere."}
+{"id":"html:PRÆDO","headword":"PRÆDŌ","text":"PRÆDŌ, ōnis, m. Brigand, voleur, pillard. Syn. Prædātor; pīrāta grassātor. Epith. Amantissimus, barbarus, immānis, commūnis, felix, frūmentārius, improbissimus, maritimus, nefārius, domesticī, multī. Usus: Omnium templōrum, tectōrum, tōtius urbis prædō."}
+{"id":"html:PRÆDOR","headword":"PRÆDOR","text":"PRÆDOR, aris, atus sum, ari, d. n. Faire du butin, piller. Syn. Prædam faciō, prædās agō, raptō vīvō, dīripiō, vāstō, īnfestō regiōnem, regiōnem damnīs afficiō. Adv. Aperte palamque, improbe, imprūdentissimē, varie. Usus: Spes rapiendī et in omnibus rēbus prædandī illōrum animōs excæcat, l’espoir de la rapine et du pillage. Cf. Prædō."}
+{"id":"html:PRÆEO","headword":"PRÆĔŌ","text":"PRÆĔŌ, is, ĭi vel īvī, ĭtum, ire, n. et a. Aller ou marcher devant, précéder. Syn. Anteeō. Usus: Hoc nātūra præeunte dūcimur, sous la conduite de la nature elle-même, ayant la nature pour guide. Præīre sacrāmentī verba, réciter le premier la formule du serment."}
+{"id":"html:PRÆFATIO","headword":"PRÆFĀTĬŌ","text":"PRÆFĀTĬŌ, ōnis, f. Préface, exorde, introduction. Syn. Exōrdium."}
+{"id":"html:PRÆFECTURA","headword":"PRÆFECTŪRA","text":"PRÆFECTŪRA, æ, f. Dignité de préfet, de gouverneur; préfecture, gouvernement. Usus: Dare, dēferre præfectūram alicui; petere præfectūram. Cf. Magistrātus."}
+{"id":"html:PRÆFECTUS","headword":"PRÆFECTUS","text":"PRÆFECTUS, i, m. Chef, préfet, commandant. Syn. Præpositus negōtiō alicui; reī alicui præfectus. Phras. Classis præfectus est creātus, il fut fait amiral. Reī maritimæ Prætor renuntiātus est; cum imperiō classī est præpositus; reī maritimæ præfectūra illī dēmandāta, ad illum dēlāta est; classī præfectus est; classī præesse jussus est; oræ maritimæ summum imperium illī datum est; imperium classis obtinet. Usus: Classis, urbis præfectus. Præfectus mōribus."}
+{"id":"html:PRÆFERO","headword":"PRÆFĔRŌ","text":"PRÆFĔRŌ, fers, tŭli, lātum, ferre, a. Porter devant, fournir; préférer; manifester. Syn. Anteferō; præ me ferō. Adv. Aperte sēnsus. Usus: Cui nōn ad libīdinem facem prætulistī; præferre salūtem reīpūblicæ omnibus commodīs suis. Eum sēnsum præfert. Cf. Antepōnō, Potior, Excellō, Præpōnō."}
+{"id":"html:PRÆ_SE_FERRE","headword":"Præ se ferre","text":"Præ se ferre, Manifester, révéler, trahir, publier. Syn. Profiteor, cōnfiteor, indicō, vultū promptum habeō et lingua. Usus: Sapientiæ speciem; probitātem quamdam præ se ferre. Id me cōnsecūtum nōn profiteor, secūtum esse præ me ferō. Ego semper me didicisse præ me tuli, je n’ai jamais fait mystère de mes études."}
+{"id":"html:PRÆFERRATUS","headword":"PRÆFERRĀTUS","text":"PRÆFERRĀTUS, a, um, Garni de fer. Syn. Ferrō præfīxus."}
+{"id":"html:PRÆFICIO","headword":"PRÆFĬCĬŌ","text":"PRÆFĬCĬŌ, is, fēcī, fectum, ere, a. Préposer, mettre à la tête de. Syn. Præpōnō. Adv. Nōminātim reī maximæ. Usus: Huic prōcūrātiōnī certum magistrātum præfēcerat. Aliquem cūrātōrem, custōdem exercituī, negōtiō, regiōnī præficere. Cf. Præfectus, Præsum."}
+{"id":"html:PRÆFIDENS","headword":"PRÆFĪDENS","text":"PRÆFĪDENS, entis, omn. gen. part. v. compos. a Fido. Qui a trop de confiance en soi-même, présomptueux, téméraire. Syn. Cōnfīdō. Usus: Hominēs secundīs rēbus ēlātōs sibique præfīdentēs lēgum habēnīs comprimere. Cf. Audāx."}
+{"id":"html:PRÆFIGO","headword":"PRÆFĪGŌ","text":"PRÆFĪGŌ, is, xi, ctum, ere, a. * Attacher, suspendre. Usus: Līneās itinerī præfīgere. Jacula ferrō præfīxa, javelots garnis d’une pointe de fer."}
+{"id":"html:PRÆFINIO","headword":"PRÆFĪNĬŌ","text":"PRÆFĪNĬŌ, is, ĭi vel īvī, itum, ire, a. Déterminer d’avance, régler, fixer. Syn. Præstituō, præscrībō. Adv. Restricte. Usus: Præfinīre diem alicui. Cætera ego nōn tam stricte tibi præfiniō."}
+{"id":"html:PRÆFOR","headword":"PRÆFOR","text":"PRÆFOR, aris, fatus sum, fari, n. et a. Parler, dire auparavant; prononcer une prière avant de faire qqch. Usus: Veterēs omnibus rēbus agendīs, “quod bonum faustumque esset,” præfabantur, les anciens n’entreprenaient rien, sans avoir préalablement prononcé la formule de prière: quod bonum, etc. Honōrem præfārī, (cum quid turpicule est dīcendum), demander excuse, pardon ou grâce, sauf votre respect, avec votre permission."}
+{"id":"html:PRÆFRACTE","headword":"PRÆFRACTĒ","text":"PRÆFRACTĒ, Opiniâtrément, obstinément. Syn. Pertināciter, pugnācissimē."}
+{"id":"html:PRÆFRACTUS","headword":"PRÆFRACTUS","text":"PRÆFRACTUS, a, um, Dur, rude; inflexible, opiniâtre. Syn. Pertinax, pugnāx, ferreus. Usus: Thūcȳdides præfractior nec satis rotundus. Cf. Pertinax, Obstinātus."}
+{"id":"html:PRÆFULCIO","headword":"PRÆFULCĬŌ","text":"PRÆFULCĬŌ, is, si, tum, ire, a. Appuyer, soutenir. Syn. Præmūniō, sustentō. Cf. Fulciō."}
+{"id":"html:PRÆFULGEO","headword":"PRÆFULGĔŌ","text":"PRÆFULGĔŌ, es, si, ere, n. Briller, étinceler. Syn. Præter modum fulgeō."}
+{"id":"html:PRÆGESTIO","headword":"PRÆGESTĬŌ","text":"PRÆGESTĬŌ, is, ire, n. Désirer vivement. Syn. Valdē cupiō, gestiō. Usus: Prægestit animus vidēre quamprīmum."}
+{"id":"html:PRÆGNANS","headword":"PRÆGNANS","text":"PRÆGNANS, antis, omn. gen. Enceinte. Syn. Gravida sum, ventrem ferō; plēna, gravidāta sum. Usus: Cum illum prægnans māter alvō continēret."}
+{"id":"html:PRÆGRAVO","headword":"PRÆGRĂVŌ","text":"PRÆGRĂVŌ, as, avi, atum, are, a. * Appesantir, alourdir, accabler. Usus: Multitūdine urbem prægravante."}
+{"id":"html:PRÆGREDIOR","headword":"PRÆGRĔDĬOR","text":"PRÆGRĔDĬOR, ĕris, essus sum, ĕdī, d. n. et a. Marcher devant, précéder. Syn. Præeō, antecēdō."}
+{"id":"html:PRÆGRESSIO","headword":"PRÆGRESSĬO","text":"PRÆGRESSĬO, ōnis, f. Action de précéder, de devancer. Syn. Præcursio. Usus: Ut nihil fieret sine prægressiōne causæ, que rien ne peut se faire sans une cause qui précède."}
+{"id":"html:PRÆGUSTATOR","headword":"PRÆGUSTĀTOR","text":"PRÆGUSTĀTOR, ōris, m. Celui qui déguste les mets et les boissons avant qu’on les serve sur la table du prince. Syn. Qui cibōs Principis prægustat. Usus: Clōdius prægustātor libīdinum tuārum."}
+{"id":"html:PRÆGUSTO","headword":"PRÆGUSTŌ","text":"PRÆGUSTŌ, as, avi, atum, are, a. Goûter le premier, préalablement. Usus: Cibōs prægustāre."}
+{"id":"html:PRÆJUDICATUS","headword":"PRÆJŪDĬCĀTUS","text":"PRÆJŪDĬCĀTUS, a, um, Décidé préalablement, préjugé. Usus: Rēs semel iterumque præjūdicāta. Tantum opīniō præjūdicāta potest, ut etiam sine ratiōne valeat auctōritās, opinion préconçue. Prō præjūdicātō aliquid ferre, regarder qqche comme décidé à l’avance."}
+{"id":"html:PRÆJUDICIUM","headword":"PRÆJŪDĬCĬUM","text":"PRÆJŪDĬCĬUM, ĭi, n. Jugement préalable, préjugé. Syn. Exemplum jūdiciī factī in similī causa, jūdiciī conceptum specimen. Epith. Proximum, grave in aliquem ōrdinem. Usus: Cūr nōn ejus damnātiōne aliquid ad hoc jūdicium præjūdiciī comparāstī. Duōbus jugulātus præjūdiciīs. Eōs tot præjūdiciīs confossōs prædamnātōsque venīre ad populī jūdicium?"}
+{"id":"html:PRÆJUDICO","headword":"PRÆJŪDĬCŌ","text":"PRÆJŪDĬCŌ, as, avi, atum, are, a. Juger préalablement, en premier ressort; porter un jugement anticipé sur une question. Syn. Præjūdicium faciō. Adv. Arroganter, semel atque iterum. Syn. Quod senātus nondum cēnsuit, id arroganter nōn præjūdicō neque revocō ad arbitrium meum."}
+{"id":"html:PRÆLABOR","headword":"PRÆLĀBOR","text":"PRÆLĀBOR, ĕris, lapsus sum, bi, d. n. et a. Prévenir, devancer."}
+{"id":"html:PRÆLIGO","headword":"PRÆLĬGŌ","text":"PRÆLĬGŌ, as, avi, atum, are, a. Lier qqche avec qqche. Usus: Os obvolūtum folliculō et præligātum, tête enveloppée dans un sac de cuir et liée."}
+{"id":"html:PRÆLOQUOR","headword":"PRÆLŎQUOR","text":"PRÆLŎQUOR, ĕris, lŏcūtus sum, loqui, d. Parler le premier."}
+{"id":"html:PRÆLUCEO","headword":"PRÆLŪCEŌ","text":"PRÆLŪCEŌ, es, xi, ere, n. Luire, briller. Syn. Lūcem vel lūmen præferō. Adv. In posterum. Usus: Majōribus meis virtūte prælūxī."}
+{"id":"html:PRÆLUDIUM","headword":"PRÆLŪDĬUM","text":"PRÆLŪDĬUM, ĭi, n. Prélude. Syn. Præcentiō."}
+{"id":"html:PRÆMANDO","headword":"PRÆMANDŌ","text":"PRÆMANDŌ, as, avi, atum, are, a. (cum ut), Recommander d’avance, prescrire préalablement."}
+{"id":"html:PRÆMATURUS","headword":"PRÆMĀTŪRUS","text":"PRÆMĀTŪRUS, a, um, Prématuré, qui arrive avant le temps. Syn. Præproperus, immātūrus, intempestīvus."}
+{"id":"html:PRÆMEDITATIO","headword":"PRÆMĔDĬTĀTĬO","text":"PRÆMĔDĬTĀTĬO, ōnis, f. Préméditation, prévision. Syn. Meditātiō; prævīsiō. Epith. Diuturna. Cf. Meditātiō."}
+{"id":"html:PRÆMEDITOR","headword":"PRÆMĔDĬTOR","text":"PRÆMĔDĬTOR, aris, atus sum, ari, d. a. Méditer d’avance, songer à. Syn. Meditor, cōgitō, domō afferō, paro, præparō. Adv. Optime, jam. Usus: Ex qua forma me fingere possim et præmeditārī, quō animō accēdam ad urbem, et songer d’avance à la manière dont je dois arriver à la ville. Sapientis est quidquid hominī accidere possit, id præmeditārī ferendum modice esse, si ēvēnerit, il appartient au sage de songer que tout ce qui peut arriver de malheureux à l’homme doit être supporté avec modération, s’il arrive. Cf. Meditor."}
+{"id":"html:PRÆMITTO","headword":"PRÆMITTŌ","text":"PRÆMITTŌ, is, misi, missum, ere, a. Envoyer devant, d’avance. Usus: Præmittere in locum aliquem."}
+{"id":"html:PRÆMIUM","headword":"PRÆMĬUM","text":"PRÆMĬUM, ĭi, n. Récompense; privilége, distinction. Syn. Merces, frūctus, beneficium. )( Pœna, supplicium. Epith. Aliēnum, amplissimum, eximium sceleris, invidiōsum, satis magnum, mercēnārium, meritum, novum, pār, pervulgātum, ērectum, summum. Præmia hūmāna, juncta et casta virtūtis et officiī, moderāta, īnfīnīta, permagna, tanta. Phras. Bene merentibus præmia danda sunt, il faut donner des récompenses à ceux qui les méritent. Oportet, ut bene de quōquam meritī labōrum suōrum præmia ferant, capiant; ut præmiīs dōnentur; exstāre omnibus dēbent labōrum suōrum præmia; præmiō afficiendī, honestandī sunt, qui labōrem alterius grātia sustinuerunt; bene merentibus pretium præmiumque dēbētur; susceptus alterius causa labor præmiō decorandus est; præmia tribuenda, dēferenda, persolvenda sunt recte de aliō merentibus. 2. Recte agentibus magna præmia constitūta sunt, on a préparé de grandes récompenses pour ceux qui se conduisent bien. Summa recte agentēs manent præmia; fructum certum, ūberrimum præstantissimumque ferent, capient, percipient, qui vītam cum virtūte agunt; vītæ laudābiliter actæ præmium est eārum rērum cōpia, quās qui possidet, optime cum illō agi exīstimātur. Præmiōrum spē magna admodumque firma nītī possunt ii, quōrum vīta cum virtūte trādūcitur. Ēgregia præmia prō certō exspectāre; sine dubiō sibi pollicērī, plane spērāre licet iis, qui virtūtem colunt, qui vītam vīvunt, dūcunt, peragunt cum virtūte. Mercēdem actiōnum suārum, virtūtis suæ, suæ probitātis, officiī sui, optimōrum cōnsiliōrum atque factōrum exspectāre certissimam possunt, qui virtūtem in vīta nōn vulgārī studiō colunt, quibus in vīta virtūs erat in pretiō. Præclāram honestamque vītam magna præmia manent, cōnsequuntur. Cf. Remūneror, Merces. Usus: Duābus rēbus continētur Respublica: præmiō et pœna. Præmiīs invītāre virtūtem. Mīlitibus præmia solvere, persolvere. Lēgibus et virtūtī prōposita sunt præmia, et peccātis supplicia, les lois proposent des récompenses aux vertus, et des peines aux vices. Nullum ego a vōbīs præmium virtūtis, nullum īnsigne honōris, nullum monumentum laudis postulō præterquam hujus diēī memoriam sempiternam."}
+{"id":"html:PRÆMONEO","headword":"PRÆMŎNĔŌ","text":"PRÆMŎNĔŌ, es, ŭī, ĭtum, ere, a. Avertir. Usus: Me magnopere, ut cavērem, præmonēbat, il m’avertissait de prendre garde."}
+{"id":"html:PRÆMONSTRATOR","headword":"PRÆMONSTRĀTOR","text":"PRÆMONSTRĀTOR, ōris, m. Guide. Usus: Hic adjūtor meus et monitor et præmonstrātor."}
+{"id":"html:PRÆMONSTRO","headword":"PRÆMŌNSTRŌ","text":"PRÆMŌNSTRŌ, as, avi, atum, are, a. Guider, montrer à l’avance. Syn. Prænuntiō, mōnstrō."}
+{"id":"html:PRÆMORIOR","headword":"PRÆMŎRĬOR","text":"PRÆMŎRĬOR, ĕris, mortŭus sum, mori, d. * Mourir prématurément. Ante tempus morior."}
+{"id":"html:PRÆMUNIO","headword":"PRÆMŪNĬŌ","text":"PRÆMŪNĬŌ, is, īvī, itum, ire, a. Prémunir, fortifier par devant. Syn. Præfulciō, præparō."}
+{"id":"html:PRÆMUNITIO","headword":"PRÆMŪNĪTĬO","text":"PRÆMŪNĪTĬO, ōnis, f. Précautions oratoires, préparation. Syn. Præparātiō. Usus: Sine præmūnītiōne acerbe in aliquem invehī."}
+{"id":"html:PRÆNOMEN","headword":"PRÆNŌMEN","text":"PRÆNŌMEN, ĭnīs, n. Prénom. Epith. Vetus. Usus: Aliquis, cui prænōmen sit Deciō."}
+{"id":"html:PRÆNOSCO","headword":"PRÆNŌSCŌ","text":"PRÆNŌSCŌ, is, ere, a. Étudier, chercher à comprendre, à deviner."}
+{"id":"html:PRÆNOTIO","headword":"PRÆNŌTĬŌ","text":"PRÆNŌTĬŌ, ōnis, f. Notion anticipée, idée qu’on se fait d’une chose par avance. Syn. Prima notiō, ante capta animō reī īnfōrmātiō. Usus: Hanc habēmus seu anticipātiōnem seu prænōtiōnem deōrum, idée innée des dieux."}
+{"id":"html:PRÆNUNTIO","headword":"PRÆNŪNTĬŌ","text":"PRÆNŪNTĬŌ, as, avi, atum, are, a. Annoncer d’avance, faire connaître, informer, instruire de. Syn. Præmōnstrō, prædicō. Cf. Nuntiō."}
+{"id":"html:PRÆNUNTIUS","headword":"PRÆNUNTĬUS","text":"PRÆNUNTĬUS, a, um, Précurseur, avant-coureur, messager. Usus: Stēllæ magnārum calamitātum prænuntiæ, ces étoiles qui annoncent de grandes calamités."}
+{"id":"html:PRÆOCCUPO","headword":"PRÆOCCŬPŌ","text":"PRÆOCCŬPŌ, as, avi, atum, are, a. S’emparer le premier, se rendre maître. Syn. Occupō, anteoccupo, antevertō, anticipō. Usus: Quās partēs mihi sūmpseram, præoccupāstī ōrātiōne, ton discours a déjà traité le sujet que je m’étais réservé."}
+{"id":"html:PRÆOPTO","headword":"PRÆOPTŌ","text":"PRÆOPTŌ, as, avi, atum, are, a. Préférer, aimer mieux. Usus: Mortem in certāmine, quam vincī, præoptantēs."}
+{"id":"html:PRÆPARATIO","headword":"PRÆPĂRĀTĬŌ","text":"PRÆPĂRĀTĬŌ, ōnis, f. Préparation, préparatifs, apprêts. Syn. Prævīsiō, præmeditātio. Epith. Dīligens. Usus: In omnibus negōtiīs, priusquam aggrediāre, adhibenda est præparātiō dīligens, quoi que l’on entreprenne, il faut, avant de se mettre à l’œuvre, s’être préparé avec soin. Prōvīsio animī et præparātiō multum prōdest ad minuendum dolōrem."}
+{"id":"html:PRÆPARO","headword":"PRÆPĂRŌ","text":"PRÆPĂRŌ, as, avi, atum, are, a. Préparer, disposer d’avance. Syn. Præparātiōnem adhibeō, præmūniō, paro, comparō. Adv. Dīligenter. Usus: Ad vītam agendam præparāre rēs necessāriās. Præparātō animō, auribus præparātis ad cōnciōnem accēdere. Litterīs ante excolī animōs et ad concipiendam sapientiam imbuī ac præparārī decet. Cf. Paro, Parātus."}
+{"id":"html:PRÆPEDIO","headword":"PRÆPĔDĬŌ","text":"PRÆPĔDĬŌ, is, ĭi vel īvī, itum, ire, a. Lier; empêcher, gêner. Syn. Impediō, irrētiō. Usus: Morbō præpedītus, empêché, arrêté par une maladie. Cf. Impediō."}
+{"id":"html:PRÆPES","headword":"PRÆPES","text":"PRÆPES, ĕtis, omn. gen. Rapide dans son vol. Syn. Celer, citus. Usus: Avis præpes. Cf. Celer."}
+{"id":"html:PRÆPONDERO","headword":"PRÆPONDĔRŌ","text":"PRÆPONDĔRŌ, as, avi, atum, are, a. et n. 1. n. Avoir plus de poids; 2. a. Surpasser. Syn. Ponderis plūs habeō. Usus: Qui omnia mētiuntur ūtilitāte, neque eam honestāte præponderārī volunt, être primé, surpassé par l’honnêteté."}
+{"id":"html:PRÆPONO","headword":"PRÆPŌNŌ","text":"PRÆPŌNŌ, is, pŏsŭī, pŏsĭtum, ere, a. Mettre devant; préférer, donner la préférence. Syn. Antepōnō, præferō, anteferō; antīquior, potior mihi est. Adv. Recte, longe. Phras. Latina lingua omnibus aliīs est præpōnenda, il faut préférer la langue latine à toutes les autres. Latina Lingua principem inter alias locum tenet, primas tenet; principātum tenet, obtinet; in tanta linguārum varietāte princeps est; primas fert; principātum fert. Latīnæ linguæ principātus dandus, dēferendus, tribuendus est; nēmo tam inīquus causæ jūdex est, quīn primas Latīnæ linguæ dēferat, det, concēdat. Prima in tot linguīs habenda est Latina; cum Latina nulla aliārum linguārum venīre in contentiōnem potest. Latina lingua ūna inter omnes ēminet, longō intervallō reliquās post se relinquit. Cf. Potior. Usus: Præpōnere amīcitiam patriæ. 2. Præficiō, mettre à la tête, donner le commandement. Aliquem legiōnī præpōnere."}
+{"id":"html:PRÆPOSITIO","headword":"PRÆPŎSĬTĬŌ","text":"PRÆPŎSĬTĬŌ, ōnis, f. Préposition. Pars Orationis."}
+{"id":"html:PRÆPOSITUS","headword":"PRÆPŎSĬTUS","text":"PRÆPŎSĬTUS, a, um, Préposé, chargé de. Syn. Præfectus. Epith. Turpissimus. Usus: Negōtiō, nāvibus præpositus."}
+{"id":"html:PRÆPOSTERE","headword":"PRÆPOSTĔRĒ","text":"PRÆPOSTĔRĒ, Dans un ordre interverti, de travers, à rebours. Syn. Perverse, perperam. )( Ōrdine. Usus: Ut præpostere tecum agam, mox ad ōrdinem me referam."}
+{"id":"html:PRÆPOSTERUS","headword":"PRÆPOSTĔRUS","text":"PRÆPOSTĔRUS, a, um, Qui fait les choses de travers, maladroit; hors de raison, déplacé. Syn. Perversus. Usus: Ut erat semper perversus et præposterus. Præposterīs cōnsiliīs ūtimur, conseils déplacés, intempestifs."}
+{"id":"html:PRÆPOTENS","headword":"PRÆPŎTENS","text":"PRÆPŎTENS, entis, Très puissant, très influent. Syn. Valdē potens. Usus: Clārus vir ac præpotens. Præpotentium virōrum amīcitiæ īnfīdæ. Cf. Potens."}
+{"id":"html:PRÆPROPERUS","headword":"PRÆPRŎPĔRUS","text":"PRÆPRŎPĔRUS, a, um, Très prompt, rapide, précipité. Syn. Præmātūrus, nimis celer. Usus: Præpropera festīnātiō. Cf. Præceps."}
+{"id":"html:PRÆRIPIO","headword":"PRÆRĬPĬŌ","text":"PRÆRĬPĬŌ, is, ŭī, eptum, ere, a. Enlever, soustraire, dérober. Syn. Præcerpō, occupō, anteoccupo, præoccupō. Usus: Cui dēspōnsam jam et dēstinātam laudem præripere inīquum est. Nōn præcerpam fructum cōnsiliī tui, nec præripiam victōriam. Cf. Ēripiō, Præcerpō, Præoccupō."}
+{"id":"html:PRÆROGATIVA","headword":"PRÆRŎGĀTĪVA","text":"PRÆRŎGĀTĪVA, æ, f. Indice, marque, témoignage. Syn. Dictum aut factum līberāliter ab eo, qui nōbīs benefactūrus est, ante præstitum beneficium; specimen et præjūdicium benevolentiæ. Usus: Suæ voluntātis prærogativam dare."}
+{"id":"html:PRÆROGATIVUS","headword":"PRÆRŎGĀTĪVUS","text":"PRÆRŎGĀTĪVUS, a, um, Consulté le premier, qui vote le premier. Usus: Centuria prærogativa, quæ prima fert suffrāgium. Ōmen prærogātīvum, le vote de la centurie prérogative considéré comme présage, présage tiré de ce vote."}
+{"id":"html:PRÆROGATUS","headword":"PRÆRŎGĀTUS","text":"PRÆRŎGĀTUS, a, um, Demandé à l’avance. Syn. Prīmum rogātus."}
+{"id":"html:PRÆRUPTUS","headword":"PRÆRUPTUS","text":"PRÆRUPTUS, a, um, Taillé à pic, escarpé, abrupt. Usus: Præruptī montēs, saxa."}
+{"id":"html:PRÆS","headword":"PRÆS","text":"PRÆS, prædis, m. Répondant, garant, caution dans les affaires d’argent. Syn. Spōnsor, qui prō alterō se obligat, in causa præsertim pecūniāria. Epith. Bonus. Usus: Prædem dare, accipere; prædem prō aliquō esse. Prædibus et prædiīs cavēre."}
+{"id":"html:PRÆSAGIO","headword":"PRÆSĀGĬŌ","text":"PRÆSĀGĬŌ, is, īvī, ire, a. Pressentir, augurer, présager, deviner. Syn. Præsentiō. Phras. Dūdum id futūrum præsāgiēbam, depuis longtemps je prévoyais que cela arriverait. Dīvīna quādam præsāgītiōne id præsēnseram; nesciō qua permōtus animī dīvīnātiōne futūrum prævidēbam; animus meus, maximus ad hoc tempus vātes, id mihi præsāgiēbat; præsāgientis animī dīvīnātiōne, id ita ēventūrum prævīderam. Cf. Prævideō, Dīvīnō, Conjicio. Usus: Præsāgiēbat mihi animus."}
+{"id":"html:PRÆSAGITIO","headword":"PRÆSĀGĪTĬO","text":"PRÆSĀGĪTĬO, ōnis, f. Pressentiment, divination, prévision, faculté de prévoir. Epith. Dīvīna. Usus: Inest in animīs præsāgītio extrīnsecus injecta, et inclūsa dīvīnitus."}
+{"id":"html:PRÆSAGUS","headword":"PRÆSĀGUS","text":"PRÆSĀGUS, a, um, Qui pressent, qui devine, qui prévoit. Usus: Mēns malōrum, futūrī præsāga."}
+{"id":"html:PRÆSCIO","headword":"PRÆSCĬŌ","text":"PRÆSCĬŌ, is, scīvī, scītum, scire, a. Savoir d’avance, pressentir. Syn. Ante sciō. Usus: Nonne hoc præscīsse oportuit. Cf. Præsāgiō."}
+{"id":"html:PRÆSCIUS","headword":"PRÆSCĬUS","text":"PRÆSCĬUS, a, um, * Qui sait d’avance, qui prévoit. Syn. Præsāgiente animō. Usus: Vātes futūrī præscius."}
+{"id":"html:PRÆSCRIBO","headword":"PRÆSCRĪBŌ","text":"PRÆSCRĪBŌ, is, scripsi, scriptum, ere, a. Prescrire, ordonner, déterminer, régler, fixer. Syn. Dēfīniō, præfiniō, præstituō, vōce præeō. Adv. Commode, dīligenter, ante, nōminātim alicui. Phras. Nihil tibi præscrībō, je ne vous prescris rien. Legēs tibi nullās impōnō; agendārum rērum modum tibi nōn præscrībō; tuō arbitrātū agēs, nihil tibi certum præfiniō; nihil præstituō, quid te agere velim; nōn ad meum præscriptum, sed tuum arbitrium vīvēs; nihil imperābō, agēs, ut volēs. Usus: Nātūra hominī præscrīpsit. Ita majōrum mōrēs legēsque, ratiō ac doctrīna præscrībunt. Jūra cīvibus præscrībere, donner des lois à ses concitoyens. Cf. Jubeō."}
+{"id":"html:PRÆSCRIPTIO","headword":"PRÆSCRĪPTĬŌ","text":"PRÆSCRĪPTĬŌ, ōnis, f. Prescription, précepte, loi. Syn. Præscriptum. Usus: Hæc norma, hæc rēgula, hæc præscrīptiō est nātūræ. Præscrīptiō vītæ moderātiōque tenenda. Intemperantia a præscriptiōne ratiōnis āversa."}
+{"id":"html:PRÆSCRIPTUM","headword":"PRÆSCRIPTUM","text":"PRÆSCRIPTUM, i, n. Prescription, règle, loi, recommandation, ordre. Syn. Præscrīptiō, fōrmula, norma, rēgula, certa quædam et dēfīnīta lēx. Epith. Commūne, certum. Usus: Ex commūnī præscriptō cīvitātis rem administrāre. Plūra hominēs affectū jūdicant, quam vēritāte aut præscriptō et Jūris norma."}
+{"id":"html:PRÆSENS","headword":"PRÆSENS","text":"PRÆSENS, entis, omn. gen. Présent; qui est là en personne; qui est devant les yeux. Syn. Testis, arbiter; instans. )( Absēns. Adv. In posterum. Phras. 1. Ipse præsens fuit, lui-même fut présent. Adfuit ipse, interfuit, præstō fuit; præsentem habuimus; illic in re præsentī fuit; coram fuit, adfuit. 2. Ea, quæ præsentia sunt, nōn cūrāmus, nous ne nous inquiétons pas de ce qui est sous nos yeux. Quod ante oculōs est; quod ante pedes est; quod in manibus est; quod præ manibus habēmus; quod in oculīs nostrīs hæret; quod sub oculīs habēmus; quod in oculīs est omnium; quod in oculīs habēmus; quæ īnstant in præsentia; quod præsens tanquam in manus datur; quæ in oculīs sita sunt; quæ ad manum sunt, ad ea animum advertit nēmo; ea, quæ nostra tot per annōs vīdit ætās, ne nunc quidem attentōs nōs habent. 3. Me præsente hæc facta sunt, on fit ces choses en ma présence. Præsente me et īnspectante; sub oculīs meis; ante oculōs, ante pedes meos; me teste ac arbitrō; in meō multōrumque cīvium cōnspectū; cum ab oculīs meis abfuisset nunquam; cum in oculīs esset omnium nostrum; cum in ōre omnium versārētur, hæc ab eo gesta sunt. 4. Præsentem vidēre cupiō, je désire le voir en personne. Præsentem habēre, cum præsente agere cupiō; mentem ejus, sēnsus, os intueri libet; in aspectum addūcātur, prōferātur, velim; in conspectum veniat, os suum ferreum ac importūnum ostendat nōbīs; audāciam suam in oculīs nostrīs mentibusque dēfīgat; in conspectum se nostrum det, committat velim. Cf. Conspectus. 5. Præ dolōre vix mihi præsens sum, la douleur m’empêche d’être à moi, m’enlève toute possession de moi-même. Dolor me ipsum mihi adimit; vix mentis compos sum; dolor animī sēnsus prope omnes obstupefacit; vix animus mihi constat; mēns pene excidit dolōre aliēnāta. 6. Importūnī hominēs ubique nōbīs præsentēs sunt, les gens importuns sont toujours sous nos yeux. Hominēs sordidī ac levissimī in capite ac cervīcibus nostrīs, in oculīs atque, si liceat, in faucibus hærent; cōnsiliīs omnibus vel in cōnsilia intersunt; imminent rēbus nostrīs omnibus ac cōnsiliīs. Usus: 1. Ipse interfuit et præsens vīdit. Si facultās mihi tui præsentis esset. Hæc ad te in præsens, in præsentī scrībenda habuī. 2. Magnus, alacer, résolu, décidé. Animus alacer et præsens. Præsentēs ad nocendum vires habēre. Præsente DEŌ ac propitiō. 2. In rem præsentem venīre, nempe in locum vel fundum de quō līs est, se transporter sur les lieux, sur le terrain, examiner de ses yeux, se mettre en présence des faits. Placuit de amīcōrum sententia cōnstituere, quō die in rem præsentem venīrētur. Cf. Coram."}
+{"id":"html:PRÆSENSIO","headword":"PRÆSĒNSĬŌ","text":"PRÆSĒNSĬŌ, ōnis, f. Pressentiment. Syn. Præsāgītio. Epith. Artificiōsa, dīvīna nōn fortuita, innumerābilis. Usus: Præsensiōnēs et prædictiōnēs rērum futūrārum."}
+{"id":"html:PRÆSENTIA","headword":"PRÆSENTĬA","text":"PRÆSENTĬA, æ, f. Présence. Syn. Conspectus, aspectus. Usus: 1. Alicujus præsentiam et aspectum vītāre. Præsentiæ tuæ dēsīderium meō labōre minuam. 2. Vis, Virtūs, présence d’esprit, courage. Præsentia animī et fortitūdō."}
+{"id":"html:PRÆSENTIO","headword":"PRÆSENTĬŌ","text":"PRÆSENTĬŌ, is, sensi, sensum, ire, a. Pressentir, prévoir, deviner. Syn. Præsāgiō, prænōscō, præcognosco. Phras. Præsentiō reī ēventum, je devine quelle sera l’issue de l’affaire. Reī ēventum cōgitātiōne præcipiō; ōmen aliquod futūrōrum īnsidet animō; præcipiō animō reī exitum ac prōvideō; quanquam dīvīnandī disciplīnam haud teneam, explōrātum mihi tamen est, prō explōrātō habeō, quid futūrum sit. Cf. Præsāgiō. Usus: Furōre dīvīnō incitātus animus futūra præsentit. Cf. Prævideō."}
+{"id":"html:PRÆSEPE","headword":"PRÆSĒPE","text":"PRÆSĒPE, is, n. Étable, écurie."}
+{"id":"html:PRÆSEPIO","headword":"PRÆSĒPĬŌ","text":"PRÆSĒPĬŌ, is, psi, ptum, ire, a. Barricader, palissader, boucher. Usus: Maximīs dēfīxīs trabibus aditus omnes præsepit."}
+{"id":"html:PRÆSERTIM","headword":"PRÆSERTIM","text":"PRÆSERTIM, Surtout. Syn. Cumprīmis, maxime, præcipue. Usus: Admīror et te præsertim."}
+{"id":"html:PRÆSES","headword":"PRÆSES","text":"PRÆSES, īdīs, m. Gardien, protecteur; président. Syn. Custos, vindex; antistes. Usus: Custos, præses, prōpugnātor lībertātis."}
+{"id":"html:PRÆSIDEO","headword":"PRÆSĬDĔŌ","text":"PRÆSĬDĔŌ, es, sēdī, ere, n. Protéger, défendre; diriger, conduire. Syn. Custos, præses sum, præsum, in custōdia urbis, prōvinciæ, tanquam in specula collocātus sum; ad gubernācula sedeō. Usus: Dii huic locō templōque præsident."}
+{"id":"html:PRÆSIDIUM","headword":"PRÆSĬDĬUM","text":"PRÆSĬDĬUM, ĭi, n. Poste, position; secours, appui, soutien. Syn. Statiō; manus mīlitum, auxilium, perfugium. Epith. Bonum, certissimum, tūtissimum, cīvīle, commūne, extraōrdinārium, firmum, fortissimum, gravissimum, honestum, imprōvīsum, īnspērātum et repentīnum, leve, maximum, necessārium et voluntārium, nocturnum, populāre, pūblicum, statīvum, summum, tenue, terrestre. Præsidia aliēna, contrāria, firmissima, grātiōra alicui, multa ac firma, necessāria, parva, pūblica, rēgia, salūtāria, tanta, urbāna, ūtiliōra alicui. Usus: 1. Armātī in præsidiīs collocentur. 2. Custōdia, numerus mīlitum, comitātus armātōrum, troupes armées, garnison, escorte. Magna et firma præsidia parāre, comparāre; præsidia pōnere, dispōnere, collocāre. Præsidium urbī impōnere; mīlitem in præsidium mittere, in præsidiīs collocāre; urbem præsidiīs obsidere, interclūdere, interclūsam tenere. Præsidiīs firmāre; regiōnem sēpīre, mūnīre, cōnfirmāre. Præsidia dīmittere, præsidiīs nūdāre prōvinciam. De prōvincia dēcēdere, abīre; præsidium relinquere. 3. Auxilium, spes, sēcūritās, perfugium, secours, aide, appui. Alicui labōrantī præsidium afferre, ferre; præsidiō esse. Ego amīcōrum, virtūtis bellicæ præsidiō tectus, hostem repressī. Is magnum sibi præsidium et adjumentum ad beāte videndum comparat, qui, etc."}
+{"id":"html:PRÆSIGNIFICO","headword":"PRÆSIGNĬFĬCŌ","text":"PRÆSIGNĬFĬCŌ, as, are, a. Faire connaître à l’avance. Syn. Prænuntiō, canō, præcinō, præmōnstrō, portendō."}
+{"id":"html:PRÆSTABILIS","headword":"PRÆSTĀBĬLIS","text":"PRÆSTĀBĬLIS, e, gen. com. Préférable, supérieur, excellent, remarquable. Usus: Nihil virtūte hominī præstābilius, nihil pulchrius."}
+{"id":"html:PRÆSTANS","headword":"PRÆSTANS","text":"PRÆSTANS, antis, omn. gen. Supérieur, distingué, remarquable. Syn. Excellens, præstābilis, ēgregius, eximius, præclārus. Usus: Vir ingeniō, virtūte præstans. In Poētica præstans. Cf. Ēgregius, Præclārus, Optimus."}
+{"id":"html:PRÆSTANTIA","headword":"PRÆSTANTĬA","text":"PRÆSTANTĬA, æ, f. Supériorité, excellence. Syn. Excellentia. Epith. Cœlestis et dīvīna, excellens, major et dīvīnior; minima, singulāris. Usus: Dii omnium rērum præstantia excellentēs, par leur supériorité en toutes choses. Præstantiam aliquam doctrīnæ et virtūtis cōnsequī, acquérir quelque supériorité sous le rapport du talent, de la vertu."}
+{"id":"html:PRÆSTAT","headword":"PRÆSTAT","text":"PRÆSTAT, imp. Il vaut mieux. Syn. Melius est. Usus: Ēmorī præstat, quam servīre. Cf. Expedit."}
+{"id":"html:PRÆSTIGIÆ","headword":"PRÆSTĬGĬÆ","text":"PRÆSTĬGĬÆ, arum, f. pl. Prestiges, illusions, jongleries. Syn. Incantāmenta. Usus: Dolī, māchinæ, præstigiæ, fallāciæ, captiōnēs, verbōrum præstigiæ, éclat trompeur, faux brillant, clinquant, vains artifices du style. Cf. Dēcipiō."}
+{"id":"html:PRÆSTIGIATOR","headword":"PRÆSTĪGĬĀTOR","text":"PRÆSTĪGĬĀTOR, ōris, m. Jongleur, escamoteur, trompeur."}
+{"id":"html:PRÆSTINO","headword":"PRÆSTĬNŌ","text":"PRÆSTĬNŌ, as, avi, atum, are, a. * Acheter, acquérir. Usus: Piscēs in macellō præstināre, acheter des poissons au marché."}
+{"id":"html:PRÆSTITUO","headword":"PRÆSTĬTŬŌ","text":"PRÆSTĬTŬŌ, is, ŭī, tūtum, ere, a. Déterminer, fixer, établir. Syn. Præfiniō, præscrībō, dicō. Usus: Tempus alicui præstituere."}
+{"id":"html:PRÆSTO_1","headword":"PRÆSTŌ","text":"1. PRÆSTŌ, as, stĭtī, stĭtum et ātum, stare, n. et a. 1. a. Surpasser qqn en qqche. Syn. Excellō, antecellō, superō, præcurrō. Adv. Longe multumque, longe inter æquālēs suōs, longe lepore, hūmānitāte multum, glōria cēterīs hominibus, nīmīrum omnibus ingeniō, fortūna, plūrimum æquālibus virtūte. Usus: 1. Longe inter æquālēs hūmānitāte præstat. Contemplātiō rērum longe omnibus studiīs præstat. Multum ingeniō, plūrimum virtūte præstat æquālibus. Cf. Excellō. 2. Exsequor, perficiō, præbeō, exhibeō, faciō, servō, faire voir, montrer, témoigner, faire preuve de. Fidem, officium, benevolentiam, memorem animum alicui præstāre. Prōmissa præstāre et persolvere. Præstāre suum mūnus, Grātum se, sapientem, gravem præstāre. 3. (Fidejubeō, Vulg.), répondre, être caution, garantir. Vitium vēnditæ reī, si scit vēnditor, præstāre dēbet. Commūnēs illōs casus præstāre nēmo potest. Quis præstāre poterit nullōs fore prædōnēs. Culpam ejus reī præstāre quis velit? Hōrum dicta omnia ac facta nōbīs præstanda sunt, nous devons répondre de leurs faits et gestes."}
+{"id":"html:PRÆSTO_2","headword":"PRÆSTŌ","text":"2. PRÆSTŌ, Ici, là, sous la main. Syn. Parātus, in prōmptū. Usus: De mea autem voluntāte sīc jūdicēs, me opera et cōnsiliō, studiō quidem certe, reī, fāmæ, salūtī tuæ præstō futūrum, que je ferai tout pour sauvegarder ta fortune, ta réputation, ton salut, etc. Amicīs ad præsidium præstō esse, être prêt à secourir ses amis."}
+{"id":"html:PRÆSTOLOR","headword":"PRÆSTŌLOR","text":"PRÆSTŌLOR, aris, atus sum, ari, d. n. et a. Se tenir prêt pour qqn ou qqche. Syn. Exspectō. Usus: Ego tibi, speī illī, et exspectātiōnī diū præstōlābor. Cf. Exspectō."}
+{"id":"html:PRÆSTRINGO","headword":"PRÆSTRINGŌ","text":"PRÆSTRINGŌ, is, inxi, ictum, ere, a. Affaiblir, émousser, éblouir. Syn. Hebetō, fallō. Usus: Hōrum utrumque præstringere aciem mentis solet."}
+{"id":"html:PRÆSTRUO","headword":"PRÆSTRŬŌ","text":"PRÆSTRŬŌ, is, xi, ctum, ere, a. Boucher, obstruer, fermer; préparer, ménager d’avance. Usus: Sibi fidem præstrūxit, il commença par gagner la confiance. Lūminibus aliōrum præstruere."}
+{"id":"html:PRÆSULTO","headword":"PRÆSULTŌ","text":"PRÆSULTŌ, as, are, n. Sauter devant, s’élancer (hors des rangs) en avant. Usus: Ferōx hostium signīs præsultāns Gallus."}
+{"id":"html:PRÆSULTOR","headword":"PRÆSULTOR","text":"PRÆSULTOR, ōris, m. Chef des danseurs. Syn. Princeps Saliōrum."}
+{"id":"html:PRÆSUM","headword":"PRÆSUM","text":"PRÆSUM, ĕs, fŭī, esse, n. Être à la tête, commander, présider à. Syn. Præsideō; præpositus, præfectus sum. Adv. Crūdēlissime cōnsiliīs, omnīnō reīpūblicæ, ædificandæ nāvī, negōtiō, sacris. Usus: Quæstiōnī, negōtiō, prōvinciæ præesse. Cf. Præsideō, Administrō, Magistrātus."}
+{"id":"html:PRÆSUMPTIO","headword":"PRÆSŪMPTĬŌ","text":"PRÆSŪMPTĬŌ, ōnis, f. Prolepse ou préoccupation, réponse anticipée à des objections possibles ou présumées. Usus: Præsūmptiō quam Græcī πρόληψιν vocant. (Prō: Arrogantia, présomption, vulg. est)."}
+{"id":"html:PRÆTENDO","headword":"PRÆTENDŌ","text":"PRÆTENDŌ, is, di, tum, ere, a. Prétexter, alléguer, prétendre. Syn. Prætexō. Usus: Hominis integerrimī speciem turpissimīs suis mōribus prætendere, couvrir de l’apparence d’un homme intègre des mœurs détestables. Cf. Contendō."}
+{"id":"html:PRÆTENTO","headword":"PRÆTENTŌ","text":"PRÆTENTŌ, as, avi, atum, are, a. Explorer, sonder. Usus: Tota causa prætentāta et perspecta."}
+{"id":"html:PRÆTER","headword":"PRÆTER","text":"PRÆTER, Outre, au-delà; contre. Syn. Suprā, extrā. Phras. Præter minās etiam vim intulēre, ils le menacèrent et en vinrent aux coups. Præterquam quod minārentur, etiam violentī erant; suprā minās etiam facta addidēre. Super quam quod minās prīmō jactārunt etiam manus attulere; super cæterās minās etiam vis accessit. Cf. Excipiō. Usus: 1. Hoc nēminī præter me vidētur. Id videris præter ætātem facere. Id præter modum, præter spem accidit. 2. Suprā, plus que, au-dessus de. Quæ me rēs præter cæterās impulit. 3. Ante, devant. Præter dominī oculōs hæc omnia ferēbant servī, les esclaves passaient tous les mets sous les yeux de leur maître. 4. Præter oram maris Etrūscī, en longeant la côte de la mer d’Étrurie."}
+{"id":"html:PRÆTEREA","headword":"PRÆTĔRĔĀ","text":"PRÆTĔRĔĀ, Outre cela, en sus, de plus. Syn. Tum etiam; ad hoc, īnsuper. Phras. Prætereā addendum, il faut en outre ajouter. Accēdit et iam, quod, etc.; hūc accēdit, quod, etc., quīn et illud accēdit, quod, etc. Adde eōdem et illud; adde ad hoc; adde, quod, etc.; illud īnsuper adde. Nam quid ego de illō dicam? quid? quod etiam; quid multa? aliud quid etiam? quid est prætereā? quid aliud? nihil nisi illud? quod reliquum est; vidēte jam porrō cætera; cæterum, deinceps et illud dīcendum; quid jam de illō? exinde et illud nōn tacendum. Quid est prætereā? nihil sane, nisi illud. De reliquō. Accēdit ad cumulum. Jam vero nec illud omittendum. Usus: Addēbant prætereā, rempūblicam salvam fore."}
+{"id":"html:PRÆTEREO","headword":"PRÆTĔRĔŌ","text":"PRÆTĔRĔŌ, is, īvī sæpius ĭi, ĭtum, ire, n. Passer à côté, omettre. Syn. Omittō, missum faciō, prætermittō, reticeō. Adv. Consultō multa, omnīnō nēminem, tacite, temere, turpiter, pene auctōritātem. Phras. Vidē ut nihil prætereās, prenez bien garde de ne rien omettre. Ne quid trānsiliat ōrātiō tua; ne quid in præteritis relinquātur; ne quid nōs fugiat aut prætervolet; ne quid prætermittās; vidē, ne quid præterfluat, præterlābātur. Usus: 1. Ut reliqua tua scelera præteream, et missa faciam, illud præterīre nōn possum. 2. Negligō. Populus sæpe dignōs, præterīre solet. 3. Fugit, échapper. Nōn me fugit, nōn præterit, quam sit difficile. Cf. Prætermittō."}
+{"id":"html:PRÆTEREQUITO","headword":"PRÆTĔRĔQUĬTO","text":"PRÆTĔRĔQUĬTO, as, avi, atum, are, n. Passer à cheval devant qqn ou qqche. Syn. Equō prætervehor, equō prætervolō, equō præterlātus sum."}
+{"id":"html:PRÆTERITUS","headword":"PRÆTĔRĬTUS","text":"PRÆTĔRĬTUS, a, um, Passé, écoulé. Syn. Trānsāctus, ante actus. Phras. Juvat præteritōrum meminisse, on aime à se souvenir du passé. Juvat hic, quoad longissime mēns potest respicere, spatium præteritī temporis repetere; vetera illa et jam pene obliterāta commeminisse placet; juvat hic superiōris ætātis memoriam; vetustātis imāginem et reliquiās repetere. Usus: Præterita mūtāre nōn possumus. Præteritōrum memoria, prōvidentia futūrōrum."}
+{"id":"html:PRÆTERFLUO","headword":"PRÆTERFLŬŌ","text":"PRÆTERFLŬŌ, is, ere, n. et a. Couler au-delà, auprès, le long de. Syn. Præterlābor, ēlābor, prætergredior. Usus: Animus præsentem voluptātem percipit, venientem prōspicit, nec præteritam præterfluere sinit, et ne laisse pas se perdre toute trace du plaisir passé."}
+{"id":"html:PRÆTERGREDIOR","headword":"PRÆTERGRĔDĬOR","text":"PRÆTERGRĔDĬOR, ĕris, gressus sum, grĕdi, d. n. et a. Porter ses pas devant, passer devant. Syn. Præterlābor."}
+{"id":"html:PRÆTERLABOR","headword":"PRÆTERLĀBOR","text":"PRÆTERLĀBOR, ĕris, lapsus sum, labi, d. n. et a. Couler devant, le long de. Syn. Præterfluō, prætervolō."}
+{"id":"html:PRÆTERMISSIO","headword":"PRÆTERMISSĬO","text":"PRÆTERMISSĬO, ōnis, f. Omission. Usus: Formæ, in quās genus dīviditur sine ūllius prætermissiōne, les espèces sont les parties dans lesquelles le genre se divise, sans en omettre aucune."}
+{"id":"html:PRÆTERMITTO","headword":"PRÆTERMITTŌ","text":"PRÆTERMITTŌ, is, mīsī, missum, ere, a. Laisser passer, négliger. Syn. Prætereō, relinquō, omittō, negligō. Adv. Necessāriō, omnīnō. Phras. Ut ista prætermittam, pour ne point parler de ces choses. Ut silentiō id præteream; ut missum faciam; ut silentiō involvam; ut silentiō premam illud; ut verbum de hoc nōn faciam; ut silentiō partem hanc totam prætervehar; ut silentiō percurram cætera; ut de re tota taceam, sileam; ut rem omnem tacitam relinquam; ut de hoc nihil. Cf. Prætereō. Usus: Nihil prætermīsī. Quantum ēnītī potuī, nullum hominis amantissimī officium prætermīsī. Diem nullum, quīn de te cōgitārem, prætermīsī. Cf. Omittō."}
+{"id":"html:PRÆTERQUAM","headword":"PRÆTERQUAM","text":"PRÆTERQUAM, Outre, excepté, si ce n’est. Syn. Præter, extrā, extrā quam. Usus: Hæc, præterquam tibi, omnibus fuēre jūcunda. Videris id mihi facere, præterquam rēs tua postulat. Campānōs omnes līberōs esse jussit, extrā quam seu præterquam, qui hostēs essent. Extrā ūnam mulierem præterque ejus prōlem, nullī præterquam tibi hostis pepercit. Præterquam, quod fierī nōn potuit, ne fingī quidem valēbat."}
+{"id":"html:PRÆTERVECTIO","headword":"PRÆTERVECTĬO","text":"PRÆTERVECTĬO, ōnis, f. Action de passer à cheval, en voiture ou sur un bâtiment. Syn. Vectio."}
+{"id":"html:PRÆTERVEHOR","headword":"PRÆTERVĔHOR","text":"PRÆTERVĔHOR, ĕris, vectus sum, vĕhī, p. Passer outre. Usus: Sīrēnēs morabantur eōs qui prætervehebantur, les Sirènes arrêtaient ceux qui passaient devant elles (sur un navire). Īnsulam totam est prætervectus. Nōn est prætervecta aurēs vestras ōrātiō, sed animīs totīs īnsēdit, ce discours n’a pas seulement effleuré vos oreilles, mais s’est gravé profondément dans vos âmes."}
+{"id":"html:PRÆTERVOLO","headword":"PRÆTERVŎLŌ","text":"PRÆTERVŎLŌ, as, are, n. et a. Voler au-delà, passer outre, ne faire qu’effleurer. Syn. Prætereō, præterfluō. Usus: Prætervolat ōrātiō. Id me fugit et prætervolāvit. Nōn prætervolābō ista, sed dīlātābō."}
+{"id":"html:PRÆTEXO","headword":"PRÆTEXŌ","text":"PRÆTEXŌ, is, xŭi, xtum, ere, a. Prétexter, alléguer. Syn. Prætendō. Phras. Valētūdinis causam inertiæ prætexit, pour excuser sa mollesse, il prétexta des raisons de santé. Per causam cūrandæ valētūdinis inertiæ suæ patrōcinātur; valētūdinem obtendit, prætendit, causātur, sed inertiam esse, nēmo nōn intelligit; per simulātiōnem, speciem, causam valētūdinis cūrandæ, inertiæ se dat; causam interpōnit, interserit, valētūdinem tentārī; obtentū, simulātiōne, speciē, nōmine valētūdinis inertiæ suæ servit. Usus: 1. Nēmo exercitum petit, nisi triumphī cupiditātem prætexat, sans avoir le désir du triomphe. 2. Omnia quæ fīunt, nātūra lēniōribus principiīs prætexuit, la nature a préparé par des commencements presque insensibles tout ce qui se fait. Cf. Causor, Excūsō."}
+{"id":"html:PRÆTEXTA","headword":"PRÆTEXTA","text":"PRÆTEXTA, æ, f. Manteau bordé de pourpre que portaient les premiers magistrats et les enfants de naissance libre jusqu’à 17 ans. Syn. Toga prætexta. Usus: Puerī togam sūmentēs prætextam abjiciunt."}
+{"id":"html:PRÆTEXTATUS","headword":"PRÆTEXTĀTUS","text":"PRÆTEXTĀTUS, a, um, Revêtu de la prétexte. Syn. Adolescēns, qui nondum virīlem togam sūmpsit. Epith. Grandis, magnus. Usus: Scīn, te prætextātum dēcoxisse? Sais-tu qu’avant d’avoir quitté la prétexte, tu avais abandonné ton bien à tes créanciers? Prætextātus pūpillus."}
+{"id":"html:PRÆTOR","headword":"PRÆTOR","text":"PRÆTOR, ōris, m. Préteur, magistrat romain chargé de rendre la justice et de commander les troupes étrangères. Syn. Qui cum imperiō prætōriō est. Epith. Æquus et sapiens, cupidus bonæ existimātiōnis, gravissimus, improbus, īnfestus alicui, integerrimus, honestissimus, fortissimus, labōriōsus ac dīligens, mediocris, mercēnārius, nēquissimus, inertissimus, palæstricus, proximus, pulcher ac beātus, sapiens, sevērus, turpissimus, improbissimus, urbānus. Prætōrēs amīcissimī, innocentēs, jūstissimī, jūrātī. Usus: Prætōrēs jūs dīcunt, exercent jūdicia, causās cognōscunt. Postulāre aliquem apud Prætōrem."}
+{"id":"html:PRÆTORIANUS","headword":"PRÆTŌRĬĀNUS","text":"PRÆTŌRĬĀNUS, a, um, Relatif au préteur, du préteur. Usus: Comitia prætōriāna, comices pour l’élection des préteurs."}
+{"id":"html:PRÆTORIUM","headword":"PRÆTŌRĬUM","text":"PRÆTŌRĬUM, ĭi, n. Prétoire, tente du général, tribunal du gouverneur de province. Syn. Domus prætōria. Epith. Certum."}
+{"id":"html:PRÆTORIUS","headword":"PRÆTŌRĬUS","text":"PRÆTŌRĬUS, a, um, Prétorien, relatif au préteur. Usus: Cohors, Prōvincia, classis prætōria."}
+{"id":"html:PRÆTURA","headword":"PRÆTŪRA","text":"PRÆTŪRA, æ, f. Dignité et fonctions de préteur, préture. Syn. Prætōris mūnus, dignitās. Epith. Acerba, multīs indigna, misera, innocentissima dīligentissimaque."}
+{"id":"html:PRÆURO","headword":"PRÆŪRŌ","text":"PRÆŪRŌ, is, ustum, ere, a. * Brûler qqche par le bout. Usus: Hastæ, sudēs præustæ, lances, pieux brûlés par le bout."}
+{"id":"html:PRÆVARICATIO","headword":"PRÆVĀRĬCĀTĬO","text":"PRÆVĀRĬCĀTĬO, ōnis, f. Prévarication. Usus: Prævāricātio et accūsātōris corruptēla ab reō. Cf. Falsus."}
+{"id":"html:PRÆVARICATOR","headword":"PRÆVĀRĬCĀTOR","text":"PRÆVĀRĬCĀTOR, ōris, m. Prévaricateur; avocat qui a de secrètes intelligences avec la partie adverse. Syn. Accūsātor pecūnia corruptus, item: Reus, corrumpēns pecūnia jūdicium. Usus: 1. Prævāricātōris nomen significat eum, qui in contrāriīs causīs quasi varie esse positus, videātur, on appelle prévaricateur un homme qui varie pour ainsi dire entre les deux parties adverses. Prævāricātor causæ pūblicæ. 2. Corruptor. Pisō prævāricātor Catilīnæ, faux accusateur de Catilina."}
+{"id":"html:PRÆVARICOR","headword":"PRÆVĀRĬCOR","text":"PRÆVĀRĬCOR, aris, atus sum, ari, d. Être de connivence avec. Syn. Collūdō. Adv. Turpissime. Usus: Nōn dēfendere, sed prævāricārī accūsātiōne vidēbātur, il semblait qu’au lieu de défendre l’accusé, il fut de connivence avec l’accusateur."}
+{"id":"html:PRÆVEHOR","headword":"PRÆVĔHOR","text":"PRÆVĔHOR, eris, ctus sum, hi, d. * Passer, (voler, chevaucher) devant. Usus: Equitēs per oblīqua campī prævectī fugientibus se obtulēre, les cavaliers lancés obliquement à travers la plaine."}
+{"id":"html:PRÆVENIO","headword":"PRÆVĔNĬŌ","text":"PRÆVĔNĬŌ, īs, vēnī, ventum, ire, n. et a. Prévenir d’avance, précéder, empêcher. Syn. Prævertō, antevertō; præripiō. Phras. Malum prævenīrī oportet, il faut prévenir le mal. Occurrendum malō est; malum vel malō prævertere convenit; præoccupanda est vis malī; occupanda malōrum remedia; præmōliendum est aliquid, quō malum āvertātur; præcipere cōnsiliō prūdentiaque dēbēmus, quæ arcendō malō opportūna erunt. Usus: Fēcisset, nī casus aliquis aut occupātiō cōnsilium prævēnisset."}
+{"id":"html:PRÆVERTO","headword":"PRÆVERTŌ","text":"PRÆVERTŌ, is, ti, versum, ere, a. Prévenir; préférer. Syn. Antevertō, præveniō. Usus: Fuga supplicium prævertere. Pietātem omnibus rēbus prævertī decet. Cf. Præveniō."}
+{"id":"html:PRÆVIDEO","headword":"PRÆVĬDĔŌ","text":"PRÆVĬDĔŌ, es, vīdī, vīsum, ere, a. * Voir à l’avance, prévoir. Syn. Prōspiciō; animō prōspiciō, cōgitātiōne præcipiō, præsentiō, præcaveō. Adv. Multō ante, maxime. Phras. 1. Dūdum hoc prævīderam, depuis longtemps je l’avais prévu. Conjectūra, mente, cōgitātiōne prōspexeram; rēs tota mihi prævīsa et præcauta fuerat; dūdum ista præsēnseram; dūdum cōgitātiōne præcēperam; animus mihi dīvīnātiōne quādam ista suggesserat; hōrum præmeditātiōne majōrum dūdum adversus dolōrem me præmūnīveram; odōrabar ego ista dūdum et mente augurabar. Cf. Præsāgiō. Usus: Qui semper animō excubat, multa prævideat necesse est."}
+{"id":"html:PRÆVIUS","headword":"PRÆVĬUS","text":"PRÆVĬUS, a, um, Qui précède. Usus: Stēlla aurōræ prævia, astre précurseur de l’aurore."}
+{"id":"html:PRÆVOLO","headword":"PRÆVŎLŌ","text":"PRÆVŎLŌ, as, avi, are, n. Voler devant, en avant. Usus: Gruēs in tergō prævolantium colla repōnunt, les grues qui sont derrière appuient leur cou sur celles qui précèdent."}
+{"id":"html:PRAGMATICUS","headword":"PRAGMĂTĬCUS","text":"PRAGMĂTĬCUS, a, um, Homme versé dans les questions de droit, jurisconsulte. Syn. Vir in agendīs rēbus versātus, expertus. Usus: Pragmaticī hominēs cavēre jubent. Tū si quid pragmaticum habēs, scrībe. Cf. Āctuōsus."}
+{"id":"html:PRANDEO","headword":"PRANDĔŌ","text":"PRANDĔŌ, es, di, sum, ere, n. et a. Déjeuner. Usus: Canīniō cōnsule nēminem aiunt prandisse, on dit que sous le consulat de Caninius, personne ne déjeuna. (Nommé après midi, Caninius avait déposé, le matin suivant, ses fonctions de consul.) Cf. Cœnō."}
+{"id":"html:PRANDIUM","headword":"PRANDĬUM","text":"PRANDĬUM, ĭi, n. Déjeuner qu’on prenait ordinairement vers midi. Usus: Aliquem ad prandium vocāre, invītāre, inviter. Alicui ad prandium condīcere, s’inviter à déjeuner chez qqn. Prandium parāre, præbēre, dare, apparāre, antepōnere, préparer. Prandiō aliquem accipere lautō et magnificō, recevoir."}
+{"id":"html:PRANSOR","headword":"PRĀNSOR","text":"PRĀNSOR, ōris, m. * Convive, invité. Usus: Prandium antepōnere prānsōribus."}
+{"id":"html:PRATUM","headword":"PRĀTUM","text":"PRĀTUM, i, n. Pré, prairie. Usus: Prātōrum viriditās. Prāta herbīs convestīta."}
+{"id":"html:PRAVE","headword":"PRĀVĒ","text":"PRĀVĒ, De travers, mal, défectueusement. Usus: Ille vero prāve, male, nēquiter."}
+{"id":"html:PRAVITAS","headword":"PRĀVĬTĀS","text":"PRĀVĬTĀS, ātis, f. Irrégularité, défaut, vice, méchanceté, dépravation. Syn. Vitium, dēfōrmitās, perversitās. Epith. Tanta, perinsignis. Usus: Ne mala consuētūdine ad aliquam dēfōrmitātem prāvitātemque veniāmus. Aliēnī oris prāvitātem et distortiōnem imitārī, contorsion de la bouche, grimaces. Quæ te tanta prāvitās mentis tenet? quō prāvitātis errōre imbūtus es? quis hominem de hāc prāvitāte dēdūcet? Malitia, Prāvitās."}
+{"id":"html:PRAVUS","headword":"PRĀVUS","text":"PRĀVUS, a, um, Difforme; perverti, dépravé. Syn. Perversus, distortus. )( Rectus. Usus: Si quæ in membrīs prāva, dēbilitā a, imminūta sunt. Rectī prāvīque partēs. Ut inter rectum ac prāvum, sīc inter verum et falsum interest. Cf. Malus, Nēquam."}
+{"id":"html:PRECARIO","headword":"PRĔCĀRĬŌ","text":"PRĔCĀRĬŌ, Par la prière, à titre de grâce, de faveur. Syn. Prece vel precibus. Usus: Precāriō aliquid possidere."}
+{"id":"html:PRECARIUS","headword":"PRĔCĀRĬUS","text":"PRĔCĀRĬUS, a, um, Précaire, passager. Usus: Petere salūtem precāriam ab aliquō. Facere quæstum precārium."}
+{"id":"html:PRECATIO","headword":"PRĔCĀTĬŌ","text":"PRĔCĀTĬŌ, ōnis, f. Prière. Epith. Externa, similis, sōlemnis, summa. Usus: Illa sōlemnis comitiōrum precātiō. Similī precātiōne Agamemnon ūsus est. Precātiōnem peragere. Cf. Preces, Precor."}
+{"id":"html:PRECATOR","headword":"PRĔCĀTOR","text":"PRĔCĀTOR, ōris, m. * Celui qui prie, intercesseur. Usus: Ne tibi precātōrem aut āram parāveris."}
+{"id":"html:PRECES","headword":"PRĔCES","text":"PRĔCES, cum, f. pl. Prière, instances, supplication. Syn. Precātiō, obsecrātiō, obtestātiō, rogātus, rogātiō. Epith. Diuturnæ, facilēs, frāternæ, jūstæ, longæ, miseræ atque lūctuōsæ, quotīdiānæ, scelerātæ. Usus: Nec prece, nec grātia, ni par prière, ni par faveur. Scelerātæ preces et nefāria vota. Precibus agere cum populō. Precibus aliquid petere. Preces audīre; precibus cēdere. Preces superbe repudiāre."}
